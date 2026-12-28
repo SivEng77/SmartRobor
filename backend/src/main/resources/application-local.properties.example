@@ -1,12 +1,13 @@
-# Copy this file to application-local.properties and fill in your Supabase Smart Robor credentials.
-# Never commit application-local.properties to Git.
-# Supabase Dashboard -> Connect -> Session Pooler (IPv4 compatible, port 5432)
+spring.application.name=smartrobor-backend
+server.port=8080
 
-DB_HOST=<host-from-session-pooler>
-DB_PORT=5432
-DB_NAME=postgres
-DB_USERNAME=postgres.<project-ref>
-DB_PASSWORD=your_supabase_db_password
+# Supabase PostgreSQL
+spring.datasource.url=jdbc:postgresql://${DB_HOST}:5432/postgres?sslmode=require
+spring.datasource.username=${DB_USERNAME}
+spring.datasource.password=${DB_PASSWORD}
+spring.datasource.driver-class-name=org.postgresql.Driver
 
+# Hibernate
+spring.jpa.hibernate.ddl-auto=validate
+spring.jpa.open-in-view=false
 spring.jpa.show-sql=true
-app.jwt.secret=replace-with-a-random-secret-key-at-least-32-characters
