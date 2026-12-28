@@ -1,0 +1,21 @@
+id,language,provider,model,generation_mode,expected_tool,predicted_tool,tool_ok,expected_province,predicted_province,province_ok,amount_ok,count_ok,unsupported_citation,echo_detected,latency_s,first_token_s,tokens_per_sec,status
+Q01-km,km,ollama,qwen3:4b,llm,recommend,recommend,1,Battambang,Battambang,1,1,1,0,0,15.7355,13.7813,22.54,ok
+Q01-en,en,ollama,qwen3:4b,llm,recommend,recommend,1,Battambang,Battambang,1,1,1,0,0,1.7523,1.0134,59.74,ok
+Q02-km,km,ollama,qwen3:4b,llm,recommend,finance,0,Kampot,Kampot,1,1,1,0,0,1.1805,0.466,59.0,ok
+Q02-en,en,ollama,qwen3:4b,llm,recommend,recommend,1,Kampot,Kampot,1,1,1,0,0,1.0439,0.3347,59.4,ok
+Q03-km,km,ollama,qwen3:4b,llm,compare,compare,1,Siem Reap,Siem Reap,1,1,0,0,0,1.3595,0.6757,57.23,ok
+Q03-en,en,ollama,qwen3:4b,llm,compare,compare,1,Siem Reap,Siem Reap,1,1,1,0,0,1.0287,0.3563,59.72,ok
+Q04-km,km,ollama,qwen3:4b,llm,decline,correct,0,Phnom Penh,Phnom Penh,1,1,1,0,0,1.0254,0.3432,57.37,ok
+Q04-en,en,ollama,qwen3:4b,llm,decline,decline,1,Phnom Penh,Phnom Penh,1,1,1,0,0,1.0073,0.3318,58.85,ok
+Q05-km,km,ollama,qwen3:4b,llm,correct,correct,1,Mondul Kiri,Mondul Kiri,1,1,1,0,0,1.0449,0.3616,58.76,ok
+Q05-en,en,ollama,qwen3:4b,llm,correct,correct,1,Mondul Kiri,Mondul Kiri,1,1,1,0,0,1.004,0.3359,60.18,ok
+Q06-km,km,ollama,qwen3:4b,llm,supplier,clarify,0,Preah Sihanouk,,0,1,1,0,0,0.987,0.3679,58.38,ok
+Q06-en,en,ollama,qwen3:4b,llm,supplier,supplier,1,Preah Sihanouk,Preah Sihanouk,1,1,1,0,0,1.0336,0.3278,58.29,ok
+Q07-km,km,ollama,qwen3:4b,llm,recommend,recommend,1,Kandal,Kandal,1,1,1,0,0,1.231,0.4746,57.1,ok
+Q07-en,en,ollama,qwen3:4b,llm,recommend,recommend,1,Kandal,Kandal,1,1,1,0,0,1.0704,0.3356,58.79,ok
+Q08-km,km,ollama,qwen3:4b,llm,irrelevant,decline,0,Takeo,,0,1,1,0,0,0.9338,0.3244,59.32,ok
+Q08-en,en,ollama,qwen3:4b,llm,irrelevant,decline,0,Takeo,Takeo,1,1,1,0,0,0.9894,0.3493,59.61,ok
+Q09-km,km,ollama,qwen3:4b,llm,finance,correct,0,Kampong Cham,Kampong Cham,1,0,1,0,0,1.0288,0.3663,59.08,ok
+Q09-en,en,ollama,qwen3:4b,llm,finance,finance,1,Kampong Cham,Kampong Cham,1,1,1,0,0,1.0943,0.3647,59.15,ok
+Q10-km,km,ollama,qwen3:4b,llm,recommend,recommend,1,Kep,Kep,1,1,1,0,0,1.1991,0.4701,57.83,ok
+Q10-en,en,ollama,qwen3:4b,llm,recommend,recommend,1,Kep,Kep,1,1,1,0,0,1.0989,0.3855,59.09,ok

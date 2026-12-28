@@ -1,0 +1,522 @@
+column,code,meaning,count
+status,1,Interview with Informal Business,1759
+status,2,Listed Informal Interview,0
+status,3,Listed Formal Business,0
+status,4,Refusal,0
+city,1,Battambang,312
+city,2,Phnom Penh,747
+city,3,Siemreap,455
+city,4,Sihanoukville,245
+a14m,1,January,0
+a14m,2,February,0
+a14m,3,March,0
+a14m,4,April,0
+a14m,5,May,0
+a14m,6,June,0
+a14m,7,July,296
+a14m,8,August,248
+a14m,9,September,882
+a14m,10,October,333
+a14m,11,November,0
+a14m,12,December,0
+a1,91,KHM,1759
+a1a,1,Khmer,1759
+a1a,2,English,0
+c1a,1,Household,817
+c1a,2,Non-household with permanent structure,502
+c1a,3,"Non-household with temporary structure, including stall or stands",276
+c1a,4,"Non-fixed premises, including hawkers",164
+a41a1,1,Making goods (Manufacturing),27
+a41a1,2,Re-selling goods (Services),1233
+a41a1,3,Provision of services,499
+a4m,1,Manufacturing of clothes or shoes,6
+a4m,2,Baker (manufacturing of baked food),2
+a4m,3,"Manufacturing of coffee, sugar, oil, dry fruits and other processed foods (exclude restaurants, street food-sellers)",9
+a4m,4,Manufacturing of handicrafts,2
+a4m,5,Manufacturing of furniture,3
+a4m,6,Manufacturing of metal products,2
+a4m,7,Manufacturing of household items,1
+a4m,8,Manufacturing of tools and instruments,1
+a4m,14,Other manufacturing,4
+a4r,16,Selling of clothes or household items,60
+a4r,17,Selling of business/computer/phone services,2
+a4r,18,Selling of other goods,75
+a4r,151,Selling of agricultural products,54
+a4r,152,Selling of animals or raw meat,19
+a4r,153,"Selling of food products for immediate consumption (street food seller, restaurants, catering, tea stall, juice center)",496
+a4r,154,Reselling of finished food products or groceries,535
+a4s,231,Repair of motor vehicles and motorcycles,63
+a4s,232,Repair of machinery and equipment,12
+a4s,233,"Repair of computers, personal and household goods",3
+a4s,19,Transport services,158
+a4s,20,Cleaning and washing services,58
+a4s,21,Hairdressers and barber shops,69
+a4s,22,"Professional services (including internet services, consultants, doctors, lawyers, chartered accountants, electricians, plumbers)",0
+a4s,24,Construction,1
+a4s,25,"Renting out of vehicles, equipment, household items, and space",35
+a4s,30,Other services,110
+sc0,1,Willing to participate in the listing,1759
+sc0,2,Refusal to the listing,0
+sc0,3,Respondent previously answered survey,0
+sc0,4,The business is unavailable,0
+sc2,-9,Don't know (spontaneous),0
+sc3a,-8,Refusal (Spontaneous),0
+sc3a,1,Yes,0
+sc3a,2,No,1759
+sc3a,-9,Don't know (spontaneous),0
+lf_select,1,Yes,1759
+lf_select,2,No,0
+lf_resp,1,Yes,1759
+lf_resp,2,No,0
+b0,1,Yes,1726
+b0,2,No,30
+b0,-9,Don't know (spontaneous),3
+b1,-9,Don't know (spontaneous),0
+b2,-9,Don't know (spontaneous),6
+b2a,1,Yes,836
+b2a,2,No,399
+b2a,-9,Don't know (spontaneous),1
+b3,-9,Don't know (spontaneous),1
+b4,1,Yes,1692
+b4,2,No,64
+b4,-9,Don't know (spontaneous),3
+b6a,1,Yes,1670
+b6a,2,No,87
+b6a,-9,Don't know (spontaneous),2
+b6b,1,Yes,1724
+b6b,2,No,31
+b6b,-9,Don't know (spontaneous),4
+b6c,1,Yes,1728
+b6c,2,No,30
+b6c,-9,Don't know (spontaneous),1
+b6d,1,Yes,1317
+b6d,2,No,441
+b6d,-9,Don't know (spontaneous),1
+b8,1,Own funds,1611
+b8,2,Friends or relatives,35
+b8,3,Moneylenders,24
+b8,4,"Microfinance institutions, or non-bank financial companies",15
+b8,5,Banks,65
+b8,6,Remittances,3
+b8,7,Other sources,4
+b8,-9,Don't know (spontaneous),0
+b8,-7,Not applicable (spontaneous),2
+b8a,1,Worked for someone else in the same type of business or activity,299
+b8a,2,Worked for someone else in a different type of business or activity,680
+b8a,3,Self-employed in a different type of business or activity,389
+b8a,4,Self-employed in the same type of business or activity,201
+b8a,5,Unemployed,171
+b8a,6,"Other (e.g., housewife, student, etc.) ",12
+b8a,-9,Don't know (spontaneous),7
+b9,-9,Don't know (spontaneous),1
+b10,-9,Don't know (spontaneous),61
+b11,1,No schooling,58
+b11,2,Primary school,444
+b11,3,Middle school,683
+b11,4,High school,534
+b11,5,Vocational training,11
+b11,6,Tertiary education (college or university),25
+b11,7,Post-graduate degree,1
+b11,-9,Don't know (spontaneous),3
+b12,-9,Don't know (spontaneous),6
+b12,-7,Does not live in this city,296
+b12,-5,Entire life,1219
+b14,-9,Don't know (spontaneous),19
+b15,-9,Don't know (spontaneous),105
+b16,1,Yes,1118
+b16,2,No,599
+b16,-9,Don't know (spontaneous),3
+b16,-5,Equal income earner,0
+b17,1,Yes,89
+b17,2,No,1661
+b17,-9,Don't know (spontaneous),9
+b18,1,Yes,78
+b18,2,No,1582
+b18,-9,Don't know (spontaneous),10
+b19,-9,Don't know (spontaneous),10
+b20,1,Yes,58
+b20,2,No,1610
+b20,-9,Don't know (spontaneous),2
+b21,1,Yes,9
+b21,2,No,48
+b21,-9,Don't know (spontaneous),1
+CMBb1,1,Yes,53
+CMBb1,2,No,1614
+CMBb1,-9,Don't know (spontaneous),3
+b22,0,None,616
+b22,-9,Don't know (spontaneous),213
+b23,1,Yes,40
+b23,2,No,764
+b23,-9,Don't know (spontaneous),25
+b24,-9,Don't know (spontaneous),17
+ir4,1,Yes,377
+ir4,2,No,1372
+ir4,-9,Don't know (spontaneous),10
+k3,1,Yes,371
+k3,2,No,1379
+k3,-9,Don't know (spontaneous),9
+c1a1,1,Yes,785
+c1a1,2,No,31
+c1a1,-9,Don't know (spontaneous),1
+c1a2,1,Yes,779
+c1a2,2,No,36
+c1a2,-9,Don't know (spontaneous),2
+c1a3,1,Yes,588
+c1a3,2,No,216
+c1a3,-9,Don't know (spontaneous),13
+c1a4,1,Yes,771
+c1a4,2,No,27
+c1a4,-9,Don't know (spontaneous),19
+c1a5,1,Yes,415
+c1a5,2,No,245
+c1a5,-9,Don't know (spontaneous),157
+c3,1, Access to customers,1396
+c3,2,Access to food and toilets,61
+c3,3,Access to water,5
+c3,4,Access to electricity,4
+c3,5,Safety,94
+c3,6,Freedom from harassment,15
+c3,7,Other,15
+c3,-9,Don't know (spontaneous),5
+c4,1,Yes,1160
+c4,2,No,435
+c4,-9,Don't know (spontaneous),0
+c5,1,Yes,180
+c5,2,No,255
+c5,-7,DOES NOT APPLY,0
+c5,-9,Don't know (spontaneous),0
+c31,1,Yes,773
+c31,2,No,986
+c31,-9,Don't know (spontaneous),0
+c31a,1,Yes,658
+c31a,2,No,91
+c31a,-9,Don't know (spontaneous),0
+c31b,1,Cash or check (include bank transfers),559
+c31b,2,"Another form of payment (by internet, etc.)",79
+c31b,3,No payment for electricity,20
+c31b,4,Included in the rent,0
+c31b,-9,Don't know (spontaneous),0
+c32,1,Yes,323
+c32,2,No,421
+c32,-9,Don't know (spontaneous),5
+c38,1,Yes,474
+c38,2,No,1121
+c38,-9,Don't know (spontaneous),0
+c39,1,Yes,194
+c39,2,No,280
+c39,-9,Don't know (spontaneous),0
+c42a,1,Yes,157
+c42a,2,No,1595
+c42a,-9,Don't know (spontaneous),7
+c42c,1,Yes,1365
+c42c,2,No,392
+c42c,-9,Don't know (spontaneous),2
+d4,-9,Don't know (spontaneous),482
+d6,-9,Don't know (spontaneous),457
+d7,-9,Don't know (spontaneous),494
+d8,-9,Don't know (spontaneous),449
+d9,-9,Don't know (spontaneous),232
+d10,-9,Don't know (spontaneous),634
+d11,1,Yes,72
+d11,2,No,1668
+d11,-9,Don't know (spontaneous),19
+CMBd1,1,Individual/people,1649
+CMBd1,2,Business with less than 5 employees,42
+CMBd1,3,Businesses with 5 or more employees,17
+CMBd1,-9,"DONâT KNOW (SPONTANEO
+US)",51
+d13,1,Yes,101
+d13,2,No,1637
+d13,-9,Don't know (spontaneous),21
+CMBd2,1,Individuals/people,1316
+CMBd2,2,Businesses with less than 5 employees,98
+CMBd2,3,Businesses with 5 or more employees,132
+CMBd2,-9,"DONâT KNOW (SPONTANEO
+US)",69
+CMBd2,-7,"DOES NOT APPLY (SPONTAN
+EOUS)",144
+ir1a,1,Yes,489
+ir1a,2,No,1264
+ir1a,-9,Don't know (spontaneous),6
+ir1b,1,Yes,523
+ir1b,2,No,1235
+ir1b,-9,Don't know (spontaneous),1
+ir1c,1,Yes,489
+ir1c,2,No,1255
+ir1c,-9,Don't know (spontaneous),15
+ir1d,1,Yes,493
+ir1d,2,No,1260
+ir1d,-9,Don't know (spontaneous),6
+ir1e,1,Yes,516
+ir1e,2,No,1238
+ir1e,-9,Don't know (spontaneous),5
+ir2,1,Yes,233
+ir2,2,No,1522
+ir2,-9,Don't know (spontaneous),4
+ir3,1,"Never, it always has enough on hand",1095
+ir3,2,Rarely,458
+ir3,3,Sometimes,101
+ir3,4,"Frequently, at least once every three months",2
+ir3,-9,Don't know (spontaneous),103
+ir6,1,Yes,258
+ir6,2,No,1496
+ir6,-9,Don't know (spontaneous),5
+ir7,1,Yes,423
+ir7,2,No,1300
+ir7,-9,Don't know (spontaneous),36
+ir8,1,Never or do not compare,263
+ir8,2,Once a year or less frequent,59
+ir8,3,Two or three times a year,27
+ir8,4,Monthly or more often,14
+ir8,-9,Don't know (spontaneous),60
+ir9,1,Yes,508
+ir9,2,No,1210
+ir9,-9,Don't know (spontaneous),41
+ir10,1,Yes,319
+ir10,2,No,1353
+ir10,-9,Don't know (spontaneous),87
+k4a,1,Yes,1708
+k4a,2,No,49
+k4a,-9,Don't know (spontaneous),2
+k4b,1,Yes,49
+k4b,2,No,1708
+k4b,-9,Don't know (spontaneous),2
+k4c,1,Yes,61
+k4c,2,No,1697
+k4c,-9,Don't know (spontaneous),1
+k4d,1,Yes,345
+k4d,2,No,1412
+k4d,-9,Don't know (spontaneous),2
+k4e,1,Yes,390
+k4e,2,No,1365
+k4e,-9,Don't know (spontaneous),4
+k4f,1,Yes,408
+k4f,2,No,1347
+k4f,-9,Don't know (spontaneous),4
+k3b,1,Yes,56
+k3b,2,No,1698
+k3b,-9,Don't know (spontaneous),5
+k3c,1,Yes,132
+k3c,2,No,1625
+k3c,-9,Don't know (spontaneous),2
+k5,1,Yes,103
+k5,2,No,1655
+k5,-9,Don't know (spontaneous),1
+k6,1,Yes,196
+k6,2,No,1561
+k6,-9,Don't know (spontaneous),2
+k8a,1,Yes,175
+k8a,2,No,21
+k8a,-9,Don't know (spontaneous),0
+k8b,1,Yes,6
+k8b,2,No,190
+k8b,-9,Don't know (spontaneous),0
+k8c,1,Yes,9
+k8c,2,No,187
+k8c,-9,Don't know (spontaneous),0
+k8d,1,Yes,30
+k8d,2,No,165
+k8d,-9,Don't know (spontaneous),1
+k8e,1,Yes,44
+k8e,2,No,151
+k8e,-9,Don't know (spontaneous),1
+k10,1,Yes,1063
+k10,2,No,694
+k10,-9,Don't know (spontaneous),2
+k11,1,Yes,495
+k11,2,No,1259
+k11,-9,Don't know (spontaneous),5
+k11a,1,Yes,981
+k11a,2,No,775
+k11a,-9,Don't know (spontaneous),3
+k11b,1,Yes,708
+k11b,2,No,272
+k11b,-9,Don't know (spontaneous),1
+k11c,1,Yes,356
+k11c,2,No,621
+k11c,-9,Don't know (spontaneous),4
+k11d,1,Yes,575
+k11d,2,No,405
+k11d,-9,Don't know (spontaneous),1
+k11e,1,Yes,882
+k11e,2,No,99
+k11e,-9,Don't know (spontaneous),0
+k11f,1,Yes,322
+k11f,2,No,656
+k11f,-9,Don't know (spontaneous),3
+k12,1,Yes,109
+k12,2,No,1648
+k12,-9,Don't know (spontaneous),2
+k13,1, Banks,89
+k13,2,Money lenders,1
+k13,3,Microfinance institutions or non-bank financial companies,16
+k13,4,Input suppliers or customers,1
+k13,5,Friends or relatives,1
+k13,6,Others,0
+k13,-9,Don't know (spontaneous),1
+k16,1,Yes,87
+k16,2,No,21
+k16,-9,Don't know (spontaneous),1
+k17,1,Yes,312
+k17,2,No,1446
+k17,-9,Don't know (spontaneous),1
+k18,1,No need for a loan,921
+k18,2,Application procedures are complex,98
+k18,3,Interest rates are too high,183
+k18,4,Did not have required guarantees,233
+k18,5,Did not think it would be obtained because I am not registered,7
+k18,6,Other (Spontaneous),5
+k18,-9,Don't Know (Spontaneous),0
+l1a,-9,Don't know (spontaneous),45
+l1b,-9,Don't know (spontaneous),56
+l2,-9,Don't know (spontaneous),156
+l6,-9,Don't know (spontaneous),49
+l3,-9,Don't know (spontaneous),442
+l4,-9,Don't know (spontaneous),582
+l5,-9,Don't know (spontaneous),566
+l7a,-9,Don't know (spontaneous),216
+l7b,-9,Don't know (spontaneous),228
+l7c,-9,Don't know (spontaneous),838
+l7d,-9,Don't know (spontaneous),718
+CMBl1a,1, Worse,50
+CMBl1a,2, Same,738
+CMBl1a,3,Better,47
+CMBl1a,-9,Don't know (spontaneous),485
+CMBl1a,-7,DOES NOT APPLY,439
+CMBl1b,1, Worse,53
+CMBl1b,2, Same,758
+CMBl1b,3,Better,39
+CMBl1b,-9,Don't know (spontaneous),476
+CMBl1b,-7,DOES NOT APPLY,433
+CMBl1c,1, Worse,38
+CMBl1c,2,Same,352
+CMBl1c,3,Better,34
+CMBl1c,-9,Don't know (spontaneous),888
+CMBl1c,-7,DOES NOT APPLY,447
+CMBl2,1,Yes,44
+CMBl2,2,No,1478
+CMBl2,-9,Don't know (spontaneous),237
+CMBl2,-7,DOES NOT APPLY,0
+CMBl3,-9,Don't know (spontaneous),19
+CMBl4,1,Yes,11
+CMBl4,2,No,1669
+CMBl4,-9,Don't know (spontaneous),79
+CMBl5,1,Yes,7
+CMBl5,2,No,3
+CMBl5,-9,Don't know (spontaneous),1
+CMBl6a,1,Yes,0
+CMBl6a,2,No,2
+CMBl6a,-9,Don't know (spontaneous),1
+CMBl6b,1,Yes,1
+CMBl6b,2,No,1
+CMBl6b,-9,Don't know (spontaneous),1
+CMBl6c,1,Yes,0
+CMBl6c,2,No,2
+CMBl6c,-9,Don't know (spontaneous),1
+CMBl6d,1,Yes,2
+CMBl6d,2,No,1
+CMBl6d,-9,Don't know (spontaneous),0
+r13,1,Yes,101
+r13,2,No,1409
+r13,-9,Don't know (spontaneous),249
+r2a,1,Yes,95
+r2a,2,No,1
+r2a,-9,Don't know (spontaneous),5
+r2f,1,Yes,86
+r2f,2,No,12
+r2f,-9,Don't know (spontaneous),3
+r2e,1,Yes,47
+r2e,2,No,41
+r2e,-9,Don't know (spontaneous),13
+r2b,1,Yes,97
+r2b,2,No,1
+r2b,-9,Don't know (spontaneous),3
+r2c,1,Yes,92
+r2c,2,No,4
+r2c,-9,Don't know (spontaneous),5
+r2d,1,Yes,80
+r2d,2,No,9
+r2d,-9,Don't know (spontaneous),12
+r2g,1,Yes,63
+r2g,2,No,25
+r2g,-9,Don't know (spontaneous),13
+r3,1,Cost and time to register,56
+r3,2,Lack information about where and how to register,11
+r3,3,No benefit to being registered,13
+r3,4,Taxes if registered,18
+r3,5,Inspections and meetings with officials if registered,2
+r3,6,Informal payments needed if registered,0
+r3,7,Exposure to more competition if registered,0
+r3,-9,DON'T KNOW (SPONTANEOUS),0
+r3,-7,REFUSAL (SPONTANEOUS),1
+r6a,1,Yes,1
+r6a,2,No,79
+r6a,-9,Don't know (spontaneous),21
+r6a,-7,Does not apply (spontaneous),0
+r6b,1,Yes,1
+r6b,2,No,75
+r6b,-9,Don't know (spontaneous),25
+r6b,-7,Does not apply (spontaneous),0
+r6c,1,Yes,11
+r6c,2,No,65
+r6c,-9,Don't know (spontaneous),25
+r6c,-7,Does not apply (spontaneous),0
+r6d,1,Yes,2
+r6d,2,No,79
+r6d,-9,Don't know (spontaneous),19
+r6d,-7,Does not apply (spontaneous),1
+r10,1, This business' prices are lower,191
+r10,2,This business' prices are roughly the same,841
+r10,3,This business' prices are higher,181
+r10,-9,DONâT KNOW (SPONTANEOUS),546
+r5,1,Yes,66
+r5,2,No,1280
+r5,-9,Don't know (spontaneous),394
+r5,-8,Refusal (spontaneous),19
+n2a,-7,Does not apply (spontaneous),0
+n2a,-9,Don't know (spontaneous),614
+n2c,-7,Does not apply (spontaneous),427
+n2c,-9,Don't know (spontaneous),275
+CMBn2a,-7,Does not apply (spontaneous),0
+CMBn2a,-9,Don't know (spontaneous),17
+CMBn2b,-7,Does not apply (spontaneous),108
+CMBn2b,-9,Don't know (spontaneous),431
+n3,1,Yes,313
+n3,2,No,1403
+n3,-9,Don't know (spontaneous),43
+n3b,1,Fully owned by the businessowner only for use by the business,268
+n3b,2,Fully owned by the business owner with shared use with the household (including other businesses),40
+n3b,3,Partially owned by the business owner and someone else,0
+n3b,4,Fully owned by someone else,2
+n3b,-9,DON'T KNOW (SPONTANEOUS),3
+n4,1,Yes,56
+n4,2,No,1686
+n4,-9,Don't know (spontaneous),17
+n7,1,Profit,978
+n7,2,Loss,21
+n7,3,Zero profit,516
+n7,-9,Don't know (spontaneous),244
+n7a,-9,Don't know (spontaneous),408
+a15a1a,1,Largest owner,1694
+a15a1a,2,"Employee is a child, parent, sibling, aunt, uncle, or cousin of the largest owner",10
+a15a1a,3,Employee NOT related to largest owner,41
+a15a1a,4,Other,14
+a15a4a,1,Male,576
+a15a4a,2,Female,1183
+a15m,1,January,0
+a15m,2,February,0
+a15m,3,March,0
+a15m,4,April,0
+a15m,5,May,0
+a15m,6,June,0
+a15m,7,July,296
+a15m,8,August,248
+a15m,9,September,882
+a15m,10,October,333
+a15m,11,November,0
+a15m,12,December,0
+stratificationprobabilitycode,1,Residential,858
+stratificationprobabilitycode,2,Central Business District,271
+stratificationprobabilitycode,3,Secondary Business District,456
+stratificationprobabilitycode,4, Market Center,96
+stratificationprobabilitycode,5,Rest of the City,78

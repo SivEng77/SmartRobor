@@ -1,0 +1,51 @@
+province,budget,v3,v3_top,v3_score,v4,v4_top,v4_score,financial_tilt,financial_tilt_top,financial_tilt_score
+Kampong Chhnang,5000,clothes cafe fast_food,clothes,32.19,cafe clothes fast_food,cafe,28.54,cafe clothes fast_food,cafe,21.49
+Kampong Chhnang,15000,cafe clothes fast_food convenience restaurant bar car_repair pharmacy,cafe,64.72,cafe clothes fast_food convenience restaurant car_repair bar pharmacy,cafe,67.11,cafe clothes fast_food convenience restaurant car_repair bar pharmacy,cafe,72.11
+Kandal,5000,cafe clothes fast_food,cafe,32.36,cafe clothes fast_food,cafe,24.33,cafe clothes fast_food,cafe,19.64
+Kandal,15000,cafe clothes fast_food convenience car_repair restaurant bar pharmacy,cafe,63.86,cafe fast_food clothes convenience car_repair restaurant bar pharmacy,cafe,78.4,cafe fast_food clothes convenience car_repair restaurant bar pharmacy,cafe,76.86
+Phnom Penh,5000,fast_food cafe clothes,fast_food,46.72,fast_food cafe clothes,fast_food,46.36,fast_food cafe clothes,fast_food,31.74
+Phnom Penh,15000,cafe fast_food clothes convenience car_repair restaurant bar pharmacy,cafe,76.82,cafe fast_food clothes convenience car_repair pharmacy bar restaurant,cafe,69.29,cafe fast_food clothes convenience car_repair restaurant bar pharmacy,cafe,73.06
+Prey Veng,5000,cafe fast_food clothes,cafe,39.33,cafe fast_food clothes,cafe,33.99,cafe fast_food clothes,cafe,23.87
+Prey Veng,15000,cafe fast_food clothes convenience restaurant car_repair bar pharmacy,cafe,73.08,cafe fast_food clothes convenience car_repair restaurant bar pharmacy,cafe,78.4,cafe fast_food clothes convenience car_repair restaurant bar pharmacy,cafe,76.86
+Svay Rieng,5000,cafe fast_food clothes,cafe,27.61,cafe fast_food clothes,cafe,24.33,cafe fast_food clothes,cafe,19.64
+Svay Rieng,15000,cafe fast_food clothes restaurant convenience car_repair bar pharmacy,cafe,59.11,cafe fast_food clothes convenience car_repair restaurant bar pharmacy,cafe,78.4,cafe fast_food clothes convenience car_repair restaurant bar pharmacy,cafe,76.86
+Kampong Speu,5000,cafe fast_food clothes,cafe,21.25,cafe fast_food clothes,cafe,24.4,cafe fast_food clothes,cafe,19.0
+Kampong Speu,15000,cafe fast_food clothes convenience car_repair restaurant bar pharmacy,cafe,77.5,cafe fast_food clothes convenience car_repair restaurant bar pharmacy,cafe,78.4,cafe fast_food clothes convenience car_repair restaurant bar pharmacy,cafe,76.86
+Kampot,5000,clothes cafe fast_food,clothes,45.72,clothes cafe fast_food,clothes,46.14,clothes cafe fast_food,clothes,31.29
+Kampot,15000,cafe clothes fast_food convenience restaurant car_repair bar pharmacy,cafe,75.67,cafe clothes fast_food restaurant convenience car_repair bar pharmacy,cafe,79.53,cafe clothes fast_food convenience restaurant car_repair bar pharmacy,cafe,77.54
+Koh Kong,5000,fast_food cafe clothes,fast_food,33.74,cafe fast_food clothes,cafe,24.4,cafe fast_food clothes,cafe,19.0
+Koh Kong,15000,fast_food cafe clothes convenience restaurant car_repair bar pharmacy,fast_food,67.95,cafe fast_food clothes convenience car_repair restaurant bar pharmacy,cafe,78.4,cafe fast_food clothes convenience car_repair restaurant bar pharmacy,cafe,76.86
+Preah Sihanouk,5000,cafe clothes fast_food,cafe,42.22,cafe clothes fast_food,cafe,44.25,cafe clothes fast_food,cafe,30.12
+Preah Sihanouk,15000,cafe convenience clothes fast_food car_repair restaurant bar pharmacy,cafe,73.72,cafe convenience clothes fast_food car_repair restaurant bar pharmacy,cafe,74.25,cafe clothes fast_food convenience car_repair restaurant bar pharmacy,cafe,75.12
+Takeo,5000,cafe fast_food clothes,cafe,34.54,cafe fast_food clothes,cafe,27.33,cafe fast_food clothes,cafe,20.96
+Takeo,15000,cafe fast_food convenience clothes restaurant car_repair bar pharmacy,cafe,66.04,cafe fast_food clothes convenience car_repair restaurant bar pharmacy,cafe,78.4,cafe fast_food clothes convenience car_repair restaurant bar pharmacy,cafe,76.86
+Kep,5000,cafe clothes fast_food,cafe,40.12,cafe fast_food clothes,cafe,24.4,cafe fast_food clothes,cafe,19.0
+Kep,15000,cafe clothes fast_food convenience restaurant car_repair bar pharmacy,cafe,73.87,cafe fast_food clothes convenience car_repair restaurant bar pharmacy,cafe,78.4,cafe fast_food clothes convenience car_repair restaurant bar pharmacy,cafe,76.86
+Battambang,5000,cafe fast_food clothes,cafe,42.9,cafe fast_food clothes,cafe,42.49,fast_food cafe clothes,fast_food,29.38
+Battambang,15000,cafe fast_food clothes convenience car_repair bar restaurant pharmacy,cafe,74.4,cafe fast_food clothes convenience car_repair bar restaurant pharmacy,cafe,72.49,cafe fast_food clothes convenience car_repair restaurant bar pharmacy,cafe,74.24
+Pursat,5000,cafe fast_food clothes,cafe,38.63,cafe fast_food clothes,cafe,36.53,cafe fast_food clothes,cafe,24.98
+Pursat,15000,cafe fast_food clothes convenience restaurant pharmacy car_repair bar,cafe,70.13,cafe fast_food clothes convenience restaurant bar pharmacy car_repair,cafe,75.1,cafe fast_food clothes convenience restaurant car_repair bar pharmacy,cafe,75.61
+Pailin,5000,cafe fast_food clothes,cafe,21.25,cafe fast_food clothes,cafe,24.4,cafe fast_food clothes,cafe,19.0
+Pailin,15000,cafe fast_food clothes convenience car_repair restaurant bar pharmacy,cafe,77.5,cafe fast_food clothes convenience car_repair restaurant bar pharmacy,cafe,78.4,cafe fast_food clothes convenience car_repair restaurant bar pharmacy,cafe,76.86
+Banteay Meanchey,5000,clothes cafe fast_food,clothes,39.45,cafe clothes fast_food,cafe,31.38,cafe clothes fast_food,cafe,22.73
+Banteay Meanchey,15000,clothes cafe convenience fast_food bar restaurant car_repair pharmacy,clothes,66.61,cafe clothes convenience fast_food restaurant car_repair bar pharmacy,cafe,69.96,cafe clothes fast_food convenience restaurant car_repair bar pharmacy,cafe,73.36
+Kampong Thom,5000,cafe fast_food clothes,cafe,42.39,cafe fast_food clothes,cafe,38.18,cafe fast_food clothes,cafe,25.7
+Kampong Thom,15000,cafe fast_food clothes convenience restaurant car_repair bar pharmacy,cafe,73.89,cafe fast_food clothes convenience restaurant bar car_repair pharmacy,cafe,76.75,cafe fast_food clothes convenience restaurant car_repair bar pharmacy,cafe,76.33
+Preah Vihear,5000,cafe clothes fast_food,cafe,33.18,cafe clothes fast_food,cafe,27.33,cafe clothes fast_food,cafe,20.96
+Preah Vihear,15000,cafe clothes fast_food convenience restaurant car_repair bar pharmacy,cafe,64.68,cafe fast_food clothes convenience car_repair restaurant bar pharmacy,cafe,78.4,cafe fast_food clothes convenience car_repair restaurant bar pharmacy,cafe,76.86
+Siem Reap,5000,clothes cafe fast_food,clothes,46.89,clothes cafe fast_food,clothes,46.3,clothes cafe fast_food,clothes,31.37
+Siem Reap,15000,cafe clothes fast_food convenience car_repair bar restaurant pharmacy,cafe,77.73,cafe clothes fast_food convenience car_repair bar pharmacy restaurant,cafe,76.16,cafe clothes fast_food convenience car_repair restaurant bar pharmacy,cafe,76.08
+Oddar Meanchey,5000,cafe fast_food clothes,cafe,21.25,cafe fast_food clothes,cafe,24.4,cafe fast_food clothes,cafe,19.0
+Oddar Meanchey,15000,cafe fast_food clothes convenience car_repair restaurant bar pharmacy,cafe,77.5,cafe fast_food clothes convenience car_repair restaurant bar pharmacy,cafe,78.4,cafe fast_food clothes convenience car_repair restaurant bar pharmacy,cafe,76.86
+Kampong Cham,5000,fast_food cafe clothes,fast_food,41.54,fast_food cafe clothes,fast_food,42.57,fast_food cafe clothes,fast_food,29.84
+Kampong Cham,15000,cafe fast_food clothes convenience restaurant car_repair bar pharmacy,cafe,72.28,cafe fast_food clothes convenience car_repair bar restaurant pharmacy,cafe,71.66,cafe fast_food clothes convenience car_repair restaurant bar pharmacy,cafe,73.83
+Tboung Khmum,5000,cafe fast_food clothes,cafe,21.25,cafe fast_food clothes,cafe,24.4,cafe fast_food clothes,cafe,19.0
+Tboung Khmum,15000,cafe fast_food clothes convenience car_repair restaurant bar pharmacy,cafe,77.5,cafe fast_food clothes convenience car_repair restaurant bar pharmacy,cafe,78.4,cafe fast_food clothes convenience car_repair restaurant bar pharmacy,cafe,76.86
+Kratie,5000,cafe fast_food clothes,cafe,38.27,cafe fast_food clothes,cafe,33.99,cafe fast_food clothes,cafe,23.87
+Kratie,15000,cafe fast_food clothes convenience bar restaurant car_repair pharmacy,cafe,69.77,cafe fast_food clothes restaurant convenience bar car_repair pharmacy,cafe,72.56,cafe fast_food clothes convenience restaurant car_repair bar pharmacy,cafe,74.5
+Mondul Kiri,5000,cafe clothes fast_food,cafe,36.57,cafe clothes fast_food,cafe,32.82,cafe clothes fast_food,cafe,23.36
+Mondul Kiri,15000,cafe clothes fast_food convenience bar restaurant car_repair pharmacy,cafe,68.07,cafe clothes fast_food restaurant convenience car_repair bar pharmacy,cafe,71.39,cafe clothes fast_food convenience restaurant car_repair bar pharmacy,cafe,73.98
+Ratanak Kiri,5000,cafe clothes fast_food,cafe,37.06,cafe clothes fast_food,cafe,34.5,cafe clothes fast_food,cafe,24.1
+Ratanak Kiri,15000,cafe clothes convenience fast_food bar restaurant car_repair pharmacy,cafe,68.56,cafe fast_food clothes convenience car_repair restaurant bar pharmacy,cafe,78.4,cafe fast_food clothes convenience car_repair restaurant bar pharmacy,cafe,76.86
+Stung Treng,5000,cafe fast_food clothes,cafe,39.61,cafe clothes fast_food,cafe,33.99,cafe clothes fast_food,cafe,23.87
+Stung Treng,15000,cafe fast_food clothes convenience restaurant bar car_repair pharmacy,cafe,71.11,cafe clothes fast_food convenience restaurant bar car_repair pharmacy,cafe,72.56,cafe clothes fast_food convenience restaurant car_repair bar pharmacy,cafe,74.5

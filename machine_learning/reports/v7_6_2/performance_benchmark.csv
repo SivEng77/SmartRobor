@@ -1,0 +1,9 @@
+﻿run_id,component,mean_ms,p50_ms,p95_ms,notes
+v762-20261227T051524Z-4118a3,nlu_intent_entity_v762,0.681,0.67,0.77,50 calls
+v762-20261227T051524Z-4118a3,rag_rrf_v762_uncached,11.75,11.74,11.97,cold_first=12.59ms
+v762-20261227T051524Z-4118a3,rag_rrf_v762_cached_kb,0.002,0.0,0.0,read-only KB LRU cache
+v762-20261227T051524Z-4118a3,moc_fts5_sqlite_db,2.8,1.97,2.54,"30,874 firms FTS5"
+v762-20261227T051524Z-4118a3,recommendation_510_engine,33.28,32.35,35.29,510 profiles
+v762-20261227T051524Z-4118a3,e2e_api_deterministic_chat,21.75,21.75,77.93,POST /api/v7_6/chat use_llm=False
+v762-20261227T051524Z-4118a3,e2e_api_live_ollama_chat,5916.49,6267.61,9894.03,POST /api/v7_6/chat use_llm=True qwen3:4b
+v762-20261227T051524Z-4118a3,ollama_qwen3_streaming_ttft,163.15,163.27,181.76,GPU=NVIDIA GeForce GTX 1660 Ti VRAM=2760/6144MB

@@ -1,0 +1,75 @@
+path,bytes,usage,references
+datasets\processed\affordable_businesses_simulated.csv,779,no literal reference,
+datasets\processed\business_activities.csv,27856397,no literal reference,
+datasets\processed\business_categories.csv,100860,no literal reference,
+datasets\processed\business_clusters.csv,7148,no literal reference,
+datasets\processed\business_competition.csv,309826,no literal reference,
+datasets\processed\business_features.csv,32633,direct or upstream,scripts\baseline.py
+datasets\processed\business_financial_analysis_simulated.csv,2542,no literal reference,
+datasets\processed\business_market_analysis_simulated.csv,2989,direct or upstream,src\recommendation_engine.py|src\v5\knowledge.py|src\v5\service.py|scripts\v5_exports.py
+datasets\processed\cluster_profiles.csv,602,no literal reference,
+datasets\processed\companies_clean.csv,15149326,no literal reference,
+datasets\processed\competition_multi_radius.csv,3207,no literal reference,
+datasets\processed\competition_scores.csv,1072,no literal reference,
+datasets\processed\economic_census_clean.csv,3774,direct or upstream,src\recommendation_engine.py|src\v5\knowledge.py|src\v5\screening.py|src\v5\service.py|scripts\v3_inventory.py|scripts\v4_build.py|scripts\v5_exports.py
+datasets\processed\financial_dataset_simulated.csv,2128,no literal reference,
+datasets\processed\nearby_competitors.csv,13447,no literal reference,
+datasets\processed\poi_clean.csv,1682877,direct or upstream,src\recommendation_engine.py|scripts\v3_inventory.py
+datasets\processed\province_summary.csv,755,no literal reference,
+datasets\processed\radius_analysis.csv,235,no literal reference,
+datasets\processed\recommendations_simulated.csv,1968,no literal reference,
+datasets\raw\Cambodia-2024-ISBS-full-data.dta,1022609,no literal reference,
+datasets\raw\Cambodia_POI.csv,1682877,direct or upstream,scripts\v3_inventory.py|scripts\v5_exports.py
+datasets\raw\companies.sqlite,71655424,direct or upstream,src\v5\knowledge.py|scripts\v3_context.py|scripts\v3_inventory.py|scripts\v4_build.py|scripts\v4_sources.py|scripts\v5_exports.py
+datasets\raw\economic-census-2022-attribute.csv,87095,direct or upstream,scripts\audit.py|scripts\v5_exports.py
+datasets\raw\economic_census_2022.sqlite,7102464,direct or upstream,src\geographic_engine.py|scripts\v5_exports.py
+datasets\templates\business_financial_survey.xlsx,22187,no literal reference,
+datasets\templates\business_training_template.csv,382,no literal reference,
+datasets\v2\analytic.csv,47115,direct or upstream,scripts\charts.py|scripts\notebooks.py|scripts\train.py|scripts\v3_inventory.py|scripts\v4_ml.py|scripts\v4_similarity.py|scripts\v5_exports.py|scripts\v5_ml.py
+datasets\v2\grid.csv,6192,direct or upstream,api\v2.py|scripts\charts.py|scripts\cluster.py|scripts\v3_inventory.py|scripts\v4_ml.py|scripts\v5_exports.py
+datasets\v2\launch_proxy.csv,4552,direct or upstream,scripts\notebooks.py|scripts\train.py|scripts\v3_inventory.py
+datasets\v3\osm.csv.gz,45570759,direct or upstream,scripts\v3_osm.py|scripts\v4_build.py|scripts\v4_osm.py
+datasets\v3\points.csv,15376380,direct or upstream,src\opportunity.py|src\v5\service.py|scripts\v3_inventory.py|scripts\v3_osm.py|scripts\v3_research.py|scripts\v5_exports.py
+datasets\v3\source\2023 Cambodia ES_BEE questionnaire.pdf,1062040,no literal reference,
+datasets\v3\source\316103533b_Notes on Panel Datasets.pdf,57684,no literal reference,
+datasets\v3\source\Cambodia 2016 ES Implementation Report.pdf,649887,no literal reference,
+datasets\v3\source\Cambodia 2023_ES_Implementation Report.pdf,377359,no literal reference,
+datasets\v3\source\Cambodia _2013_2016_2023_.dta,10632636,no literal reference,
+datasets\v3\source\Cambodia Implementation Report v3.pdf,500390,no literal reference,
+datasets\v3\source\Cambodia Implementation Report.pdf,500390,no literal reference,
+datasets\v3\source\Cambodia Informal Implementation Report.pdf,500390,no literal reference,
+datasets\v3\source\Cambodia Informal Sector Enterprise Survey_2024.pdf,560685,no literal reference,
+datasets\v3\source\Cambodia-2007--full-data-1.dta,3457492,no literal reference,
+datasets\v3\source\Cambodia-2013-full-data.dta,1164748,no literal reference,
+datasets\v3\source\Cambodia-2016-full-data.dta,1896993,no literal reference,
+datasets\v3\source\Cambodia-2023-full-data.dta,755067,no literal reference,
+datasets\v3\source\Cambodia-2024-ISBS-full-data.dta,1022609,no literal reference,
+datasets\v3\source\cambodia-261218.osm (1).pbf,41576946,no literal reference,
+datasets\v3\source\Cambodia-Informal-2013-full-data.dta,952836,no literal reference,
+datasets\v3\source\Cambodia_2013_2016.dta,5592354,no literal reference,
+datasets\v3\source\Cambodia_2016_ES_Questionnaire_ Manufacturing.pdf,1052520,no literal reference,
+datasets\v3\source\Cambodia_2016_ES_Questionnaire_ Services.pdf,886782,no literal reference,
+datasets\v3\source\Cambodia_POI.csv,1682877,direct or upstream,scripts\v3_inventory.py|scripts\v5_exports.py
+datasets\v3\source\Cities in Cambodia2024_Informal Sector Enterprise Surveys_Implementation Report.pdf,801954,no literal reference,
+datasets\v3\source\companies.sqlite,71655424,direct or upstream,src\v5\knowledge.py|scripts\v3_context.py|scripts\v3_inventory.py|scripts\v4_build.py|scripts\v4_sources.py|scripts\v5_exports.py
+datasets\v3\source\economic-census-2022-attribute.csv,87095,direct or upstream,scripts\audit.py|scripts\v5_exports.py
+datasets\v3\source\economic_census_2022 (1).sqlite,7102464,no literal reference,
+datasets\v3\source\missing_activity_ids.txt,175,direct or upstream,scripts\v3_context.py|scripts\v3_inventory.py|scripts\v4_sources.py
+datasets\v3\source\NewBusinessRegistrationfrom2022to2024 (1).csv,404,no literal reference,
+datasets\v3\source\Notes on Panel Datasets.pdf,48681,no literal reference,
+datasets\v3\source\Q - WB - ICS 2007 Eng (FINAL) - Oct 270001.pdf,144354,no literal reference,
+datasets\v3\source\Q_WB - ESR_FINAL_ToBeUsedForBriefings_PART1.pdf,109570,no literal reference,
+datasets\v3\source\Q_WB - ESR_FINAL_ToBeUsedForBriefings_PART2.pdf,27324,no literal reference,
+datasets\v3\source\Q_WB - ESR_FINAL_ToBeUsedForBriefings_PART3.pdf,17117,no literal reference,
+datasets\v3\source\README.txt,1251,no literal reference,
+datasets\v3\source\Sampling Procedure Cambodia ICA v9.pdf,93598,no literal reference,
+datasets\v3\source\SmartRobor_MoC_Companies.xlsx,14393081,no literal reference,
+datasets\v3\source\START_HERE.txt,902,no literal reference,
+datasets\v4\directory.sqlite,129142784,direct or upstream,src\directory.py|src\v5\service.py|scripts\v51_eval.py|scripts\v5_exports.py
+datasets\v4\osm.csv.gz,627854,direct or upstream,scripts\v3_osm.py|scripts\v4_build.py|scripts\v4_osm.py
+datasets\v5\index-v1\qdrant\.lock,13,direct or upstream,scripts\v51_retrieval.py
+datasets\v5\index-v1\qdrant\collection\knowledge_v1\storage.sqlite,1806336,no literal reference,
+datasets\v5\index-v1\qdrant\meta.json,613,no literal reference,
+datasets\v5\index-v1\records.json,164798,direct or upstream,src\v5\knowledge.py|scripts\v51_retrieval.py|scripts\v5_notebooks.py
+datasets\v5\index-v1\status.json,224,direct or upstream,src\v5\knowledge.py
+datasets\v5\questions.json,31231,direct or upstream,scripts\v51_eval.py|scripts\v51_retrieval.py|scripts\v5_eval.py|scripts\v5_exports.py|scripts\v5_notebooks.py|scripts\v5_questions.py

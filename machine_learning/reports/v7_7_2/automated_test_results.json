@@ -1,0 +1,21 @@
+{
+  "version": "7.7.2",
+  "questionnaire_version": "V7.7.2-Q3",
+  "executed_at_utc": "2026-12-27T14:04:00Z",
+  "command": "$env:V5_LIVE=\"1\"; $env:V7_LIVE_OLLAMA=\"1\"; .\\.venv\\Scripts\\python.exe -m pytest -q",
+  "passed": 592,
+  "failed": 0,
+  "skipped": 0,
+  "warnings": 0,
+  "duration_sec": 310.26,
+  "new_v772_tests": 30,
+  "openapi_path_keys": 247,
+  "notebooks_count": 169,
+  "datasets_sha256_verified": "85/85",
+  "models_sha256_verified": "44/44",
+  "default_db_mode": "TEST",
+  "real_participants": 0,
+  "real_submitted": 0,
+  "profitability_prediction_enabled": false,
+  "status": "ALL_PASSED"
+}

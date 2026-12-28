@@ -1,0 +1,141 @@
+{
+  "base_url": "http://127.0.0.1:8173",
+  "fresh_session_checks": {
+    "sr6_cookie_ok": true,
+    "v73_khmer_memory_ok": true,
+    "reload_and_whatif_ok": true,
+    "two_contexts_isolation_ok": true,
+    "all_passed": true
+  },
+  "viewports_passed": 2,
+  "viewports_total": 2,
+  "all_passed": true,
+  "viewports": [
+    {
+      "viewport": "desktop_1440x900",
+      "width": 1440,
+      "height": 900,
+      "routes_passed": 8,
+      "routes_total": 8,
+      "diagnostics_ui_ok": true,
+      "assistant_stream_and_edit_ok": true,
+      "console_errors": [],
+      "page_errors": [],
+      "api_5xx": [],
+      "passed": true,
+      "details": [
+        {
+          "route": "dashboard66",
+          "selector_found": true,
+          "horizontal_overflow": false,
+          "passed": true
+        },
+        {
+          "route": "assistant66",
+          "selector_found": true,
+          "horizontal_overflow": false,
+          "passed": true
+        },
+        {
+          "route": "recommend66",
+          "selector_found": true,
+          "horizontal_overflow": false,
+          "passed": true
+        },
+        {
+          "route": "simulator66",
+          "selector_found": true,
+          "horizontal_overflow": false,
+          "passed": true
+        },
+        {
+          "route": "status66",
+          "selector_found": true,
+          "horizontal_overflow": false,
+          "passed": true
+        },
+        {
+          "route": "projects7",
+          "selector_found": true,
+          "horizontal_overflow": false,
+          "passed": true
+        },
+        {
+          "route": "wizard7",
+          "selector_found": true,
+          "horizontal_overflow": false,
+          "passed": true
+        },
+        {
+          "route": "exports7",
+          "selector_found": true,
+          "horizontal_overflow": false,
+          "passed": true
+        }
+      ]
+    },
+    {
+      "viewport": "mobile_390x844",
+      "width": 390,
+      "height": 844,
+      "routes_passed": 8,
+      "routes_total": 8,
+      "diagnostics_ui_ok": true,
+      "assistant_stream_and_edit_ok": true,
+      "console_errors": [],
+      "page_errors": [],
+      "api_5xx": [],
+      "passed": true,
+      "details": [
+        {
+          "route": "dashboard66",
+          "selector_found": true,
+          "horizontal_overflow": false,
+          "passed": true
+        },
+        {
+          "route": "assistant66",
+          "selector_found": true,
+          "horizontal_overflow": false,
+          "passed": true
+        },
+        {
+          "route": "recommend66",
+          "selector_found": true,
+          "horizontal_overflow": false,
+          "passed": true
+        },
+        {
+          "route": "simulator66",
+          "selector_found": true,
+          "horizontal_overflow": false,
+          "passed": true
+        },
+        {
+          "route": "status66",
+          "selector_found": true,
+          "horizontal_overflow": false,
+          "passed": true
+        },
+        {
+          "route": "projects7",
+          "selector_found": true,
+          "horizontal_overflow": false,
+          "passed": true
+        },
+        {
+          "route": "wizard7",
+          "selector_found": true,
+          "horizontal_overflow": false,
+          "passed": true
+        },
+        {
+          "route": "exports7",
+          "selector_found": true,
+          "horizontal_overflow": false,
+          "passed": true
+        }
+      ]
+    }
+  ]
+}

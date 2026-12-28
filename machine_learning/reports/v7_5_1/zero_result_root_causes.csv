@@ -1,0 +1,89 @@
+profile_id,scenario_tag,province,nominal_budget_usd,available_capital_usd,skill_pack,business_modes,conditional_count_v750,primary_classification,causes
+SYN75-001,standard_urban,Banteay Meanchey,100,90.0,it_digital,online|home_based,0,E_FINANCIAL_INFEASIBILITY,insufficient_available_capital; insufficient_catalog_coverage
+SYN75-002,standard_urban,Banteay Meanchey,300,300.0,coffee_food,physical|mobile,0,C_INSUFFICIENT_CATALOG_COVERAGE,insufficient_available_capital; insufficient_catalog_coverage
+SYN75-004,standard_urban,Banteay Meanchey,1000,900.0,agri_rural,physical,4,C_INSUFFICIENT_CATALOG_COVERAGE,insufficient_catalog_coverage; insufficient_available_capital
+SYN75-011,standard_urban,Battambang,100,100.0,coffee_food,physical|mobile,0,C_INSUFFICIENT_CATALOG_COVERAGE,insufficient_available_capital; insufficient_catalog_coverage
+SYN75-012,standard_urban,Battambang,300,240.0,retail_online,online|home_based,1,C_INSUFFICIENT_CATALOG_COVERAGE,insufficient_available_capital; insufficient_catalog_coverage
+SYN75-013,standard_urban,Battambang,500,450.0,agri_rural,physical,0,D_INCORRECT_ALGORITHM_BEHAVIOR,excessively_restrictive_filtering
+SYN75-014,standard_urban,Battambang,1000,1000.0,repair_tech,physical,5,C_INSUFFICIENT_CATALOG_COVERAGE,insufficient_catalog_coverage; insufficient_available_capital
+SYN75-021,missing_info_partial,Kampong Cham,100,100.0,retail_online,,0,C_INSUFFICIENT_CATALOG_COVERAGE,insufficient_available_capital; insufficient_catalog_coverage
+SYN75-022,missing_currency,Kampong Cham,300,,agri_rural,physical,0,B_MISSING_INFORMATION,missing_currency
+SYN75-023,contradictory_constraints,Kampong Cham,500,500.0,repair_tech,physical,0,A_CORRECT_REJECTION,contradictory_constraints; insufficient_available_time; explicit_category_exclusions
+SYN75-025,missing_budget,Kampong Cham,2000,,creative_mkt,online|home_based,0,B_MISSING_INFORMATION,missing_investment_budget
+SYN75-031,standard_urban,Kampong Chhnang,100,90.0,agri_rural,physical,0,E_FINANCIAL_INFEASIBILITY,insufficient_available_capital; insufficient_catalog_coverage
+SYN75-032,standard_urban,Kampong Chhnang,300,300.0,repair_tech,physical,0,C_INSUFFICIENT_CATALOG_COVERAGE,insufficient_available_capital; insufficient_catalog_coverage
+SYN75-041,standard_urban,Kampong Speu,100,100.0,repair_tech,physical,0,C_INSUFFICIENT_CATALOG_COVERAGE,insufficient_available_capital; insufficient_catalog_coverage
+SYN75-042,standard_urban,Kampong Speu,300,240.0,service_beauty,physical|home_based,1,C_INSUFFICIENT_CATALOG_COVERAGE,insufficient_available_capital; insufficient_catalog_coverage
+SYN75-047,missing_currency,Kampong Speu,5000,,it_digital,online|home_based,0,B_MISSING_INFORMATION,missing_currency
+SYN75-048,contradictory_constraints,Kampong Speu,10000,8000.0,coffee_food,physical|mobile,0,A_CORRECT_REJECTION,contradictory_constraints; insufficient_available_time; explicit_category_exclusions
+SYN75-050,missing_budget,Kampong Speu,50000,,agri_rural,physical,0,B_MISSING_INFORMATION,missing_investment_budget
+SYN75-051,standard_urban,Kampong Thom,100,80.0,service_beauty,physical|home_based,0,E_FINANCIAL_INFEASIBILITY,insufficient_available_capital; insufficient_catalog_coverage
+SYN75-052,standard_urban,Kampong Thom,300,270.0,creative_mkt,online|home_based,1,C_INSUFFICIENT_CATALOG_COVERAGE,insufficient_available_capital; insufficient_catalog_coverage
+SYN75-061,standard_urban,Kampot,100,90.0,creative_mkt,online|home_based,0,E_FINANCIAL_INFEASIBILITY,insufficient_available_capital; insufficient_catalog_coverage
+SYN75-062,standard_urban,Kampot,300,300.0,general_beginner,,1,C_INSUFFICIENT_CATALOG_COVERAGE,insufficient_available_capital; insufficient_catalog_coverage
+SYN75-064,standard_urban,Kampot,1000,900.0,experienced_mgr,physical,4,C_INSUFFICIENT_CATALOG_COVERAGE,insufficient_catalog_coverage; insufficient_available_capital
+SYN75-071,missing_info_partial,Kandal,100,100.0,general_beginner,,0,C_INSUFFICIENT_CATALOG_COVERAGE,insufficient_available_capital; insufficient_catalog_coverage
+SYN75-072,missing_currency,Kandal,300,,no_cooking,physical|online,0,B_MISSING_INFORMATION,missing_currency; missing_mandatory_skills
+SYN75-073,contradictory_constraints,Kandal,500,450.0,experienced_mgr,physical,0,A_CORRECT_REJECTION,contradictory_constraints; insufficient_available_time; explicit_category_exclusions
+SYN75-075,missing_budget,Kandal,2000,,coffee_food,physical|mobile,0,B_MISSING_INFORMATION,missing_investment_budget
+SYN75-081,standard_rural,Kep,100,80.0,no_cooking,physical|online,0,E_FINANCIAL_INFEASIBILITY,insufficient_available_capital; insufficient_catalog_coverage; missing_mandatory_skills
+SYN75-082,standard_rural,Kep,300,270.0,experienced_mgr,physical,0,C_INSUFFICIENT_CATALOG_COVERAGE,insufficient_available_capital; insufficient_catalog_coverage
+SYN75-091,standard_rural,Koh Kong,100,90.0,experienced_mgr,physical,0,E_FINANCIAL_INFEASIBILITY,insufficient_available_capital; insufficient_catalog_coverage
+SYN75-092,standard_rural,Koh Kong,300,300.0,it_digital,online|home_based,1,C_INSUFFICIENT_CATALOG_COVERAGE,insufficient_available_capital; insufficient_catalog_coverage
+SYN75-093,standard_rural,Koh Kong,500,400.0,coffee_food,physical|mobile,0,D_INCORRECT_ALGORITHM_BEHAVIOR,excessively_restrictive_filtering
+SYN75-097,missing_currency,Koh Kong,5000,,service_beauty,physical|home_based,0,B_MISSING_INFORMATION,missing_currency
+SYN75-098,contradictory_constraints,Koh Kong,10000,10000.0,creative_mkt,online|home_based,0,A_CORRECT_REJECTION,contradictory_constraints; insufficient_available_time; explicit_category_exclusions
+SYN75-100,missing_budget,Koh Kong,50000,,no_cooking,physical|online,0,B_MISSING_INFORMATION,missing_investment_budget; missing_mandatory_skills
+SYN75-101,standard_rural,Kratie,100,100.0,it_digital,online|home_based,0,C_INSUFFICIENT_CATALOG_COVERAGE,insufficient_available_capital; insufficient_catalog_coverage
+SYN75-102,standard_rural,Kratie,300,240.0,coffee_food,physical|mobile,0,C_INSUFFICIENT_CATALOG_COVERAGE,insufficient_available_capital; insufficient_catalog_coverage
+SYN75-104,standard_rural,Kratie,1000,1000.0,agri_rural,physical,5,C_INSUFFICIENT_CATALOG_COVERAGE,insufficient_catalog_coverage; insufficient_available_capital
+SYN75-111,standard_rural,Mondul Kiri,100,80.0,coffee_food,physical|mobile,0,E_FINANCIAL_INFEASIBILITY,insufficient_available_capital; insufficient_catalog_coverage
+SYN75-112,standard_rural,Mondul Kiri,300,270.0,retail_online,online|home_based,1,C_INSUFFICIENT_CATALOG_COVERAGE,insufficient_available_capital; insufficient_catalog_coverage
+SYN75-113,standard_rural,Mondul Kiri,500,500.0,agri_rural,physical,0,D_INCORRECT_ALGORITHM_BEHAVIOR,excessively_restrictive_filtering
+SYN75-114,standard_rural,Mondul Kiri,1000,800.0,repair_tech,physical,4,C_INSUFFICIENT_CATALOG_COVERAGE,insufficient_catalog_coverage; insufficient_available_capital
+SYN75-121,missing_info_partial,Oddar Meanchey,100,100.0,retail_online,,0,C_INSUFFICIENT_CATALOG_COVERAGE,insufficient_available_capital; insufficient_catalog_coverage
+SYN75-122,missing_currency,Oddar Meanchey,300,,agri_rural,physical,0,B_MISSING_INFORMATION,missing_currency
+SYN75-123,contradictory_constraints,Oddar Meanchey,500,400.0,repair_tech,physical,0,A_CORRECT_REJECTION,contradictory_constraints; insufficient_available_time; explicit_category_exclusions
+SYN75-125,missing_budget,Oddar Meanchey,2000,,creative_mkt,online|home_based,0,B_MISSING_INFORMATION,missing_investment_budget
+SYN75-131,standard_rural,Pailin,100,100.0,agri_rural,physical,0,C_INSUFFICIENT_CATALOG_COVERAGE,insufficient_available_capital; insufficient_catalog_coverage
+SYN75-132,standard_rural,Pailin,300,240.0,repair_tech,physical,0,C_INSUFFICIENT_CATALOG_COVERAGE,insufficient_available_capital; insufficient_catalog_coverage
+SYN75-141,standard_urban,Phnom Penh,100,80.0,repair_tech,physical,0,E_FINANCIAL_INFEASIBILITY,insufficient_available_capital; insufficient_catalog_coverage
+SYN75-142,standard_urban,Phnom Penh,300,270.0,service_beauty,physical|home_based,1,C_INSUFFICIENT_CATALOG_COVERAGE,insufficient_available_capital; insufficient_catalog_coverage
+SYN75-147,missing_currency,Phnom Penh,5000,,it_digital,online|home_based,0,B_MISSING_INFORMATION,missing_currency
+SYN75-148,contradictory_constraints,Phnom Penh,10000,9000.0,coffee_food,physical|mobile,0,A_CORRECT_REJECTION,contradictory_constraints; insufficient_available_time; explicit_category_exclusions
+SYN75-150,missing_budget,Phnom Penh,50000,,agri_rural,physical,0,B_MISSING_INFORMATION,missing_investment_budget
+SYN75-151,standard_urban,Preah Sihanouk,100,90.0,service_beauty,physical|home_based,0,E_FINANCIAL_INFEASIBILITY,insufficient_available_capital; insufficient_catalog_coverage
+SYN75-152,standard_urban,Preah Sihanouk,300,300.0,creative_mkt,online|home_based,1,C_INSUFFICIENT_CATALOG_COVERAGE,insufficient_available_capital; insufficient_catalog_coverage
+SYN75-161,standard_rural,Preah Vihear,100,100.0,creative_mkt,online|home_based,0,C_INSUFFICIENT_CATALOG_COVERAGE,insufficient_available_capital; insufficient_catalog_coverage
+SYN75-162,standard_rural,Preah Vihear,300,240.0,general_beginner,,1,C_INSUFFICIENT_CATALOG_COVERAGE,insufficient_available_capital; insufficient_catalog_coverage
+SYN75-164,standard_rural,Preah Vihear,1000,1000.0,experienced_mgr,physical,5,C_INSUFFICIENT_CATALOG_COVERAGE,insufficient_catalog_coverage; insufficient_available_capital
+SYN75-171,missing_info_partial,Prey Veng,100,100.0,general_beginner,,0,C_INSUFFICIENT_CATALOG_COVERAGE,insufficient_available_capital; insufficient_catalog_coverage
+SYN75-172,missing_currency,Prey Veng,300,,no_cooking,physical|online,0,B_MISSING_INFORMATION,missing_currency; missing_mandatory_skills
+SYN75-173,contradictory_constraints,Prey Veng,500,500.0,experienced_mgr,physical,0,A_CORRECT_REJECTION,contradictory_constraints; insufficient_available_time; explicit_category_exclusions
+SYN75-175,missing_budget,Prey Veng,2000,,coffee_food,physical|mobile,0,B_MISSING_INFORMATION,missing_investment_budget
+SYN75-181,standard_rural,Pursat,100,90.0,no_cooking,physical|online,0,E_FINANCIAL_INFEASIBILITY,insufficient_available_capital; insufficient_catalog_coverage; missing_mandatory_skills
+SYN75-182,standard_rural,Pursat,300,300.0,experienced_mgr,physical,0,C_INSUFFICIENT_CATALOG_COVERAGE,insufficient_available_capital; insufficient_catalog_coverage
+SYN75-191,standard_rural,Ratanak Kiri,100,100.0,experienced_mgr,physical,0,C_INSUFFICIENT_CATALOG_COVERAGE,insufficient_available_capital; insufficient_catalog_coverage
+SYN75-192,standard_rural,Ratanak Kiri,300,240.0,it_digital,online|home_based,1,C_INSUFFICIENT_CATALOG_COVERAGE,insufficient_available_capital; insufficient_catalog_coverage
+SYN75-193,standard_rural,Ratanak Kiri,500,450.0,coffee_food,physical|mobile,1,C_INSUFFICIENT_CATALOG_COVERAGE,insufficient_catalog_coverage; insufficient_available_capital
+SYN75-197,missing_currency,Ratanak Kiri,5000,,service_beauty,physical|home_based,0,B_MISSING_INFORMATION,missing_currency
+SYN75-198,contradictory_constraints,Ratanak Kiri,10000,8000.0,creative_mkt,online|home_based,0,A_CORRECT_REJECTION,contradictory_constraints; insufficient_available_time; explicit_category_exclusions
+SYN75-200,missing_budget,Ratanak Kiri,50000,,no_cooking,physical|online,0,B_MISSING_INFORMATION,missing_investment_budget; missing_mandatory_skills
+SYN75-201,standard_urban,Siem Reap,100,80.0,it_digital,online|home_based,0,E_FINANCIAL_INFEASIBILITY,insufficient_available_capital; insufficient_catalog_coverage
+SYN75-202,standard_urban,Siem Reap,300,270.0,coffee_food,physical|mobile,0,C_INSUFFICIENT_CATALOG_COVERAGE,insufficient_available_capital; insufficient_catalog_coverage
+SYN75-204,standard_urban,Siem Reap,1000,800.0,agri_rural,physical,4,C_INSUFFICIENT_CATALOG_COVERAGE,insufficient_catalog_coverage; insufficient_available_capital
+SYN75-211,standard_rural,Stung Treng,100,90.0,coffee_food,physical|mobile,0,E_FINANCIAL_INFEASIBILITY,insufficient_available_capital; insufficient_catalog_coverage
+SYN75-212,standard_rural,Stung Treng,300,300.0,retail_online,online|home_based,1,C_INSUFFICIENT_CATALOG_COVERAGE,insufficient_available_capital; insufficient_catalog_coverage
+SYN75-213,standard_rural,Stung Treng,500,400.0,agri_rural,physical,0,D_INCORRECT_ALGORITHM_BEHAVIOR,excessively_restrictive_filtering
+SYN75-214,standard_rural,Stung Treng,1000,900.0,repair_tech,physical,4,C_INSUFFICIENT_CATALOG_COVERAGE,insufficient_catalog_coverage; insufficient_available_capital
+SYN75-221,missing_info_partial,Svay Rieng,100,100.0,retail_online,,0,C_INSUFFICIENT_CATALOG_COVERAGE,insufficient_available_capital; insufficient_catalog_coverage
+SYN75-222,missing_currency,Svay Rieng,300,,agri_rural,physical,0,B_MISSING_INFORMATION,missing_currency
+SYN75-223,contradictory_constraints,Svay Rieng,500,450.0,repair_tech,physical,0,A_CORRECT_REJECTION,contradictory_constraints; insufficient_available_time; explicit_category_exclusions
+SYN75-225,missing_budget,Svay Rieng,2000,,creative_mkt,online|home_based,0,B_MISSING_INFORMATION,missing_investment_budget
+SYN75-231,standard_rural,Takeo,100,80.0,agri_rural,physical,0,E_FINANCIAL_INFEASIBILITY,insufficient_available_capital; insufficient_catalog_coverage
+SYN75-232,standard_rural,Takeo,300,270.0,repair_tech,physical,0,C_INSUFFICIENT_CATALOG_COVERAGE,insufficient_available_capital; insufficient_catalog_coverage
+SYN75-241,standard_rural,Tboung Khmum,100,90.0,repair_tech,physical,0,E_FINANCIAL_INFEASIBILITY,insufficient_available_capital; insufficient_catalog_coverage
+SYN75-242,standard_rural,Tboung Khmum,300,300.0,service_beauty,physical|home_based,1,C_INSUFFICIENT_CATALOG_COVERAGE,insufficient_available_capital; insufficient_catalog_coverage
+SYN75-247,missing_currency,Tboung Khmum,5000,,it_digital,online|home_based,0,B_MISSING_INFORMATION,missing_currency
+SYN75-248,contradictory_constraints,Tboung Khmum,10000,10000.0,coffee_food,physical|mobile,0,A_CORRECT_REJECTION,contradictory_constraints; insufficient_available_time; explicit_category_exclusions
+SYN75-250,missing_budget,Tboung Khmum,50000,,agri_rural,physical,0,B_MISSING_INFORMATION,missing_investment_budget

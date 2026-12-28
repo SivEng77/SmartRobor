@@ -1,0 +1,3 @@
+# Mobile client
+
+Use screening.dart to deserialize the Laravel screening snapshot. Send money as decimal strings and GPS as latitude then longitude. Request location only with consent. Display the current currency, mode and evidence coverage next to the ranking, preserve nulls as unavailable, show reasons and next actions in the chosen language, and never store the internal bearer token. Distinguish empty eligibility from missing evidence. Let users adjust budget and compare again.

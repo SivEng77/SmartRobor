@@ -1,0 +1,7 @@
+# Mapping scope
+
+See src/directory.py RULES and OSM, scripts/v4_business_directory/extract_osm_businesses.py and reports/v4/activity_codes.csv. The importer inventories every distinct activity code and label. The original role and text remain in activities, including the blank description for one 032 row. Numeric prefixes remain strings to retain leading zeros.
+
+The broad 46 group indicates wholesale, 47 retail, 561–563 food and beverage, 551 accommodation context and 86 healthcare. A cafe search in the recommendation view therefore reports related registrations in the broad food and beverage group. A registered catering activity does not establish a cafe location. MoC subgroups use three-character prefixes. OSM subgroups retain observed feature types. OSM categories derive from tags and are not independently confirmed storefronts.
+
+RULE_MAPPING entries carry provisional confidence and MANUAL_REVIEW. Unknown codes stay UNCLASSIFIED. EXACT_MAPPING and ML_SUGGESTION are reserved until verified classifications exist. Search returns each ID once, even across several activity links. 21,325 companies have at least one supported group and 9,549 remain unclassified. No new cost profiles are inferred. The supplier-candidates route selects registered wholesale candidates only.

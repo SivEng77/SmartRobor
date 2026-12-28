@@ -1,0 +1,326 @@
+/* SmartRobor AI V7 / V7.1 — Professional Fintech SaaS Business Planning UI */
+html[data-version="7.0"] body,
+html[data-version="7.1"] body {
+  background: #f6f8fa;
+  color: #0f172a;
+  line-height: 1.65;
+}
+
+html[data-version="7.0"] #side,
+html[data-version="7.1"] #side {
+  background: #ffffff;
+  border-right: 1px solid #e2e8f0;
+}
+
+html[data-version="7.0"] #side nav small,
+html[data-version="7.1"] #side nav small {
+  font-size: 10.5px;
+  font-weight: 700;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  color: #64748b;
+  margin-top: 14px;
+  margin-bottom: 4px;
+  padding: 0 10px;
+  display: block;
+}
+
+html[data-version="7.0"] #side nav a,
+html[data-version="7.1"] #side nav a {
+  border-radius: 9px;
+  padding: 8px 10px;
+  font-size: 13px;
+  color: #334155;
+}
+
+html[data-version="7.0"] #side nav a.active,
+html[data-version="7.1"] #side nav a.active {
+  background: #f0fdfa;
+  color: #0d5c56;
+  font-weight: 650;
+  box-shadow: inset 3px 0 0 #0f766e;
+}
+
+/* 12-KPI Business Plan Summary Panel */
+.v71-summary-panel {
+  background: #ffffff;
+  border: 1px solid #cbd5e1;
+  border-top: 3px solid #0f766e;
+  border-radius: 12px;
+  padding: 14px 16px;
+  box-shadow: 0 1px 3px rgba(15, 23, 42, 0.04);
+}
+
+.v71-summary-grid {
+  display: grid;
+  grid-template-columns: repeat(6, minmax(0, 1fr));
+  gap: 10px;
+  margin-top: 10px;
+}
+
+.v71-summary-item {
+  background: #f8fafc;
+  border: 1px solid #e2e8f0;
+  border-radius: 9px;
+  padding: 8px 10px;
+  min-width: 0;
+}
+
+.v71-summary-item small {
+  display: block;
+  font-size: 11px;
+  color: #64748b;
+  margin-bottom: 2px;
+}
+
+.v71-summary-item strong {
+  display: block;
+  font-size: 13.5px;
+  color: #0f172a;
+  word-break: break-word;
+}
+
+.v71-summary-item.warn {
+  background: #fef2f2;
+  border-color: #fecaca;
+}
+
+.v71-summary-item.warn strong {
+  color: #991b1b;
+}
+
+.v71-summary-item.ok {
+  background: #f0fdfa;
+  border-color: #99f6e4;
+}
+
+.v71-summary-item.ok strong {
+  color: #0f766e;
+}
+
+/* Wizard Stepper */
+.v7-stepper {
+  display: grid;
+  grid-template-columns: repeat(8, minmax(0, 1fr));
+  gap: 6px;
+}
+
+.v7-step-pill {
+  background: #ffffff;
+  border: 1px solid #cbd5e1;
+  border-radius: 9px;
+  padding: 8px 6px;
+  font-size: 11.5px;
+  font-weight: 600;
+  color: #475569;
+  text-align: center;
+  cursor: pointer;
+}
+
+.v7-step-pill.active {
+  background: #0f766e;
+  border-color: #0f766e;
+  color: #ffffff;
+}
+
+.v7-step-pill.done {
+  background: #f0fdfa;
+  border-color: #5eead4;
+  color: #0d5c56;
+}
+
+/* 9-Block Business Model Canvas Grid */
+.v7-bmc-grid {
+  display: grid;
+  grid-template-columns: repeat(10, minmax(0, 1fr));
+  grid-template-areas:
+    "kp kp ka ka vp vp cr cr cs cs"
+    "kp kp kr kr vp vp ch ch cs cs"
+    "co co co co co rv rv rv rv rv";
+  gap: 10px;
+}
+
+.v7-bmc-block {
+  background: #ffffff;
+  border: 1px solid #cbd5e1;
+  border-radius: 11px;
+  padding: 12px;
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  box-shadow: 0 1px 2px rgba(15, 23, 42, 0.04);
+}
+
+.v7-bmc-block h3 {
+  font-size: 13px;
+  color: #0f766e;
+  margin: 0;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  border-bottom: 1px solid #e2e8f0;
+  padding-bottom: 6px;
+}
+
+.v7-bmc-item {
+  background: #f8fafc;
+  border: 1px solid #e2e8f0;
+  border-radius: 7px;
+  padding: 7px 9px;
+  font-size: 12.5px;
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  gap: 6px;
+}
+
+/* 4-Quadrant SWOT */
+.v7-swot-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 14px;
+}
+
+.v7-swot-quad {
+  background: #ffffff;
+  border: 1px solid #cbd5e1;
+  border-radius: 12px;
+  padding: 16px;
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.v7-swot-quad.strengths { border-top: 4px solid #059669; }
+.v7-swot-quad.weaknesses { border-top: 4px solid #dc2626; }
+.v7-swot-quad.opportunities { border-top: 4px solid #0284c7; }
+.v7-swot-quad.threats { border-top: 4px solid #d97706; }
+
+.v7-swot-card {
+  background: #f8fafc;
+  border: 1px solid #e2e8f0;
+  border-radius: 9px;
+  padding: 10px 12px;
+  font-size: 13px;
+}
+
+/* V7.1 3-Pane AI Plan Editor (Zero Nested Scrollbars) */
+.v7-editor-grid {
+  display: grid;
+  grid-template-columns: 220px minmax(0, 1fr) 300px;
+  gap: 14px;
+  align-items: start;
+}
+
+.v7-sec-nav {
+  background: #ffffff;
+  border: 1px solid #e2e8f0;
+  border-radius: 12px;
+  padding: 10px;
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+}
+
+.v7-sec-btn {
+  text-align: left;
+  justify-content: flex-start;
+  padding: 7px 10px;
+  border: none;
+  background: transparent;
+  border-radius: 7px;
+  font-size: 12.5px;
+  color: #334155;
+  cursor: pointer;
+}
+
+.v7-sec-btn.active {
+  background: #f0fdfa;
+  color: #0d5c56;
+  font-weight: 700;
+}
+
+.v71-progress-box {
+  background: #f0fdfa;
+  border: 1px solid #5eead4;
+  border-radius: 10px;
+  padding: 10px 12px;
+  font-size: 12.5px;
+}
+
+.v71-progress-bar {
+  width: 100%;
+  height: 8px;
+  background: #e2e8f0;
+  border-radius: 99px;
+  overflow: hidden;
+  margin: 6px 0;
+}
+
+.v71-progress-fill {
+  height: 100%;
+  background: #0f766e;
+  transition: width 0.25s ease;
+}
+
+/* Roadmap Phase Cards */
+.v7-task-row {
+  display: flex;
+  align-items: flex-start;
+  gap: 10px;
+  padding: 10px;
+  border: 1px solid #e2e8f0;
+  border-radius: 9px;
+  background: #ffffff;
+  margin-bottom: 8px;
+}
+
+.v7-task-row.done {
+  background: #f0fdfa;
+  border-color: #99f6e4;
+}
+
+.v7-project-bar {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 10px;
+  background: #f0fdfa;
+  border: 1px solid #99f6e4;
+  border-radius: 12px;
+  padding: 10px 14px;
+}
+
+.v71-preview-sheet {
+  background: #ffffff;
+  border: 1px solid #cbd5e1;
+  border-radius: 12px;
+  padding: 18px 20px;
+  margin-top: 12px;
+}
+
+.v71-preview-sheet h3 {
+  color: #0f766e;
+  border-bottom: 1px solid #e2e8f0;
+  padding-bottom: 4px;
+  margin-top: 14px;
+}
+
+@media (max-width: 1180px) {
+  .v7-editor-grid { grid-template-columns: 210px minmax(0, 1fr); }
+  .v71-summary-grid { grid-template-columns: repeat(3, minmax(0, 1fr)); }
+}
+
+@media (max-width: 960px) {
+  .v7-stepper { grid-template-columns: repeat(4, minmax(0, 1fr)); }
+  .v7-bmc-grid { display: flex; flex-direction: column; }
+  .v7-swot-grid { grid-template-columns: minmax(0, 1fr); }
+  .v7-editor-grid { grid-template-columns: minmax(0, 1fr); }
+  .v71-summary-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+}
+
+@media (max-width: 520px) {
+  .v7-stepper { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  .v71-summary-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+}

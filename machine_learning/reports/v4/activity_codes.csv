@@ -1,0 +1,1584 @@
+code,description,category,subcategory,method,confidence,review_status,activity_rows,companies
+011,ការដាំដុះដំណាំធញ្ញជាតិដទៃទៀត ដែលពុំ​​បាន​​រាប់​​បញ្ចូល,Agriculture,011,RULE_MAPPING,provisional,MANUAL_REVIEW,22,22
+011,ការដាំដុះដំណាំសណ្ដែកបន្លែ(២),Agriculture,011,RULE_MAPPING,provisional,MANUAL_REVIEW,16,16
+011,ការដាំដុះដំណាំអាយុ​កាល​​ខ្លីដទៃ​ទៀត ដែលពុំ​បានរាប់បញ្ចូល​,Agriculture,011,RULE_MAPPING,provisional,MANUAL_REVIEW,79,79
+011,ការដាំដុះដំណាំ​សណ្ដែក​ប្រេង​(៣),Agriculture,011,RULE_MAPPING,provisional,MANUAL_REVIEW,11,11
+011,ការដាំដុះថ្នាំជក់,Agriculture,011,RULE_MAPPING,provisional,MANUAL_REVIEW,6,6
+011,ការដាំដុះផ្កា រាប់ទាំងផលិតកម្ម​​ផ្កាដែល​កាត់​ពី​ដើម ក្រពុំ​ផ្កា និង​គ្រាប់​ផ្កា​,Agriculture,011,RULE_MAPPING,provisional,MANUAL_REVIEW,2,2
+011,ការដាំដុះសាគូ,Agriculture,011,RULE_MAPPING,provisional,MANUAL_REVIEW,1,1
+011,ការដាំដុះ​កប្បាស និងដំណាំ​សរសៃដទៃ​ទៀត​,Agriculture,011,RULE_MAPPING,provisional,MANUAL_REVIEW,3,3
+011,ការដាំដុះ​ដំណាំ​យក​​ឫស ឬមើម(៩),Agriculture,011,RULE_MAPPING,provisional,MANUAL_REVIEW,20,20
+011,ការដាំដុះ​ស្រូវ,Agriculture,011,RULE_MAPPING,provisional,MANUAL_REVIEW,41,41
+011,ការ​ដាំដុះ​បន្លែ​គ្រាប់​ផ្សេង​ទៀត​,Agriculture,011,RULE_MAPPING,provisional,MANUAL_REVIEW,10,10
+011,ការ​ដាំដុះ​ផ្សិត,Agriculture,011,RULE_MAPPING,provisional,MANUAL_REVIEW,5,5
+011,ការ​ដាំ​ដុះ​ដំណាំ​អម្បូរ​​​ត្រសក់​ផ្អែម​(៨),Agriculture,011,RULE_MAPPING,provisional,MANUAL_REVIEW,6,6
+011,ការ​ដាំ​ដុះ​បន្លែ​យក​​ដើម​​​ និង​សឹ្លក​​(៦)​,Agriculture,011,RULE_MAPPING,provisional,MANUAL_REVIEW,15,15
+011,ការ​ដាំ​ដុះ​អំពៅ,Agriculture,011,RULE_MAPPING,provisional,MANUAL_REVIEW,10,10
+011,ការ​ដាំ​ដុះ​​បន្លែ​យក​ផ្លែ(៧),Agriculture,011,RULE_MAPPING,provisional,MANUAL_REVIEW,11,11
+011,ការ​​ដាំ​ដុះ​​​​​ពោត,Agriculture,011,RULE_MAPPING,provisional,MANUAL_REVIEW,20,20
+011,​ការ​ដាំដុះ​បន្លែ​គ្រាប់,Agriculture,011,RULE_MAPPING,provisional,MANUAL_REVIEW,5,5
+01111,ការ​ដាំ​ដុះ​ដំណាំ​អាយុកាល​ខ្លី,Agriculture,011,RULE_MAPPING,provisional,MANUAL_REVIEW,20,20
+01112,ការ​ដាំ​ដុះ​ដំណាំ​អាយុកាល​ខ្លី,Agriculture,011,RULE_MAPPING,provisional,MANUAL_REVIEW,16,16
+01113,ការ​ដាំ​ដុះ​ដំណាំ​អាយុកាល​ខ្លី,Agriculture,011,RULE_MAPPING,provisional,MANUAL_REVIEW,11,11
+01119,ការ​ដាំ​ដុះ​ដំណាំ​អាយុកាល​ខ្លី,Agriculture,011,RULE_MAPPING,provisional,MANUAL_REVIEW,22,22
+01120,ការ​ដាំ​ដុះ​ដំណាំ​អាយុកាល​ខ្លី,Agriculture,011,RULE_MAPPING,provisional,MANUAL_REVIEW,41,41
+01131,ការ​ដាំ​ដុះ​ដំណាំ​អាយុកាល​ខ្លី,Agriculture,011,RULE_MAPPING,provisional,MANUAL_REVIEW,15,15
+01132,ការ​ដាំ​ដុះ​ដំណាំ​អាយុកាល​ខ្លី,Agriculture,011,RULE_MAPPING,provisional,MANUAL_REVIEW,11,11
+01133,ការ​ដាំ​ដុះ​ដំណាំ​អាយុកាល​ខ្លី,Agriculture,011,RULE_MAPPING,provisional,MANUAL_REVIEW,6,6
+01134,ការ​ដាំ​ដុះ​ដំណាំ​អាយុកាល​ខ្លី,Agriculture,011,RULE_MAPPING,provisional,MANUAL_REVIEW,5,5
+01135,ការ​ដាំ​ដុះ​ដំណាំ​អាយុកាល​ខ្លី,Agriculture,011,RULE_MAPPING,provisional,MANUAL_REVIEW,5,5
+01136,ការ​ដាំ​ដុះ​ដំណាំ​អាយុកាល​ខ្លី,Agriculture,011,RULE_MAPPING,provisional,MANUAL_REVIEW,10,10
+01137,ការ​ដាំ​ដុះ​ដំណាំ​អាយុកាល​ខ្លី,Agriculture,011,RULE_MAPPING,provisional,MANUAL_REVIEW,20,20
+01140,ការ​ដាំ​ដុះ​ដំណាំ​អាយុកាល​ខ្លី,Agriculture,011,RULE_MAPPING,provisional,MANUAL_REVIEW,10,10
+01150,ការ​ដាំ​ដុះ​ដំណាំ​អាយុកាល​ខ្លី,Agriculture,011,RULE_MAPPING,provisional,MANUAL_REVIEW,6,6
+01160,ការ​ដាំ​ដុះ​ដំណាំ​អាយុកាល​ខ្លី,Agriculture,011,RULE_MAPPING,provisional,MANUAL_REVIEW,3,3
+01191,ការ​ដាំ​ដុះ​ដំណាំ​អាយុកាល​ខ្លី,Agriculture,011,RULE_MAPPING,provisional,MANUAL_REVIEW,2,2
+01192,ការ​ដាំ​ដុះ​ដំណាំ​អាយុកាល​ខ្លី,Agriculture,011,RULE_MAPPING,provisional,MANUAL_REVIEW,1,1
+01199,ការ​ដាំ​ដុះ​ដំណាំ​អាយុកាល​ខ្លី,Agriculture,011,RULE_MAPPING,provisional,MANUAL_REVIEW,79,79
+012,ការដាំដុះក្រូចឃិ្វច និងក្រូចពោធិ៍សាត់,Agriculture,012,RULE_MAPPING,provisional,MANUAL_REVIEW,6,6
+012,ការដាំដុះក្រូចឆ្មារ,Agriculture,012,RULE_MAPPING,provisional,MANUAL_REVIEW,4,4
+012,ការដាំដុះក្រូចថ្លុង,Agriculture,012,RULE_MAPPING,provisional,MANUAL_REVIEW,6,6
+012,ការដាំដុះចេក,Agriculture,012,RULE_MAPPING,provisional,MANUAL_REVIEW,32,32
+012,ការដាំដុះដើមឈើដើម្បី​ដកយករុក្ខរស(៣),Agriculture,012,RULE_MAPPING,provisional,MANUAL_REVIEW,5,5
+012,ការដាំដុះដើមត្នោត​​​,Agriculture,012,RULE_MAPPING,provisional,MANUAL_REVIEW,3,3
+012,ការដាំដុះដើមរ៉ូហ្សែល,Agriculture,012,RULE_MAPPING,provisional,MANUAL_REVIEW,3,3
+012,ការដាំដុះដំណាំក្រូចដទៃទៀត ដែលពុំបានរាប់បញ្ចូល​,Agriculture,012,RULE_MAPPING,provisional,MANUAL_REVIEW,3,3
+012,ការដាំដុះដំណាំ​ហូប​ផ្លែ​ និងមានគ្រាប់ដទៃ​​​ទៀត ដែលពុំ​បានរាប់​បញ្ចូល​,Agriculture,012,RULE_MAPPING,provisional,MANUAL_REVIEW,22,22
+012,ការដាំដុះដំណាំ​ហូប​ផ្លែ​(៣),Agriculture,012,RULE_MAPPING,provisional,MANUAL_REVIEW,21,21
+012,ការដាំដុះដំណាំ​អាយុ​កាល​​វែងដទៃទៀត ដែលពុំបានរាប់បញ្ចូល​(៤),Agriculture,012,RULE_MAPPING,provisional,MANUAL_REVIEW,88,88
+012,ការដាំដុះត្របែក,Agriculture,012,RULE_MAPPING,provisional,MANUAL_REVIEW,5,5
+012,ការដាំដុះទំពាំងបាយជូរ,Agriculture,012,RULE_MAPPING,provisional,MANUAL_REVIEW,10,10
+012,ការដាំដុះធុរេន​,Agriculture,012,RULE_MAPPING,provisional,MANUAL_REVIEW,26,26
+012,ការដាំដុះផ្លៃឈើតំបន់ត្រូពិច និងអនុ​តំបន់​ត្រូពិច​ដទៃ​ទៀត ​ដែល​ពុំ​បាន​រាប់​បញ្ចូល(១),Agriculture,012,RULE_MAPPING,provisional,MANUAL_REVIEW,14,14
+012,ការដាំដុះម្នាស់,Agriculture,012,RULE_MAPPING,provisional,MANUAL_REVIEW,10,10
+012,ការដាំដុះល្ហុង,Agriculture,012,RULE_MAPPING,provisional,MANUAL_REVIEW,11,11
+012,ការដាំដុះសាវម៉ាវ,Agriculture,012,RULE_MAPPING,provisional,MANUAL_REVIEW,11,11
+012,ការដាំដុះសា្វយចន្ទី​ និង​គ្រាប់​ផ្លែ​ឈើ​ដែលអាចហូបបានដទៃ​ទៀត,Agriculture,012,RULE_MAPPING,provisional,MANUAL_REVIEW,30,30
+012,ការដាំដុះស្រកានាគ,Agriculture,012,RULE_MAPPING,provisional,MANUAL_REVIEW,9,9
+012,ការដាំដុះស្វាយ,Agriculture,012,RULE_MAPPING,provisional,MANUAL_REVIEW,28,28
+012,ការដាំដុះ​កាកាវ,Agriculture,012,RULE_MAPPING,provisional,MANUAL_REVIEW,7,7
+012,ការដាំដុះ​កាហ្វេ,Agriculture,012,RULE_MAPPING,provisional,MANUAL_REVIEW,12,12
+012,ការដាំដុះ​កៅស៊ូ (ចម្ការ​ធំ​),Agriculture,012,RULE_MAPPING,provisional,MANUAL_REVIEW,27,27
+012,ការដាំដុះ​កៅស៊ូ (ចម្ការ​​តូច)​,Agriculture,012,RULE_MAPPING,provisional,MANUAL_REVIEW,14,14
+012,ការដាំដុះ​ខ្ញី,Agriculture,012,RULE_MAPPING,provisional,MANUAL_REVIEW,4,4
+012,ការដាំដុះ​ដូងប្រេង (ចម្ការ​ធំ​ និងចម្ការ​តូច)​​​,Agriculture,012,RULE_MAPPING,provisional,MANUAL_REVIEW,10,10
+012,ការដាំដុះ​ដើម​ស្លា,Agriculture,012,RULE_MAPPING,provisional,MANUAL_REVIEW,3,3
+012,ការដាំដុះ​ដំណាំហូប​គ្រាប់,Agriculture,012,RULE_MAPPING,provisional,MANUAL_REVIEW,10,10
+012,ការដាំដុះ​ដំណាំ​ហូប​ផ្លែ​ ប្រភេទ​​​ដើមឈើ​និង​​​ចុល្ល​ព្រឹក្ស​​​​​​ដទៃទៀត(៤),Agriculture,012,RULE_MAPPING,provisional,MANUAL_REVIEW,9,9
+012,ការដាំដុះ​តែ,Agriculture,012,RULE_MAPPING,provisional,MANUAL_REVIEW,5,5
+012,ការដាំដុះ​រុក្ខជាតិ​គ្រឿង​ទេស ​និង​រុក្ខ​ជាតិ​យក​​ក្លិន​​​ដទៃ​ទៀត ដែលពុំ​បាន​រាប់​បញ្ចូល​(២),Agriculture,012,RULE_MAPPING,provisional,MANUAL_REVIEW,7,7
+012,ការដាំដុះ​​​ចន្ទន៍​គ្រឹះ​ស្នា​,Agriculture,012,RULE_MAPPING,provisional,MANUAL_REVIEW,5,5
+012,ការដាំដុះ​​​ដូង (ចម្ការ​ធំ​ និងចម្ការ​​​តូច)​,Agriculture,012,RULE_MAPPING,provisional,MANUAL_REVIEW,8,8
+012,ការដាំដុះ​​​ម្រេច,Agriculture,012,RULE_MAPPING,provisional,MANUAL_REVIEW,16,16
+012,ការ​ដាំដុះ​មៀន,Agriculture,012,RULE_MAPPING,provisional,MANUAL_REVIEW,18,18
+012,ការ​ដាំដុះ​​រុក្ខជាតិ​​ប្រើ​ជា​ចម្បង​​សម្រាប់​​ធើ្វ​ទឹក​អប់ ​ឱសថ​​ឬ​​​​ថ្នាំ​សម្លាប់​សត្វ​លិ្អត​ ថ្នាំ​សម្លាប់​​ផ្សិត ឬ​សម្រាប់​គោលបំណងស្រដៀង​គ្នា(១),Agriculture,012,RULE_MAPPING,provisional,MANUAL_REVIEW,7,7
+012,ការ​ដាំ​ដុះ​ដំណាំ​សម្រាប់​​ផលិត​​ភេសជ្ជៈ​ដទៃ​ទៀត ដែលពុំ​បានរាប់បញ្ចូល​,Agriculture,012,RULE_MAPPING,provisional,MANUAL_REVIEW,6,6
+012,ការ​ដាំ​ដុះ​​​​​ម្ទេស​,Agriculture,012,RULE_MAPPING,provisional,MANUAL_REVIEW,6,6
+01210,ការដាំដុះដំណាំអាយុកាល​វែង​,Agriculture,012,RULE_MAPPING,provisional,MANUAL_REVIEW,10,10
+01221,ការដាំដុះដំណាំអាយុកាល​វែង​,Agriculture,012,RULE_MAPPING,provisional,MANUAL_REVIEW,32,32
+01222,ការដាំដុះដំណាំអាយុកាល​វែង​,Agriculture,012,RULE_MAPPING,provisional,MANUAL_REVIEW,28,28
+01223,ការដាំដុះដំណាំអាយុកាល​វែង​,Agriculture,012,RULE_MAPPING,provisional,MANUAL_REVIEW,26,26
+01224,ការដាំដុះដំណាំអាយុកាល​វែង​,Agriculture,012,RULE_MAPPING,provisional,MANUAL_REVIEW,11,11
+01225,ការដាំដុះដំណាំអាយុកាល​វែង​,Agriculture,012,RULE_MAPPING,provisional,MANUAL_REVIEW,18,18
+01226,ការដាំដុះដំណាំអាយុកាល​វែង​,Agriculture,012,RULE_MAPPING,provisional,MANUAL_REVIEW,11,11
+01227,ការដាំដុះដំណាំអាយុកាល​វែង​,Agriculture,012,RULE_MAPPING,provisional,MANUAL_REVIEW,10,10
+01228,ការដាំដុះដំណាំអាយុកាល​វែង​,Agriculture,012,RULE_MAPPING,provisional,MANUAL_REVIEW,9,9
+01229,ការដាំដុះដំណាំអាយុកាល​វែង​,Agriculture,012,RULE_MAPPING,provisional,MANUAL_REVIEW,14,14
+01231,ការដាំដុះដំណាំអាយុកាល​វែង​,Agriculture,012,RULE_MAPPING,provisional,MANUAL_REVIEW,6,6
+01232,ការដាំដុះដំណាំអាយុកាល​វែង​,Agriculture,012,RULE_MAPPING,provisional,MANUAL_REVIEW,4,4
+01233,ការដាំដុះដំណាំអាយុកាល​វែង​,Agriculture,012,RULE_MAPPING,provisional,MANUAL_REVIEW,6,6
+01239,ការដាំដុះដំណាំអាយុកាល​វែង​,Agriculture,012,RULE_MAPPING,provisional,MANUAL_REVIEW,3,3
+01241,ការដាំដុះដំណាំអាយុកាល​វែង​,Agriculture,012,RULE_MAPPING,provisional,MANUAL_REVIEW,5,5
+01249,ការដាំដុះដំណាំអាយុកាល​វែង​,Agriculture,012,RULE_MAPPING,provisional,MANUAL_REVIEW,22,22
+01251,ការដាំដុះដំណាំអាយុកាល​វែង​,Agriculture,012,RULE_MAPPING,provisional,MANUAL_REVIEW,21,21
+01252,ការដាំដុះដំណាំអាយុកាល​វែង​,Agriculture,012,RULE_MAPPING,provisional,MANUAL_REVIEW,10,10
+01253,ការដាំដុះដំណាំអាយុកាល​វែង​,Agriculture,012,RULE_MAPPING,provisional,MANUAL_REVIEW,30,30
+01259,ការដាំដុះដំណាំអាយុកាល​វែង​,Agriculture,012,RULE_MAPPING,provisional,MANUAL_REVIEW,9,9
+01261,ការដាំដុះដំណាំអាយុកាល​វែង​,Agriculture,012,RULE_MAPPING,provisional,MANUAL_REVIEW,10,10
+01262,ការដាំដុះដំណាំអាយុកាល​វែង​,Agriculture,012,RULE_MAPPING,provisional,MANUAL_REVIEW,8,8
+01271,ការដាំដុះដំណាំអាយុកាល​វែង​,Agriculture,012,RULE_MAPPING,provisional,MANUAL_REVIEW,12,12
+01272,ការដាំដុះដំណាំអាយុកាល​វែង​,Agriculture,012,RULE_MAPPING,provisional,MANUAL_REVIEW,5,5
+01273,ការដាំដុះដំណាំអាយុកាល​វែង​,Agriculture,012,RULE_MAPPING,provisional,MANUAL_REVIEW,7,7
+01279,ការដាំដុះដំណាំអាយុកាល​វែង​,Agriculture,012,RULE_MAPPING,provisional,MANUAL_REVIEW,6,6
+01281,ការដាំដុះដំណាំអាយុកាល​វែង​,Agriculture,012,RULE_MAPPING,provisional,MANUAL_REVIEW,16,16
+01282,ការដាំដុះដំណាំអាយុកាល​វែង​,Agriculture,012,RULE_MAPPING,provisional,MANUAL_REVIEW,6,6
+01283,ការដាំដុះដំណាំអាយុកាល​វែង​,Agriculture,012,RULE_MAPPING,provisional,MANUAL_REVIEW,5,5
+01284,ការដាំដុះដំណាំអាយុកាល​វែង​,Agriculture,012,RULE_MAPPING,provisional,MANUAL_REVIEW,4,4
+01285,ការដាំដុះដំណាំអាយុកាល​វែង​,Agriculture,012,RULE_MAPPING,provisional,MANUAL_REVIEW,7,7
+01289,ការដាំដុះដំណាំអាយុកាល​វែង​,Agriculture,012,RULE_MAPPING,provisional,MANUAL_REVIEW,7,7
+01291,ការដាំដុះដំណាំអាយុកាល​វែង​,Agriculture,012,RULE_MAPPING,provisional,MANUAL_REVIEW,27,27
+01292,ការដាំដុះដំណាំអាយុកាល​វែង​,Agriculture,012,RULE_MAPPING,provisional,MANUAL_REVIEW,14,14
+01293,ការដាំដុះដំណាំអាយុកាល​វែង​,Agriculture,012,RULE_MAPPING,provisional,MANUAL_REVIEW,5,5
+01294,ការដាំដុះដំណាំអាយុកាល​វែង​,Agriculture,012,RULE_MAPPING,provisional,MANUAL_REVIEW,3,3
+01295,ការដាំដុះដំណាំអាយុកាល​វែង​,Agriculture,012,RULE_MAPPING,provisional,MANUAL_REVIEW,3,3
+01296,ការដាំដុះដំណាំអាយុកាល​វែង​,Agriculture,012,RULE_MAPPING,provisional,MANUAL_REVIEW,3,3
+01299,ការដាំដុះដំណាំអាយុកាល​វែង​,Agriculture,012,RULE_MAPPING,provisional,MANUAL_REVIEW,88,88
+013,ការបណ្តុះរុក្ខជាតិដោយគ្រាប់(៦),Agriculture,013,RULE_MAPPING,provisional,MANUAL_REVIEW,19,19
+013,ការបណ្តុះរុក្ខជាតិ​​ដោយ​វិធី​សាស្ត្រ​ដទៃទៀត(៧),Agriculture,013,RULE_MAPPING,provisional,MANUAL_REVIEW,16,16
+01301,ការបណ្តុះរុក្ខជាតិ,Agriculture,013,RULE_MAPPING,provisional,MANUAL_REVIEW,19,19
+01302,ការបណ្តុះរុក្ខជាតិ,Agriculture,013,RULE_MAPPING,provisional,MANUAL_REVIEW,16,16
+014,ការចិញ្ចឹម ការបង្កាត់ពូជ និង​​ផលិតកម្ម​​ជ្រូក,Agriculture,014,RULE_MAPPING,provisional,MANUAL_REVIEW,10,10
+014,ការចិញ្ចឹម ការបង្កាត់​​ពូជ និង​ផលិតកម្ម​​​គោ​​និង​​ក្របី​,Agriculture,014,RULE_MAPPING,provisional,MANUAL_REVIEW,27,27
+014,ការចិញ្ចឹម ការ​បង្កាត់ពូជ និងផលិតកម្ម​​កូនមាន់ និង​មាន់សម្រាប់​យកសាច់,Agriculture,014,RULE_MAPPING,provisional,MANUAL_REVIEW,13,13
+014,ការចិញ្ចឹម ការ​បង្កាត់ពូជ និងផលិតកម្ម​​ក្ងាន,Agriculture,014,RULE_MAPPING,provisional,MANUAL_REVIEW,1,1
+014,ការចិញ្ចឹម ការ​បង្កាត់ពូជ និងផលិតកម្ម​​ទា,Agriculture,014,RULE_MAPPING,provisional,MANUAL_REVIEW,8,8
+014,ការចិញ្ចឹម ការ​បង្កាត់ពូជបសុបក្សីដទៃទៀត ដែល​ពុំ​​បានរាប់​បញ្ចូល,Agriculture,014,RULE_MAPPING,provisional,MANUAL_REVIEW,9,9
+014,ការចិញ្ចឹម ការ​បង្កាត់​ពូជ និង​ផលិតកម្ម​​​ចៀម និងពពែ,Agriculture,014,RULE_MAPPING,provisional,MANUAL_REVIEW,3,3
+014,ការចិញ្ចឹម និង​ការ​បង្កាត់​ពូជ​សេះ លា សេះទេស ឬលា​ទេស​​,Agriculture,014,RULE_MAPPING,provisional,MANUAL_REVIEW,3,3
+014,ការចិញ្ចឹមដង្កូវនាង និងផលិតកម្មសម្បុក​ដង្កូវនាង,Agriculture,014,RULE_MAPPING,provisional,MANUAL_REVIEW,4,4
+014,ការចិញ្ចឹម​សត្វដទៃ​ទៀត​ រាប់​​​​​ទាំងសត្វប្លែកៗ និង​សត្វ​មាន​ជីវិត​ដទៃ​​ទៀត(២),Agriculture,014,RULE_MAPPING,provisional,MANUAL_REVIEW,31,31
+014,ការចិញ្ចឹម​​ឃ្មុំ និងផលិតកម្មទឹកឃ្មុំ​និង​ក្រមួន​ឃ្មុំ,Agriculture,014,RULE_MAPPING,provisional,MANUAL_REVIEW,6,6
+014,ការផលិតទឹកដោះស្រស់​​របស់​សត្វ​ចៀម និងពពែ,Agriculture,014,RULE_MAPPING,provisional,MANUAL_REVIEW,1,1
+014,ផលិតកម្មស៊ុតទា,Agriculture,014,RULE_MAPPING,provisional,MANUAL_REVIEW,1,1
+014,ផលិតកម្មស៊ុតបសុបក្សីដទៃទៀត ដែលពុំ​បាន​រាប់​បញ្ចូល,Agriculture,014,RULE_MAPPING,provisional,MANUAL_REVIEW,4,4
+014,ផលិតកម្ម​ទឹក​កាម​​គោឬ​​​ក្របី​,Agriculture,014,RULE_MAPPING,provisional,MANUAL_REVIEW,2,2
+014,ផលិតកម្ម​ទឹក​ដោះ​គោ​​​ស្រស់​​ ពីគោ​ឬ​ក្របី​,Agriculture,014,RULE_MAPPING,provisional,MANUAL_REVIEW,6,6
+014,ផលិតកម្ម​ស៊ុតមាន់,Agriculture,014,RULE_MAPPING,provisional,MANUAL_REVIEW,5,5
+01411,ផលិតកម្ម​សត្វ,Agriculture,014,RULE_MAPPING,provisional,MANUAL_REVIEW,27,27
+01412,ផលិតកម្ម​សត្វ,Agriculture,014,RULE_MAPPING,provisional,MANUAL_REVIEW,6,6
+01413,ផលិតកម្ម​សត្វ,Agriculture,014,RULE_MAPPING,provisional,MANUAL_REVIEW,2,2
+01420,ផលិតកម្ម​សត្វ,Agriculture,014,RULE_MAPPING,provisional,MANUAL_REVIEW,3,3
+01441,ផលិតកម្ម​សត្វ,Agriculture,014,RULE_MAPPING,provisional,MANUAL_REVIEW,3,3
+01442,ផលិតកម្ម​សត្វ,Agriculture,014,RULE_MAPPING,provisional,MANUAL_REVIEW,1,1
+01450,ផលិតកម្ម​សត្វ,Agriculture,014,RULE_MAPPING,provisional,MANUAL_REVIEW,10,10
+01461,ផលិតកម្ម​សត្វ,Agriculture,014,RULE_MAPPING,provisional,MANUAL_REVIEW,13,13
+01462,ផលិតកម្ម​សត្វ,Agriculture,014,RULE_MAPPING,provisional,MANUAL_REVIEW,8,8
+01463,ផលិតកម្ម​សត្វ,Agriculture,014,RULE_MAPPING,provisional,MANUAL_REVIEW,1,1
+01464,ផលិតកម្ម​សត្វ,Agriculture,014,RULE_MAPPING,provisional,MANUAL_REVIEW,9,9
+01465,ផលិតកម្ម​សត្វ,Agriculture,014,RULE_MAPPING,provisional,MANUAL_REVIEW,5,5
+01466,ផលិតកម្ម​សត្វ,Agriculture,014,RULE_MAPPING,provisional,MANUAL_REVIEW,1,1
+01469,ផលិតកម្ម​សត្វ,Agriculture,014,RULE_MAPPING,provisional,MANUAL_REVIEW,4,4
+01492,ផលិតកម្ម​សត្វ,Agriculture,014,RULE_MAPPING,provisional,MANUAL_REVIEW,4,4
+01493,ផលិតកម្ម​សត្វ,Agriculture,014,RULE_MAPPING,provisional,MANUAL_REVIEW,6,6
+01499,ផលិតកម្ម​សត្វ,Agriculture,014,RULE_MAPPING,provisional,MANUAL_REVIEW,31,31
+016,ការកែច្នៃគ្រាប់​ពូជសម្រាប់​បណ្ដុះ​​​,Agriculture,016,RULE_MAPPING,provisional,MANUAL_REVIEW,27,27
+016,ការរៀបចំ​ផល​ដំណាំ​សម្រាប់​​ទីផ្សារ បន្ទាប់​ពី​​ប្រមូលផល​រួច​​(៤),Agriculture,016,RULE_MAPPING,provisional,MANUAL_REVIEW,48,48
+016,សកម្មភាពកសិកម្ម​តាម​ការ​បង់​ថ្លៃ​ឈ្នួល​ជាក់​ស្ដែង ឬ​តាម​កិច្ចសន្យា(៤),Agriculture,016,RULE_MAPPING,provisional,MANUAL_REVIEW,58,58
+016,សកម្មភាព​គាំទ្រ​ដល់​​ផលិតកម្ម​សត្វ តាម​ការ​បង់​ថ្លៃ​ឈ្នួល​ជាក់​ស្ដែង ឬ​តាម​កិច្ចសន្យា(២),Agriculture,016,RULE_MAPPING,provisional,MANUAL_REVIEW,18,18
+01610,សកម្មភាពគាំទ្រ ដល់កសិកម្មនិងការងារក្រោយប្រមូលផលដំណាំ,Agriculture,016,RULE_MAPPING,provisional,MANUAL_REVIEW,58,58
+01620,សកម្មភាពគាំទ្រ ដល់កសិកម្មនិងការងារក្រោយប្រមូលផលដំណាំ,Agriculture,016,RULE_MAPPING,provisional,MANUAL_REVIEW,18,18
+01630,សកម្មភាពគាំទ្រ ដល់កសិកម្មនិងការងារក្រោយប្រមូលផលដំណាំ,Agriculture,016,RULE_MAPPING,provisional,MANUAL_REVIEW,48,48
+01640,សកម្មភាពគាំទ្រ ដល់កសិកម្មនិងការងារក្រោយប្រមូលផលដំណាំ,Agriculture,016,RULE_MAPPING,provisional,MANUAL_REVIEW,27,27
+017,ការប្រមាញ់ ការដាក់អន្ទាក់ និងសកម្មភាព​សេវាកម្ម​ដែលទាក់ទង,Agriculture,017,RULE_MAPPING,provisional,MANUAL_REVIEW,1,1
+01700,ការប្រមាញ់ ការដាក់អន្ទាក់ និងសកម្មភាពសេវាកម្ម​ដែលទាក់ទង,Agriculture,017,RULE_MAPPING,provisional,MANUAL_REVIEW,1,1
+021,វនប្បកម្ម រាប់​បញ្ចូល​ទាំង​ការ​ដាំ​ដុះ​​ដើម​ឈើ​(២),Unclassified,021,UNCLASSIFIED,unknown,MANUAL_REVIEW,10,10
+02100,វនវប្បកម្ម និងសកម្មភាពរុក្ខកម្មដទៃទៀត,Unclassified,021,UNCLASSIFIED,unknown,MANUAL_REVIEW,10,10
+022,ការកាប់ឈើ​,Unclassified,022,UNCLASSIFIED,unknown,MANUAL_REVIEW,1,1
+02200,ការកាប់ឈើ​,Unclassified,022,UNCLASSIFIED,unknown,MANUAL_REVIEW,1,1
+023,ការប្រមូលអនុផលព្រៃឈើ(៥),Unclassified,023,UNCLASSIFIED,unknown,MANUAL_REVIEW,3,3
+02300,ការប្រមូលអនុផលព្រៃឈើ,Unclassified,023,UNCLASSIFIED,unknown,MANUAL_REVIEW,3,3
+024,សេវាកម្មគាំទ្រដល់សកម្មភាពរុក្ខកម្ម​(៧),Unclassified,024,UNCLASSIFIED,unknown,MANUAL_REVIEW,7,7
+02400,សេវាកម្មគាំទ្រដល់សកម្មភាពរុក្ខកម្ម,Unclassified,024,UNCLASSIFIED,unknown,MANUAL_REVIEW,7,7
+031,ការនេសាទត្រីទឹកសាប​ដទៃ​ទៀត ដែលពុំ​បានរាប់បញ្ចូល,Unclassified,031,UNCLASSIFIED,unknown,MANUAL_REVIEW,1,1
+031,ការនេសាទត្រីសមុទ្រ​ដទៃ​ទៀត​ ដែល​ពុំ​បានរាប់បញ្ចូល,Unclassified,031,UNCLASSIFIED,unknown,MANUAL_REVIEW,1,1
+031,ការ​ចាប់​ត្រីទឹកសាប,Unclassified,031,UNCLASSIFIED,unknown,MANUAL_REVIEW,1,1
+031,ការ​ចាប់​ត្រី​សមុទ្រ​(២),Unclassified,031,UNCLASSIFIED,unknown,MANUAL_REVIEW,1,1
+03111,ការនេសាទ,Unclassified,031,UNCLASSIFIED,unknown,MANUAL_REVIEW,1,1
+03119,ការនេសាទ,Unclassified,031,UNCLASSIFIED,unknown,MANUAL_REVIEW,1,1
+03121,ការនេសាទ,Unclassified,031,UNCLASSIFIED,unknown,MANUAL_REVIEW,1,1
+03129,ការនេសាទ,Unclassified,031,UNCLASSIFIED,unknown,MANUAL_REVIEW,1,1
+032,,Unclassified,032,UNCLASSIFIED,unknown,MANUAL_REVIEW,1,1
+032,ការដាំដុះ​សារាយ​សមុទ្រ ​និង​រុក្ខជាតិ​ផ្សេង​ទៀត​​ដែលអាចញ៉ាំបាន​,Unclassified,032,UNCLASSIFIED,unknown,MANUAL_REVIEW,2,2
+032,ការ​ចិញ្ចឹមត្រីនៅក្នុងទឹកសាប,Unclassified,032,UNCLASSIFIED,unknown,MANUAL_REVIEW,10,10
+032,ការ​ចិញ្ចឹម​បង្គា បង្កងទឹក​សាប នៅក្នុងទឹកសាប,Unclassified,032,UNCLASSIFIED,unknown,MANUAL_REVIEW,7,7
+032,ការ​ចិញ្ចឹម​​សត្វ​​អម្បូរ​សម្បក​រឹង ពពួកគ្រំ​និង​សិប្បីសត្វ​ផ្សេង​ទៀត​ និង​វារីសត្វ​​សមុទ្រ​ដទៃ​ទៀត​,Unclassified,032,UNCLASSIFIED,unknown,MANUAL_REVIEW,2,2
+032,ការ​​ចិញ្ចឹមត្រី​ក្នុង​ទឹកសមុទ្រ(២),Unclassified,032,UNCLASSIFIED,unknown,MANUAL_REVIEW,4,4
+032,ផលិតកម្ម​​កូន​​​សត្វ​ពពួក​គ្រំ​​​​​(អ័យ​ស័្ទរ គ្រំចំពុះទា ។ល។) ​កូនបង្កង ​កូន​​បង្គា​ កូន​ត្រី​​,Unclassified,032,UNCLASSIFIED,unknown,MANUAL_REVIEW,1,1
+032,វារី​វប្បកម្ម​ក្នុង​ទឹកសាប​ដទៃ​ទៀត ដែល​ពុំ​បានរាប់បញ្ចូល,Unclassified,032,UNCLASSIFIED,unknown,MANUAL_REVIEW,5,5
+032,វារី​​វប្បកម្ម​ក្នុង​ទឹកប្រៃ​​ដទៃ​ទៀត ដែល​ពុំ​​បានរាប់បញ្ចូល,Unclassified,032,UNCLASSIFIED,unknown,MANUAL_REVIEW,2,2
+032,សកម្មភាពវារី​​វប្បកម្ម​នៅក្នុងទឹកភ្លាវ ​,Unclassified,032,UNCLASSIFIED,unknown,MANUAL_REVIEW,1,1
+032,​ការ​ចិញ្ចឹមកង្កែប,Unclassified,032,UNCLASSIFIED,unknown,MANUAL_REVIEW,1,1
+03211,វារី​វប្បកម្ម​,Unclassified,032,UNCLASSIFIED,unknown,MANUAL_REVIEW,4,4
+03212,វារី​វប្បកម្ម​,Unclassified,032,UNCLASSIFIED,unknown,MANUAL_REVIEW,1,1
+03213,វារី​វប្បកម្ម​,Unclassified,032,UNCLASSIFIED,unknown,MANUAL_REVIEW,2,2
+03214,វារី​វប្បកម្ម​,Unclassified,032,UNCLASSIFIED,unknown,MANUAL_REVIEW,2,2
+03215,វារី​វប្បកម្ម​,Unclassified,032,UNCLASSIFIED,unknown,MANUAL_REVIEW,1,1
+03219,វារី​វប្បកម្ម​,Unclassified,032,UNCLASSIFIED,unknown,MANUAL_REVIEW,2,2
+03221,វារី​វប្បកម្ម​,Unclassified,032,UNCLASSIFIED,unknown,MANUAL_REVIEW,10,10
+03222,វារី​វប្បកម្ម​,Unclassified,032,UNCLASSIFIED,unknown,MANUAL_REVIEW,7,7
+03225,វារី​វប្បកម្ម​,Unclassified,032,UNCLASSIFIED,unknown,MANUAL_REVIEW,1,1
+03229,វារី​វប្បកម្ម​,Unclassified,032,UNCLASSIFIED,unknown,MANUAL_REVIEW,5,5
+051,អាជីវកម្ម​​រ៉ែធ្យូងថ្ម,Unclassified,051,UNCLASSIFIED,unknown,MANUAL_REVIEW,1,1
+05100,អាជីវកម្ម​​រ៉ែធ្យូងថ្ម,Unclassified,051,UNCLASSIFIED,unknown,MANUAL_REVIEW,1,1
+061,ការយកប្រេងកាតឆៅ,Unclassified,061,UNCLASSIFIED,unknown,MANUAL_REVIEW,1,1
+06100,ការយកប្រេងកាតឆៅ,Unclassified,061,UNCLASSIFIED,unknown,MANUAL_REVIEW,1,1
+062,ការយកឧស្ម័នធម្មជាតិ,Unclassified,062,UNCLASSIFIED,unknown,MANUAL_REVIEW,2,2
+06200,ការយកឧស្ម័នធម្មជាតិ,Unclassified,062,UNCLASSIFIED,unknown,MANUAL_REVIEW,2,2
+071,អាជីវកម្ម​រ៉ែដែក,Unclassified,071,UNCLASSIFIED,unknown,MANUAL_REVIEW,2,2
+07100,អាជីវកម្ម​​រ៉ែដែក,Unclassified,071,UNCLASSIFIED,unknown,MANUAL_REVIEW,2,2
+072,អាជីវកម្ម​រ៉ែទង់ដែង,Unclassified,072,UNCLASSIFIED,unknown,MANUAL_REVIEW,1,1
+072,អាជីវកម្ម​រ៉ែ​ទីតានី​ញ៉ូម​អុក​ស៊ីត​,Unclassified,072,UNCLASSIFIED,unknown,MANUAL_REVIEW,1,1
+072,អាជីវកម្ម​​រ៉ែ​សំណប៉ាហាំង,Unclassified,072,UNCLASSIFIED,unknown,MANUAL_REVIEW,1,1
+072,​អាជីវកម្ម​រ៉ែ​លោហៈ​ដែល​​មិន​​មែន​ដែក​ ដទៃ​ទៀត​ដែលពុំ​បានរាប់បញ្ចូល(២),Unclassified,072,UNCLASSIFIED,unknown,MANUAL_REVIEW,9,9
+072,​អាជីវកម្ម​​រ៉ែអាលុយមីញ៉ូមបុកស៊ីត,Unclassified,072,UNCLASSIFIED,unknown,MANUAL_REVIEW,2,2
+07291,អាជីវកម្ម​រ៉ែ​លោហៈ​​​ដែល​មិន​មែន​ដែក,Unclassified,072,UNCLASSIFIED,unknown,MANUAL_REVIEW,1,1
+07292,អាជីវកម្ម​រ៉ែ​លោហៈ​​​ដែល​មិន​មែន​ដែក,Unclassified,072,UNCLASSIFIED,unknown,MANUAL_REVIEW,1,1
+07293,អាជីវកម្ម​រ៉ែ​លោហៈ​​​ដែល​មិន​មែន​ដែក,Unclassified,072,UNCLASSIFIED,unknown,MANUAL_REVIEW,2,2
+07294,អាជីវកម្ម​រ៉ែ​លោហៈ​​​ដែល​មិន​មែន​ដែក,Unclassified,072,UNCLASSIFIED,unknown,MANUAL_REVIEW,1,1
+07299,អាជីវកម្ម​រ៉ែ​លោហៈ​​​ដែល​មិន​មែន​ដែក,Unclassified,072,UNCLASSIFIED,unknown,MANUAL_REVIEW,9,9
+081,សកម្មភាព​ជីក​និង​បូម​យក​​នូវ​ ខ្សាច់​សម្រាប់​ឧស្សាហកម្ម ខ្សាច់​​សម្រាប់​សំណង់ និង​គ្រួស,Unclassified,081,UNCLASSIFIED,unknown,MANUAL_REVIEW,4,4
+081,សកម្មភាព​បំបែក​ថ្ម​​និង​គ្រួស,Unclassified,081,UNCLASSIFIED,unknown,MANUAL_REVIEW,26,26
+081,សកម្មភាព​យក​ខ្សាច់​ប្រភេទ​ផ្សេង​ទៀត(២),Unclassified,081,UNCLASSIFIED,unknown,MANUAL_REVIEW,2,2
+081,សកម្មភាព​រុករក តម្រឹម​ត្រួសៗ និង​អារ នូវ​ផ្ទាំង​ថ្ម​​​​និង​ថ្ម​​សម្អាង​ ដូច​ជា ថ្ម​ម៉ាប ថ្ម​ក្រានីត ថ្មខ្សាច់ ។ល។,Unclassified,081,UNCLASSIFIED,unknown,MANUAL_REVIEW,13,13
+081,សកម្មភាព​រុករក និង​បំបែក​​​ថ្ម​កំបោរ,Unclassified,081,UNCLASSIFIED,unknown,MANUAL_REVIEW,7,7
+081,សកម្មភាព​​​យក​ដី​ឥដ្ឋ ដីឥដ្ឋរឹង និង​ដីឥដ្ឋ​សម្រាប់​ធ្វើ​ចាន,Unclassified,081,UNCLASSIFIED,unknown,MANUAL_REVIEW,10,10
+08101,ប្រតិបត្តិការ​យក​ថ្ម ខ្សាច់ និងដីឥដ្ឋ,Unclassified,081,UNCLASSIFIED,unknown,MANUAL_REVIEW,13,13
+08102,ប្រតិបត្តិការ​យក​ថ្ម ខ្សាច់ និងដីឥដ្ឋ,Unclassified,081,UNCLASSIFIED,unknown,MANUAL_REVIEW,7,7
+08103,ប្រតិបត្តិការ​យក​ថ្ម ខ្សាច់ និងដីឥដ្ឋ,Unclassified,081,UNCLASSIFIED,unknown,MANUAL_REVIEW,4,4
+08104,ប្រតិបត្តិការ​យក​ថ្ម ខ្សាច់ និងដីឥដ្ឋ,Unclassified,081,UNCLASSIFIED,unknown,MANUAL_REVIEW,26,26
+08105,ប្រតិបត្តិការ​យក​ថ្ម ខ្សាច់ និងដីឥដ្ឋ,Unclassified,081,UNCLASSIFIED,unknown,MANUAL_REVIEW,2,2
+08106,ប្រតិបត្តិការ​យក​ថ្ម ខ្សាច់ និងដីឥដ្ឋ,Unclassified,081,UNCLASSIFIED,unknown,MANUAL_REVIEW,10,10
+089,សកម្មភាព​ផលិត​អំបិល​ពី​​ទឹក​សមុទ្រ​ឬ​ប្រភព​ទឹក​ប្រៃ​ដទៃ​ទៀត​,Unclassified,089,UNCLASSIFIED,unknown,MANUAL_REVIEW,1,1
+089,សកម្មភាព​ផ្សេង​ទៀត​ នៃ​ប្រតិបត្តិការ​និង​អាជីវកម្ម​ធនធាន​រ៉ែ ដទៃ​ទៀត​ដែល​ពុំបានរាប់​បញ្ចូល(៤),Unclassified,089,UNCLASSIFIED,unknown,MANUAL_REVIEW,6,6
+08931,ប្រតិបត្តិការ​និង​អាជីវកម្ម​ធនធាន​រ៉ែ ដទៃ​ទៀត​ដែល​ពុំបានរាប់​បញ្ចូល,Unclassified,089,UNCLASSIFIED,unknown,MANUAL_REVIEW,1,1
+08999,ប្រតិបត្តិការ​និង​អាជីវកម្ម​ធនធាន​រ៉ែ ដទៃ​ទៀត​ដែល​ពុំបានរាប់​បញ្ចូល,Unclassified,089,UNCLASSIFIED,unknown,MANUAL_REVIEW,6,6
+091,សកម្មភាព​គាំ​ទ្រ​សម្រាប់​​ការ​យក​​ប្រេងកាត​​ឆៅ​​និងឧស្ម័នធម្មជាតិ(២),Unclassified,091,UNCLASSIFIED,unknown,MANUAL_REVIEW,3,3
+09100,សកម្មភាព​គាំ​ទ្រ​សម្រាប់​​ការ​យក​​ប្រេងកាត​​ឆៅ​​និងឧស្ម័នធម្មជាតិ,Unclassified,091,UNCLASSIFIED,unknown,MANUAL_REVIEW,3,3
+099,សេវាគាំទ្រ​ ដោយ​ផ្អែក​លើ​ការ​បង់​ថ្លៃ​ឈ្នួល​ឬ​តាម​កិច្ច​សន្យា ដែល​ជា​តម្រូវ​​​ការ​​របស់​ប្រតិបត្តិការ​ធនធាន​រ៉ែ​ នៃ​ផ្នែក​ ០៥ ០៧ និង ០៨(៤),Unclassified,099,UNCLASSIFIED,unknown,MANUAL_REVIEW,208,208
+09900,សកម្មភាពគាំ​ទ្រ​សម្រាប់​ប្រតិបត្តិការ​ធនធាន​រ៉ែ​​​ផ្សេងទៀត,Unclassified,099,UNCLASSIFIED,unknown,MANUAL_REVIEW,208,208
+101,ការ​កែ​ច្នៃ​​ និង​​ការ​រក្សាសាច់និងផលិតផលសាច់​សត្វ​បសុ​បក្សី ដទៃ​ទៀត​ដែល​ពុំបានរាប់បញ្ចូល,Unclassified,101,UNCLASSIFIED,unknown,MANUAL_REVIEW,12,12
+101,ផលិតកម្ម​ផ្អកសាច់,Unclassified,101,UNCLASSIFIED,unknown,MANUAL_REVIEW,5,5
+101,ផលិតកម្ម​សម្ងួត​ ប្រឡាក់​ ឬ​ឆ្អើរ​សាច់​,Unclassified,101,UNCLASSIFIED,unknown,MANUAL_REVIEW,3,3
+101,ផលិតកម្ម​សាច់ក្រក,Unclassified,101,UNCLASSIFIED,unknown,MANUAL_REVIEW,5,5
+101,ផលិតកម្ម​​ប្រហិត,Unclassified,101,UNCLASSIFIED,unknown,MANUAL_REVIEW,9,9
+101,ផលិតកម្ម​​សាច់បង្កក,Unclassified,101,UNCLASSIFIED,unknown,MANUAL_REVIEW,4,4
+101,ផលិតកម្ម​​សាច់អាំង​,Unclassified,101,UNCLASSIFIED,unknown,MANUAL_REVIEW,4,4
+101,សត្ដឃាត និងការវេចខ្ចប់សាច់ក្រួច,Unclassified,101,UNCLASSIFIED,unknown,MANUAL_REVIEW,3,3
+101,សត្ដឃាត និងការវេចខ្ចប់សាច់ទា,Unclassified,101,UNCLASSIFIED,unknown,MANUAL_REVIEW,4,4
+101,សត្ដឃាត និងការវេចខ្ចប់សាច់មាន់,Unclassified,101,UNCLASSIFIED,unknown,MANUAL_REVIEW,4,4
+101,សត្ដឃាត និងការវេចខ្ចប់​សាច់គោ និង​សាច់​ក្របី,Unclassified,101,UNCLASSIFIED,unknown,MANUAL_REVIEW,6,6
+101,សត្ដឃាតនិងការវេចខ្ចប់សាច់​បក្សា​បក្សី​ដែលពុំ​បាន​រាប់​បញ្ចូល,Unclassified,101,UNCLASSIFIED,unknown,MANUAL_REVIEW,4,4
+101,សត្តឃាត​ និងការវេចខ្ចប់​សាច់ ដែលពុំ​បានរាប់បញ្ចូល,Unclassified,101,UNCLASSIFIED,unknown,MANUAL_REVIEW,5,5
+101,សត្តឃាត​ និងការវេចខ្ចប់​សាច់ជ្រូក,Unclassified,101,UNCLASSIFIED,unknown,MANUAL_REVIEW,5,5
+10111,ការ​កែ​ច្នៃ ​​​និង​ថែ​រក្សាទុក​​សាច់​,Unclassified,101,UNCLASSIFIED,unknown,MANUAL_REVIEW,6,6
+10112,ការ​កែ​ច្នៃ ​​​និង​ថែ​រក្សាទុក​​សាច់​,Unclassified,101,UNCLASSIFIED,unknown,MANUAL_REVIEW,5,5
+10119,ការ​កែ​ច្នៃ ​​​និង​ថែ​រក្សាទុក​​សាច់​,Unclassified,101,UNCLASSIFIED,unknown,MANUAL_REVIEW,5,5
+10121,ការ​កែ​ច្នៃ ​​​និង​ថែ​រក្សាទុក​​សាច់​,Unclassified,101,UNCLASSIFIED,unknown,MANUAL_REVIEW,4,4
+10122,ការ​កែ​ច្នៃ ​​​និង​ថែ​រក្សាទុក​​សាច់​,Unclassified,101,UNCLASSIFIED,unknown,MANUAL_REVIEW,4,4
+10123,ការ​កែ​ច្នៃ ​​​និង​ថែ​រក្សាទុក​​សាច់​,Unclassified,101,UNCLASSIFIED,unknown,MANUAL_REVIEW,3,3
+10129,ការ​កែ​ច្នៃ ​​​និង​ថែ​រក្សាទុក​​សាច់​,Unclassified,101,UNCLASSIFIED,unknown,MANUAL_REVIEW,4,4
+10131,ការ​កែ​ច្នៃ ​​​និង​ថែ​រក្សាទុក​​សាច់​,Unclassified,101,UNCLASSIFIED,unknown,MANUAL_REVIEW,4,4
+10132,ការ​កែ​ច្នៃ ​​​និង​ថែ​រក្សាទុក​​សាច់​,Unclassified,101,UNCLASSIFIED,unknown,MANUAL_REVIEW,3,3
+10133,ការ​កែ​ច្នៃ ​​​និង​ថែ​រក្សាទុក​​សាច់​,Unclassified,101,UNCLASSIFIED,unknown,MANUAL_REVIEW,4,4
+10134,ការ​កែ​ច្នៃ ​​​និង​ថែ​រក្សាទុក​​សាច់​,Unclassified,101,UNCLASSIFIED,unknown,MANUAL_REVIEW,5,5
+10135,ការ​កែ​ច្នៃ ​​​និង​ថែ​រក្សាទុក​​សាច់​,Unclassified,101,UNCLASSIFIED,unknown,MANUAL_REVIEW,5,5
+10136,ការ​កែ​ច្នៃ ​​​និង​ថែ​រក្សាទុក​​សាច់​,Unclassified,101,UNCLASSIFIED,unknown,MANUAL_REVIEW,9,9
+10139,ការ​កែ​ច្នៃ ​​​និង​ថែ​រក្សាទុក​​សាច់​,Unclassified,101,UNCLASSIFIED,unknown,MANUAL_REVIEW,12,12
+102,ការ​កែច្នៃ​ផលិតផល​គ្រឿង​សមុទ្រ​ចំហុយ​,Unclassified,102,UNCLASSIFIED,unknown,MANUAL_REVIEW,1,1
+102,ការ​កែ​ច្នៃ និង​ការ​ថែ​រក្សា​ សន្តវន្តសត្វ​(បង្កង ក្ដាម) និង​សិប្បីសត្វ​(ខ្យង​ គ្រំ)​ ​,Unclassified,102,UNCLASSIFIED,unknown,MANUAL_REVIEW,2,2
+102,ការ​កែ​ច្នៃ​ និង​ការ​រក្សាទុក​​​សាច់​ត្រី​ និង​ផលិត​ផលសាច់​​ត្រី​ សាច់​ត្រី​​ស្រស់ បង្កក ឬ​​ក្លាសេ​ ដែលពុំ​បានរាប់បញ្ចូល,Unclassified,102,UNCLASSIFIED,unknown,MANUAL_REVIEW,7,7
+102,ការ​កែ​ច្នៃ​និង​​​រក្សាទុក ​​ផលិតផលត្រី​និង​​គ្រឿងសមុទ្រ​ ​ដទៃ​ទៀត​ដែលពុំ​បានរាប់បញ្ចូល,Unclassified,102,UNCLASSIFIED,unknown,MANUAL_REVIEW,9,9
+102,ផលិតកម្ម​ និង​ការ​កែ​ច្នៃសារ៉ាយ​សមុទ្រ​,Unclassified,102,UNCLASSIFIED,unknown,MANUAL_REVIEW,1,1
+102,ផលិតកម្ម​ត្រីខកំប៉ុង,Unclassified,102,UNCLASSIFIED,unknown,MANUAL_REVIEW,5,5
+102,ផលិតកម្ម​ត្រីសមុទ្រក្រៀម (បង្គារ មឹក),Unclassified,102,UNCLASSIFIED,unknown,MANUAL_REVIEW,3,3
+102,ផលិតកម្ម​ប្រហិតត្រី,Unclassified,102,UNCLASSIFIED,unknown,MANUAL_REVIEW,2,2
+102,ផលិតកម្ម​សម្ងួត ប្រឡាក់ ឬឆ្អើរ​ត្រី​,Unclassified,102,UNCLASSIFIED,unknown,MANUAL_REVIEW,2,2
+102,ផលិតកម្ម​​ប្រហុកផ្អក,Unclassified,102,UNCLASSIFIED,unknown,MANUAL_REVIEW,2,2
+102,ផលិតកម្ម​​​ សន្តវន្តសត្វ និង​សិប្បីសត្វកំប៉ុង,Unclassified,102,UNCLASSIFIED,unknown,MANUAL_REVIEW,1,1
+102,ផលិត​កម្ម​កាពិ,Unclassified,102,UNCLASSIFIED,unknown,MANUAL_REVIEW,3,3
+102,​ការកែច្នៃនិងការថែរក្សាទុក​សាច់ត្រីទុក​ដោយ​ក្លាសេ​ ក្លាសេ​ក្នុង​កម្រិត​ខ្ពស់​,Unclassified,102,UNCLASSIFIED,unknown,MANUAL_REVIEW,5,5
+10211,ការកែច្នៃនិង​រក្សា​ទុក​សាច់ត្រី សន្តវន្តសត្វ​​(បង្កង ក្ដាម),Unclassified,102,UNCLASSIFIED,unknown,MANUAL_REVIEW,5,5
+10212,ការកែច្នៃនិង​រក្សា​ទុក​សាច់ត្រី សន្តវន្តសត្វ​​(បង្កង ក្ដាម),Unclassified,102,UNCLASSIFIED,unknown,MANUAL_REVIEW,2,2
+10213,ការកែច្នៃនិង​រក្សា​ទុក​សាច់ត្រី សន្តវន្តសត្វ​​(បង្កង ក្ដាម),Unclassified,102,UNCLASSIFIED,unknown,MANUAL_REVIEW,2,2
+10214,ការកែច្នៃនិង​រក្សា​ទុក​សាច់ត្រី សន្តវន្តសត្វ​​(បង្កង ក្ដាម),Unclassified,102,UNCLASSIFIED,unknown,MANUAL_REVIEW,2,2
+10219,ការកែច្នៃនិង​រក្សា​ទុក​សាច់ត្រី សន្តវន្តសត្វ​​(បង្កង ក្ដាម),Unclassified,102,UNCLASSIFIED,unknown,MANUAL_REVIEW,7,7
+10220,ការកែច្នៃនិង​រក្សា​ទុក​សាច់ត្រី សន្តវន្តសត្វ​​(បង្កង ក្ដាម),Unclassified,102,UNCLASSIFIED,unknown,MANUAL_REVIEW,5,5
+10230,ការកែច្នៃនិង​រក្សា​ទុក​សាច់ត្រី សន្តវន្តសត្វ​​(បង្កង ក្ដាម),Unclassified,102,UNCLASSIFIED,unknown,MANUAL_REVIEW,2,2
+10240,ការកែច្នៃនិង​រក្សា​ទុក​សាច់ត្រី សន្តវន្តសត្វ​​(បង្កង ក្ដាម),Unclassified,102,UNCLASSIFIED,unknown,MANUAL_REVIEW,1,1
+10250,ការកែច្នៃនិង​រក្សា​ទុក​សាច់ត្រី សន្តវន្តសត្វ​​(បង្កង ក្ដាម),Unclassified,102,UNCLASSIFIED,unknown,MANUAL_REVIEW,1,1
+10291,ការកែច្នៃនិង​រក្សា​ទុក​សាច់ត្រី សន្តវន្តសត្វ​​(បង្កង ក្ដាម),Unclassified,102,UNCLASSIFIED,unknown,MANUAL_REVIEW,1,1
+10292,ការកែច្នៃនិង​រក្សា​ទុក​សាច់ត្រី សន្តវន្តសត្វ​​(បង្កង ក្ដាម),Unclassified,102,UNCLASSIFIED,unknown,MANUAL_REVIEW,3,3
+10293,ការកែច្នៃនិង​រក្សា​ទុក​សាច់ត្រី សន្តវន្តសត្វ​​(បង្កង ក្ដាម),Unclassified,102,UNCLASSIFIED,unknown,MANUAL_REVIEW,3,3
+10299,ការកែច្នៃនិង​រក្សា​ទុក​សាច់ត្រី សន្តវន្តសត្វ​​(បង្កង ក្ដាម),Unclassified,102,UNCLASSIFIED,unknown,MANUAL_REVIEW,9,9
+103,ការកែច្នៃនិងការរក្សាទុក ​ផ្លែឈើនិង​បន្លែ​ ដទៃ​ទៀត​ដែល​ពុំ​បាន​រាប់បញ្ចូល,Unclassified,103,UNCLASSIFIED,unknown,MANUAL_REVIEW,50,50
+103,ការកែច្នៃនិងការរក្សាទុក​បន្លែ,Unclassified,103,UNCLASSIFIED,unknown,MANUAL_REVIEW,23,23
+103,ការកែច្នៃនិងការរក្សាទុក​ផ្លែឈើ,Unclassified,103,UNCLASSIFIED,unknown,MANUAL_REVIEW,66,66
+103,ការកែច្នៃនិងការ​រក្សាទុក​គ្រាប់ផ្លែ​ឈើ​ក្រៀម​,Unclassified,103,UNCLASSIFIED,unknown,MANUAL_REVIEW,29,29
+103,ផលិតកម្ម​តៅហ៊ូ,Unclassified,103,UNCLASSIFIED,unknown,MANUAL_REVIEW,8,8
+103,ផលិតកម្ម​ផលិតផល​​សណ្ដែកសៀង​ផ្អាប់​,Unclassified,103,UNCLASSIFIED,unknown,MANUAL_REVIEW,10,10
+103,ផលិតកម្ម​ផ្លែឈើច្រក​កំប៉ុង,Unclassified,103,UNCLASSIFIED,unknown,MANUAL_REVIEW,14,14
+103,ផលិតកម្ម​​ផលិត​ផល​ផ្លែឈើ ឬបន្លែ ដទៃ​​ទៀត​ដែល​ពុំ​បាន​រាប់បញ្ចូល,Unclassified,103,UNCLASSIFIED,unknown,MANUAL_REVIEW,35,35
+103,ផលិត​កម្ម​បន្លែច្រក​កំប៉ុង,Unclassified,103,UNCLASSIFIED,unknown,MANUAL_REVIEW,12,12
+10311,ការកែច្នៃនិងការរក្សាទុក ​​ផ្លែឈើនិងបន្លែ,Unclassified,103,UNCLASSIFIED,unknown,MANUAL_REVIEW,66,66
+10312,ការកែច្នៃនិងការរក្សាទុក ​​ផ្លែឈើនិងបន្លែ,Unclassified,103,UNCLASSIFIED,unknown,MANUAL_REVIEW,23,23
+10313,ការកែច្នៃនិងការរក្សាទុក ​​ផ្លែឈើនិងបន្លែ,Unclassified,103,UNCLASSIFIED,unknown,MANUAL_REVIEW,29,29
+10319,ការកែច្នៃនិងការរក្សាទុក ​​ផ្លែឈើនិងបន្លែ,Unclassified,103,UNCLASSIFIED,unknown,MANUAL_REVIEW,50,50
+10321,ការកែច្នៃនិងការរក្សាទុក ​​ផ្លែឈើនិងបន្លែ,Unclassified,103,UNCLASSIFIED,unknown,MANUAL_REVIEW,12,12
+10322,ការកែច្នៃនិងការរក្សាទុក ​​ផ្លែឈើនិងបន្លែ,Unclassified,103,UNCLASSIFIED,unknown,MANUAL_REVIEW,14,14
+10391,ការកែច្នៃនិងការរក្សាទុក ​​ផ្លែឈើនិងបន្លែ,Unclassified,103,UNCLASSIFIED,unknown,MANUAL_REVIEW,10,10
+10392,ការកែច្នៃនិងការរក្សាទុក ​​ផ្លែឈើនិងបន្លែ,Unclassified,103,UNCLASSIFIED,unknown,MANUAL_REVIEW,8,8
+10399,ការកែច្នៃនិងការរក្សាទុក ​​ផ្លែឈើនិងបន្លែ,Unclassified,103,UNCLASSIFIED,unknown,MANUAL_REVIEW,35,35
+104,កម្មន្ដសាល​ប្រេង និង​ខ្លាញ់​​ដែល​បាន​ពីបន្លែនិង​សត្វ​ ដទៃ​​ទៀត​ដែលពុំ​បានរាប់បញ្ចូល,Unclassified,104,UNCLASSIFIED,unknown,MANUAL_REVIEW,15,15
+104,កម្មន្ដសាល​ប្រេង និង​​ខ្លាញ់​ដែល​បាន​ពីសត្វ,Unclassified,104,UNCLASSIFIED,unknown,MANUAL_REVIEW,5,5
+104,កម្មន្ដសាល​ប្រេងដែល​បាន​ពីបន្លែ,Unclassified,104,UNCLASSIFIED,unknown,MANUAL_REVIEW,8,8
+104,កម្មន្ដសាល​ប្រេងពី​ដូងប្រេង,Unclassified,104,UNCLASSIFIED,unknown,MANUAL_REVIEW,7,7
+104,កម្មន្ដសាល​ប្រេងពោត,Unclassified,104,UNCLASSIFIED,unknown,MANUAL_REVIEW,4,4
+104,កម្មន្ដសាល​ប្រេង​ដូង នំធ្វើពីសាច់ដូងស្ងួតអាហារ និង​​នំ​គ្រាប់​តូចៗ​ធ្វើ​ពី​សាច់​ដូង,Unclassified,104,UNCLASSIFIED,unknown,MANUAL_REVIEW,8,8
+10411,កម្មន្ដសាល​ប្រេង​និង​ខ្លាញ់ ​​ដែល​បាន​ពីបន្លែនិងសត្វ,Unclassified,104,UNCLASSIFIED,unknown,MANUAL_REVIEW,8,8
+10420,កម្មន្ដសាល​ប្រេង​និង​ខ្លាញ់ ​​ដែល​បាន​ពីបន្លែនិងសត្វ,Unclassified,104,UNCLASSIFIED,unknown,MANUAL_REVIEW,8,8
+10430,កម្មន្ដសាល​ប្រេង​និង​ខ្លាញ់ ​​ដែល​បាន​ពីបន្លែនិងសត្វ,Unclassified,104,UNCLASSIFIED,unknown,MANUAL_REVIEW,7,7
+10440,កម្មន្ដសាល​ប្រេង​និង​ខ្លាញ់ ​​ដែល​បាន​ពីបន្លែនិងសត្វ,Unclassified,104,UNCLASSIFIED,unknown,MANUAL_REVIEW,4,4
+10450,កម្មន្ដសាល​ប្រេង​និង​ខ្លាញ់ ​​ដែល​បាន​ពីបន្លែនិងសត្វ,Unclassified,104,UNCLASSIFIED,unknown,MANUAL_REVIEW,5,5
+10490,កម្មន្ដសាល​ប្រេង​និង​ខ្លាញ់ ​​ដែល​បាន​ពីបន្លែនិងសត្វ,Unclassified,104,UNCLASSIFIED,unknown,MANUAL_REVIEW,15,15
+105,កម្មន្ដសាល​ផលិតផលពីទឹកដោះគោ​ដទៃទៀតដែលពុំ​បានរាប់​បញ្ចូល,Unclassified,105,UNCLASSIFIED,unknown,MANUAL_REVIEW,7,7
+105,កម្មន្ដសាល​​ទឹកដោះម្សៅ​និងទឹក​ដោះ​គោ​ខាប់​ឬ​ទឹក​ដោះ​គោ​បង្ហួត (បំពេញផ្សំបញ្ចូលគា្នឬ​លាយ​​សារ​ឡើងវិញ),Unclassified,105,UNCLASSIFIED,unknown,MANUAL_REVIEW,5,5
+105,ការកែ​ច្នៃ​ទឹកដោះគោស្រស់​និង​កម្មន្ដសាល​នៃ​​ក្រែម​,Unclassified,105,UNCLASSIFIED,unknown,MANUAL_REVIEW,5,5
+10510,កម្មន្ដសាល​ផលិតផលធ្វើ​ពីទឹកដោះគោ​,Unclassified,105,UNCLASSIFIED,unknown,MANUAL_REVIEW,5,5
+10520,កម្មន្ដសាល​ផលិតផលធ្វើ​ពីទឹកដោះគោ​,Unclassified,105,UNCLASSIFIED,unknown,MANUAL_REVIEW,5,5
+10540,កម្មន្ដសាល​ផលិតផលធ្វើ​ពីទឹកដោះគោ​,Unclassified,105,UNCLASSIFIED,unknown,MANUAL_REVIEW,7,7
+106,កម្មន្ដសាលម្សៅអាមីដុងនិងផលិតផលធ្វើពីម្សៅអាមីដុង ដទៃទៀត (លើកលែងអង្ករ/ពោត)ដែលពុំបានរាប់បញ្ចូល,Unclassified,106,UNCLASSIFIED,unknown,MANUAL_REVIEW,7,7
+106,កម្មន្ដសាល​ ផលិតផល​ពី​ការ​កិនគ្រាប់ធញ្ញជាតិដទៃ​ទៀត (លើកលែងអង្ករ/ពោត)​ ដែលពុំ​បានរាប់បញ្ចូល,Unclassified,106,UNCLASSIFIED,unknown,MANUAL_REVIEW,12,12
+106,កម្មន្ដសាល​ផលិតផលធ្វើពីម្សៅ​,Unclassified,106,UNCLASSIFIED,unknown,MANUAL_REVIEW,10,10
+106,កម្មន្ដសាល​ម្សៅ​,Unclassified,106,UNCLASSIFIED,unknown,MANUAL_REVIEW,13,13
+106,កម្មន្ដសាល​​ម្សៅ​ពី​អង្ករ/ពោត,Unclassified,106,UNCLASSIFIED,unknown,MANUAL_REVIEW,11,11
+106,ការកិនពោត,Unclassified,106,UNCLASSIFIED,unknown,MANUAL_REVIEW,12,12
+106,ការកិនស្រូវ,Unclassified,106,UNCLASSIFIED,unknown,MANUAL_REVIEW,20,20
+106,ការកិនអង្ករ/ពោតនិងកម្មន្ដសាល​ម្សៅ​ពីអង្ករ/ពោត,Unclassified,106,UNCLASSIFIED,unknown,MANUAL_REVIEW,16,16
+106,ការកែច្នៃគ្រាប់ធញ្ញជាតិដែល​បាន​កិន លើក​លែង​អង្ករ​/ពោត​,Unclassified,106,UNCLASSIFIED,unknown,MANUAL_REVIEW,15,15
+10611,កម្មន្ដសាល​ផលិតផលពី​ការ​កិន​គ្រាប់ធញ្ញជាតិម្សៅ ​អាមីដុង​ និងផលិតផលធ្វើ​ពីម្សៅ​អាមីដុង​,Unclassified,106,UNCLASSIFIED,unknown,MANUAL_REVIEW,15,15
+10619,កម្មន្ដសាល​ផលិតផលពី​ការ​កិន​គ្រាប់ធញ្ញជាតិម្សៅ ​អាមីដុង​ និងផលិតផលធ្វើ​ពីម្សៅ​អាមីដុង​,Unclassified,106,UNCLASSIFIED,unknown,MANUAL_REVIEW,12,12
+10621,កម្មន្ដសាល​ផលិតផលពី​ការ​កិន​គ្រាប់ធញ្ញជាតិម្សៅ ​អាមីដុង​ និងផលិតផលធ្វើ​ពីម្សៅ​អាមីដុង​,Unclassified,106,UNCLASSIFIED,unknown,MANUAL_REVIEW,13,13
+10622,កម្មន្ដសាល​ផលិតផលពី​ការ​កិន​គ្រាប់ធញ្ញជាតិម្សៅ ​អាមីដុង​ និងផលិតផលធ្វើ​ពីម្សៅ​អាមីដុង​,Unclassified,106,UNCLASSIFIED,unknown,MANUAL_REVIEW,10,10
+10629,កម្មន្ដសាល​ផលិតផលពី​ការ​កិន​គ្រាប់ធញ្ញជាតិម្សៅ ​អាមីដុង​ និងផលិតផលធ្វើ​ពីម្សៅ​អាមីដុង​,Unclassified,106,UNCLASSIFIED,unknown,MANUAL_REVIEW,7,7
+10631,កម្មន្ដសាល​ផលិតផលពី​ការ​កិន​គ្រាប់ធញ្ញជាតិម្សៅ ​អាមីដុង​ និងផលិតផលធ្វើ​ពីម្សៅ​អាមីដុង​,Unclassified,106,UNCLASSIFIED,unknown,MANUAL_REVIEW,20,20
+10632,កម្មន្ដសាល​ផលិតផលពី​ការ​កិន​គ្រាប់ធញ្ញជាតិម្សៅ ​អាមីដុង​ និងផលិតផលធ្វើ​ពីម្សៅ​អាមីដុង​,Unclassified,106,UNCLASSIFIED,unknown,MANUAL_REVIEW,12,12
+10633,កម្មន្ដសាល​ផលិតផលពី​ការ​កិន​គ្រាប់ធញ្ញជាតិម្សៅ ​អាមីដុង​ និងផលិតផលធ្វើ​ពីម្សៅ​អាមីដុង​,Unclassified,106,UNCLASSIFIED,unknown,MANUAL_REVIEW,11,11
+10639,កម្មន្ដសាល​ផលិតផលពី​ការ​កិន​គ្រាប់ធញ្ញជាតិម្សៅ ​អាមីដុង​ និងផលិតផលធ្វើ​ពីម្សៅ​អាមីដុង​,Unclassified,106,UNCLASSIFIED,unknown,MANUAL_REVIEW,16,16
+107,កម្មន្ដសាល​កាកាវសូកូឡានិងស្ករគ្រាប់​,Unclassified,107,UNCLASSIFIED,unknown,MANUAL_REVIEW,7,7
+107,កម្មន្ដសាល​កាហ្វេ,Unclassified,107,UNCLASSIFIED,unknown,MANUAL_REVIEW,17,17
+107,កម្មន្ដសាល​កាហ្វេតែនិងឱសថរុក្ខជាតិ​​ដែលពុំ​បានរាប់បញ្ចូល,Unclassified,107,UNCLASSIFIED,unknown,MANUAL_REVIEW,10,10
+107,កម្មន្ដសាល​គុយទាវ,Unclassified,107,UNCLASSIFIED,unknown,MANUAL_REVIEW,9,9
+107,កម្មន្ដសាល​គ្រឿងទេសដែល​បាន​កែ​ច្នៃ​​ និង​គ្រឿង​ផ្សំផ្សេងៗ​,Unclassified,107,UNCLASSIFIED,unknown,MANUAL_REVIEW,11,11
+107,កម្មន្ដសាល​តែ,Unclassified,107,UNCLASSIFIED,unknown,MANUAL_REVIEW,8,8
+107,កម្មន្ដសាល​ទឹកខ្មេះ,Unclassified,107,UNCLASSIFIED,unknown,MANUAL_REVIEW,6,6
+107,កម្មន្ដសាល​ទឹកជ្រលក់,Unclassified,107,UNCLASSIFIED,unknown,MANUAL_REVIEW,7,7
+107,កម្មន្ដសាល​នំខេក​ឬ/និងអាហារសម្រន់,Unclassified,107,UNCLASSIFIED,unknown,MANUAL_REVIEW,19,19
+107,កម្មន្ដសាល​នំប៉័ង,Unclassified,107,UNCLASSIFIED,unknown,MANUAL_REVIEW,22,22
+107,កម្មន្ដសាល​ផលិតផលចំណីអាហារផ្សេងទៀត ដែល​ពុំ​បាន​​រាប់​បញ្ចូល,Unclassified,107,UNCLASSIFIED,unknown,MANUAL_REVIEW,92,92
+107,កម្មន្ដសាល​មី​,Unclassified,107,UNCLASSIFIED,unknown,MANUAL_REVIEW,11,11
+107,កម្មន្ដសាល​ស្ករ ដទៃទៀតដែលពុំ​បានរាប់បញ្ចូល,Unclassified,107,UNCLASSIFIED,unknown,MANUAL_REVIEW,8,8
+107,កម្មន្ដសាល​ស្ករត្នោត,Unclassified,107,UNCLASSIFIED,unknown,MANUAL_REVIEW,4,4
+107,កម្មន្ដសាល​ស្ករស,Unclassified,107,UNCLASSIFIED,unknown,MANUAL_REVIEW,5,5
+107,កម្មន្ដសាល​អាហារ​រៀប​ចំរួច និង​អាហារ​វេចខ្ចប់​ដាក់​ចាន​,Unclassified,107,UNCLASSIFIED,unknown,MANUAL_REVIEW,17,17
+107,កម្មន្ដសាល​​គ្រឿងទេសដែល​បាន​កែ​ច្នៃ​ទឹកជ្រលក់គ្រឿង​​ផ្សំផ្សេងៗ​ និងផលិតផលសម្រាប់​ធ្វើ​ម្ហូប​ដទៃ​ទៀត​ដែល​​ពុំ​បាន​រាប់​បញ្ចូល,Unclassified,107,UNCLASSIFIED,unknown,MANUAL_REVIEW,12,12
+107,កម្មន្ដសាល​​នំដុតដទៃទៀត​ដែល​ពុំ​បាន​រាប់បញ្ចូល,Unclassified,107,UNCLASSIFIED,unknown,MANUAL_REVIEW,22,22
+107,កម្មន្តសាល​​មីម៉ាការ៉ូនី​ មី​សរសៃ មី​កូស្កស​ និង​​ផលិត​ផល​​ម្សៅ​មី​​ស្រដៀង​គ្នានោះ​ដទៃទៀតដែល​ពុំ​​បាន​រាប់​បញ្ចូល,Unclassified,107,UNCLASSIFIED,unknown,MANUAL_REVIEW,6,6
+10711,កម្មន្ដសាល​​នៃ​ផលិតផល​អាហារផ្សេងទៀត,Unclassified,107,UNCLASSIFIED,unknown,MANUAL_REVIEW,22,22
+10712,កម្មន្ដសាល​​នៃ​ផលិតផល​អាហារផ្សេងទៀត,Unclassified,107,UNCLASSIFIED,unknown,MANUAL_REVIEW,19,19
+10719,កម្មន្ដសាល​​នៃ​ផលិតផល​អាហារផ្សេងទៀត,Unclassified,107,UNCLASSIFIED,unknown,MANUAL_REVIEW,22,22
+10721,កម្មន្ដសាល​​នៃ​ផលិតផល​អាហារផ្សេងទៀត,Unclassified,107,UNCLASSIFIED,unknown,MANUAL_REVIEW,4,4
+10722,កម្មន្ដសាល​​នៃ​ផលិតផល​អាហារផ្សេងទៀត,Unclassified,107,UNCLASSIFIED,unknown,MANUAL_REVIEW,5,5
+10729,កម្មន្ដសាល​​នៃ​ផលិតផល​អាហារផ្សេងទៀត,Unclassified,107,UNCLASSIFIED,unknown,MANUAL_REVIEW,8,8
+10730,កម្មន្ដសាល​​នៃ​ផលិតផល​អាហារផ្សេងទៀត,Unclassified,107,UNCLASSIFIED,unknown,MANUAL_REVIEW,7,7
+10741,កម្មន្ដសាល​​នៃ​ផលិតផល​អាហារផ្សេងទៀត,Unclassified,107,UNCLASSIFIED,unknown,MANUAL_REVIEW,9,9
+10742,កម្មន្ដសាល​​នៃ​ផលិតផល​អាហារផ្សេងទៀត,Unclassified,107,UNCLASSIFIED,unknown,MANUAL_REVIEW,11,11
+10749,កម្មន្ដសាល​​នៃ​ផលិតផល​អាហារផ្សេងទៀត,Unclassified,107,UNCLASSIFIED,unknown,MANUAL_REVIEW,6,6
+10750,កម្មន្ដសាល​​នៃ​ផលិតផល​អាហារផ្សេងទៀត,Unclassified,107,UNCLASSIFIED,unknown,MANUAL_REVIEW,17,17
+10761,កម្មន្ដសាល​​នៃ​ផលិតផល​អាហារផ្សេងទៀត,Unclassified,107,UNCLASSIFIED,unknown,MANUAL_REVIEW,17,17
+10762,កម្មន្ដសាល​​នៃ​ផលិតផល​អាហារផ្សេងទៀត,Unclassified,107,UNCLASSIFIED,unknown,MANUAL_REVIEW,8,8
+10769,កម្មន្ដសាល​​នៃ​ផលិតផល​អាហារផ្សេងទៀត,Unclassified,107,UNCLASSIFIED,unknown,MANUAL_REVIEW,10,10
+10771,កម្មន្ដសាល​​នៃ​ផលិតផល​អាហារផ្សេងទៀត,Unclassified,107,UNCLASSIFIED,unknown,MANUAL_REVIEW,11,11
+10772,កម្មន្ដសាល​​នៃ​ផលិតផល​អាហារផ្សេងទៀត,Unclassified,107,UNCLASSIFIED,unknown,MANUAL_REVIEW,7,7
+10773,កម្មន្ដសាល​​នៃ​ផលិតផល​អាហារផ្សេងទៀត,Unclassified,107,UNCLASSIFIED,unknown,MANUAL_REVIEW,6,6
+10779,កម្មន្ដសាល​​នៃ​ផលិតផល​អាហារផ្សេងទៀត,Unclassified,107,UNCLASSIFIED,unknown,MANUAL_REVIEW,12,12
+10790,កម្មន្ដសាល​​នៃ​ផលិតផល​អាហារផ្សេងទៀត,Unclassified,107,UNCLASSIFIED,unknown,MANUAL_REVIEW,92,92
+108,កម្មន្ដសាល​ចំណីជ្រូក,Unclassified,108,UNCLASSIFIED,unknown,MANUAL_REVIEW,7,7
+108,កម្មន្ដសាល​ចំណីត្រី,Unclassified,108,UNCLASSIFIED,unknown,MANUAL_REVIEW,7,7
+108,កម្មន្ដសាល​ចំណីបសុបក្សី​,Unclassified,108,UNCLASSIFIED,unknown,MANUAL_REVIEW,7,7
+108,កម្មន្ដសាល​ចំណីសត្វរៀប​ចំរួច​​ ដែលពុំបានរាប់​បញ្ចូល​,Unclassified,108,UNCLASSIFIED,unknown,MANUAL_REVIEW,32,32
+10801,កម្មន្ដសាល​ចំណីសត្វរៀប​ចំរួច​​,Unclassified,108,UNCLASSIFIED,unknown,MANUAL_REVIEW,7,7
+10802,កម្មន្ដសាល​ចំណីសត្វរៀប​ចំរួច​​,Unclassified,108,UNCLASSIFIED,unknown,MANUAL_REVIEW,7,7
+10803,កម្មន្ដសាល​ចំណីសត្វរៀប​ចំរួច​​,Unclassified,108,UNCLASSIFIED,unknown,MANUAL_REVIEW,7,7
+10809,កម្មន្ដសាល​ចំណីសត្វរៀប​ចំរួច​​,Unclassified,108,UNCLASSIFIED,unknown,MANUAL_REVIEW,32,32
+110,កម្មន្ដសាល​ទឹកបរិសុទ្ធ​ និង​ទឹក​រ៉ែ​,Unclassified,110,UNCLASSIFIED,unknown,MANUAL_REVIEW,55,55
+110,កម្មន្ដសាល​ភេសជ្ជៈ​គ្មានជាតិ​អាកុល,Unclassified,110,UNCLASSIFIED,unknown,MANUAL_REVIEW,33,33
+110,កម្មន្ដសាល​ស្រា (វ៉ាញ) ដទៃ​​ទៀតដែលពុំ​បានរាប់បញ្ចូល,Unclassified,110,UNCLASSIFIED,unknown,MANUAL_REVIEW,10,10
+110,កម្មន្ដសាល​ស្រាទឹកត្នោត,Unclassified,110,UNCLASSIFIED,unknown,MANUAL_REVIEW,5,5
+110,កម្មន្ដសាល​ស្រាទំញំងបាយជូរ,Unclassified,110,UNCLASSIFIED,unknown,MANUAL_REVIEW,9,9
+110,កម្មន្ដសាល​ស្រាបៀរ​​,Unclassified,110,UNCLASSIFIED,unknown,MANUAL_REVIEW,15,15
+110,កម្មន្ដសាល​ស្រាម៉ល់និង​ម៉ល់​ ដទៃ​​ទៀត​ដែលពុំ​បាន​រាប់​បញ្ចូល,Unclassified,110,UNCLASSIFIED,unknown,MANUAL_REVIEW,5,5
+110,កម្មន្ដសាល​ស្រាស្បាកឃ្លីង (ស្រាពពុះ)​,Unclassified,110,UNCLASSIFIED,unknown,MANUAL_REVIEW,6,6
+110,កម្មន្តសាលភេសជ្ជៈដទៃទៀតដែលពុំបានរាប់បញ្ចូល,Unclassified,110,UNCLASSIFIED,unknown,MANUAL_REVIEW,1,1
+110,ការបិត ការ​បន្សុទ្ធ​ និង​ការ​លាយ​ស្រា​ស្ពីរីត​​,Unclassified,110,UNCLASSIFIED,unknown,MANUAL_REVIEW,9,9
+110,ការ​ផលិត​ទឹកសូដា,Unclassified,110,UNCLASSIFIED,unknown,MANUAL_REVIEW,11,11
+11010,កម្មន្ដសាល​ភេសជ្ជៈ,Unclassified,110,UNCLASSIFIED,unknown,MANUAL_REVIEW,9,9
+11021,កម្មន្ដសាល​ភេសជ្ជៈ,Unclassified,110,UNCLASSIFIED,unknown,MANUAL_REVIEW,6,6
+11022,កម្មន្ដសាល​ភេសជ្ជៈ,Unclassified,110,UNCLASSIFIED,unknown,MANUAL_REVIEW,5,5
+11023,កម្មន្ដសាល​ភេសជ្ជៈ,Unclassified,110,UNCLASSIFIED,unknown,MANUAL_REVIEW,9,9
+11029,កម្មន្ដសាល​ភេសជ្ជៈ,Unclassified,110,UNCLASSIFIED,unknown,MANUAL_REVIEW,10,10
+11031,កម្មន្ដសាល​ភេសជ្ជៈ,Unclassified,110,UNCLASSIFIED,unknown,MANUAL_REVIEW,15,15
+11039,កម្មន្ដសាល​ភេសជ្ជៈ,Unclassified,110,UNCLASSIFIED,unknown,MANUAL_REVIEW,5,5
+11041,កម្មន្ដសាល​ភេសជ្ជៈ,Unclassified,110,UNCLASSIFIED,unknown,MANUAL_REVIEW,33,33
+11042,កម្មន្ដសាល​ភេសជ្ជៈ,Unclassified,110,UNCLASSIFIED,unknown,MANUAL_REVIEW,11,11
+11050,កម្មន្ដសាល​ភេសជ្ជៈ,Unclassified,110,UNCLASSIFIED,unknown,MANUAL_REVIEW,55,55
+11090,កម្មន្ដសាល​ភេសជ្ជៈ,Unclassified,110,UNCLASSIFIED,unknown,MANUAL_REVIEW,1,1
+120,កម្មន្ដសាល​បារីនិងស៊ីហា្គ,Unclassified,120,UNCLASSIFIED,unknown,MANUAL_REVIEW,26,26
+120,កម្មន្ដសាល​ផលិតផលថ្នាំជក់ដទៃទៀតដែលពុំ​បាន​រាប់​បញ្ចូល,Unclassified,120,UNCLASSIFIED,unknown,MANUAL_REVIEW,10,10
+12010,កម្មន្ដសាល​ផលិតផលថ្នាំជក់,Unclassified,120,UNCLASSIFIED,unknown,MANUAL_REVIEW,26,26
+12090,កម្មន្ដសាល​ផលិតផលថ្នាំជក់,Unclassified,120,UNCLASSIFIED,unknown,MANUAL_REVIEW,10,10
+131,ការធ្វើ​សម្រេច​វាយនភណ្ឌ,Unclassified,131,UNCLASSIFIED,unknown,MANUAL_REVIEW,110,110
+131,ការរវៃវាយនភណ្ឌកប្បាស,Unclassified,131,UNCLASSIFIED,unknown,MANUAL_REVIEW,7,7
+131,ការរវៃវាយនភណ្ឌសូត្រ,Unclassified,131,UNCLASSIFIED,unknown,MANUAL_REVIEW,8,8
+131,ការរៀបចំនិងការ​រវៃសរសៃអំបោះ ដទៃទៀតដែល​ពុំ​បាន​រាប់​បញ្ចូល,Unclassified,131,UNCLASSIFIED,unknown,MANUAL_REVIEW,27,27
+131,តម្បាញ​កំណាត់​កប្បាស​​,Unclassified,131,UNCLASSIFIED,unknown,MANUAL_REVIEW,8,8
+131,តម្បាញ​កំណាត់​សូត្រ​​,Unclassified,131,UNCLASSIFIED,unknown,MANUAL_REVIEW,6,6
+131,តម្បាញ​កំណាត់​​​ដទៃទៀត​ដែលពុំបាន​រាប់​បញ្ចូល​,Unclassified,131,UNCLASSIFIED,unknown,MANUAL_REVIEW,18,18
+13111,ការរវៃ ការ​ត្បាញ និងការ​ធ្វើ​ឲ្យ​សម្រេច ​​​នូវ​ផលិតផល​​វាយនភណ្ឌ,Unclassified,131,UNCLASSIFIED,unknown,MANUAL_REVIEW,7,7
+13112,ការរវៃ ការ​ត្បាញ និងការ​ធ្វើ​ឲ្យ​សម្រេច ​​​នូវ​ផលិតផល​​វាយនភណ្ឌ,Unclassified,131,UNCLASSIFIED,unknown,MANUAL_REVIEW,8,8
+13119,ការរវៃ ការ​ត្បាញ និងការ​ធ្វើ​ឲ្យ​សម្រេច ​​​នូវ​ផលិតផល​​វាយនភណ្ឌ,Unclassified,131,UNCLASSIFIED,unknown,MANUAL_REVIEW,27,27
+13121,ការរវៃ ការ​ត្បាញ និងការ​ធ្វើ​ឲ្យ​សម្រេច ​​​នូវ​ផលិតផល​​វាយនភណ្ឌ,Unclassified,131,UNCLASSIFIED,unknown,MANUAL_REVIEW,8,8
+13122,ការរវៃ ការ​ត្បាញ និងការ​ធ្វើ​ឲ្យ​សម្រេច ​​​នូវ​ផលិតផល​​វាយនភណ្ឌ,Unclassified,131,UNCLASSIFIED,unknown,MANUAL_REVIEW,6,6
+13129,ការរវៃ ការ​ត្បាញ និងការ​ធ្វើ​ឲ្យ​សម្រេច ​​​នូវ​ផលិតផល​​វាយនភណ្ឌ,Unclassified,131,UNCLASSIFIED,unknown,MANUAL_REVIEW,18,18
+13130,ការរវៃ ការ​ត្បាញ និងការ​ធ្វើ​ឲ្យ​សម្រេច ​​​នូវ​ផលិតផល​​វាយនភណ្ឌ,Unclassified,131,UNCLASSIFIED,unknown,MANUAL_REVIEW,110,110
+139,កម្មន្ដសាល​កម្រាលព្រំនិងព្រំ​តូចៗ​​ដទៃទៀតដែល​ពុំ​បាន​រាប់បញ្ចូល,Unclassified,139,UNCLASSIFIED,unknown,MANUAL_REVIEW,18,18
+139,កម្មន្ដសាល​កម្រាលព្រំ​កន្ទេល​,Unclassified,139,UNCLASSIFIED,unknown,MANUAL_REVIEW,10,10
+139,កម្មន្ដសាល​កំណាត់​ចាក់,Unclassified,139,UNCLASSIFIED,unknown,MANUAL_REVIEW,29,29
+139,កម្មន្ដសាល​ខ្សែពួរធំ​(សម្រាប់​នាវា) ខ្សែពួរ​ខ្សែ​វេញ​​​​ និង​ការ​ចាក់​សំណាញ់ដទៃទៀត​ដែល​ពុំ​បាន​រាប់បញ្ចូល​,Unclassified,139,UNCLASSIFIED,unknown,MANUAL_REVIEW,11,11
+139,កម្មន្ដសាល​សំណាញ់​,Unclassified,139,UNCLASSIFIED,unknown,MANUAL_REVIEW,2,2
+139,កម្មន្ដសាល​​ផ្ទាំង​កំ​ណាត់ចាក់ដោយ​ម្ជុលច្រើនឬ​មួយ ដែលពុំបានរាប់បញ្ចូល,Unclassified,139,UNCLASSIFIED,unknown,MANUAL_REVIEW,31,31
+139,កម្មន្ដសាល​​របស់​តុបតែង​ពី​វាយនភណ្ឌ​លើកលែង​សម្លៀក​បំពាក់,Unclassified,139,UNCLASSIFIED,unknown,MANUAL_REVIEW,107,107
+139,កម្មន្ដសាល​​វាយនភណ្ឌ ដទៃ​​ទៀតដែលពុំ​បាន​រាប់បញ្ចូល,Unclassified,139,UNCLASSIFIED,unknown,MANUAL_REVIEW,139,139
+13911,កម្មន្ដសាល​វាយនភណ្ឌដទៃទៀត,Unclassified,139,UNCLASSIFIED,unknown,MANUAL_REVIEW,29,29
+13919,កម្មន្ដសាល​វាយនភណ្ឌដទៃទៀត,Unclassified,139,UNCLASSIFIED,unknown,MANUAL_REVIEW,31,31
+13920,កម្មន្ដសាល​វាយនភណ្ឌដទៃទៀត,Unclassified,139,UNCLASSIFIED,unknown,MANUAL_REVIEW,107,107
+13931,កម្មន្ដសាល​វាយនភណ្ឌដទៃទៀត,Unclassified,139,UNCLASSIFIED,unknown,MANUAL_REVIEW,10,10
+13939,កម្មន្ដសាល​វាយនភណ្ឌដទៃទៀត,Unclassified,139,UNCLASSIFIED,unknown,MANUAL_REVIEW,18,18
+13941,កម្មន្ដសាល​វាយនភណ្ឌដទៃទៀត,Unclassified,139,UNCLASSIFIED,unknown,MANUAL_REVIEW,2,2
+13949,កម្មន្ដសាល​វាយនភណ្ឌដទៃទៀត,Unclassified,139,UNCLASSIFIED,unknown,MANUAL_REVIEW,11,11
+13990,កម្មន្ដសាល​វាយនភណ្ឌដទៃទៀត,Unclassified,139,UNCLASSIFIED,unknown,MANUAL_REVIEW,139,139
+141,កម្មន្ដសាលសម្ភារៈ​បន្ទាប់បន្សំ​​ដែល​​មានធាតុ​ផ្សំ​ចម្បង​ធ្វើ​ពីវាយនភណ្ឌ,Unclassified,141,UNCLASSIFIED,unknown,MANUAL_REVIEW,199,199
+141,កម្មន្ដសាល​សម្លៀក​បំពាក់(លើកលែងជា​សម្លៀក​បំពាក់​​ស្រាប់​ឬ​​កាត់​),Unclassified,141,UNCLASSIFIED,unknown,MANUAL_REVIEW,611,611
+141,ការកាត់ដេរសម្លៀក​បំពាក់បុរស និងរ៉ូបស្រ្តី​បែប​ប្រពៃណី,Unclassified,141,UNCLASSIFIED,unknown,MANUAL_REVIEW,72,72
+141,ការកាត់ដេរសម្លៀក​បំពាក់បុរស និង​រ៉ូបស្រ្តី​​ ដទៃទៀត​ដែល​ពុំ​បានរាប់បញ្ចូល,Unclassified,141,UNCLASSIFIED,unknown,MANUAL_REVIEW,471,471
+14110,កម្មន្ដសាល​សម្លៀក​បំពាក់ លើក​លែង​​សម្លៀក​បំពាក់​ធ្វើ​ពីរោមសត្វ,Unclassified,141,UNCLASSIFIED,unknown,MANUAL_REVIEW,611,611
+14121,កម្មន្ដសាល​សម្លៀក​បំពាក់ លើក​លែង​​សម្លៀក​បំពាក់​ធ្វើ​ពីរោមសត្វ,Unclassified,141,UNCLASSIFIED,unknown,MANUAL_REVIEW,72,72
+14129,កម្មន្ដសាល​សម្លៀក​បំពាក់ លើក​លែង​​សម្លៀក​បំពាក់​ធ្វើ​ពីរោមសត្វ,Unclassified,141,UNCLASSIFIED,unknown,MANUAL_REVIEW,471,471
+14130,កម្មន្ដសាល​សម្លៀក​បំពាក់ លើក​លែង​​សម្លៀក​បំពាក់​ធ្វើ​ពីរោមសត្វ,Unclassified,141,UNCLASSIFIED,unknown,MANUAL_REVIEW,199,199
+142,កម្មន្ដសាល​របស់​របរ​ធ្វើពីរោមសត្វ,Unclassified,142,UNCLASSIFIED,unknown,MANUAL_REVIEW,12,12
+14200,កម្មន្ដសាល​​​របស់​របរ​ធ្វើ​ពីរោមសត្វ,Unclassified,142,UNCLASSIFIED,unknown,MANUAL_REVIEW,12,12
+143,កម្មន្ដសាល​សម្លៀក​បំពាក់​ចាក់ (ដោយ​ម្ជុល​ច្រើន​ ឬ​មួយ)​​,Unclassified,143,UNCLASSIFIED,unknown,MANUAL_REVIEW,69,69
+14300,កម្មន្ដសាល​សម្លៀក​បំពាក់​ចាក់ (​ដោយ​ម្ជុល​ច្រើន ឬមួយ),Unclassified,143,UNCLASSIFIED,unknown,MANUAL_REVIEW,69,69
+151,កម្មន្ដសាល​វ៉ាលី កាបូបយួរ​ដៃ និងកាបូបស្ពាយក្រោយ​,Unclassified,151,UNCLASSIFIED,unknown,MANUAL_REVIEW,212,212
+151,កម្មន្ដសាល​វ៉ាលី ​កាបូបយួរ​ដៃនិងផលិតផល​ស្រដៀង​ ​កែបសេះ​ និងបង្ហៀរ​សេះ ដទៃទៀតដែលពុំ​បាន​រាប់​បញ្ចូល,Unclassified,151,UNCLASSIFIED,unknown,MANUAL_REVIEW,70,70
+151,ការសម្លាប់​ស្បែក និង​ការ​តុបតែង​ស្បែក ការតុបតែង និង​ជ្រលក់​ពណ៌​រោមសត្វ​​,Unclassified,151,UNCLASSIFIED,unknown,MANUAL_REVIEW,49,49
+15110,ការសម្លាប់ស្បែក ការ​តុបតែង​ស្បែក កម្មន្ដសាល​វ៉ាលីស កាបូបយួរ​ដៃ​ កែបសេះ​ និង​បង្ហៀរ​សេះ​ ការ​តុបតែ​ង​នឹង​ជ្រលក់​ពណ៌​រោម​សត្វ ​,Unclassified,151,UNCLASSIFIED,unknown,MANUAL_REVIEW,49,49
+15121,ការសម្លាប់ស្បែក ការ​តុបតែង​ស្បែក កម្មន្ដសាល​វ៉ាលីស កាបូបយួរ​ដៃ​ កែបសេះ​ និង​បង្ហៀរ​សេះ​ ការ​តុបតែ​ង​នឹង​ជ្រលក់​ពណ៌​រោម​សត្វ ​,Unclassified,151,UNCLASSIFIED,unknown,MANUAL_REVIEW,212,212
+15129,ការសម្លាប់ស្បែក ការ​តុបតែង​ស្បែក កម្មន្ដសាល​វ៉ាលីស កាបូបយួរ​ដៃ​ កែបសេះ​ និង​បង្ហៀរ​សេះ​ ការ​តុបតែ​ង​នឹង​ជ្រលក់​ពណ៌​រោម​សត្វ ​,Unclassified,151,UNCLASSIFIED,unknown,MANUAL_REVIEW,70,70
+152,កម្មន្ដសាល​ស្បែកជើងដទៃ​ទៀតដែលពុំបា​ន​រាប់បញ្ចូល,Unclassified,152,UNCLASSIFIED,unknown,MANUAL_REVIEW,165,165
+152,កម្មន្ដសាល​ស្បែកជើងធ្វើពីស្បែក,Unclassified,152,UNCLASSIFIED,unknown,MANUAL_REVIEW,73,73
+15201,កម្មន្ដសាល​ស្បែកជើង,Unclassified,152,UNCLASSIFIED,unknown,MANUAL_REVIEW,73,73
+15209,កម្មន្ដសាល​ស្បែកជើង,Unclassified,152,UNCLASSIFIED,unknown,MANUAL_REVIEW,165,165
+161,ការអារឈើនិងការឈូសឈើ,Unclassified,161,UNCLASSIFIED,unknown,MANUAL_REVIEW,8,8
+16100,ការអារឈើនិងការឈូសឈើ,Unclassified,161,UNCLASSIFIED,unknown,MANUAL_REVIEW,8,8
+162,កម្មន្ដសាលការ៉ូឈើ​សម្រាប់​ធ្វើ​ផ្ទៃក្រាល​,Unclassified,162,UNCLASSIFIED,unknown,MANUAL_REVIEW,13,13
+162,កម្មន្ដសាលឈើ​សំណង់​ និង​ឈើ​ដំណ​​​ ដទៃ​ទៀតដែលពុំ​បានរាប់បញ្ចូល,Unclassified,162,UNCLASSIFIED,unknown,MANUAL_REVIEW,13,13
+162,កម្មន្ដសាល​ ទា្វបង្អួច គម្រប​និងគ្រោង,Unclassified,162,UNCLASSIFIED,unknown,MANUAL_REVIEW,30,30
+162,កម្មន្ដសាល​ចំនៀរ​ឈើ​និង​បន្ទះឈើ​​ស្ដើង,Unclassified,162,UNCLASSIFIED,unknown,MANUAL_REVIEW,92,92
+162,កម្មន្ដសាល​ផលិតផលឈើផ្សេងទៀតកម្មន្ដសាល​​របស់​របរ​​ធ្វើ​ពី​ឈើ​ស្នោ​ ចំបើងនិងវត្ថុធាតុ​ក្រង​,Unclassified,162,UNCLASSIFIED,unknown,MANUAL_REVIEW,35,35
+162,កម្មន្ដសាល​​ធុង​ឈើ​,Unclassified,162,UNCLASSIFIED,unknown,MANUAL_REVIEW,9,9
+16210,កម្មន្ដសាល​ផលិតផល​​ឈើ ឈើស្នោ​ ចំបើង និង​វត្ថុធាតុ​ក្រង,Unclassified,162,UNCLASSIFIED,unknown,MANUAL_REVIEW,92,92
+16221,កម្មន្ដសាល​ផលិតផល​​ឈើ ឈើស្នោ​ ចំបើង និង​វត្ថុធាតុ​ក្រង,Unclassified,162,UNCLASSIFIED,unknown,MANUAL_REVIEW,30,30
+16222,កម្មន្ដសាល​ផលិតផល​​ឈើ ឈើស្នោ​ ចំបើង និង​វត្ថុធាតុ​ក្រង,Unclassified,162,UNCLASSIFIED,unknown,MANUAL_REVIEW,13,13
+16229,កម្មន្ដសាល​ផលិតផល​​ឈើ ឈើស្នោ​ ចំបើង និង​វត្ថុធាតុ​ក្រង,Unclassified,162,UNCLASSIFIED,unknown,MANUAL_REVIEW,13,13
+16230,កម្មន្ដសាល​ផលិតផល​​ឈើ ឈើស្នោ​ ចំបើង និង​វត្ថុធាតុ​ក្រង,Unclassified,162,UNCLASSIFIED,unknown,MANUAL_REVIEW,9,9
+16290,កម្មន្ដសាល​ផលិតផល​​ឈើ ឈើស្នោ​ ចំបើង និង​វត្ថុធាតុ​ក្រង,Unclassified,162,UNCLASSIFIED,unknown,MANUAL_REVIEW,35,35
+170,កម្មន្ដសាល​កេសក្រដាស,Unclassified,170,UNCLASSIFIED,unknown,MANUAL_REVIEW,60,60
+170,កម្មន្ដសាល​ក្រដាសទឹក​រលក ​ក្រដាសកាតុង​ និង​ប្រអប់​​ធ្វើ​ពី​​ក្រដាស និងពីក្រដាស​កាតុង,Unclassified,170,UNCLASSIFIED,unknown,MANUAL_REVIEW,89,89
+170,កម្មន្ដសាល​ក្រដាសនិងផលិតផលក្រដាសដទៃ​​ទៀតដែល​ពុំ​បានរាប់បញ្ចូល,Unclassified,170,UNCLASSIFIED,unknown,MANUAL_REVIEW,58,58
+170,កម្មន្ដសាល​ក្រដាសសរសេរ,Unclassified,170,UNCLASSIFIED,unknown,MANUAL_REVIEW,12,12
+170,កម្មន្ដសាល​​របស់​របរ​ផ្សេង​ទៀតធ្វើ​ពីក្រដាស និង​ពី​ក្រដាស​​​កាតុង​​,Unclassified,170,UNCLASSIFIED,unknown,MANUAL_REVIEW,93,93
+17011,ការផលិតក្រដាសនិងផលិតផលពី​ក្រដាស,Unclassified,170,UNCLASSIFIED,unknown,MANUAL_REVIEW,60,60
+17012,ការផលិតក្រដាសនិងផលិតផលពី​ក្រដាស,Unclassified,170,UNCLASSIFIED,unknown,MANUAL_REVIEW,12,12
+17019,ការផលិតក្រដាសនិងផលិតផលពី​ក្រដាស,Unclassified,170,UNCLASSIFIED,unknown,MANUAL_REVIEW,58,58
+17020,ការផលិតក្រដាសនិងផលិតផលពី​ក្រដាស,Unclassified,170,UNCLASSIFIED,unknown,MANUAL_REVIEW,89,89
+17090,ការផលិតក្រដាសនិងផលិតផលពី​ក្រដាស,Unclassified,170,UNCLASSIFIED,unknown,MANUAL_REVIEW,93,93
+181,ការបោះពុម្ព,Unclassified,181,UNCLASSIFIED,unknown,MANUAL_REVIEW,148,148
+181,សេវាកម្ម​ទាក់ទងនឹងការបោះពុម្ព,Unclassified,181,UNCLASSIFIED,unknown,MANUAL_REVIEW,83,83
+18110,ការបោះពុម្ព និង​សេវាកម្ម​ទាក់​ទង​នឹង​ការ​បោះ​ពុម្ព​ នូវ​ឯកសារ​ដែល​បាន​ថត​ចម្លង​ទុក​,Unclassified,181,UNCLASSIFIED,unknown,MANUAL_REVIEW,148,148
+18120,ការបោះពុម្ព និង​សេវាកម្ម​ទាក់​ទង​នឹង​ការ​បោះ​ពុម្ព​ នូវ​ឯកសារ​ដែល​បាន​ថត​ចម្លង​ទុក​,Unclassified,181,UNCLASSIFIED,unknown,MANUAL_REVIEW,83,83
+182,ការផលិត​សារឡើង​វិញ​ នូវ​សារឯកសារ​ដែល​បាន​​ចម្លង​​​ទុក​​,Unclassified,182,UNCLASSIFIED,unknown,MANUAL_REVIEW,3,3
+18200,ការផលិត​សារឡើង​វិញ​ នូវ​សារឯកសារដែល​បានថត​​​ចម្លង​​​ទុក​​,Unclassified,182,UNCLASSIFIED,unknown,MANUAL_REVIEW,3,3
+191,កម្មន្ដសាល​ផលិតផល​ឡដុត​ធ្យូងភក់,Unclassified,191,UNCLASSIFIED,unknown,MANUAL_REVIEW,7,7
+19100,កម្មន្ដសាល​ផលិតផល​ឡ​ធ្យូងភក់​,Unclassified,191,UNCLASSIFIED,unknown,MANUAL_REVIEW,7,7
+192,កម្មន្ដសាលផលិតផលកាក់​សំណល់​ប្រេងកាតឆៅ​​​ចម្រាញ់​រួច,Unclassified,192,UNCLASSIFIED,unknown,MANUAL_REVIEW,15,15
+192,កម្មន្ដសាល​ផលិតផលប្រេងកាតផ្សេងទៀត,Unclassified,192,UNCLASSIFIED,unknown,MANUAL_REVIEW,7,7
+19210,កម្មន្ដសាលផលិតផលកាក់​សំណល់​ប្រេងកាតឆៅ​​​ចម្រាញ់​រួច,Unclassified,192,UNCLASSIFIED,unknown,MANUAL_REVIEW,15,15
+19290,កម្មន្ដសាលផលិតផលកាក់​សំណល់​ប្រេងកាតឆៅ​​​ចម្រាញ់​រួច,Unclassified,192,UNCLASSIFIED,unknown,MANUAL_REVIEW,7,7
+201,កម្មន្ដសាល​ ជី និងសមាសធាតុ​នីត្រូហ្សែន​,Unclassified,201,UNCLASSIFIED,unknown,MANUAL_REVIEW,52,52
+201,កម្មន្ដសាល​អុកស៊ីសែននិងអ៊ីដ្រូហ្សែន​ អាសេទីឡែន,Unclassified,201,UNCLASSIFIED,unknown,MANUAL_REVIEW,8,8
+201,កម្មន្ដសាល​​ ប្លាស្ទិក និង​​កៅស៊ូសំយោគ​ក្នុង​ទម្រង់បឋម​​ ​,Unclassified,201,UNCLASSIFIED,unknown,MANUAL_REVIEW,28,28
+201,កម្មន្ដ​សាល គីមីមូលដ្ឋាន​ដែលពុំ​បានរាប់បញ្ចូល,Unclassified,201,UNCLASSIFIED,unknown,MANUAL_REVIEW,27,27
+20111,កម្មន្តសាល​គីមីមូលដ្ឋាន​ជីនិងសមាសធាតុ​នីត្រូហ្សែន​ ប្លាស្ទិក​​និងសារធាតុ​សំយោគ​​ និង​ក្នុង​ទម្រង់​បឋម​​,Unclassified,201,UNCLASSIFIED,unknown,MANUAL_REVIEW,8,8
+20119,កម្មន្តសាល​គីមីមូលដ្ឋាន​ជីនិងសមាសធាតុ​នីត្រូហ្សែន​ ប្លាស្ទិក​​និងសារធាតុ​សំយោគ​​ និង​ក្នុង​ទម្រង់​បឋម​​,Unclassified,201,UNCLASSIFIED,unknown,MANUAL_REVIEW,27,27
+20120,កម្មន្តសាល​គីមីមូលដ្ឋាន​ជីនិងសមាសធាតុ​នីត្រូហ្សែន​ ប្លាស្ទិក​​និងសារធាតុ​សំយោគ​​ និង​ក្នុង​ទម្រង់​បឋម​​,Unclassified,201,UNCLASSIFIED,unknown,MANUAL_REVIEW,52,52
+20130,កម្មន្តសាល​គីមីមូលដ្ឋាន​ជីនិងសមាសធាតុ​នីត្រូហ្សែន​ ប្លាស្ទិក​​និងសារធាតុ​សំយោគ​​ និង​ក្នុង​ទម្រង់​បឋម​​,Unclassified,201,UNCLASSIFIED,unknown,MANUAL_REVIEW,28,28
+202,កម្មន្ដសាល ថ្នាំកំចាត់សត្វចង្រៃ​និង​ ផលិតផល​គីមីកសិកម្ម​​ដទៃ​ទៀត​,Unclassified,202,UNCLASSIFIED,unknown,MANUAL_REVIEW,22,22
+202,កម្មន្ដសាល ផលិត​ផល​​​គី​មី​ដទៃ​ទៀត​ដែល​ពុំ​បាន​រាប់​បញ្ចូល​,Unclassified,202,UNCLASSIFIED,unknown,MANUAL_REVIEW,50,50
+202,កម្មន្ដសាល ​កាំជ្រួច​,Unclassified,202,UNCLASSIFIED,unknown,MANUAL_REVIEW,3,3
+202,កម្មន្ដសាល​ សាប៊ូដុំម្សៅ​សាប៊ូគ្រឿង​សម្អាត​និងប៉ូលា គ្រឿង​ក្រអូប​ និង​គ្រឿង​សម្អាង,Unclassified,202,UNCLASSIFIED,unknown,MANUAL_REVIEW,93,93
+202,កម្មន្ដសាល​នៃ​ថ្នាំលាបពណ៌ វែរនី​ (ថ្នាំ​ធ្វើ​ឲ្យរលោង) និង​ថ្នាំ​ទ្រនាប់​ប្រហាក់​ប្រហែល ទឹក​ថ្នាំ​​បោះពុម្ព និង​ម៉ាស្ទិក​​,Unclassified,202,UNCLASSIFIED,unknown,MANUAL_REVIEW,74,74
+20210,កម្មន្ដ​សាល​ ផលិតផល​គីមីដទៃ​ទៀត,Unclassified,202,UNCLASSIFIED,unknown,MANUAL_REVIEW,22,22
+20220,កម្មន្ដ​សាល​ ផលិតផល​គីមីដទៃ​ទៀត,Unclassified,202,UNCLASSIFIED,unknown,MANUAL_REVIEW,74,74
+20230,កម្មន្ដ​សាល​ ផលិតផល​គីមីដទៃ​ទៀត,Unclassified,202,UNCLASSIFIED,unknown,MANUAL_REVIEW,93,93
+20291,កម្មន្ដ​សាល​ ផលិតផល​គីមីដទៃ​ទៀត,Unclassified,202,UNCLASSIFIED,unknown,MANUAL_REVIEW,3,3
+20299,កម្មន្ដ​សាល​ ផលិតផល​គីមីដទៃ​ទៀត,Unclassified,202,UNCLASSIFIED,unknown,MANUAL_REVIEW,50,50
+203,កម្មន្ដសាល​ សរសៃ​សំយោគ​,Unclassified,203,UNCLASSIFIED,unknown,MANUAL_REVIEW,3,3
+20300,កម្មន្ដសាល​ ​សរសៃសំយោគ​,Unclassified,203,UNCLASSIFIED,unknown,MANUAL_REVIEW,3,3
+210,កម្មន្ដសាល​ ឱសថសារធាតុ​គីមី​សម្រាប់ព្យាបាល និង​ផលិតផល​​ឱសថ​ធ្វើ​ពីរុក្ខជាតិ​,Unclassified,210,UNCLASSIFIED,unknown,MANUAL_REVIEW,37,37
+21000,​កម្មន្ដ​សាល ​ឱសថសារធាតុ​គីមីសម្រាប់​ព្យាបាល​ និង​ផលិតផល​​ឱសថ ​​ធ្វើ​ពីរុក្ខជាតិ​,Unclassified,210,UNCLASSIFIED,unknown,MANUAL_REVIEW,37,37
+221,កម្មន្ដសាល ​នៃ ផលិតផល​​កៅស៊ូដទៃទៀត,Unclassified,221,UNCLASSIFIED,unknown,MANUAL_REVIEW,55,55
+221,កម្មន្ដសាល​ សំបកកង់ និង ​ពោះវៀន​កង់​​​និង​ការចាក់​ពុម្ព​ឡើង​វិញ និង​​ការធ្វើ​ជា​ថ្មី​នៃ​កៅស៊ូកង់​,Unclassified,221,UNCLASSIFIED,unknown,MANUAL_REVIEW,25,25
+22110,កម្មន្ដសាល​ ផលិតផល​ពីកៅស៊ូ​,Unclassified,221,UNCLASSIFIED,unknown,MANUAL_REVIEW,25,25
+22190,កម្មន្ដសាល​ ផលិតផល​ពីកៅស៊ូ​,Unclassified,221,UNCLASSIFIED,unknown,MANUAL_REVIEW,55,55
+222,កម្មន្ដសាល ផលិតផលប្លាស្ទិក​សម្រេច​,Unclassified,222,UNCLASSIFIED,unknown,MANUAL_REVIEW,63,63
+222,កម្មន្ដសាល សម្ភារៈ​ប្លាស្ទិកប្រើ​សម្រាប់​​ការ​​វេច​ខ្ចប់​ឥវ៉ាន់​,Unclassified,222,UNCLASSIFIED,unknown,MANUAL_REVIEW,131,131
+222,កម្មន្ដសាល ​គ្រឿង​សំណង់​ធ្វើ​ពី​ប្លាស្ទិក​,Unclassified,222,UNCLASSIFIED,unknown,MANUAL_REVIEW,28,28
+222,កម្មន្ដសាល ​ផលិត​ផល​ប្លាស្ទិកដ​ទៃ​ទៀត​ដែលពុំ​បានរាប់បញ្ចូល,Unclassified,222,UNCLASSIFIED,unknown,MANUAL_REVIEW,226,226
+22210,កម្មន្ដសាល ផលិតផលធ្វើ​ពី​ប្លាស្ទិក,Unclassified,222,UNCLASSIFIED,unknown,MANUAL_REVIEW,28,28
+22220,កម្មន្ដសាល ផលិតផលធ្វើ​ពី​ប្លាស្ទិក,Unclassified,222,UNCLASSIFIED,unknown,MANUAL_REVIEW,131,131
+22230,កម្មន្ដសាល ផលិតផលធ្វើ​ពី​ប្លាស្ទិក,Unclassified,222,UNCLASSIFIED,unknown,MANUAL_REVIEW,63,63
+22290,កម្មន្ដសាល ផលិតផលធ្វើ​ពី​ប្លាស្ទិក,Unclassified,222,UNCLASSIFIED,unknown,MANUAL_REVIEW,226,226
+231,កម្មន្ដសាល កញ្ចក់​ និងផលិតផល​ពី​កញ្ចក់​​,Unclassified,231,UNCLASSIFIED,unknown,MANUAL_REVIEW,23,23
+23100,កម្មន្ដសាល ​កញ្ចក់​និងផលិតផល​ពី​​កញ្ចក់​,Unclassified,231,UNCLASSIFIED,unknown,MANUAL_REVIEW,23,23
+239,កម្មន្ដសាល កម្រាល​ក្រាល​ធ្វើពីដីឥដ្ឋដុត​,Unclassified,239,UNCLASSIFIED,unknown,MANUAL_REVIEW,11,11
+239,កម្មន្ដសាល ក្បឿងប្រក់​ដំបូល​,Unclassified,239,UNCLASSIFIED,unknown,MANUAL_REVIEW,10,10
+239,កម្មន្ដសាល ផលិតផលធន់​កម្ដៅ​,Unclassified,239,UNCLASSIFIED,unknown,MANUAL_REVIEW,8,8
+239,កម្មន្ដសាល ផលិតផល​ពី​ព័រសឺឡែន និង​សេរាមិក​ដទៃទៀត,Unclassified,239,UNCLASSIFIED,unknown,MANUAL_REVIEW,15,15
+239,កម្មន្ដសាល របស់​របរ​ប្រើប្រាស់​​ធ្វើ​ពី​កំបោរ​ ស៊ីម៉ងត៍និងប្លាស្ទ័រ​,Unclassified,239,UNCLASSIFIED,unknown,MANUAL_REVIEW,30,30
+239,កម្មន្ដសាល សម្ភារៈ​សំណង់ធ្វើពីដីឥដ្ឋ ដទៃទៀតដែល​ពុំ​​បានរាប់បញ្ចូល,Unclassified,239,UNCLASSIFIED,unknown,MANUAL_REVIEW,23,23
+239,កម្មន្ដសាល ស៊ីម៉ងត៍​កំបោរប្លាស្ទ័រ​​ដទៃទៀតដែលពុំ​បាន​រាប់បញ្ចូល,Unclassified,239,UNCLASSIFIED,unknown,MANUAL_REVIEW,28,28
+239,កម្មន្ដសាល ស៊ីម៉ង​ត៍​,Unclassified,239,UNCLASSIFIED,unknown,MANUAL_REVIEW,91,91
+239,កម្មន្ដសាល ឥដ្ឋ,Unclassified,239,UNCLASSIFIED,unknown,MANUAL_REVIEW,32,32
+239,កម្មន្ដសាល ​កំបោរ,Unclassified,239,UNCLASSIFIED,unknown,MANUAL_REVIEW,19,19
+239,កម្មន្ដសាលនៃ​ផលិតផល​រ៉ែ​អលោហៈ ដទៃ​ទៀត​​ដែល​​ពុំបាន​រាប់បញ្ចូល,Unclassified,239,UNCLASSIFIED,unknown,MANUAL_REVIEW,24,24
+239,ការកាត់សូន និង​កែច្នៃ​​ផលិតផល​ធ្វើអំពីថ្ម,Unclassified,239,UNCLASSIFIED,unknown,MANUAL_REVIEW,44,44
+23910,កម្មន្ដសាល ផលិតផល​ពីរ៉ែ​អលោហៈ​ ដែល​ពុំបាន​រាប់​បញ្ចូល​,Unclassified,239,UNCLASSIFIED,unknown,MANUAL_REVIEW,8,8
+23921,កម្មន្ដសាល ផលិតផល​ពីរ៉ែ​អលោហៈ​ ដែល​ពុំបាន​រាប់​បញ្ចូល​,Unclassified,239,UNCLASSIFIED,unknown,MANUAL_REVIEW,10,10
+23922,កម្មន្ដសាល ផលិតផល​ពីរ៉ែ​អលោហៈ​ ដែល​ពុំបាន​រាប់​បញ្ចូល​,Unclassified,239,UNCLASSIFIED,unknown,MANUAL_REVIEW,32,32
+23923,កម្មន្ដសាល ផលិតផល​ពីរ៉ែ​អលោហៈ​ ដែល​ពុំបាន​រាប់​បញ្ចូល​,Unclassified,239,UNCLASSIFIED,unknown,MANUAL_REVIEW,11,11
+23929,កម្មន្ដសាល ផលិតផល​ពីរ៉ែ​អលោហៈ​ ដែល​ពុំបាន​រាប់​បញ្ចូល​,Unclassified,239,UNCLASSIFIED,unknown,MANUAL_REVIEW,23,23
+23930,កម្មន្ដសាល ផលិតផល​ពីរ៉ែ​អលោហៈ​ ដែល​ពុំបាន​រាប់​បញ្ចូល​,Unclassified,239,UNCLASSIFIED,unknown,MANUAL_REVIEW,15,15
+23941,កម្មន្ដសាល ផលិតផល​ពីរ៉ែ​អលោហៈ​ ដែល​ពុំបាន​រាប់​បញ្ចូល​,Unclassified,239,UNCLASSIFIED,unknown,MANUAL_REVIEW,91,91
+23942,កម្មន្ដសាល ផលិតផល​ពីរ៉ែ​អលោហៈ​ ដែល​ពុំបាន​រាប់​បញ្ចូល​,Unclassified,239,UNCLASSIFIED,unknown,MANUAL_REVIEW,19,19
+23949,កម្មន្ដសាល ផលិតផល​ពីរ៉ែ​អលោហៈ​ ដែល​ពុំបាន​រាប់​បញ្ចូល​,Unclassified,239,UNCLASSIFIED,unknown,MANUAL_REVIEW,28,28
+23950,កម្មន្ដសាល ផលិតផល​ពីរ៉ែ​អលោហៈ​ ដែល​ពុំបាន​រាប់​បញ្ចូល​,Unclassified,239,UNCLASSIFIED,unknown,MANUAL_REVIEW,30,30
+23960,កម្មន្ដសាល ផលិតផល​ពីរ៉ែ​អលោហៈ​ ដែល​ពុំបាន​រាប់​បញ្ចូល​,Unclassified,239,UNCLASSIFIED,unknown,MANUAL_REVIEW,44,44
+23990,កម្មន្ដសាល ផលិតផល​ពីរ៉ែ​អលោហៈ​ ដែល​ពុំបាន​រាប់​បញ្ចូល​,Unclassified,239,UNCLASSIFIED,unknown,MANUAL_REVIEW,24,24
+241,កម្មន្ដសាល ដែកមូលដ្ឋាន​ និង​ដែកថែប​​,Unclassified,241,UNCLASSIFIED,unknown,MANUAL_REVIEW,60,60
+24100,កម្មន្ដសាល ដែកមូលដ្ឋាន​និងដែកថែប​,Unclassified,241,UNCLASSIFIED,unknown,MANUAL_REVIEW,60,60
+242,កម្មន្ដសាល លោហធាតុ​មូលដ្ឋាន​មាន​តម្លៃ​ និង​លោហធាតុ​​មិន​មែន​ជា​ដែកដទៃទៀត​,Unclassified,242,UNCLASSIFIED,unknown,MANUAL_REVIEW,52,52
+24200,កម្មន្ដសាល លោហធាតុ​មូលដ្ឋាន​មាន​តម្លៃ និង​លោហធាតុ​​​មិន​មែន​ជា​ដែក​ដទៃ​ទៀត​,Unclassified,242,UNCLASSIFIED,unknown,MANUAL_REVIEW,52,52
+243,ការស្ល​ចាក់​ពុម្ព​ដែកនិងដែកថែប,Unclassified,243,UNCLASSIFIED,unknown,MANUAL_REVIEW,32,32
+243,ការស្ល​ចាក់​ពុម្ព​​​លោហធាតុ​មិន​មែន​​ដែក,Unclassified,243,UNCLASSIFIED,unknown,MANUAL_REVIEW,23,23
+24310,ការស្លចាក់​ពុម្ព​លោហធាតុ​,Unclassified,243,UNCLASSIFIED,unknown,MANUAL_REVIEW,32,32
+24320,ការស្លចាក់​ពុម្ព​លោហធាតុ​,Unclassified,243,UNCLASSIFIED,unknown,MANUAL_REVIEW,23,23
+251,កម្មន្ដសាល ធុង​អាងនិ​ង​កុងតេណឺ​ពី​លោហធាតុ​​,Unclassified,251,UNCLASSIFIED,unknown,MANUAL_REVIEW,9,9
+251,កម្មន្ដសាល ផលិតផលគ្រឿងគ្រោងពីលោហធាតុ​ដទៃទៀត,Unclassified,251,UNCLASSIFIED,unknown,MANUAL_REVIEW,28,28
+251,កម្មន្ដសាល ផលិតផល​គ្រោងគ្រោងទា្វរគ្រោង​បង្អួច,Unclassified,251,UNCLASSIFIED,unknown,MANUAL_REVIEW,41,41
+251,កម្មន្ដសាល ស៊ុម​រូបថតស៊ុម​កញ្ចក់,Unclassified,251,UNCLASSIFIED,unknown,MANUAL_REVIEW,7,7
+251,កម្មន្ដសាល ​ម៉ាស៊ីនបង្កើត​​ចំហាយ​ទឹក លើកលែង ម៉ាស៊ីន​​កម្ដៅ​ក្នុង​ផ្ទះ​​,Unclassified,251,UNCLASSIFIED,unknown,MANUAL_REVIEW,3,3
+25111,កម្មន្ដសាល ផលិតផល​​​គ្រោង​​ពី​លោហធាតុ​ធុងអាង​ស្ដុកទឹកនិងម៉ាស៊ីនបង្កើត​​ចំហាយ​​ទឹក,Unclassified,251,UNCLASSIFIED,unknown,MANUAL_REVIEW,41,41
+25112,កម្មន្ដសាល ផលិតផល​​​គ្រោង​​ពី​លោហធាតុ​ធុងអាង​ស្ដុកទឹកនិងម៉ាស៊ីនបង្កើត​​ចំហាយ​​ទឹក,Unclassified,251,UNCLASSIFIED,unknown,MANUAL_REVIEW,7,7
+25119,កម្មន្ដសាល ផលិតផល​​​គ្រោង​​ពី​លោហធាតុ​ធុងអាង​ស្ដុកទឹកនិងម៉ាស៊ីនបង្កើត​​ចំហាយ​​ទឹក,Unclassified,251,UNCLASSIFIED,unknown,MANUAL_REVIEW,28,28
+25120,កម្មន្ដសាល ផលិតផល​​​គ្រោង​​ពី​លោហធាតុ​ធុងអាង​ស្ដុកទឹកនិងម៉ាស៊ីនបង្កើត​​ចំហាយ​​ទឹក,Unclassified,251,UNCLASSIFIED,unknown,MANUAL_REVIEW,9,9
+25130,កម្មន្ដសាល ផលិតផល​​​គ្រោង​​ពី​លោហធាតុ​ធុងអាង​ស្ដុកទឹកនិងម៉ាស៊ីនបង្កើត​​ចំហាយ​​ទឹក,Unclassified,251,UNCLASSIFIED,unknown,MANUAL_REVIEW,3,3
+259,កម្មន្ដសាល ធុង​មាន​ដៃ​យួរ​ កំប៉ុងធុងធំនិ​ងកុងតេណឺ​ ​ស្រដៀង​គ្នា​ ធ្វើពីលោហធាតុ​,Unclassified,259,UNCLASSIFIED,unknown,MANUAL_REVIEW,17,17
+259,កម្មន្ដសាល ផលិតផលខ្សែច្រវ៉ាក់រ៉ឺស័រ​និងវីសមួល (លើក​លែងខ្សែកាប​ធ្វើពីលោហធាតុ​)​,Unclassified,259,UNCLASSIFIED,unknown,MANUAL_REVIEW,7,7
+259,កម្មន្ដសាល ផលិតផលពី​​លោហធាតុ​​កែច្នៃ​​​​ ដទៃទៀតដែល​ពុំ​បាន​រាប់​បញ្ចូល​,Unclassified,259,UNCLASSIFIED,unknown,MANUAL_REVIEW,119,119
+259,កម្មន្ដសាល ឧបករណ៍​​ប្រើប្រាស់​ក្នុង​ផ្ទះ,Unclassified,259,UNCLASSIFIED,unknown,MANUAL_REVIEW,93,93
+259,កម្មន្ដសាល​ គ្រឿង​​កាំបិត​ឧបករណ៍​ដៃនិង​គ្រឿងដែក​ប្រើប្រាស់​ទូទៅ,Unclassified,259,UNCLASSIFIED,unknown,MANUAL_REVIEW,20,20
+259,ការដំ ការ​សង្កត់​ការ​វាយកាក់​និង​ការ​កិន​លោហធាតុ​​ជា​រាង លោហកម្ម​ម្សៅ​លោហធាតុ​,Unclassified,259,UNCLASSIFIED,unknown,MANUAL_REVIEW,19,19
+259,ប្រព្រឹត្តិ​កម្ម និង​ការពាស​លោហធាតុ ការ​ក្រឡឹង​,Unclassified,259,UNCLASSIFIED,unknown,MANUAL_REVIEW,10,10
+25910,កម្មន្ដសាល ផលិតផល​លោហធតុ​កែ​ច្នៃ​​​​ដទៃ​ទៀត និងសកម្មភាពជាង​ដែក​,Unclassified,259,UNCLASSIFIED,unknown,MANUAL_REVIEW,19,19
+25920,កម្មន្ដសាល ផលិតផល​លោហធតុ​កែ​ច្នៃ​​​​ដទៃ​ទៀត និងសកម្មភាពជាង​ដែក​,Unclassified,259,UNCLASSIFIED,unknown,MANUAL_REVIEW,10,10
+25930,កម្មន្ដសាល ផលិតផល​លោហធតុ​កែ​ច្នៃ​​​​ដទៃ​ទៀត និងសកម្មភាពជាង​ដែក​,Unclassified,259,UNCLASSIFIED,unknown,MANUAL_REVIEW,20,20
+25940,កម្មន្ដសាល ផលិតផល​លោហធតុ​កែ​ច្នៃ​​​​ដទៃ​ទៀត និងសកម្មភាពជាង​ដែក​,Unclassified,259,UNCLASSIFIED,unknown,MANUAL_REVIEW,17,17
+25950,កម្មន្ដសាល ផលិតផល​លោហធតុ​កែ​ច្នៃ​​​​ដទៃ​ទៀត និងសកម្មភាពជាង​ដែក​,Unclassified,259,UNCLASSIFIED,unknown,MANUAL_REVIEW,7,7
+25991,កម្មន្ដសាល ផលិតផល​លោហធតុ​កែ​ច្នៃ​​​​ដទៃ​ទៀត និងសកម្មភាពជាង​ដែក​,Unclassified,259,UNCLASSIFIED,unknown,MANUAL_REVIEW,93,93
+25999,កម្មន្ដសាល ផលិតផល​លោហធតុ​កែ​ច្នៃ​​​​ដទៃ​ទៀត និងសកម្មភាពជាង​ដែក​,Unclassified,259,UNCLASSIFIED,unknown,MANUAL_REVIEW,119,119
+261,កម្មន្ដសាល សន្ទះ និងបំពង់​ អេឡិចត្រូនិក,Unclassified,261,UNCLASSIFIED,unknown,MANUAL_REVIEW,13,13
+261,កម្មន្ដសាល សឺមី​កុង​ឌុច​ទ័រ​ និង​​​គ្រឿង​បង្គុំ​អេឡិចត្រូនិក​ដទៃទៀត,Unclassified,261,UNCLASSIFIED,unknown,MANUAL_REVIEW,34,34
+26110,កម្មន្ដសាល ​គ្រឿង​បង្គុំ​​អេឡិចត្រូនិក,Unclassified,261,UNCLASSIFIED,unknown,MANUAL_REVIEW,13,13
+26120,កម្មន្ដសាល ​គ្រឿង​បង្គុំ​​អេឡិចត្រូនិក,Unclassified,261,UNCLASSIFIED,unknown,MANUAL_REVIEW,34,34
+262,កម្មន្ដសាល និង/ឬ តំឡើងកុំព្យូទ័រអេឡិចត្រូនិក,Unclassified,262,UNCLASSIFIED,unknown,MANUAL_REVIEW,12,12
+262,កម្មន្ដសាល ​គ្រឿង​បន្លាស់​កុំព្យូទ័រ,Unclassified,262,UNCLASSIFIED,unknown,MANUAL_REVIEW,11,11
+26210,កម្មន្ដសាល កុំព្យូទ័រនិង​គ្រឿងតភ្ជាប់​ជាមួយ​កុំព្យូទ័រ​​,Unclassified,262,UNCLASSIFIED,unknown,MANUAL_REVIEW,12,12
+26220,កម្មន្ដសាល កុំព្យូទ័រនិង​គ្រឿងតភ្ជាប់​ជាមួយ​កុំព្យូទ័រ​​,Unclassified,262,UNCLASSIFIED,unknown,MANUAL_REVIEW,11,11
+263,កម្មន្ដសាល បរិក្ខារ​ទូរគមនាគមន៍​​ (លើកលែង​បរិក្ខារ​ទូរគមនាគមន៍​​ឥតខ្សែ)​,Unclassified,263,UNCLASSIFIED,unknown,MANUAL_REVIEW,5,5
+263,កម្មន្ដសាល បរិក្ខារ​ទូរគមនាគមន៍​​ ដទៃ​​ទៀតដែលពុំបាន​រាប់បញ្ចូល,Unclassified,263,UNCLASSIFIED,unknown,MANUAL_REVIEW,6,6
+263,កម្មន្ដសាល បរិក្ខារ​ទូរគមនាគមន៍​​ឥតខ្សែ,Unclassified,263,UNCLASSIFIED,unknown,MANUAL_REVIEW,4,4
+26310,កម្មន្ដសាល បរិក្ខារ​​ទូរគមនាគមន៍​,Unclassified,263,UNCLASSIFIED,unknown,MANUAL_REVIEW,5,5
+26320,កម្មន្ដសាល បរិក្ខារ​​ទូរគមនាគមន៍​,Unclassified,263,UNCLASSIFIED,unknown,MANUAL_REVIEW,4,4
+26390,កម្មន្ដសាល បរិក្ខារ​​ទូរគមនាគមន៍​,Unclassified,263,UNCLASSIFIED,unknown,MANUAL_REVIEW,6,6
+264,កម្មន្ដសាល និង/ឬ​ដំឡើង​​ទូរទស្សន៍​,Unclassified,264,UNCLASSIFIED,unknown,MANUAL_REVIEW,3,3
+264,កម្មន្ដសាល ​គ្រឿង​ប្រើប្រាស់​អេឡិចត្រូនិក ដទៃទៀត​ដែលពុំ​បានរាប់បញ្ចូល,Unclassified,264,UNCLASSIFIED,unknown,MANUAL_REVIEW,45,45
+264,កម្មន្ដសាល ​បរិក្ខារ​ថត​សំឡេង និងរូបភាព បរិក្ខារ​​ទទួល និងថតចម្លង(​លើក​លែងទូរទស្សន៍)​,Unclassified,264,UNCLASSIFIED,unknown,MANUAL_REVIEW,4,4
+26410,កម្មន្ដសាល គ្រឿងប្រើប្រាស់​អេឡិចត្រូនិក,Unclassified,264,UNCLASSIFIED,unknown,MANUAL_REVIEW,3,3
+26420,កម្មន្ដសាល គ្រឿងប្រើប្រាស់​អេឡិចត្រូនិក,Unclassified,264,UNCLASSIFIED,unknown,MANUAL_REVIEW,4,4
+26490,កម្មន្ដសាល គ្រឿងប្រើប្រាស់​អេឡិចត្រូនិក,Unclassified,264,UNCLASSIFIED,unknown,MANUAL_REVIEW,45,45
+265,កម្មន្ដសាល នាឡិកាដៃនិងនាឡិកាព្យួរជញ្ជាំង,Unclassified,265,UNCLASSIFIED,unknown,MANUAL_REVIEW,1,1
+265,កម្មន្ដសាល បរិក្ខារ​បំភាយ​កាំ​រស្មី អេឡិកត្រូវេជ្ជសាស្រ្ត​និង​ព្យាបាលដោយ​អគ្គិសនី,Unclassified,265,UNCLASSIFIED,unknown,MANUAL_REVIEW,1,1
+265,កម្មន្ដសាល បរិក្ខារ​រង្វាស់​ ធ្វើ​តេស្ត រកទិស និង​​ត្រួត​ពិនិត្យ,Unclassified,265,UNCLASSIFIED,unknown,MANUAL_REVIEW,3,3
+265,កម្មន្ដសាល ឧបករណ៍​ថតរូប,Unclassified,265,UNCLASSIFIED,unknown,MANUAL_REVIEW,1,1
+265,កម្មន្ដសាល ឧបករណ៍​ផ្សព្វ​ផ្សាយធ្វើ​ពី​ម៉ា​ញ៉េទិក និងអុបទិក,Unclassified,265,UNCLASSIFIED,unknown,MANUAL_REVIEW,1,1
+265,កម្មន្ដសាល ឧបករណ៍​អុបទិកនិងឧបករណ៍​ថតរូបដទៃទៀត​ ដែលពុំ​បានរាប់បញ្ចូល,Unclassified,265,UNCLASSIFIED,unknown,MANUAL_REVIEW,3,3
+26510,កម្មន្ដសាល បរិក្ខារ​រង្វាស់​​ធ្វើ​តេស្ត រក​ទិស​ និង​ត្រួតពិនិត្យ នាឡិកាដៃ និងនាឡិកាព្យួរជញ្ជាំង,Unclassified,265,UNCLASSIFIED,unknown,MANUAL_REVIEW,3,3
+26520,កម្មន្ដសាល បរិក្ខារ​រង្វាស់​​ធ្វើ​តេស្ត រក​ទិស​ និង​ត្រួតពិនិត្យ នាឡិកាដៃ និងនាឡិកាព្យួរជញ្ជាំង,Unclassified,265,UNCLASSIFIED,unknown,MANUAL_REVIEW,1,1
+26600,កម្មន្ដសាល បរិក្ខារ​រង្វាស់​​ធ្វើ​តេស្ត រក​ទិស​ និង​ត្រួតពិនិត្យ នាឡិកាដៃ និងនាឡិកាព្យួរជញ្ជាំង,Unclassified,266,UNCLASSIFIED,unknown,MANUAL_REVIEW,1,1
+26710,កម្មន្ដសាល បរិក្ខារ​រង្វាស់​​ធ្វើ​តេស្ត រក​ទិស​ និង​ត្រួតពិនិត្យ នាឡិកាដៃ និងនាឡិកាព្យួរជញ្ជាំង,Unclassified,267,UNCLASSIFIED,unknown,MANUAL_REVIEW,1,1
+26790,កម្មន្ដសាល បរិក្ខារ​រង្វាស់​​ធ្វើ​តេស្ត រក​ទិស​ និង​ត្រួតពិនិត្យ នាឡិកាដៃ និងនាឡិកាព្យួរជញ្ជាំង,Unclassified,267,UNCLASSIFIED,unknown,MANUAL_REVIEW,3,3
+26800,កម្មន្ដសាល បរិក្ខារ​រង្វាស់​​ធ្វើ​តេស្ត រក​ទិស​ និង​ត្រួតពិនិត្យ នាឡិកាដៃ និងនាឡិកាព្យួរជញ្ជាំង,Unclassified,268,UNCLASSIFIED,unknown,MANUAL_REVIEW,1,1
+271,កម្មន្ដសាល បរិធាន​ចែកចាយអគ្គីសនី និងត្រួត​ពិនិត្យ​​អគ្គិសនី,Unclassified,271,UNCLASSIFIED,unknown,MANUAL_REVIEW,11,11
+271,កម្មន្ដសាល ម៉ូទ័រ​អគ្គិសនី​ ម៉ាស៊ីនភ្លើង ត្រង់ស្វូ​​ និង​កុំប្លេម៉ូទ័រ​-​ម៉ាស៊ីន​ភ្លើង​,Unclassified,271,UNCLASSIFIED,unknown,MANUAL_REVIEW,8,8
+27110,កម្មន្ដសាល ​ម៉ូទ័រ​​អគ្គិសនី​ម៉ាស៊ីនភ្លើងត្រង់ស្វូ​បរិធាន​​​ចែកចាយអគ្គិសនី និង ​ត្រួត​ពិនិត្យចរន្ត​​អគ្គិសនី,Unclassified,271,UNCLASSIFIED,unknown,MANUAL_REVIEW,8,8
+27120,កម្មន្ដសាល ​ម៉ូទ័រ​​អគ្គិសនី​ម៉ាស៊ីនភ្លើងត្រង់ស្វូ​បរិធាន​​​ចែកចាយអគ្គិសនី និង ​ត្រួត​ពិនិត្យចរន្ត​​អគ្គិសនី,Unclassified,271,UNCLASSIFIED,unknown,MANUAL_REVIEW,11,11
+272,កម្មន្ដសាល ថ្មពិល​និងអាគុយ​,Unclassified,272,UNCLASSIFIED,unknown,MANUAL_REVIEW,10,10
+27200,កម្មន្ដសាល ថ្មពិល និងអាគុយ​,Unclassified,272,UNCLASSIFIED,unknown,MANUAL_REVIEW,10,10
+273,កម្មន្ដសាល ខ្សែកាបសរសៃ​អុបទិក,Unclassified,273,UNCLASSIFIED,unknown,MANUAL_REVIEW,8,8
+273,កម្មន្ដសាល ខ្សែកាបអេឡិចត្រូនិក,Unclassified,273,UNCLASSIFIED,unknown,MANUAL_REVIEW,6,6
+273,កម្មន្ដសាល ខ្សែ​ភ្លើង និង​ខ្សែកាបអេឡិចត្រូនិក និង​​អគ្គិសនី​ដទៃ​ទៀត ដែលពុំ​បានរាប់បញ្ចូល,Unclassified,273,UNCLASSIFIED,unknown,MANUAL_REVIEW,31,31
+273,កម្មន្ដសាល គ្រឿង​ត​ខ្សែ​ភ្លើង​,Unclassified,273,UNCLASSIFIED,unknown,MANUAL_REVIEW,16,16
+27310,កម្មន្ដសាល ខ្សែភ្លើងនិងគ្រឿង​ត​​ខ្សែភ្លើង,Unclassified,273,UNCLASSIFIED,unknown,MANUAL_REVIEW,8,8
+27321,កម្មន្ដសាល ខ្សែភ្លើងនិងគ្រឿង​ត​​ខ្សែភ្លើង,Unclassified,273,UNCLASSIFIED,unknown,MANUAL_REVIEW,6,6
+27329,កម្មន្ដសាល ខ្សែភ្លើងនិងគ្រឿង​ត​​ខ្សែភ្លើង,Unclassified,273,UNCLASSIFIED,unknown,MANUAL_REVIEW,31,31
+27330,កម្មន្ដសាល ខ្សែភ្លើងនិងគ្រឿង​ត​​ខ្សែភ្លើង,Unclassified,273,UNCLASSIFIED,unknown,MANUAL_REVIEW,16,16
+274,កម្មន្ដសាល បរិក្ខារ​​អគ្គិសនីបំភ្លឺ​,Unclassified,274,UNCLASSIFIED,unknown,MANUAL_REVIEW,164,164
+27400,កម្មន្ដសាល បរិក្ខារ​​អគ្គិសនី​បំភ្លឺ​,Unclassified,274,UNCLASSIFIED,unknown,MANUAL_REVIEW,164,164
+275,កម្មន្ដសាល គ្រឿង​អគ្គិសនីកម្ដៅ ប្រើប្រាស់​ក្នុងផ្ទះ,Unclassified,275,UNCLASSIFIED,unknown,MANUAL_REVIEW,17,17
+275,កម្មន្ដសាល បរិក្ខារអគ្គិសនីប្រើប្រាស់ក្នុងផ្ទះ ដទៃទៀតដែលពុំបានរាប់បញ្ចូល,Unclassified,275,UNCLASSIFIED,unknown,MANUAL_REVIEW,33,33
+275,កម្មន្ដសាល បរិក្ខារ​​ប្រើប្រាស់​សម្រាប់​ចម្អិន​​អាហារ​ និង​កម្ដៅ​មិនប្រើអគ្គិសនី សម្រាប់ប្រើប្រាស់ក្នុងផ្ទះ,Unclassified,275,UNCLASSIFIED,unknown,MANUAL_REVIEW,17,17
+275,កម្មន្ដសាល ​គ្រឿង​អគ្គិសនី​សម្រាប់​​ប្រើប្រាស់​ក្នុងផ្ទះ,Unclassified,275,UNCLASSIFIED,unknown,MANUAL_REVIEW,58,58
+27510,កម្មន្ដសាល គ្រឿង​ប្រើប្រាស់​​ក្នុងផ្ទះ,Unclassified,275,UNCLASSIFIED,unknown,MANUAL_REVIEW,58,58
+27520,កម្មន្ដសាល គ្រឿង​ប្រើប្រាស់​​ក្នុងផ្ទះ,Unclassified,275,UNCLASSIFIED,unknown,MANUAL_REVIEW,17,17
+27530,កម្មន្ដសាល គ្រឿង​ប្រើប្រាស់​​ក្នុងផ្ទះ,Unclassified,275,UNCLASSIFIED,unknown,MANUAL_REVIEW,17,17
+27590,កម្មន្ដសាល គ្រឿង​ប្រើប្រាស់​​ក្នុងផ្ទះ,Unclassified,275,UNCLASSIFIED,unknown,MANUAL_REVIEW,33,33
+279,កម្មន្ដសាល បរិក្ខារអគ្គិសនីដ​ទៃ​ទៀត,Unclassified,279,UNCLASSIFIED,unknown,MANUAL_REVIEW,87,87
+27900,កម្មន្ដសាល បរិក្ខារអគ្គិសនីដទៃ​ទៀត,Unclassified,279,UNCLASSIFIED,unknown,MANUAL_REVIEW,87,87
+281,កម្មន្ដសាល គ្រឿង​ម៉ាស៊ីន និង​បរិក្ខារ​​ការិយាល័យនិងលើកលែងតែកុំព្យូទ័រនិងគ្រឿងប្រើ​ភ្ជាប់​​ជាមួយ​,Unclassified,281,UNCLASSIFIED,unknown,MANUAL_REVIEW,12,12
+281,កម្មន្ដសាល បរិក្ខារ​ថាមពល​ដើរ​ដោយ​វត្ថុ​រាវ ឬ​ឧស្ម័ន​,Unclassified,281,UNCLASSIFIED,unknown,MANUAL_REVIEW,4,4
+281,កម្មន្ដសាល បរិក្ខារ​លើក​ដាក់ និង​យួរ​,Unclassified,281,UNCLASSIFIED,unknown,MANUAL_REVIEW,8,8
+281,កម្មន្ដសាល ប៉ាដាង (រ៉ូឡឺម៉ង់) ពីញ៉ុង សំណុំ​ពីញ៉ុង​ និង​គ្រឿង​បញ្ជូន​,Unclassified,281,UNCLASSIFIED,unknown,MANUAL_REVIEW,4,4
+281,កម្មន្ដសាល ម៉ាស៊ីន និង​ទួរប៊ីន​ លើក​លែង​ យន្តហោះ​ យានយន្ត និង​ម៉ាស៊ីន​ចលនា​ជាវគ្គ,Unclassified,281,UNCLASSIFIED,unknown,MANUAL_REVIEW,6,6
+281,កម្មន្ដសាល ស្នប់ កុំប្រេសស័រ រ៉ូប៊ីណេ​ និង វ៉ាន​បិទ​បើក​ដទៃ​ទៀត​,Unclassified,281,UNCLASSIFIED,unknown,MANUAL_REVIEW,8,8
+281,កម្មន្ដសាល ឡចម្អិន​ឡនិងប្រដាប់​ដុត​បញ្ឆេះ​ឡ​,Unclassified,281,UNCLASSIFIED,unknown,MANUAL_REVIEW,11,11
+281,កម្មន្ដសាល​ ឧបករណ៍​​ដៃ​ដើរ​ដោយ​ថាមពល​,Unclassified,281,UNCLASSIFIED,unknown,MANUAL_REVIEW,3,3
+281,កម្មន្តសាលគ្រឿង​ម៉ាស៊ីនប្រើប្រាស់​ទូទៅ​ច្រើនមុខ​ដទៃទៀត​,Unclassified,281,UNCLASSIFIED,unknown,MANUAL_REVIEW,15,15
+28110,កម្មន្ដសាល គ្រឿង​ម៉ាស៊ីន​សម្រាប់​ប្រើប្រាស់ក្នុង​គោល​បំណង​ទូទៅ,Unclassified,281,UNCLASSIFIED,unknown,MANUAL_REVIEW,6,6
+28120,កម្មន្ដសាល គ្រឿង​ម៉ាស៊ីន​សម្រាប់​ប្រើប្រាស់ក្នុង​គោល​បំណង​ទូទៅ,Unclassified,281,UNCLASSIFIED,unknown,MANUAL_REVIEW,4,4
+28130,កម្មន្ដសាល គ្រឿង​ម៉ាស៊ីន​សម្រាប់​ប្រើប្រាស់ក្នុង​គោល​បំណង​ទូទៅ,Unclassified,281,UNCLASSIFIED,unknown,MANUAL_REVIEW,8,8
+28140,កម្មន្ដសាល គ្រឿង​ម៉ាស៊ីន​សម្រាប់​ប្រើប្រាស់ក្នុង​គោល​បំណង​ទូទៅ,Unclassified,281,UNCLASSIFIED,unknown,MANUAL_REVIEW,4,4
+28150,កម្មន្ដសាល គ្រឿង​ម៉ាស៊ីន​សម្រាប់​ប្រើប្រាស់ក្នុង​គោល​បំណង​ទូទៅ,Unclassified,281,UNCLASSIFIED,unknown,MANUAL_REVIEW,11,11
+28160,កម្មន្ដសាល គ្រឿង​ម៉ាស៊ីន​សម្រាប់​ប្រើប្រាស់ក្នុង​គោល​បំណង​ទូទៅ,Unclassified,281,UNCLASSIFIED,unknown,MANUAL_REVIEW,8,8
+28170,កម្មន្ដសាល គ្រឿង​ម៉ាស៊ីន​សម្រាប់​ប្រើប្រាស់ក្នុង​គោល​បំណង​ទូទៅ,Unclassified,281,UNCLASSIFIED,unknown,MANUAL_REVIEW,12,12
+28180,កម្មន្ដសាល គ្រឿង​ម៉ាស៊ីន​សម្រាប់​ប្រើប្រាស់ក្នុង​គោល​បំណង​ទូទៅ,Unclassified,281,UNCLASSIFIED,unknown,MANUAL_REVIEW,3,3
+28190,កម្មន្ដសាល គ្រឿង​ម៉ាស៊ីន​សម្រាប់​ប្រើប្រាស់ក្នុង​គោល​បំណង​ទូទៅ,Unclassified,281,UNCLASSIFIED,unknown,MANUAL_REVIEW,15,15
+282,កម្មន្តសាលគ្រឿង​​ម៉ាស៊ីនប្រើ​ក្នុង​លោហកម្ម​,Unclassified,282,UNCLASSIFIED,unknown,MANUAL_REVIEW,2,2
+282,កម្មន្តសាលគ្រឿង​​ម៉ាស៊ីន​សម្រាប់ធ្វើ​អាជីវកម្មរ៉ែយក​ថ្មនិង​សំណង់​,Unclassified,282,UNCLASSIFIED,unknown,MANUAL_REVIEW,1,1
+282,កម្មន្តសាល​គ្រឿង​ម៉ាស៊ីន​សម្រាប់​គោលបំណង​ពិសេស​ដទៃ​ទៀត,Unclassified,282,UNCLASSIFIED,unknown,MANUAL_REVIEW,10,10
+282,កម្មន្តសាល​គ្រឿង​ម៉ាស៊ីន​​ធ្វើ​រាង​សណ្ឋាន​លោហធាតុ​ និង​គ្រឿង​​ម៉ាស៊ីន​ឧបករណ៍​,Unclassified,282,UNCLASSIFIED,unknown,MANUAL_REVIEW,3,3
+282,កម្មន្តសាល​ម៉ាស៊ីនកសិកម្មនិងរុក្ខកម្ម,Unclassified,282,UNCLASSIFIED,unknown,MANUAL_REVIEW,9,9
+282,កម្មន្តសាល​ម៉ាស៊ីន​សម្រាប់​កែច្នៃ​​អារហារភេសជ្ជៈ និង​ថ្នាំជក់​,Unclassified,282,UNCLASSIFIED,unknown,MANUAL_REVIEW,4,4
+282,កម្មន្តសាល​ម៉ាស៊ីន​​វាយនភ័ណ្ឌផលិត​កម្មសម្លៀកបំពាក់​​ និង​ស្បែក​,Unclassified,282,UNCLASSIFIED,unknown,MANUAL_REVIEW,5,5
+28210,កម្មន្តសាល​ម៉ាស៊ីន​ប្រើ​ក្នុង​គោលបំណងពិសេស​,Unclassified,282,UNCLASSIFIED,unknown,MANUAL_REVIEW,9,9
+28220,កម្មន្តសាល​ម៉ាស៊ីន​ប្រើ​ក្នុង​គោលបំណងពិសេស​,Unclassified,282,UNCLASSIFIED,unknown,MANUAL_REVIEW,3,3
+28230,កម្មន្តសាល​ម៉ាស៊ីន​ប្រើ​ក្នុង​គោលបំណងពិសេស​,Unclassified,282,UNCLASSIFIED,unknown,MANUAL_REVIEW,2,2
+28240,កម្មន្តសាល​ម៉ាស៊ីន​ប្រើ​ក្នុង​គោលបំណងពិសេស​,Unclassified,282,UNCLASSIFIED,unknown,MANUAL_REVIEW,1,1
+28250,កម្មន្តសាល​ម៉ាស៊ីន​ប្រើ​ក្នុង​គោលបំណងពិសេស​,Unclassified,282,UNCLASSIFIED,unknown,MANUAL_REVIEW,4,4
+28260,កម្មន្តសាល​ម៉ាស៊ីន​ប្រើ​ក្នុង​គោលបំណងពិសេស​,Unclassified,282,UNCLASSIFIED,unknown,MANUAL_REVIEW,5,5
+28290,កម្មន្តសាល​ម៉ាស៊ីន​ប្រើ​ក្នុង​គោលបំណងពិសេស​,Unclassified,282,UNCLASSIFIED,unknown,MANUAL_REVIEW,10,10
+291,កម្មន្តសាល​​និង/ឬ​តំឡើង​រថយន្ត​,Unclassified,291,UNCLASSIFIED,unknown,MANUAL_REVIEW,22,22
+29100,កម្មន្តសាល​យានយន្ត​,Unclassified,291,UNCLASSIFIED,unknown,MANUAL_REVIEW,22,22
+292,កម្មន្តសាលរ៉ឺម៉ក​​សណ្តោង​,Unclassified,292,UNCLASSIFIED,unknown,MANUAL_REVIEW,4,4
+292,ការ​ផលិត​តួ​យានយន្ត​ កម្មន្ត​សាល​រ៉ឺម៉ក​​សណ្តោងនិង​ពាក់​កណ្តាលសណ្តោង​ ដទៃ​ទៀត​ដែល​ពុំ​បាន​រាប់​បញ្ចូល​,Unclassified,292,UNCLASSIFIED,unknown,MANUAL_REVIEW,4,4
+29201,កម្មន្តសាលតួយានយន្ត​​ កម្មន្តសាលរ៉ឺម៉ក​សណ្តោងនិង​ពាក់​កណ្តាល​​សណ្តោង​,Unclassified,292,UNCLASSIFIED,unknown,MANUAL_REVIEW,4,4
+29209,កម្មន្តសាលតួយានយន្ត​​ កម្មន្តសាលរ៉ឺម៉ក​សណ្តោងនិង​ពាក់​កណ្តាល​​សណ្តោង​,Unclassified,292,UNCLASSIFIED,unknown,MANUAL_REVIEW,4,4
+293,កម្មន្តសាល​គ្រឿង​បន្ទាប់បន្សំនិង​គ្រឿងបន្លាស់​របស់​យានយន្ត​,Unclassified,293,UNCLASSIFIED,unknown,MANUAL_REVIEW,44,44
+29300,កម្មន្តសាល​គ្រឿង​បន្ទាប់​បន្សំនិង​គ្រឿង​បន្លាស់​របស់​យានយន្ត​,Unclassified,293,UNCLASSIFIED,unknown,MANUAL_REVIEW,44,44
+301,ការសាងសង់​​កប៉ាល់​ និងសំណង់​បណ្តែក​ទឹក​ ដទៃទៀត​ដែល​ពុំ​បាន​រាប់​បញ្ចូល​,Unclassified,301,UNCLASSIFIED,unknown,MANUAL_REVIEW,4,4
+301,ការ​ផលិត​ទូក​កម្សាន្ដ​ និង​ទូកកីឡា​,Unclassified,301,UNCLASSIFIED,unknown,MANUAL_REVIEW,7,7
+301,ការ​ផលិត​ទូក​នេសាទ​,Unclassified,301,UNCLASSIFIED,unknown,MANUAL_REVIEW,3,3
+301,ការ​សាងសង់​​​កប៉ាល់​ពាណិជកម្ម​,Unclassified,301,UNCLASSIFIED,unknown,MANUAL_REVIEW,4,4
+30111,ការ​សាងសង់​​កប៉ាល់និងកាណូត​​,Unclassified,301,UNCLASSIFIED,unknown,MANUAL_REVIEW,4,4
+30112,ការ​សាងសង់​​កប៉ាល់និងកាណូត​​,Unclassified,301,UNCLASSIFIED,unknown,MANUAL_REVIEW,3,3
+30119,ការ​សាងសង់​​កប៉ាល់និងកាណូត​​,Unclassified,301,UNCLASSIFIED,unknown,MANUAL_REVIEW,4,4
+30120,ការ​សាងសង់​​កប៉ាល់និងកាណូត​​,Unclassified,301,UNCLASSIFIED,unknown,MANUAL_REVIEW,7,7
+303,កម្មន្តសាល​​យន្តហោះ យាន​អវកាស​ និង​ម៉ាស៊ីនពាក់ព័ន្ធ​​ដទៃ​ទៀត,Unclassified,303,UNCLASSIFIED,unknown,MANUAL_REVIEW,2,2
+30300,កម្មន្តសាល​ ​យន្តហោះ យាន​អវកាស​ និង​ម៉ាស៊ីនដែល​ពាក់ព័ន្ធ​​ដទៃ​ទៀត​,Unclassified,303,UNCLASSIFIED,unknown,MANUAL_REVIEW,2,2
+309,កម្មន្តសាល​ទោចក្រ​យាន,Unclassified,309,UNCLASSIFIED,unknown,MANUAL_REVIEW,10,10
+309,កម្មន្តសាល​ទោចក្រ​យានយន្ត​,Unclassified,309,UNCLASSIFIED,unknown,MANUAL_REVIEW,14,14
+309,កម្មន្តសាល​ទោចក្រ​យាន​ និង​រទេះ​ជនពិការ ​ដទៃទៀត​ដែលពុំ​បានរាប់​បញ្ចូល​​,Unclassified,309,UNCLASSIFIED,unknown,MANUAL_REVIEW,5,5
+309,កម្មន្តសាល​រទេះ​​ជនពិការ​,Unclassified,309,UNCLASSIFIED,unknown,MANUAL_REVIEW,3,3
+309,កម្មន្តសាល​​បរិក្ខារដឹកជញ្ជូន​​ដទៃ​ទៀត​ដែល​ពុំ​បាន​រាប់​បញ្ចូល​​,Unclassified,309,UNCLASSIFIED,unknown,MANUAL_REVIEW,11,11
+30910,កម្មន្តសាល​បរិក្ខារដឹកជញ្ជូន​​ដទៃទៀតដែលមិនពុំ​​បាន​​រាប់​បញ្ចូល,Unclassified,309,UNCLASSIFIED,unknown,MANUAL_REVIEW,14,14
+30921,កម្មន្តសាល​បរិក្ខារដឹកជញ្ជូន​​ដទៃទៀតដែលមិនពុំ​​បាន​​រាប់​បញ្ចូល,Unclassified,309,UNCLASSIFIED,unknown,MANUAL_REVIEW,10,10
+30922,កម្មន្តសាល​បរិក្ខារដឹកជញ្ជូន​​ដទៃទៀតដែលមិនពុំ​​បាន​​រាប់​បញ្ចូល,Unclassified,309,UNCLASSIFIED,unknown,MANUAL_REVIEW,3,3
+30929,កម្មន្តសាល​បរិក្ខារដឹកជញ្ជូន​​ដទៃទៀតដែលមិនពុំ​​បាន​​រាប់​បញ្ចូល,Unclassified,309,UNCLASSIFIED,unknown,MANUAL_REVIEW,5,5
+30990,កម្មន្តសាល​បរិក្ខារដឹកជញ្ជូន​​ដទៃទៀតដែលមិនពុំ​​បាន​​រាប់​បញ្ចូល,Unclassified,309,UNCLASSIFIED,unknown,MANUAL_REVIEW,11,11
+310,កម្មន្តសាល​គ្រឿង​សង្ហារិម​ធ្វើ​ពីឈើ​,Unclassified,310,UNCLASSIFIED,unknown,MANUAL_REVIEW,60,60
+310,កម្មន្តសាល​គ្រឿង​សង្ហារិម​ធ្វើ​ពី​ដែក​,Unclassified,310,UNCLASSIFIED,unknown,MANUAL_REVIEW,16,16
+310,កម្មន្តសាល​គ្រឿង​សង្ហារិម​ធ្វើ​ពី​បេតុង​,Unclassified,310,UNCLASSIFIED,unknown,MANUAL_REVIEW,8,8
+310,កម្មន្តសាល​គ្រឿង​សង្ហារិម​សាឡុង​,Unclassified,310,UNCLASSIFIED,unknown,MANUAL_REVIEW,24,24
+310,កម្មន្តសាល​គ្រឿង​សង្ហារិម​​ដទៃ​ទៀត​ទៀត​ដែល​ពុំបាន​រាប់​បញ្ចូល​,Unclassified,310,UNCLASSIFIED,unknown,MANUAL_REVIEW,144,144
+31001,កម្មន្តសាល​គ្រឿង​សង្ហារិម​,Unclassified,310,UNCLASSIFIED,unknown,MANUAL_REVIEW,60,60
+31002,កម្មន្តសាល​គ្រឿង​សង្ហារិម​,Unclassified,310,UNCLASSIFIED,unknown,MANUAL_REVIEW,8,8
+31003,កម្មន្តសាល​គ្រឿង​សង្ហារិម​,Unclassified,310,UNCLASSIFIED,unknown,MANUAL_REVIEW,16,16
+31004,កម្មន្តសាល​គ្រឿង​សង្ហារិម​,Unclassified,310,UNCLASSIFIED,unknown,MANUAL_REVIEW,24,24
+31009,កម្មន្តសាល​គ្រឿង​សង្ហារិម​,Unclassified,310,UNCLASSIFIED,unknown,MANUAL_REVIEW,144,144
+321,កម្មន្តសាល​​​រតនភ័ណ្ឌ​ និង​របស់​របរ​​ពាក់​ព័ន្ធ​ដែលធ្វើពី​ថ្ម​,Unclassified,321,UNCLASSIFIED,unknown,MANUAL_REVIEW,5,5
+321,កម្មន្តសាល​​​រតនភ័ណ្ឌ​ និង​របស់​របរ​​ពាក់​ព័ន្ធ​ដែលធ្វើពី​ប្រាក់​,Unclassified,321,UNCLASSIFIED,unknown,MANUAL_REVIEW,4,4
+321,កម្មន្តសាល​​​រតនភ័ណ្ឌ​ដទៃទៀត​ និង​របស់​របរ​​ពាក់​ព័ន្ធ​ដែលធ្វើពី​វត្ថុធាតុ​មាន​តម្លៃ​ និង​ពាក់​កណ្តាល​មាន​តម្លៃ​ដែល​ពុំ​បាន​រាប់​បញ្ចូល,Unclassified,321,UNCLASSIFIED,unknown,MANUAL_REVIEW,7,7
+321,កម្មន្ត​សាល​គ្រឿង​អលង្ការ​កាឡៃ និង​អលង្ការ​​ស្រដៀង​គ្នា,Unclassified,321,UNCLASSIFIED,unknown,MANUAL_REVIEW,4,4
+321,កម្មន្ត​សាល​​រតនភ័ណ្ឌ​​ និងរបស់របរ​​ពាក់​ព័ន្ធ​ដែលធ្វើពី​មាស​,Unclassified,321,UNCLASSIFIED,unknown,MANUAL_REVIEW,7,7
+32111,កម្មន្តសាល​រតនភណ្ឌគ្រឿង​អលង្ការនិងរបស់របរ​ពាក់ព័ន្ធ​,Unclassified,321,UNCLASSIFIED,unknown,MANUAL_REVIEW,7,7
+32112,កម្មន្តសាល​រតនភណ្ឌគ្រឿង​អលង្ការនិងរបស់របរ​ពាក់ព័ន្ធ​,Unclassified,321,UNCLASSIFIED,unknown,MANUAL_REVIEW,4,4
+32113,កម្មន្តសាល​រតនភណ្ឌគ្រឿង​អលង្ការនិងរបស់របរ​ពាក់ព័ន្ធ​,Unclassified,321,UNCLASSIFIED,unknown,MANUAL_REVIEW,5,5
+32119,កម្មន្តសាល​រតនភណ្ឌគ្រឿង​អលង្ការនិងរបស់របរ​ពាក់ព័ន្ធ​,Unclassified,321,UNCLASSIFIED,unknown,MANUAL_REVIEW,7,7
+32120,កម្មន្តសាល​រតនភណ្ឌគ្រឿង​អលង្ការនិងរបស់របរ​ពាក់ព័ន្ធ​,Unclassified,321,UNCLASSIFIED,unknown,MANUAL_REVIEW,4,4
+322,កម្មន្ត​សាល​ឧបករណ៍​តន្ត្រី​​​ ដទៃទៀត​ដែលពុំ​បាន​រាប់​បញ្ចូល​,Unclassified,322,UNCLASSIFIED,unknown,MANUAL_REVIEW,1,1
+32209,កម្មន្ត​សាល​ឧបករណ៍​តន្ត្រី​,Unclassified,322,UNCLASSIFIED,unknown,MANUAL_REVIEW,1,1
+323,កម្មន្ត​សាល​សម្ភារៈកីឡា​,Unclassified,323,UNCLASSIFIED,unknown,MANUAL_REVIEW,36,36
+32300,កម្មន្ត​សាល​សម្ភារៈ​កីឡា​,Unclassified,323,UNCLASSIFIED,unknown,MANUAL_REVIEW,36,36
+324,កម្មន្ដ​សាល​ហ្គេមនិង​ប្រដាប់​ប្រដា​ក្មេងលេង​,Unclassified,324,UNCLASSIFIED,unknown,MANUAL_REVIEW,66,66
+32400,កម្មន្ត​សាល​ហ្គេមនិង​ប្រដាប់​ប្រដា​ក្មេង​លេខ​,Unclassified,324,UNCLASSIFIED,unknown,MANUAL_REVIEW,66,66
+325,កម្មន្ត​សាល​ឧបករណ៍​ និង​គ្រឿង​ផ្គត់ផ្គង់​សម្រាប់​វេជ្ជសាស្រ្ត​ និង​ទន្តសាស្រ្ត​,Unclassified,325,UNCLASSIFIED,unknown,MANUAL_REVIEW,50,50
+32500,កម្មន្ត​សាល​ឧបករណ៍​ និង​គ្រឿង​ផ្គត់ផ្គង់​សម្រាប់​វេជ្ជសាស្រ្ត​ និង​ទន្តសាស្រ្ត,Unclassified,325,UNCLASSIFIED,unknown,MANUAL_REVIEW,50,50
+329,កម្មន្ត​សាល​ដទៃទៀត​ដែល​ពុំ​បាន​រាប់​បញ្ចូល,Unclassified,329,UNCLASSIFIED,unknown,MANUAL_REVIEW,176,176
+32900,កម្មន្ត​សាល​ដទៃទៀត​ដែល​ពុំ​បាន​រាប់​បញ្ចូល​,Unclassified,329,UNCLASSIFIED,unknown,MANUAL_REVIEW,176,176
+331,ការជួសជុលគ្រឿង​​ម៉ាស៊ីន​,Unclassified,331,UNCLASSIFIED,unknown,MANUAL_REVIEW,58,58
+331,ការជួសជុល​បរិក្ខាដឹកជញ្ជួន​​ (លើកលែង​តែ​យានយន្ត) ​ផ្សេងៗទៀត​,Unclassified,331,UNCLASSIFIED,unknown,MANUAL_REVIEW,26,26
+331,ការជួសជុល​បិរក្ខារ​អគ្គិសនី​,Unclassified,331,UNCLASSIFIED,unknown,MANUAL_REVIEW,51,51
+331,ការជួសជុល​ឧបករណ៍​ដទៃផ្សេងទៀត​,Unclassified,331,UNCLASSIFIED,unknown,MANUAL_REVIEW,44,44
+331,ការជួសជុល​ឧបករណ៍​អេឡិចត្រូនិកនិង​អុបទិក​,Unclassified,331,UNCLASSIFIED,unknown,MANUAL_REVIEW,45,45
+331,ការ​ជួសជុល​ផលិតផល​លោហធាតុ​កែច្នៃ​,Unclassified,331,UNCLASSIFIED,unknown,MANUAL_REVIEW,20,20
+33110,ការ​ជួសជុល​​ផលិតផលម៉ាស៊ីននិង​គ្រឿងបរិក្ខា​​លោហធាតុ​កែច្នៃ​,Unclassified,331,UNCLASSIFIED,unknown,MANUAL_REVIEW,20,20
+33120,ការ​ជួសជុល​​ផលិតផលម៉ាស៊ីននិង​គ្រឿងបរិក្ខា​​លោហធាតុ​កែច្នៃ​,Unclassified,331,UNCLASSIFIED,unknown,MANUAL_REVIEW,58,58
+33130,ការ​ជួសជុល​​ផលិតផលម៉ាស៊ីននិង​គ្រឿងបរិក្ខា​​លោហធាតុ​កែច្នៃ​,Unclassified,331,UNCLASSIFIED,unknown,MANUAL_REVIEW,45,45
+33140,ការ​ជួសជុល​​ផលិតផលម៉ាស៊ីននិង​គ្រឿងបរិក្ខា​​លោហធាតុ​កែច្នៃ​,Unclassified,331,UNCLASSIFIED,unknown,MANUAL_REVIEW,51,51
+33150,ការ​ជួសជុល​​ផលិតផលម៉ាស៊ីននិង​គ្រឿងបរិក្ខា​​លោហធាតុ​កែច្នៃ​,Unclassified,331,UNCLASSIFIED,unknown,MANUAL_REVIEW,26,26
+33190,ការ​ជួសជុល​​ផលិតផលម៉ាស៊ីននិង​គ្រឿងបរិក្ខា​​លោហធាតុ​កែច្នៃ​,Unclassified,331,UNCLASSIFIED,unknown,MANUAL_REVIEW,44,44
+332,ការដំឡើង​គ្រឿង​​ម៉ាស៊ីន និង​​គ្រឿងបរិក្ខារម៉ាស៊ីន​,Unclassified,332,UNCLASSIFIED,unknown,MANUAL_REVIEW,101,101
+33200,ការដំឡើង​ផ្គុំ​ជា​ម៉ាស៊ីននិង​​គ្រឿងបរិក្ខារម៉ាស៊ីន​,Unclassified,332,UNCLASSIFIED,unknown,MANUAL_REVIEW,101,101
+351,ការប្រតិបតិ្តការនៃបញ្ជូនថាមពលអគ្គិសនី,Unclassified,351,UNCLASSIFIED,unknown,MANUAL_REVIEW,43,43
+351,ការប្រតិបតិ្តការរោងចក្រផលិតថាមពលអគ្គិសនី(២),Unclassified,351,UNCLASSIFIED,unknown,MANUAL_REVIEW,87,87
+351,ការ​ប្រតិបត្តិការនៃការចែកចាយនិងលក់ថាមពលអគ្គិសនី,Unclassified,351,UNCLASSIFIED,unknown,MANUAL_REVIEW,193,193
+35101,ការ​ផលិត ការ​បញ្ជូន និង​ការ​ចែកចាយ​ថាម​ពល​អគ្គីសនី,Unclassified,351,UNCLASSIFIED,unknown,MANUAL_REVIEW,87,87
+35102,ការ​ផលិត ការ​បញ្ជូន និង​ការ​ចែកចាយ​ថាម​ពល​អគ្គីសនី,Unclassified,351,UNCLASSIFIED,unknown,MANUAL_REVIEW,43,43
+35103,ការ​ផលិត ការ​បញ្ជូន និង​ការ​ចែកចាយ​ថាម​ពល​អគ្គីសនី,Unclassified,351,UNCLASSIFIED,unknown,MANUAL_REVIEW,193,193
+352,ការផលិតឧស្ម័ន ការចែកចាយឥន្ធនៈឧស្ម័នតាមបណ្តាយបញ្ជូនមេ,Unclassified,352,UNCLASSIFIED,unknown,MANUAL_REVIEW,7,7
+35200,ការផលិត​ឧស្ម័ន និងការ​ចែកចាយឥន្ធនៈ​​ឧស្ម័ន​តាមបណ្តាញបញ្ជូនមេ,Unclassified,352,UNCLASSIFIED,unknown,MANUAL_REVIEW,7,7
+353,ការផ្គតផ្គង់ចំហាយទឹក និងប្រព័ន្ធខ្យល់ត្រជាក់,Unclassified,353,UNCLASSIFIED,unknown,MANUAL_REVIEW,10,10
+35300,ការផ្គត់ផ្គង់ចំហាយទឹក និងប្រព័ន្ធខ្យល់ត្រជាក់,Unclassified,353,UNCLASSIFIED,unknown,MANUAL_REVIEW,10,10
+360,ការបន្សុទ្ធ និងការចែកចាយទឹកសម្រាប់ការផ្គត់ផ្គង់ទឹកស្អាត(២),Unclassified,360,UNCLASSIFIED,unknown,MANUAL_REVIEW,42,42
+36000,ការប្រមូល ការធ្វើប្រព្រឹត្តិកម្ម​ និងការផ្គត់ផ្គង់ទឹក,Unclassified,360,UNCLASSIFIED,unknown,MANUAL_REVIEW,42,42
+370,ប្រព័ន្ធទឹកស្អុយ និង​សកម្មភាព​ស្រដៀង​គ្នា​(១),Unclassified,370,UNCLASSIFIED,unknown,MANUAL_REVIEW,3,3
+37000,ប្រព័ន្ធទឹក​ស្អុយ,Unclassified,370,UNCLASSIFIED,unknown,MANUAL_REVIEW,3,3
+381,ការប្រមូលកាកសំណល់រឹង ដែលគ្មានគ្រោះថ្នាក់ (ដូចជា សំរាម),Unclassified,381,UNCLASSIFIED,unknown,MANUAL_REVIEW,41,41
+381,ការប្រមូល​កាកសំណល់ដែលមានគ្រោះថ្នាក់(៣),Unclassified,381,UNCLASSIFIED,unknown,MANUAL_REVIEW,5,5
+38110,ការប្រមូលកាកសំណល់,Unclassified,381,UNCLASSIFIED,unknown,MANUAL_REVIEW,41,41
+38120,ការប្រមូលកាកសំណល់,Unclassified,381,UNCLASSIFIED,unknown,MANUAL_REVIEW,5,5
+382,ការធ្វើ​ប្រព្រឹត្តកម្មសម្អាត​ និងបញ្ចេញចោលកាកសំណល់​ ដែលមានគ្រោះថ្នាក់(៥),Unclassified,382,UNCLASSIFIED,unknown,MANUAL_REVIEW,3,3
+382,ការធ្វើ​ប្រព្រឹត្តកម្ម​សម្អាត​ និងបញ្ចេញចោលកាកសំណល់​ ដែលគ្មានគ្រោះថ្នាក់(៣),Unclassified,382,UNCLASSIFIED,unknown,MANUAL_REVIEW,15,15
+38210,ការធ្វើ​ប្រព្រឹត្តកម្ម​សម្អាត​ និងបញ្ចេញ​ចោល​កាក​សំណល់,Unclassified,382,UNCLASSIFIED,unknown,MANUAL_REVIEW,15,15
+38220,ការធ្វើ​ប្រព្រឹត្តកម្ម​សម្អាត​ និងបញ្ចេញ​ចោល​កាក​សំណល់,Unclassified,382,UNCLASSIFIED,unknown,MANUAL_REVIEW,3,3
+383,ការ​កែច្នៃ​កាក​សំណល់​(២),Unclassified,383,UNCLASSIFIED,unknown,MANUAL_REVIEW,67,67
+38300,ការកែច្នៃ​កាក​សំណល់,Unclassified,383,UNCLASSIFIED,unknown,MANUAL_REVIEW,67,67
+390,សកម្មភាពប្រព្រឹត្តកម្មសម្អាត និងសេវាកម្មគ្រប់គ្រងកាកសំណល់ដទៃទៀត,Unclassified,390,UNCLASSIFIED,unknown,MANUAL_REVIEW,23,23
+39000,សកម្មភាពប្រព្រឹត្តកម្ម​សម្អាត និង​​សេវាកម្ម​គ្រប់គ្រង​​កាក​សំណល់​ដទៃ​ទៀត,Unclassified,390,UNCLASSIFIED,unknown,MANUAL_REVIEW,23,23
+410,អាគារមិនមែនលំនៅដ្ឋាន(៣),Construction,410,RULE_MAPPING,provisional,MANUAL_REVIEW,550,550
+410,អាគារលំនៅដ្ឋាន(២),Construction,410,RULE_MAPPING,provisional,MANUAL_REVIEW,2205,2205
+41001,ការសាងសង់អាគារ,Construction,410,RULE_MAPPING,provisional,MANUAL_REVIEW,2205,2205
+41002,ការសាងសង់អាគារ,Construction,410,RULE_MAPPING,provisional,MANUAL_REVIEW,550,550
+421,សំណង់ផ្លូវ ថ្នល់ ស្ពាន និងផ្លូវក្រោមដី២),Construction,421,RULE_MAPPING,provisional,MANUAL_REVIEW,531,531
+421,សំណង់ផ្លូវដែក,Construction,421,RULE_MAPPING,provisional,MANUAL_REVIEW,147,147
+42101,សំណង់ផ្លូវរថភ្លើង និងផ្លូវថ្នល់,Construction,421,RULE_MAPPING,provisional,MANUAL_REVIEW,531,531
+42102,សំណង់ផ្លូវរថភ្លើង និងផ្លូវថ្នល់,Construction,421,RULE_MAPPING,provisional,MANUAL_REVIEW,147,147
+422,សំណង់គម្រោងសេវាកម្មអគ្គីសនី និងទូរគមនាគមន៍,Construction,422,RULE_MAPPING,provisional,MANUAL_REVIEW,104,104
+422,សំណង់គម្រោងសេវាទឹកស្អាត ទឹកស្អុយ ប្រេង និងឧស្ម័ន,Construction,422,RULE_MAPPING,provisional,MANUAL_REVIEW,109,109
+42201,សំណង់នៃគម្រោងសេវាកម្មសាធារណៈ,Construction,422,RULE_MAPPING,provisional,MANUAL_REVIEW,109,109
+42202,សំណង់នៃគម្រោងសេវាកម្មសាធារណៈ,Construction,422,RULE_MAPPING,provisional,MANUAL_REVIEW,104,104
+429,សំណង់ផ្លូវទឹក កំពង់ផែ ទំនប់ទឹក និងគម្រោងវិស្វកម្មនានាដែលមិនមែនជាសំណង់អាគារ,Construction,429,RULE_MAPPING,provisional,MANUAL_REVIEW,144,144
+42900,សំណង់នៃគម្រោងវិស្វកម្មស៊ីវិលដទៃទៀត,Construction,429,RULE_MAPPING,provisional,MANUAL_REVIEW,144,144
+431,ការវាយកម្ទេច​ឬ​បំផ្លាញ​ អាគារ​និងរចនាសម្ព័ន្ធផ្សេងៗទៀត,Construction,431,RULE_MAPPING,provisional,MANUAL_REVIEW,36,36
+431,ការ​សម្អាត​ការដ្ឋានសំណង់សម្រាប់ការសាងសង់ ឬយករ៉ែ(២),Construction,431,RULE_MAPPING,provisional,MANUAL_REVIEW,25,25
+43110,ការវាយកម្ទេច​ និងការរៀបចំការដ្ឋាន,Construction,431,RULE_MAPPING,provisional,MANUAL_REVIEW,36,36
+43121,ការវាយកម្ទេច​ និងការរៀបចំការដ្ឋាន,Construction,431,RULE_MAPPING,provisional,MANUAL_REVIEW,25,25
+432,ការដំឡើង​ប្រព័ន្ធទឹក ប្រព័ន្ធម៉ាស៊ីត្រជាក់ ប្រព័ន្ធកម្តៅ,Construction,432,RULE_MAPPING,provisional,MANUAL_REVIEW,166,166
+432,ការដំឡើង​ប្រព័​​ន្ធ​អគ្គិសនី,Construction,432,RULE_MAPPING,provisional,MANUAL_REVIEW,353,353
+432,ការដំឡើង​សំណង់ដទៃទៀត,Construction,432,RULE_MAPPING,provisional,MANUAL_REVIEW,172,172
+43210,សកម្មភាពដំឡើង​ប្រព័ន្ធ​អគ្គិសនី​ ប្រព័ន្ធ​​​ទឹក​ និង​សកម្មភាព​ដំឡើង​ ​ផ្សេងៗ​ទៀត,Construction,432,RULE_MAPPING,provisional,MANUAL_REVIEW,353,353
+43220,សកម្មភាពដំឡើង​ប្រព័ន្ធ​អគ្គិសនី​ ប្រព័ន្ធ​​​ទឹក​ និង​សកម្មភាព​ដំឡើង​ ​ផ្សេងៗ​ទៀត,Construction,432,RULE_MAPPING,provisional,MANUAL_REVIEW,166,166
+43290,សកម្មភាពដំឡើង​ប្រព័ន្ធ​អគ្គិសនី​ ប្រព័ន្ធ​​​ទឹក​ និង​សកម្មភាព​ដំឡើង​ ​ផ្សេងៗ​ទៀត,Construction,432,RULE_MAPPING,provisional,MANUAL_REVIEW,172,172
+433,ការលាបថ្នាំ និងកិច្ចការពាក់ព័ន្ធ,Construction,433,RULE_MAPPING,provisional,MANUAL_REVIEW,61,61
+433,ផ្នែកជាងឈើ,Construction,433,RULE_MAPPING,provisional,MANUAL_REVIEW,40,40
+433,សកម្មភាពសាងសង់ឯកទេសដទៃទៀត,Construction,433,RULE_MAPPING,provisional,MANUAL_REVIEW,118,118
+433,ឥដ្ឋក្រាលជញ្ជាំង និងកម្រាល ឬក្រាល និងសម្ភារៈផ្សេងៗ,Construction,433,RULE_MAPPING,provisional,MANUAL_REVIEW,49,49
+43301,ការបញ្ចប់ និងការបង្ហើយការសាងសង់អាគារ,Construction,433,RULE_MAPPING,provisional,MANUAL_REVIEW,61,61
+43302,ការបញ្ចប់ និងការបង្ហើយការសាងសង់អាគារ,Construction,433,RULE_MAPPING,provisional,MANUAL_REVIEW,49,49
+43303,ការបញ្ចប់ និងការបង្ហើយការសាងសង់អាគារ,Construction,433,RULE_MAPPING,provisional,MANUAL_REVIEW,40,40
+43900,ការបញ្ចប់ និងការបង្ហើយការសាងសង់អាគារ,Construction,439,RULE_MAPPING,provisional,MANUAL_REVIEW,118,118
+451,លក់ដុំ និងរាយនូវយានយន្តដែលប្រើប្រាស់រួច,Unclassified,451,UNCLASSIFIED,unknown,MANUAL_REVIEW,164,164
+451,លក់ដុំ និងរាយនូវយានយន្តថ្មី,Unclassified,451,UNCLASSIFIED,unknown,MANUAL_REVIEW,287,287
+451,លក់នូវយានយន្តថ្មីសម្រាប់ឧស្សាហកម្ម ពាណិជ្ជកម្ម កសិកម្ម(២),Unclassified,451,UNCLASSIFIED,unknown,MANUAL_REVIEW,84,84
+451,លក់នូវយានយន្តប្រើរួចសម្រាប់ឧស្សាហកម្ម ពាណិជ្ជកម្ម កសិកម្ម,Unclassified,451,UNCLASSIFIED,unknown,MANUAL_REVIEW,55,55
+45101,ការលក់យានយន្ត,Unclassified,451,UNCLASSIFIED,unknown,MANUAL_REVIEW,287,287
+45102,ការលក់យានយន្ត,Unclassified,451,UNCLASSIFIED,unknown,MANUAL_REVIEW,164,164
+45103,ការលក់យានយន្ត,Unclassified,451,UNCLASSIFIED,unknown,MANUAL_REVIEW,84,84
+45104,ការលក់យានយន្ត,Unclassified,451,UNCLASSIFIED,unknown,MANUAL_REVIEW,55,55
+452,ការដំឡើងគ្រឿងបន្លាស់ និងគ្រឿងបន្ទាប់បន្សំផេ្សងៗដែលមិនបានដំឡើងពីរោងចក្រ,Transportation,452,RULE_MAPPING,provisional,MANUAL_REVIEW,44,44
+452,ការថែទាំ និងការជួសជុលយានយន្ត រួមទាំងការសណោ្តងយានយន្ត,Transportation,452,RULE_MAPPING,provisional,MANUAL_REVIEW,155,155
+452,ជួសជុលកង់ និងពោះវៀនកង់ការផ្លាស់ប្តូរ ឬការប៉ះពោះវៀនធ្លាយ,Transportation,452,RULE_MAPPING,provisional,MANUAL_REVIEW,26,26
+452,ជួសជុលកៅអីយានយន្ត,Transportation,452,RULE_MAPPING,provisional,MANUAL_REVIEW,26,26
+452,លាង និងប៉ូលាយានយន្ត,Transportation,452,RULE_MAPPING,provisional,MANUAL_REVIEW,40,40
+452,លាបថ្នាំ និងបាញ់ថ្នាំ ។ល។,Transportation,452,RULE_MAPPING,provisional,MANUAL_REVIEW,40,40
+45201,ការថែទាំ និងការជួសជុលយានយន្ត,Transportation,452,RULE_MAPPING,provisional,MANUAL_REVIEW,155,155
+45202,ការថែទាំ និងការជួសជុលយានយន្ត,Transportation,452,RULE_MAPPING,provisional,MANUAL_REVIEW,40,40
+45203,ការថែទាំ និងការជួសជុលយានយន្ត,Transportation,452,RULE_MAPPING,provisional,MANUAL_REVIEW,40,40
+45204,ការថែទាំ និងការជួសជុលយានយន្ត,Transportation,452,RULE_MAPPING,provisional,MANUAL_REVIEW,26,26
+45205,ការថែទាំ និងការជួសជុលយានយន្ត,Transportation,452,RULE_MAPPING,provisional,MANUAL_REVIEW,26,26
+45206,ការថែទាំ និងការជួសជុលយានយន្ត,Transportation,452,RULE_MAPPING,provisional,MANUAL_REVIEW,44,44
+453,ការលក់ដុំ និងលក់រាយរាល់គ្រឿងបន្លាស់យានយន្ត គ្រឿងបន្លាស់ គ្រឿងបរិក្ខារ​ ឧបករណ៍ និងគ្រឿងបន្ទាប់បន្សំសម្រាប់យានយន្ត(៥),Unclassified,453,UNCLASSIFIED,unknown,MANUAL_REVIEW,273,273
+45300,ការលក់គ្រឿងបន្លាស់យានយន្ត និងគ្រឿងបន្ទាប់បន្សំ,Unclassified,453,UNCLASSIFIED,unknown,MANUAL_REVIEW,273,273
+454,ជួសជុល​ និងថែទាំទោច្រកយានយន្ត,Unclassified,454,UNCLASSIFIED,unknown,MANUAL_REVIEW,41,41
+454,លក់ដុំ និងលក់រាយ រួមទាំងការកម៉្មង់តាមសារ​​នូវគ្រឿងបន្លាស់ និងគ្រឿង​បន្ទាប់​បន្សំទោចក្រយានយន្ត,Unclassified,454,UNCLASSIFIED,unknown,MANUAL_REVIEW,61,61
+454,លក់ដុំ និងលក់រាយនូវទោចក្រយានយន្ត រួមទាំងកង់មានម៉ាស៊ីន,Unclassified,454,UNCLASSIFIED,unknown,MANUAL_REVIEW,173,173
+45401,ការលក់​ថែទាំ​ និង​ជួស​ជុល​ទោចក្រយាន​យន្ត​ និងគ្រឿងបន្លាស់​និង​គ្រឿង​បន្ទាប់​បន្សំ​ដែលពាក់ព័ន្ធ,Unclassified,454,UNCLASSIFIED,unknown,MANUAL_REVIEW,173,173
+45402,ការលក់​ថែទាំ​ និង​ជួស​ជុល​ទោចក្រយាន​យន្ត​ និងគ្រឿងបន្លាស់​និង​គ្រឿង​បន្ទាប់​បន្សំ​ដែលពាក់ព័ន្ធ,Unclassified,454,UNCLASSIFIED,unknown,MANUAL_REVIEW,61,61
+45403,ការលក់​ថែទាំ​ និង​ជួស​ជុល​ទោចក្រយាន​យន្ត​ និងគ្រឿងបន្លាស់​និង​គ្រឿង​បន្ទាប់​បន្សំ​ដែលពាក់ព័ន្ធ,Unclassified,454,UNCLASSIFIED,unknown,MANUAL_REVIEW,41,41
+461,ការលក់ដុំដោយទទួលប្រាក់កម្រៃ ឬផ្អែកលើកិច្ចសន្យា,Wholesale,461,RULE_MAPPING,provisional,MANUAL_REVIEW,295,295
+46100,ការលក់ដុំដោយទទួលប្រាក់កម្រៃ ឬផ្អែកលើកិច្ចសន្យា,Wholesale,461,RULE_MAPPING,provisional,MANUAL_REVIEW,295,295
+462,លក់ដុំជ័រកៅស៊ូ,Wholesale,462,RULE_MAPPING,provisional,MANUAL_REVIEW,91,91
+462,លក់ដុំឈើ,Wholesale,462,RULE_MAPPING,provisional,MANUAL_REVIEW,13,13
+462,លក់ដុំប្រេងដូង,Wholesale,462,RULE_MAPPING,provisional,MANUAL_REVIEW,34,34
+462,លក់ដុំផលិតផលកសិកម្មផ្សេងទៀត,Wholesale,462,RULE_MAPPING,provisional,MANUAL_REVIEW,926,926
+462,លក់ដុំផ្កា និងរុក្ខជាតិ,Wholesale,462,RULE_MAPPING,provisional,MANUAL_REVIEW,49,49
+462,លក់ដុំសត្វ,Wholesale,462,RULE_MAPPING,provisional,MANUAL_REVIEW,68,68
+46201,ការលក់ដុំវត្ថុធាតុដើមកសិកម្ម និងសត្វរស់,Wholesale,462,RULE_MAPPING,provisional,MANUAL_REVIEW,91,91
+46202,ការលក់ដុំវត្ថុធាតុដើមកសិកម្ម និងសត្វរស់,Wholesale,462,RULE_MAPPING,provisional,MANUAL_REVIEW,34,34
+46203,ការលក់ដុំវត្ថុធាតុដើមកសិកម្ម និងសត្វរស់,Wholesale,462,RULE_MAPPING,provisional,MANUAL_REVIEW,13,13
+46204,ការលក់ដុំវត្ថុធាតុដើមកសិកម្ម និងសត្វរស់,Wholesale,462,RULE_MAPPING,provisional,MANUAL_REVIEW,49,49
+46205,ការលក់ដុំវត្ថុធាតុដើមកសិកម្ម និងសត្វរស់,Wholesale,462,RULE_MAPPING,provisional,MANUAL_REVIEW,68,68
+46209,ការលក់ដុំវត្ថុធាតុដើមកសិកម្ម និងសត្វរស់,Wholesale,462,RULE_MAPPING,provisional,MANUAL_REVIEW,926,926
+463,ការលក់ដុំកាហ្វេ តែ កាកាវ និងភេសជ្ជៈផេ្សងទៀត,Wholesale,463,RULE_MAPPING,provisional,MANUAL_REVIEW,384,384
+463,ការលក់ដុំត្រី និងគ្រឿងសមុទ្រ,Wholesale,463,RULE_MAPPING,provisional,MANUAL_REVIEW,208,208
+463,ការលក់ដុំនំ នំបុ័ង និងបណ្តាលផលិតផលនំបុ័ង,Wholesale,463,RULE_MAPPING,provisional,MANUAL_REVIEW,93,93
+463,ការលក់ដុំបន្លែ,Wholesale,463,RULE_MAPPING,provisional,MANUAL_REVIEW,136,136
+463,ការលក់ដុំផលិតផលដែលធើ្វពីទឹកដោះគោ,Wholesale,463,RULE_MAPPING,provisional,MANUAL_REVIEW,137,137
+463,ការលក់ដុំផលិតផលផ្អែម ​(នំ ស្ករគ្រាប់),Wholesale,463,RULE_MAPPING,provisional,MANUAL_REVIEW,107,107
+463,ការលក់ដុំផ្លែឈើ,Wholesale,463,RULE_MAPPING,provisional,MANUAL_REVIEW,192,192
+463,ការលក់ដុំសាច់ បក្សី និងស៊ុត,Wholesale,463,RULE_MAPPING,provisional,MANUAL_REVIEW,183,183
+463,ការលក់ដុំស្រាបៀរ ស្រាក្រហម និង​​ស្រា(១),Wholesale,463,RULE_MAPPING,provisional,MANUAL_REVIEW,221,221
+463,ការលក់ដុំស្រូវអង្គរ គ្រាប់ធញ្ញាជាតិ ម្សៅមី និងស្ករ,Wholesale,463,RULE_MAPPING,provisional,MANUAL_REVIEW,299,299
+463,លក់ដុំថ្នាំជក់ បារី និងស៊ីហ្គា,Wholesale,463,RULE_MAPPING,provisional,MANUAL_REVIEW,161,161
+463,លក់ដុំនូវអាហារគ្រប់ប្រភេទ(២),Wholesale,463,RULE_MAPPING,provisional,MANUAL_REVIEW,1053,1053
+46311,ការលក់ដុំអាហារភេសជ្ជៈ និងថ្នាំជក់,Wholesale,463,RULE_MAPPING,provisional,MANUAL_REVIEW,183,183
+46312,ការលក់ដុំអាហារភេសជ្ជៈ និងថ្នាំជក់,Wholesale,463,RULE_MAPPING,provisional,MANUAL_REVIEW,208,208
+46313,ការលក់ដុំអាហារភេសជ្ជៈ និងថ្នាំជក់,Wholesale,463,RULE_MAPPING,provisional,MANUAL_REVIEW,192,192
+46314,ការលក់ដុំអាហារភេសជ្ជៈ និងថ្នាំជក់,Wholesale,463,RULE_MAPPING,provisional,MANUAL_REVIEW,136,136
+46321,ការលក់ដុំអាហារភេសជ្ជៈ និងថ្នាំជក់,Wholesale,463,RULE_MAPPING,provisional,MANUAL_REVIEW,299,299
+46322,ការលក់ដុំអាហារភេសជ្ជៈ និងថ្នាំជក់,Wholesale,463,RULE_MAPPING,provisional,MANUAL_REVIEW,137,137
+46323,ការលក់ដុំអាហារភេសជ្ជៈ និងថ្នាំជក់,Wholesale,463,RULE_MAPPING,provisional,MANUAL_REVIEW,107,107
+46324,ការលក់ដុំអាហារភេសជ្ជៈ និងថ្នាំជក់,Wholesale,463,RULE_MAPPING,provisional,MANUAL_REVIEW,93,93
+46325,ការលក់ដុំអាហារភេសជ្ជៈ និងថ្នាំជក់,Wholesale,463,RULE_MAPPING,provisional,MANUAL_REVIEW,384,384
+46326,ការលក់ដុំអាហារភេសជ្ជៈ និងថ្នាំជក់,Wholesale,463,RULE_MAPPING,provisional,MANUAL_REVIEW,221,221
+46327,ការលក់ដុំអាហារភេសជ្ជៈ និងថ្នាំជក់,Wholesale,463,RULE_MAPPING,provisional,MANUAL_REVIEW,161,161
+46329,ការលក់ដុំអាហារភេសជ្ជៈ និងថ្នាំជក់,Wholesale,463,RULE_MAPPING,provisional,MANUAL_REVIEW,1053,1053
+464,ការលក់ដុំកង់ គ្រឿងបន្លាស់កង់ និងគ្រឿងបន្ទាប់បន្សំ,Wholesale,464,RULE_MAPPING,provisional,MANUAL_REVIEW,72,72
+464,ការលក់ដុំក្រណាត់ឡែន កនែ្សងពោះគោ និងភួយ ។ល។,Wholesale,464,RULE_MAPPING,provisional,MANUAL_REVIEW,82,82
+464,ការលក់ដុំគ្រឿងសង្ហារឹមប្រើប្រាស់ក្នុងផ្ទះ,Wholesale,464,RULE_MAPPING,provisional,MANUAL_REVIEW,270,270
+464,ការលក់ដុំគ្រឿងឧបករណ៍ប្រើប្រាស់ក្នុងផ្ទះ,Wholesale,464,RULE_MAPPING,provisional,MANUAL_REVIEW,289,289
+464,ការលក់ដុំទឹកអប់ គ្រឿងសម្អាង និងសាប៊ូ,Wholesale,464,RULE_MAPPING,provisional,MANUAL_REVIEW,1360,1360
+464,ការលក់ដុំនិងរាយគ្រឿងប្រើប្រាស់ក្នុងផ្ទះ(២),Wholesale,464,RULE_MAPPING,provisional,MANUAL_REVIEW,545,545
+464,ការលក់ដុំផលិតផលរូបថត និងផលិតផលអុបតិច(៤),Wholesale,464,RULE_MAPPING,provisional,MANUAL_REVIEW,52,52
+464,ការលក់ដុំផលិតផលវាយនភណ័្ឌ និងសម្លៀកបំពាក់(៣),Wholesale,464,RULE_MAPPING,provisional,MANUAL_REVIEW,171,171
+464,ការលក់ដុំផលិតផលស្បែក និងសម្ភារៈសម្រាប់ធើ្វដំណើរ(៥),Wholesale,464,RULE_MAPPING,provisional,MANUAL_REVIEW,67,67
+464,ការលក់ដុំផលិតផលឱសថ និងផលិតផលសុខាភិបាល,Wholesale,464,RULE_MAPPING,provisional,MANUAL_REVIEW,1070,1070
+464,ការលក់ដុំផលិផលសម្រាប់ពាក់នឹងជើង,Wholesale,464,RULE_MAPPING,provisional,MANUAL_REVIEW,111,111
+464,ការលក់ដុំផ្កាសិប្បនិមិ្មត និងផលិតផលសិប្បកម្ម,Wholesale,464,RULE_MAPPING,provisional,MANUAL_REVIEW,42,42
+464,ការលក់ដុំសម្ភារៈការិយាល័យ សៀវភៅ ទស្សនាវដ្តី កាសែត,Wholesale,464,RULE_MAPPING,provisional,MANUAL_REVIEW,125,125
+464,ការលក់ដុំសម្លៀកបំពាក់ និងគ្រឿងបន្ទាប់បន្សំ(២),Wholesale,464,RULE_MAPPING,provisional,MANUAL_REVIEW,375,375
+464,ការលក់ដុំអំបោះ និងក្រណាត់,Wholesale,464,RULE_MAPPING,provisional,MANUAL_REVIEW,121,121
+464,ការលក់ដុំឧបករណ៍តន្រី្ត ល្បែងលេង ប្រដាប់ក្មេងលេង និងសម្ភារៈកីឡា(៦),Wholesale,464,RULE_MAPPING,provisional,MANUAL_REVIEW,123,123
+464,លក់ដុំនាឡិកាដៃ នាឡិកា និងគ្រឿងអលង្ការ,Wholesale,464,RULE_MAPPING,provisional,MANUAL_REVIEW,147,147
+464,លក់ដុំផ្កា និងដើមឈើដែលកាត់ចេញពីដើម,Wholesale,464,RULE_MAPPING,provisional,MANUAL_REVIEW,39,39
+46411,ការលក់ដុំទំនិញប្រើប្រាស់ក្នុងផ្ទះ,Wholesale,464,RULE_MAPPING,provisional,MANUAL_REVIEW,121,121
+46412,ការលក់ដុំទំនិញប្រើប្រាស់ក្នុងផ្ទះ,Wholesale,464,RULE_MAPPING,provisional,MANUAL_REVIEW,82,82
+46413,ការលក់ដុំទំនិញប្រើប្រាស់ក្នុងផ្ទះ,Wholesale,464,RULE_MAPPING,provisional,MANUAL_REVIEW,375,375
+46414,ការលក់ដុំទំនិញប្រើប្រាស់ក្នុងផ្ទះ,Wholesale,464,RULE_MAPPING,provisional,MANUAL_REVIEW,111,111
+46419,ការលក់ដុំទំនិញប្រើប្រាស់ក្នុងផ្ទះ,Wholesale,464,RULE_MAPPING,provisional,MANUAL_REVIEW,171,171
+46431,ការលក់ដុំទំនិញប្រើប្រាស់ក្នុងផ្ទះ,Wholesale,464,RULE_MAPPING,provisional,MANUAL_REVIEW,1070,1070
+46432,ការលក់ដុំទំនិញប្រើប្រាស់ក្នុងផ្ទះ,Wholesale,464,RULE_MAPPING,provisional,MANUAL_REVIEW,1360,1360
+46441,ការលក់ដុំទំនិញប្រើប្រាស់ក្នុងផ្ទះ,Wholesale,464,RULE_MAPPING,provisional,MANUAL_REVIEW,72,72
+46442,ការលក់ដុំទំនិញប្រើប្រាស់ក្នុងផ្ទះ,Wholesale,464,RULE_MAPPING,provisional,MANUAL_REVIEW,52,52
+46443,ការលក់ដុំទំនិញប្រើប្រាស់ក្នុងផ្ទះ,Wholesale,464,RULE_MAPPING,provisional,MANUAL_REVIEW,67,67
+46444,ការលក់ដុំទំនិញប្រើប្រាស់ក្នុងផ្ទះ,Wholesale,464,RULE_MAPPING,provisional,MANUAL_REVIEW,123,123
+46451,ការលក់ដុំទំនិញប្រើប្រាស់ក្នុងផ្ទះ,Wholesale,464,RULE_MAPPING,provisional,MANUAL_REVIEW,42,42
+46452,ការលក់ដុំទំនិញប្រើប្រាស់ក្នុងផ្ទះ,Wholesale,464,RULE_MAPPING,provisional,MANUAL_REVIEW,39,39
+46453,ការលក់ដុំទំនិញប្រើប្រាស់ក្នុងផ្ទះ,Wholesale,464,RULE_MAPPING,provisional,MANUAL_REVIEW,147,147
+46491,ការលក់ដុំទំនិញប្រើប្រាស់ក្នុងផ្ទះ,Wholesale,464,RULE_MAPPING,provisional,MANUAL_REVIEW,270,270
+46492,ការលក់ដុំទំនិញប្រើប្រាស់ក្នុងផ្ទះ,Wholesale,464,RULE_MAPPING,provisional,MANUAL_REVIEW,289,289
+46493,ការលក់ដុំទំនិញប្រើប្រាស់ក្នុងផ្ទះ,Wholesale,464,RULE_MAPPING,provisional,MANUAL_REVIEW,125,125
+46499,ការលក់ដុំទំនិញប្រើប្រាស់ក្នុងផ្ទះ,Wholesale,464,RULE_MAPPING,provisional,MANUAL_REVIEW,545,545
+465,ការលក់ដុំ ឧបករណ៍អេឡិចត្រូនិចដទៃទៀត(៥),Wholesale,465,RULE_MAPPING,provisional,MANUAL_REVIEW,1014,1014
+465,ការលក់ដុំកុំព្យូរទ័រ សម្ភារៈបន្ទាប់បន្សំកុំព្យូទ័រ ​និងកម្មវិធី,Wholesale,465,RULE_MAPPING,provisional,MANUAL_REVIEW,247,247
+465,ការលក់ដុំខ្សែអាត់ទទេ ឌីសផ្ទុកទិន្នន័យស៊ីឌី និងវីស៊ីឌី,Wholesale,465,RULE_MAPPING,provisional,MANUAL_REVIEW,41,41
+465,ការលក់ដុំគ្រឿងម៉ាស៊ីន ឧបករណ៍ និងបរិក្ខារផ្គត់ផ្គង់កសិកម្ម(២),Wholesale,465,RULE_MAPPING,provisional,MANUAL_REVIEW,255,255
+465,ការលក់ដុំគ្រឿងសង្ហារឹមការិយាល័យ,Wholesale,465,RULE_MAPPING,provisional,MANUAL_REVIEW,137,137
+465,ការលក់ដុំទូរសព្ទ័ និងឧបករណ៍ទូរគមនាគមន៍រួមទាំងទូរសព្ទ័ដៃ ។ល។,Wholesale,465,RULE_MAPPING,provisional,MANUAL_REVIEW,147,147
+465,ការលក់ដុំម៉ាស៊ីនប្រើក្នុងការិយាល័យ និងឧបករណ៍សម្រាប់អាជីវកម្ម លើកលែង​តែលក់ដុំកុំព្យូទ័រនិងឧបករណ៍បន្ទាប់បន្សំកុំព្យូទ័រ,Wholesale,465,RULE_MAPPING,provisional,MANUAL_REVIEW,87,87
+465,ការលក់ដុំម៉ាស៊ីនផ្សេងៗសម្រាប់ប្រើប្រាស់នៅក្នុងឧស្សាហកម្ម ពាណិជ្ជកម្ម និង​ប្រព័ន្ធបង្ហាញផ្លូវ ព្រមទាំងសេវាកម្មផេ្សងៗ(៤),Wholesale,465,RULE_MAPPING,provisional,MANUAL_REVIEW,525,525
+46510,ការលក់ដុំគ្រឿងម៉ាស៊ីន​ឧបករណ៍ និងសម្ភារៈផ្គត់ផ្គង់ផ្សេងៗ,Wholesale,465,RULE_MAPPING,provisional,MANUAL_REVIEW,247,247
+46521,ការលក់ដុំគ្រឿងម៉ាស៊ីន​ឧបករណ៍ និងសម្ភារៈផ្គត់ផ្គង់ផ្សេងៗ,Wholesale,465,RULE_MAPPING,provisional,MANUAL_REVIEW,147,147
+46522,ការលក់ដុំគ្រឿងម៉ាស៊ីន​ឧបករណ៍ និងសម្ភារៈផ្គត់ផ្គង់ផ្សេងៗ,Wholesale,465,RULE_MAPPING,provisional,MANUAL_REVIEW,41,41
+46529,ការលក់ដុំគ្រឿងម៉ាស៊ីន​ឧបករណ៍ និងសម្ភារៈផ្គត់ផ្គង់ផ្សេងៗ,Wholesale,465,RULE_MAPPING,provisional,MANUAL_REVIEW,1014,1014
+46531,ការលក់ដុំគ្រឿងម៉ាស៊ីន​ឧបករណ៍ និងសម្ភារៈផ្គត់ផ្គង់ផ្សេងៗ,Wholesale,465,RULE_MAPPING,provisional,MANUAL_REVIEW,255,255
+46591,ការលក់ដុំគ្រឿងម៉ាស៊ីន​ឧបករណ៍ និងសម្ភារៈផ្គត់ផ្គង់ផ្សេងៗ,Wholesale,465,RULE_MAPPING,provisional,MANUAL_REVIEW,87,87
+46592,ការលក់ដុំគ្រឿងម៉ាស៊ីន​ឧបករណ៍ និងសម្ភារៈផ្គត់ផ្គង់ផ្សេងៗ,Wholesale,465,RULE_MAPPING,provisional,MANUAL_REVIEW,137,137
+46599,ការលក់ដុំគ្រឿងម៉ាស៊ីន​ឧបករណ៍ និងសម្ភារៈផ្គត់ផ្គង់ផ្សេងៗ,Wholesale,465,RULE_MAPPING,provisional,MANUAL_REVIEW,525,525
+466,ការរុះកម្ទេចរថយន្ត កុំព្យូទ័រ ទូរទស្សន៍ និងឧបករណ៍ផ្សេងៗទៀត​ដើម្បីយក និងលក់បន្តនូវផ្នែកណាមួយដែលប្រើប្រាស់បាន(៤),Wholesale,466,RULE_MAPPING,provisional,MANUAL_REVIEW,31,31
+466,ការលក់ដុំកម្ទេចកំទី កាកសំណល់ និងផលិតផលផ្សេងៗ,Wholesale,466,RULE_MAPPING,provisional,MANUAL_REVIEW,87,87
+466,ការលក់ដុំក្រដាសក្នុងចំនួនច្រើន និងសម្ភារៈវេចខ្ចប់,Wholesale,466,RULE_MAPPING,provisional,MANUAL_REVIEW,103,103
+466,ការលក់ដុំគ្រឿងសម្រាប់បន្ថែមភ្ចាប់លើអាគារ ឬសង្ហារឹម,Wholesale,466,RULE_MAPPING,provisional,MANUAL_REVIEW,281,281
+466,ការលក់ដុំជី និងផលិតផលគីមីកសិកម្ម,Wholesale,466,RULE_MAPPING,provisional,MANUAL_REVIEW,503,503
+466,ការលក់ដុំជី និងផលិតផលគីមីកសិកម្ម(១),Wholesale,466,RULE_MAPPING,provisional,MANUAL_REVIEW,134,134
+466,ការលក់ដុំឈើហុប ឈើអារ ក្តារបន្ទះ បន្ទះក្តារសើ្តងនិងផលិតផលពាក់ព័ន្ធ,Wholesale,466,RULE_MAPPING,provisional,MANUAL_REVIEW,34,34
+466,ការលក់ដុំថ្នាំលាប និងថ្នាំលាបឈើឲ្យរលោង,Wholesale,466,RULE_MAPPING,provisional,MANUAL_REVIEW,96,96
+466,ការលក់ដុំប្រេងសាំង ប្រេងម៉ាស៊ូត ប្រេងរំអិល ។ល។,Wholesale,466,RULE_MAPPING,provisional,MANUAL_REVIEW,232,232
+466,ការលក់ដុំផលិតផល និងរ៉ែលោហៈធាតុពាក់កណ្តាលសម្រេចដែលមានជាតិដែក និងគ្មានជាតិដែក,Wholesale,466,RULE_MAPPING,provisional,MANUAL_REVIEW,82,82
+466,ការលក់ដុំផលិតផលឥន្ធនៈរឹង រាវ និងឧស្ម័ន និងផលិតផលពាក់ព័ន្ធ(១),Wholesale,466,RULE_MAPPING,provisional,MANUAL_REVIEW,74,74
+466,ការលក់ដុំម៉ាស៊ីនទឹកកៅ្ត និងឧបករណ៍អនាម័យ និងម៉ាស៊ីនកម្តៅទឹក(៤),Wholesale,466,RULE_MAPPING,provisional,MANUAL_REVIEW,124,124
+466,ការលក់ដុំសម្ភារៈធ្វើពីប្លាស្ទិកមិនទាន់កែច្នៃ,Wholesale,466,RULE_MAPPING,provisional,MANUAL_REVIEW,88,88
+466,ការលក់ដុំសារធាតុគីមីសម្រាប់ឧស្សាហកម្ម(១),Wholesale,466,RULE_MAPPING,provisional,MANUAL_REVIEW,149,149
+466,ការលក់ដុំឧបករណ៍ និងសម្ភារៈសំណង់(៣),Wholesale,466,RULE_MAPPING,provisional,MANUAL_REVIEW,1544,1544
+466,ការលក់ដុំឧស្ម័នឥន្ធនៈរាវ,Wholesale,466,RULE_MAPPING,provisional,MANUAL_REVIEW,47,47
+466,លក់ដុំកាកសំណល់ និងកំទេចកម្ទី,Wholesale,466,RULE_MAPPING,provisional,MANUAL_REVIEW,1,1
+46611,ការលក់ដុំឯកទេសផេ្សងៗ,Wholesale,466,RULE_MAPPING,provisional,MANUAL_REVIEW,232,232
+46612,ការលក់ដុំឯកទេសផេ្សងៗ,Wholesale,466,RULE_MAPPING,provisional,MANUAL_REVIEW,47,47
+46619,ការលក់ដុំឯកទេសផេ្សងៗ,Wholesale,466,RULE_MAPPING,provisional,MANUAL_REVIEW,74,74
+46620,ការលក់ដុំឯកទេសផេ្សងៗ,Wholesale,466,RULE_MAPPING,provisional,MANUAL_REVIEW,82,82
+46631,ការលក់ដុំឯកទេសផេ្សងៗ,Wholesale,466,RULE_MAPPING,provisional,MANUAL_REVIEW,34,34
+46632,ការលក់ដុំឯកទេសផេ្សងៗ,Wholesale,466,RULE_MAPPING,provisional,MANUAL_REVIEW,96,96
+46633,ការលក់ដុំឯកទេសផេ្សងៗ,Wholesale,466,RULE_MAPPING,provisional,MANUAL_REVIEW,1544,1544
+46634,ការលក់ដុំឯកទេសផេ្សងៗ,Wholesale,466,RULE_MAPPING,provisional,MANUAL_REVIEW,281,281
+46635,ការលក់ដុំឯកទេសផេ្សងៗ,Wholesale,466,RULE_MAPPING,provisional,MANUAL_REVIEW,124,124
+46641,ការលក់ដុំឯកទេសផេ្សងៗ,Wholesale,466,RULE_MAPPING,provisional,MANUAL_REVIEW,149,149
+46642,ការលក់ដុំឯកទេសផេ្សងៗ,Wholesale,466,RULE_MAPPING,provisional,MANUAL_REVIEW,134,134
+46643,ការលក់ដុំឯកទេសផេ្សងៗ,Wholesale,466,RULE_MAPPING,provisional,MANUAL_REVIEW,503,503
+46644,ការលក់ដុំឯកទេសផេ្សងៗ,Wholesale,466,RULE_MAPPING,provisional,MANUAL_REVIEW,88,88
+46645,ការលក់ដុំឯកទេសផេ្សងៗ,Wholesale,466,RULE_MAPPING,provisional,MANUAL_REVIEW,103,103
+46651,ការលក់ដុំឯកទេសផេ្សងៗ,Wholesale,466,RULE_MAPPING,provisional,MANUAL_REVIEW,1,1
+46652,ការលក់ដុំឯកទេសផេ្សងៗ,Wholesale,466,RULE_MAPPING,provisional,MANUAL_REVIEW,31,31
+46659,ការលក់ដុំឯកទេសផេ្សងៗ,Wholesale,466,RULE_MAPPING,provisional,MANUAL_REVIEW,87,87
+469,ការលក់ដុំសម្រាប់ទំនិញទូទៅ ការលក់ដុំទំនិញច្រើនប្រភេទ​ដោយមិនមានឯកទេសណាមួយ,Wholesale,469,RULE_MAPPING,provisional,MANUAL_REVIEW,612,612
+46900,ជំនួញលក់ដុំដោយមិនមានឯកទេស,Wholesale,469,RULE_MAPPING,provisional,MANUAL_REVIEW,612,612
+471,ការលក់រាយនៅក្នុងហាងមិនឯកទេស,Retail,471,RULE_MAPPING,provisional,MANUAL_REVIEW,101,101
+471,ផ្សារទំនើប,Retail,471,RULE_MAPPING,provisional,MANUAL_REVIEW,211,211
+471,ផ្សារទំនើបខ្នាតតូច(១),Retail,471,RULE_MAPPING,provisional,MANUAL_REVIEW,444,444
+471,ផ្សារលក់ទំនិញធំៗដែលមាន ឬមិនមានផ្សារទំនើប(២),Retail,471,RULE_MAPPING,provisional,MANUAL_REVIEW,72,72
+471,ហាងលក់គ្រឿងទេស,Retail,471,RULE_MAPPING,provisional,MANUAL_REVIEW,141,141
+47111,ការលក់រាយក្នុងហាងមិនឯកទេស,Retail,471,RULE_MAPPING,provisional,MANUAL_REVIEW,141,141
+47112,ការលក់រាយក្នុងហាងមិនឯកទេស,Retail,471,RULE_MAPPING,provisional,MANUAL_REVIEW,211,211
+47113,ការលក់រាយក្នុងហាងមិនឯកទេស,Retail,471,RULE_MAPPING,provisional,MANUAL_REVIEW,444,444
+47191,ការលក់រាយក្នុងហាងមិនឯកទេស,Retail,471,RULE_MAPPING,provisional,MANUAL_REVIEW,72,72
+47192,ការលក់រាយក្នុងហាងមិនឯកទេស,Retail,471,RULE_MAPPING,provisional,MANUAL_REVIEW,101,101
+472,ការលក់រាយ ផលិតផលនំបុ័ង,Retail,472,RULE_MAPPING,provisional,MANUAL_REVIEW,40,40
+472,ការលក់រាយត្រី គ្រឿងសមុទ្រ និងផលិតផលដូចនេះ,Retail,472,RULE_MAPPING,provisional,MANUAL_REVIEW,44,44
+472,ការលក់រាយនូវតែ កាហេ្វ និងភេសជ្ជៈផេ្សងទៀត,Retail,472,RULE_MAPPING,provisional,MANUAL_REVIEW,143,143
+472,ការលក់រាយនូវផលិតផលអាហារផេ្សងៗ,Retail,472,RULE_MAPPING,provisional,MANUAL_REVIEW,136,136
+472,ការលក់រាយនូវស្រាបៀរ ស្រា និងគ្រឿងស្រវឹងផេ្សងទៀត,Retail,472,RULE_MAPPING,provisional,MANUAL_REVIEW,132,132
+472,ការលក់រាយនូវអង្ករ ម្សៅ គ្រាប់ធញ្ញជាតិ និងស្ករ,Retail,472,RULE_MAPPING,provisional,MANUAL_REVIEW,68,68
+472,ការលក់រាយបន្លែ និងផ្លែឈើស្រស់ ឬរក្សាទុកក្រៀម,Retail,472,RULE_MAPPING,provisional,MANUAL_REVIEW,78,78
+472,ការលក់រាយផលិតផលសស្ករគ្រាប់ ​និងនំ,Retail,472,RULE_MAPPING,provisional,MANUAL_REVIEW,41,41
+472,ការលក់រាយភេសជ្ជៈ និងទឹកច្រកដប,Retail,472,RULE_MAPPING,provisional,MANUAL_REVIEW,86,86
+472,ការលក់រាយមី ស្បែក និងផលិតផលអាហារផ្សេងទៀតធ្វើពីម្សៅមី និង​សណ្តែក​​សៀង,Retail,472,RULE_MAPPING,provisional,MANUAL_REVIEW,45,45
+472,ការលក់រាយសាច់ និងផលិតផលសាច់ (រួមទាំងបក្សី),Retail,472,RULE_MAPPING,provisional,MANUAL_REVIEW,52,52
+472,ក់រាយផលិតផលថ្នាំជក់ និងថ្នាំជក់,Retail,472,RULE_MAPPING,provisional,MANUAL_REVIEW,30,30
+47211,ការលក់រាយអាហារ ភេសជ្ជៈ និងថ្នាំជក់ក្នុងហាងឯកទេស,Retail,472,RULE_MAPPING,provisional,MANUAL_REVIEW,68,68
+47212,ការលក់រាយអាហារ ភេសជ្ជៈ និងថ្នាំជក់ក្នុងហាងឯកទេស,Retail,472,RULE_MAPPING,provisional,MANUAL_REVIEW,78,78
+47213,ការលក់រាយអាហារ ភេសជ្ជៈ និងថ្នាំជក់ក្នុងហាងឯកទេស,Retail,472,RULE_MAPPING,provisional,MANUAL_REVIEW,52,52
+47214,ការលក់រាយអាហារ ភេសជ្ជៈ និងថ្នាំជក់ក្នុងហាងឯកទេស,Retail,472,RULE_MAPPING,provisional,MANUAL_REVIEW,44,44
+47215,ការលក់រាយអាហារ ភេសជ្ជៈ និងថ្នាំជក់ក្នុងហាងឯកទេស,Retail,472,RULE_MAPPING,provisional,MANUAL_REVIEW,40,40
+47216,ការលក់រាយអាហារ ភេសជ្ជៈ និងថ្នាំជក់ក្នុងហាងឯកទេស,Retail,472,RULE_MAPPING,provisional,MANUAL_REVIEW,41,41
+47217,ការលក់រាយអាហារ ភេសជ្ជៈ និងថ្នាំជក់ក្នុងហាងឯកទេស,Retail,472,RULE_MAPPING,provisional,MANUAL_REVIEW,45,45
+47219,ការលក់រាយអាហារ ភេសជ្ជៈ និងថ្នាំជក់ក្នុងហាងឯកទេស,Retail,472,RULE_MAPPING,provisional,MANUAL_REVIEW,136,136
+47221,ការលក់រាយអាហារ ភេសជ្ជៈ និងថ្នាំជក់ក្នុងហាងឯកទេស,Retail,472,RULE_MAPPING,provisional,MANUAL_REVIEW,132,132
+47222,ការលក់រាយអាហារ ភេសជ្ជៈ និងថ្នាំជក់ក្នុងហាងឯកទេស,Retail,472,RULE_MAPPING,provisional,MANUAL_REVIEW,143,143
+47223,ការលក់រាយអាហារ ភេសជ្ជៈ និងថ្នាំជក់ក្នុងហាងឯកទេស,Retail,472,RULE_MAPPING,provisional,MANUAL_REVIEW,86,86
+47230,ការលក់រាយអាហារ ភេសជ្ជៈ និងថ្នាំជក់ក្នុងហាងឯកទេស,Retail,472,RULE_MAPPING,provisional,MANUAL_REVIEW,30,30
+473,លក់រាយនូវប្រេងឥន្ធនៈសម្រាប់យានយន្ត ឬទោច្រកយានយន្ត(២),Retail,473,RULE_MAPPING,provisional,MANUAL_REVIEW,171,171
+47300,ការលក់រាយប្រេងឥន្ធនៈយានយន្តនៅក្នុងហាងឯកទេស,Retail,473,RULE_MAPPING,provisional,MANUAL_REVIEW,171,171
+474,ការលក់រាយកម្មវិធីសម្រាប់ប្រើទូទៅ រួមមានវិឌីអូហ្គេម,Retail,474,RULE_MAPPING,provisional,MANUAL_REVIEW,17,17
+474,ការលក់រាយគ្រឿងវិទ្យុ និងទូរទស្សន៍,Retail,474,RULE_MAPPING,provisional,MANUAL_REVIEW,12,12
+474,ការលក់រាយទូរស័ព្ទដៃ និងឧបករណ៍ទូរគមនាគមន៍ផ្សេងៗ,Retail,474,RULE_MAPPING,provisional,MANUAL_REVIEW,50,50
+474,ការលក់រាយនូវកុំព្យូរទ័រ និងឧបករណ៍បន្ទាប់បន្សំ(៤),Retail,474,RULE_MAPPING,provisional,MANUAL_REVIEW,103,103
+474,ការលក់រាយម៉ាស៊ីនចាក់ និងម៉ាស៊ីនថតស៊ីឌី និងឌីវីឌី និងឧបករណ៍បំពងសម្លេង និងឧបករណ៍សម្លេង,Retail,474,RULE_MAPPING,provisional,MANUAL_REVIEW,11,11
+474,ការលក់រាយឧបករណ៍លេងហ្គេម,Retail,474,RULE_MAPPING,provisional,MANUAL_REVIEW,16,16
+47411,ការលក់រាយឧបករណ៍ផ្នែកព័ត៌មាន និងទំនាក់ទំនងនៅក្នុង​ហាង​ឯកទេស,Retail,474,RULE_MAPPING,provisional,MANUAL_REVIEW,103,103
+47412,ការលក់រាយឧបករណ៍ផ្នែកព័ត៌មាន និងទំនាក់ទំនងនៅក្នុង​ហាង​ឯកទេស,Retail,474,RULE_MAPPING,provisional,MANUAL_REVIEW,16,16
+47413,ការលក់រាយឧបករណ៍ផ្នែកព័ត៌មាន និងទំនាក់ទំនងនៅក្នុង​ហាង​ឯកទេស,Retail,474,RULE_MAPPING,provisional,MANUAL_REVIEW,17,17
+47414,ការលក់រាយឧបករណ៍ផ្នែកព័ត៌មាន និងទំនាក់ទំនងនៅក្នុង​ហាង​ឯកទេស,Retail,474,RULE_MAPPING,provisional,MANUAL_REVIEW,50,50
+47421,ការលក់រាយឧបករណ៍ផ្នែកព័ត៌មាន និងទំនាក់ទំនងនៅក្នុង​ហាង​ឯកទេស,Retail,474,RULE_MAPPING,provisional,MANUAL_REVIEW,12,12
+47422,ការលក់រាយឧបករណ៍ផ្នែកព័ត៌មាន និងទំនាក់ទំនងនៅក្នុង​ហាង​ឯកទេស,Retail,474,RULE_MAPPING,provisional,MANUAL_REVIEW,11,11
+475,ការលក់រាយកម្រាលព្រំ និងក្រណាត់ជូតជើង,Retail,475,RULE_MAPPING,provisional,MANUAL_REVIEW,15,15
+475,ការលក់រាយក្រដាសបិតជញ្ជាំង ឥដ្ឋស៊ីរ៉ាមិច និងកម្រាលផ្សេងៗ,Retail,475,RULE_MAPPING,provisional,MANUAL_REVIEW,30,30
+475,ការលក់រាយគ្រឿងបំភ្លឺ,Retail,475,RULE_MAPPING,provisional,MANUAL_REVIEW,88,88
+475,ការលក់រាយគ្រឿងសង្ហារឹមនៅក្នុងផ្ទះ(២),Retail,475,RULE_MAPPING,provisional,MANUAL_REVIEW,74,74
+475,ការលក់រាយប្រព័ន្ធសុវត្ថិភាព៣),Retail,475,RULE_MAPPING,provisional,MANUAL_REVIEW,40,40
+475,ការលក់រាយផលិតផលវាយភណ្ឌ ក្រណាត់ និងអំបោះសម្រាប់ចាក់(៦),Retail,475,RULE_MAPPING,provisional,MANUAL_REVIEW,33,33
+475,ការលក់រាយវាំងនន និងវាំងននសំណាញ់,Retail,475,RULE_MAPPING,provisional,MANUAL_REVIEW,18,18
+475,ការលក់រាយសម្ភារៈប្រើក្នុងផ្ទះបាយ កាំបិត ចង្រ្គាន កែវ ចាន និង​ឆ្នាំង,Retail,475,RULE_MAPPING,provisional,MANUAL_REVIEW,36,36
+475,ការលក់រាយសម្ភារៈផ្នែករឹង ថ្នាំលាប និងកែវ(៧),Retail,475,RULE_MAPPING,provisional,MANUAL_REVIEW,26,26
+475,ការលក់រាយឧបករណ៍ និងសម្ភារៈប្រើក្នុងគ្រួសារ​ដែលមិនបាន​រាប់​ចូល,Retail,475,RULE_MAPPING,provisional,MANUAL_REVIEW,63,63
+475,ការលក់រាយឧបករណ៍តន្រី្ត សៀវភៅភ្លេង,Retail,475,RULE_MAPPING,provisional,MANUAL_REVIEW,13,13
+475,ការលក់រាយឧបករណ៍ប្រើក្នុងផ្ទះ,Retail,475,RULE_MAPPING,provisional,MANUAL_REVIEW,72,72
+47510,ការលក់រាយឧបករណ៍ប្រើប្រាស់ក្នុងគ្រួសារផ្សេងៗក្នុងហាងឯកទេស,Retail,475,RULE_MAPPING,provisional,MANUAL_REVIEW,33,33
+47520,ការលក់រាយឧបករណ៍ប្រើប្រាស់ក្នុងគ្រួសារផ្សេងៗក្នុងហាងឯកទេស,Retail,475,RULE_MAPPING,provisional,MANUAL_REVIEW,26,26
+47531,ការលក់រាយឧបករណ៍ប្រើប្រាស់ក្នុងគ្រួសារផ្សេងៗក្នុងហាងឯកទេស,Retail,475,RULE_MAPPING,provisional,MANUAL_REVIEW,15,15
+47532,ការលក់រាយឧបករណ៍ប្រើប្រាស់ក្នុងគ្រួសារផ្សេងៗក្នុងហាងឯកទេស,Retail,475,RULE_MAPPING,provisional,MANUAL_REVIEW,18,18
+47533,ការលក់រាយឧបករណ៍ប្រើប្រាស់ក្នុងគ្រួសារផ្សេងៗក្នុងហាងឯកទេស,Retail,475,RULE_MAPPING,provisional,MANUAL_REVIEW,30,30
+47591,ការលក់រាយឧបករណ៍ប្រើប្រាស់ក្នុងគ្រួសារផ្សេងៗក្នុងហាងឯកទេស,Retail,475,RULE_MAPPING,provisional,MANUAL_REVIEW,74,74
+47592,ការលក់រាយឧបករណ៍ប្រើប្រាស់ក្នុងគ្រួសារផ្សេងៗក្នុងហាងឯកទេស,Retail,475,RULE_MAPPING,provisional,MANUAL_REVIEW,88,88
+47593,ការលក់រាយឧបករណ៍ប្រើប្រាស់ក្នុងគ្រួសារផ្សេងៗក្នុងហាងឯកទេស,Retail,475,RULE_MAPPING,provisional,MANUAL_REVIEW,36,36
+47594,ការលក់រាយឧបករណ៍ប្រើប្រាស់ក្នុងគ្រួសារផ្សេងៗក្នុងហាងឯកទេស,Retail,475,RULE_MAPPING,provisional,MANUAL_REVIEW,72,72
+47595,ការលក់រាយឧបករណ៍ប្រើប្រាស់ក្នុងគ្រួសារផ្សេងៗក្នុងហាងឯកទេស,Retail,475,RULE_MAPPING,provisional,MANUAL_REVIEW,13,13
+47596,ការលក់រាយឧបករណ៍ប្រើប្រាស់ក្នុងគ្រួសារផ្សេងៗក្នុងហាងឯកទេស,Retail,475,RULE_MAPPING,provisional,MANUAL_REVIEW,40,40
+47599,ការលក់រាយឧបករណ៍ប្រើប្រាស់ក្នុងគ្រួសារផ្សេងៗក្នុងហាងឯកទេស,Retail,475,RULE_MAPPING,provisional,MANUAL_REVIEW,63,63
+476,ការលក់រាយកង់ និងគ្រឿងបន្លាស់ និងគ្រឿងបន្ទាប់បន្សំ,Retail,476,RULE_MAPPING,provisional,MANUAL_REVIEW,8,8
+476,ការលក់រាយតន្រី្ត និងវីឌីអូ ដែលថតដាក់ឌីស វីស៊ីឌី និងឌីវិឌី,Retail,476,RULE_MAPPING,provisional,MANUAL_REVIEW,5,5
+476,ការលក់រាយទូក និងឧបករណ៍ពាក់ព័ន្ធ,Retail,476,RULE_MAPPING,provisional,MANUAL_REVIEW,11,11
+476,ការលក់រាយទំនិញ និងឧបករណ៍កីឡា រួមមានប្រដាប់ស្ទូចត្រី,Retail,476,RULE_MAPPING,provisional,MANUAL_REVIEW,17,17
+476,ការលក់រាយទំនិញសម្រាប់បោះជំរំ,Retail,476,RULE_MAPPING,provisional,MANUAL_REVIEW,7,7
+476,ការលក់រាយសៀវភៅ កាសែត សម្ភារៈការិយាល័យ,Retail,476,RULE_MAPPING,provisional,MANUAL_REVIEW,19,19
+476,ការលក់រាយហ្គេម និងប្រដាប់ក្មេងលេខ ធ្វើពីគ្រប់សារធាតុ,Retail,476,RULE_MAPPING,provisional,MANUAL_REVIEW,13,13
+476,ការលក់រាយឧបករណ៍ និងបរិក្ខារប្រើក្នុងការិយាល័យ,Retail,476,RULE_MAPPING,provisional,MANUAL_REVIEW,33,33
+47611,ការលក់រាយទំនិញវប្បធម៌និងកម្សាន្ត​នៅក្នុងហាងឯកទេស,Retail,476,RULE_MAPPING,provisional,MANUAL_REVIEW,33,33
+47612,ការលក់រាយទំនិញវប្បធម៌និងកម្សាន្ត​នៅក្នុងហាងឯកទេស,Retail,476,RULE_MAPPING,provisional,MANUAL_REVIEW,19,19
+47620,ការលក់រាយទំនិញវប្បធម៌និងកម្សាន្ត​នៅក្នុងហាងឯកទេស,Retail,476,RULE_MAPPING,provisional,MANUAL_REVIEW,5,5
+47631,ការលក់រាយទំនិញវប្បធម៌និងកម្សាន្ត​នៅក្នុងហាងឯកទេស,Retail,476,RULE_MAPPING,provisional,MANUAL_REVIEW,17,17
+47632,ការលក់រាយទំនិញវប្បធម៌និងកម្សាន្ត​នៅក្នុងហាងឯកទេស,Retail,476,RULE_MAPPING,provisional,MANUAL_REVIEW,7,7
+47633,ការលក់រាយទំនិញវប្បធម៌និងកម្សាន្ត​នៅក្នុងហាងឯកទេស,Retail,476,RULE_MAPPING,provisional,MANUAL_REVIEW,11,11
+47634,ការលក់រាយទំនិញវប្បធម៌និងកម្សាន្ត​នៅក្នុងហាងឯកទេស,Retail,476,RULE_MAPPING,provisional,MANUAL_REVIEW,8,8
+47640,ការលក់រាយទំនិញវប្បធម៌និងកម្សាន្ត​នៅក្នុងហាងឯកទេស,Retail,476,RULE_MAPPING,provisional,MANUAL_REVIEW,13,13
+477,ការលក់រាយត្រី សត្វចិញ្ចឹម និងចំណីសម្រាប់សត្វចិញ្ចឹម,Retail,477,RULE_MAPPING,provisional,MANUAL_REVIEW,37,37
+477,ការលក់រាយនាឡិកាដៃ នាឡិការព្យួរជញ្ជាំង និងគ្រឿងអលង្ការ,Retail,477,RULE_MAPPING,provisional,MANUAL_REVIEW,68,68
+477,ការលក់រាយប្រេងឥន្ធនៈប្រើក្នុងផ្ទះ ឧស្ម័នដប​ ធ្យូង អុស,Retail,477,RULE_MAPPING,provisional,MANUAL_REVIEW,22,22
+477,ការលក់រាយផលិតផលជជុះផ្សេងៗ(២),Retail,477,RULE_MAPPING,provisional,MANUAL_REVIEW,22,22
+477,ការលក់រាយផលិតផលពាក់នឹងជើង,Retail,477,RULE_MAPPING,provisional,MANUAL_REVIEW,43,43
+477,ការលក់រាយផលិតផលអគ្គិសនី និងអេឡិចត្រូនិចជជុះ,Retail,477,RULE_MAPPING,provisional,MANUAL_REVIEW,69,69
+477,ការលក់រាយផ្កា រុក្ខជាតិ គ្រាប់ពូជ ជី,Retail,477,RULE_MAPPING,provisional,MANUAL_REVIEW,46,46
+477,ការលក់រាយវត្ថុបុរាណ,Retail,477,RULE_MAPPING,provisional,MANUAL_REVIEW,4,4
+477,ការលក់រាយវត្ថុអនុស្សាវរីយ៍ ផលិតផលសិប្បកម្ម សម្ភារៈសាសនា,Retail,477,RULE_MAPPING,provisional,MANUAL_REVIEW,57,57
+477,ការលក់រាយវែនតា និងផលិតផលអុបទិចផ្សេងៗទៀត(៤),Retail,477,RULE_MAPPING,provisional,MANUAL_REVIEW,15,15
+477,ការលក់រាយសម្លៀកបំពាក់ និងគ្រឿងបន្ទាប់បន្សំ(៣),Retail,477,RULE_MAPPING,provisional,MANUAL_REVIEW,128,128
+477,ការលក់រាយសៀវភៅជជុះ,Retail,477,RULE_MAPPING,provisional,MANUAL_REVIEW,6,6
+477,ការលក់រាយឧបករណ៍រូបថត និងឧបករណ៍កំណត់ទីតាំងជាក់លាក់,Retail,477,RULE_MAPPING,provisional,MANUAL_REVIEW,13,13
+477,ហាងមានឯកទេសលក់រាយទឹកអប់ និងគ្រឿងសម្អាង,Retail,477,RULE_MAPPING,provisional,MANUAL_REVIEW,168,168
+477,ហាងមានឯកទេសលក់រាយឱសថ,Retail,477,RULE_MAPPING,provisional,MANUAL_REVIEW,106,106
+47711,ការលក់រាយទំនិញផ្សេងៗទៀតនៅក្នុងហាងឯកទេស,Retail,477,RULE_MAPPING,provisional,MANUAL_REVIEW,128,128
+47712,ការលក់រាយទំនិញផ្សេងៗទៀតនៅក្នុងហាងឯកទេស,Retail,477,RULE_MAPPING,provisional,MANUAL_REVIEW,43,43
+47721,ការលក់រាយទំនិញផ្សេងៗទៀតនៅក្នុងហាងឯកទេស,Retail,477,RULE_MAPPING,provisional,MANUAL_REVIEW,106,106
+47722,ការលក់រាយទំនិញផ្សេងៗទៀតនៅក្នុងហាងឯកទេស,Retail,477,RULE_MAPPING,provisional,MANUAL_REVIEW,168,168
+47731,ការលក់រាយទំនិញផ្សេងៗទៀតនៅក្នុងហាងឯកទេស,Retail,477,RULE_MAPPING,provisional,MANUAL_REVIEW,13,13
+47732,ការលក់រាយទំនិញផ្សេងៗទៀតនៅក្នុងហាងឯកទេស,Retail,477,RULE_MAPPING,provisional,MANUAL_REVIEW,68,68
+47733,ការលក់រាយទំនិញផ្សេងៗទៀតនៅក្នុងហាងឯកទេស,Retail,477,RULE_MAPPING,provisional,MANUAL_REVIEW,46,46
+47734,ការលក់រាយទំនិញផ្សេងៗទៀតនៅក្នុងហាងឯកទេស,Retail,477,RULE_MAPPING,provisional,MANUAL_REVIEW,57,57
+47735,ការលក់រាយទំនិញផ្សេងៗទៀតនៅក្នុងហាងឯកទេស,Retail,477,RULE_MAPPING,provisional,MANUAL_REVIEW,22,22
+47736,ការលក់រាយទំនិញផ្សេងៗទៀតនៅក្នុងហាងឯកទេស,Retail,477,RULE_MAPPING,provisional,MANUAL_REVIEW,15,15
+47737,ការលក់រាយទំនិញផ្សេងៗទៀតនៅក្នុងហាងឯកទេស,Retail,477,RULE_MAPPING,provisional,MANUAL_REVIEW,37,37
+47741,ការលក់រាយទំនិញផ្សេងៗទៀតនៅក្នុងហាងឯកទេស,Retail,477,RULE_MAPPING,provisional,MANUAL_REVIEW,6,6
+47742,ការលក់រាយទំនិញផ្សេងៗទៀតនៅក្នុងហាងឯកទេស,Retail,477,RULE_MAPPING,provisional,MANUAL_REVIEW,69,69
+47743,ការលក់រាយទំនិញផ្សេងៗទៀតនៅក្នុងហាងឯកទេស,Retail,477,RULE_MAPPING,provisional,MANUAL_REVIEW,4,4
+47749,ការលក់រាយទំនិញផ្សេងៗទៀតនៅក្នុងហាងឯកទេស,Retail,477,RULE_MAPPING,provisional,MANUAL_REVIEW,22,22
+478,ការលក់រាយកម្រាលព្រំ និងកម្រាលជើងនៅតាមតូប ឬទីផ្សារ,Retail,478,RULE_MAPPING,provisional,MANUAL_REVIEW,13,13
+478,ការលក់រាយគ្រឿងបរិក្ខារប្រើក្នុងផ្ទះ និងគ្រឿងអេឡិចត្រូនិច​សម្រាប់អ្នក​ប្រើប្រាស់នៅតាមតូប ឬទីផ្សារ,Retail,478,RULE_MAPPING,provisional,MANUAL_REVIEW,52,52
+478,ការលក់រាយតន្រី្ត និងវីឌេអូនៅតាមតូប ឬទីផ្សារ,Retail,478,RULE_MAPPING,provisional,MANUAL_REVIEW,11,11
+478,ការលក់រាយផលិតផលវាយណភណ្ឌ សម្លៀកបំពាក់ ផលិតផលពាក់នឹងជើង នៅតាមតូប និងទីផ្សារ,Retail,478,RULE_MAPPING,provisional,MANUAL_REVIEW,27,27
+478,ការលក់រាយសៀវភៅនៅតាមតូប​ ឬទីផ្សារ,Retail,478,RULE_MAPPING,provisional,MANUAL_REVIEW,9,9
+478,ការលក់រាយហ្គេម និងប្រដាប់ក្មេងលេងនៅតាមតូបឬទីផ្សារ,Retail,478,RULE_MAPPING,provisional,MANUAL_REVIEW,12,12
+478,ការលក់រាយអាហារ ភេសជ្ជៈ ថ្នាំជក់នៅតាមតូប និងទីផ្សារ,Retail,478,RULE_MAPPING,provisional,MANUAL_REVIEW,28,28
+47810,ការលក់រាយនៅតាមតូបនិងទីផ្សារ,Retail,478,RULE_MAPPING,provisional,MANUAL_REVIEW,28,28
+47820,ការលក់រាយនៅតាមតូបនិងទីផ្សារ,Retail,478,RULE_MAPPING,provisional,MANUAL_REVIEW,27,27
+47891,ការលក់រាយនៅតាមតូបនិងទីផ្សារ,Retail,478,RULE_MAPPING,provisional,MANUAL_REVIEW,13,13
+47892,ការលក់រាយនៅតាមតូបនិងទីផ្សារ,Retail,478,RULE_MAPPING,provisional,MANUAL_REVIEW,9,9
+47893,ការលក់រាយនៅតាមតូបនិងទីផ្សារ,Retail,478,RULE_MAPPING,provisional,MANUAL_REVIEW,12,12
+47894,ការលក់រាយនៅតាមតូបនិងទីផ្សារ,Retail,478,RULE_MAPPING,provisional,MANUAL_REVIEW,52,52
+47895,ការលក់រាយនៅតាមតូបនិងទីផ្សារ,Retail,478,RULE_MAPPING,provisional,MANUAL_REVIEW,11,11
+479,រលក់រាយតាមកន្លែងបញ្ជាទិញតាមសារ ឬតាមអ៊ីនធឺណេត,Retail,479,RULE_MAPPING,provisional,MANUAL_REVIEW,642,642
+479,លក់រាយផ្សេងៗទៀតដែលមិននៅក្នុងហាង តូប ឬផ្សារទី(៥),Retail,479,RULE_MAPPING,provisional,MANUAL_REVIEW,193,193
+47910,ការលក់រាយមិននៅក្នុងហាងតូបឬទីផ្សារ,Retail,479,RULE_MAPPING,provisional,MANUAL_REVIEW,642,642
+47999,ការលក់រាយមិននៅក្នុងហាងតូបឬទីផ្សារ,Retail,479,RULE_MAPPING,provisional,MANUAL_REVIEW,193,193
+491,ការដឹកជញ្ជូនទំនិញតាមផ្លូវដែករវាងទីប្រជុំជន​ តំបន់ជាយក្រុង រវាងទីប្រជុំជន,Transportation,491,RULE_MAPPING,provisional,MANUAL_REVIEW,43,43
+491,ការដឹកជញ្ជូនអ្នកដំណើរតាមផ្លូវដែករវាងទីប្រជុំជន,Transportation,491,RULE_MAPPING,provisional,MANUAL_REVIEW,18,18
+49110,ការដឹកជញ្ជូនតាមផ្លូវដែក,Transportation,491,RULE_MAPPING,provisional,MANUAL_REVIEW,18,18
+49120,ការដឹកជញ្ជូនតាមផ្លូវដែក,Transportation,491,RULE_MAPPING,provisional,MANUAL_REVIEW,43,43
+492,ការជួលរថយន្តដោយមានអ្នកបើកបរ,Transportation,492,RULE_MAPPING,provisional,MANUAL_REVIEW,50,50
+492,ការដឹកជញ្ជូនទំនិញតាមផ្លូវគោក,Transportation,492,RULE_MAPPING,provisional,MANUAL_REVIEW,858,858
+492,ការដឹកជញ្ជូនអ្នកដំណើរតាមផ្លូវគោកផ្សេងទៀត(៤),Transportation,492,RULE_MAPPING,provisional,MANUAL_REVIEW,176,176
+492,ម៉ូតូឌុប,Transportation,492,RULE_MAPPING,provisional,MANUAL_REVIEW,8,8
+492,រ៉ឺ​ម៉ក​ម៉ូតូ(៣),Transportation,492,RULE_MAPPING,provisional,MANUAL_REVIEW,9,9
+492,សេវាកម្មរថយន្ដដឹកអ្នកដំណើរនៅក្រុង,Transportation,492,RULE_MAPPING,provisional,MANUAL_REVIEW,30,30
+492,សេវាកម្មរថយន្តឈ្នួល និងរថយន្តទំនើប,Transportation,492,RULE_MAPPING,provisional,MANUAL_REVIEW,41,41
+492,សេវាកម្មរថយន្តដឹកអ្នកដំណើរតាមជនបទ និងរវាងទីក្រុង,Transportation,492,RULE_MAPPING,provisional,MANUAL_REVIEW,47,47
+49211,ការដឹកជញ្ជូនតាមផ្លូវគោកផ្សេងទៀត,Transportation,492,RULE_MAPPING,provisional,MANUAL_REVIEW,30,30
+49221,ការដឹកជញ្ជូនតាមផ្លូវគោកផ្សេងទៀត,Transportation,492,RULE_MAPPING,provisional,MANUAL_REVIEW,47,47
+49222,ការដឹកជញ្ជូនតាមផ្លូវគោកផ្សេងទៀត,Transportation,492,RULE_MAPPING,provisional,MANUAL_REVIEW,41,41
+49223,ការដឹកជញ្ជូនតាមផ្លូវគោកផ្សេងទៀត,Transportation,492,RULE_MAPPING,provisional,MANUAL_REVIEW,50,50
+49224,ការដឹកជញ្ជូនតាមផ្លូវគោកផ្សេងទៀត,Transportation,492,RULE_MAPPING,provisional,MANUAL_REVIEW,9,9
+49225,ការដឹកជញ្ជូនតាមផ្លូវគោកផ្សេងទៀត,Transportation,492,RULE_MAPPING,provisional,MANUAL_REVIEW,8,8
+49229,ការដឹកជញ្ជូនតាមផ្លូវគោកផ្សេងទៀត,Transportation,492,RULE_MAPPING,provisional,MANUAL_REVIEW,176,176
+49230,ការដឹកជញ្ជូនតាមផ្លូវគោកផ្សេងទៀត,Transportation,492,RULE_MAPPING,provisional,MANUAL_REVIEW,858,858
+493,ការដឹកជញ្ជូនតាមប្រព័ន្ធបំពង់,Transportation,493,RULE_MAPPING,provisional,MANUAL_REVIEW,8,8
+49300,ការដឹកជញ្ជូនតាមប្រព័ន្ធបំពង់,Transportation,493,RULE_MAPPING,provisional,MANUAL_REVIEW,8,8
+501,ការដឹកជញ្ជូនតំបន់តាមទឹកសមុទ្រជ្រៅ និងក្បែរតំបន់ឆ្នេរ,Unclassified,501,UNCLASSIFIED,unknown,MANUAL_REVIEW,71,71
+501,ការដឹកជញ្ជូនអ្នកដំណើរតាមទឹកសមុទ្រជ្រៅ និងក្បែរតំបន់ឆ្នេរ,Unclassified,501,UNCLASSIFIED,unknown,MANUAL_REVIEW,29,29
+50110,ការដឹកជញ្ជូននៅទឹកសមុទ្រជ្រៅ និងក្បែរតំបន់ឆ្នេរ,Unclassified,501,UNCLASSIFIED,unknown,MANUAL_REVIEW,29,29
+50120,ការដឹកជញ្ជូននៅទឹកសមុទ្រជ្រៅ និងក្បែរតំបន់ឆ្នេរ,Unclassified,501,UNCLASSIFIED,unknown,MANUAL_REVIEW,71,71
+502,ការជួលទូកជិះកម្សាន្តដោយមានអ្នកបើកបរសម្រាប់ដឹកជញ្ជូននៅផ្លូវទឹកសាប,Unclassified,502,UNCLASSIFIED,unknown,MANUAL_REVIEW,19,19
+502,ការដឹកជញ្ជូនអ្នកដំណើរតាមទន្លេ ព្រែក បឹង និងផ្លូវទឹកសាបដទៃទៀត រួមមានទាំងនៅក្នុងកំពង់ផែ,Unclassified,502,UNCLASSIFIED,unknown,MANUAL_REVIEW,28,28
+502,ការដឹកជញ្ជូនអ្នទំនិញតាមទន្លេ ព្រែក បឹង និងផ្លូវទឹកសាបដទៃទៀត រួមមានទាំងនៅក្នុងផែ,Unclassified,502,UNCLASSIFIED,unknown,MANUAL_REVIEW,71,71
+502,សាឡាង,Unclassified,502,UNCLASSIFIED,unknown,MANUAL_REVIEW,17,17
+50211,ការដឹកជញ្ជូនតាមផ្លូវទឹកសាប,Unclassified,502,UNCLASSIFIED,unknown,MANUAL_REVIEW,17,17
+50212,ការដឹកជញ្ជូនតាមផ្លូវទឹកសាប,Unclassified,502,UNCLASSIFIED,unknown,MANUAL_REVIEW,28,28
+50213,ការដឹកជញ្ជូនតាមផ្លូវទឹកសាប,Unclassified,502,UNCLASSIFIED,unknown,MANUAL_REVIEW,19,19
+50220,ការដឹកជញ្ជូនតាមផ្លូវទឹកសាប,Unclassified,502,UNCLASSIFIED,unknown,MANUAL_REVIEW,71,71
+511,ការដឹកជញ្ជូនអ្នកដំណើរតាមផ្លូវអាកាស,Unclassified,511,UNCLASSIFIED,unknown,MANUAL_REVIEW,15,15
+51100,ការដឹកជញ្ជូនអ្នកដំណើរតាមផ្លូវអាកាស,Unclassified,511,UNCLASSIFIED,unknown,MANUAL_REVIEW,15,15
+512,ការដឹកជញ្ជូនទំនិញតាមផ្លូវអាកាស,Unclassified,512,UNCLASSIFIED,unknown,MANUAL_REVIEW,80,80
+51200,ការដឹកជញ្ជូនទំនិញតាមផ្លូវអាកាស,Unclassified,512,UNCLASSIFIED,unknown,MANUAL_REVIEW,80,80
+521,សេវាកម្មស្តុកទំនិញក្នុងឃ្លាំង និងការស្ដុកទុក,Unclassified,521,UNCLASSIFIED,unknown,MANUAL_REVIEW,424,424
+52100,ការស្តុកទំនិញក្នុងឃ្លាំង និងការស្ដុកទុក,Unclassified,521,UNCLASSIFIED,unknown,MANUAL_REVIEW,424,424
+522,ការចេញ​ និងផ្គត់ផ្គងឯកសារដឹកជញ្ជូន,Unclassified,522,UNCLASSIFIED,unknown,MANUAL_REVIEW,119,119
+522,ការទុកដាក់ទំនិញ,Unclassified,522,UNCLASSIFIED,unknown,MANUAL_REVIEW,86,86
+522,ការបញ្ជូនទំនិញ,Unclassified,522,UNCLASSIFIED,unknown,MANUAL_REVIEW,170,170
+522,ប្រតិបត្ដិការកន្លែងចំណតសម្រាប់យានយន្ត(៤),Unclassified,522,UNCLASSIFIED,unknown,MANUAL_REVIEW,43,43
+522,ប្រតិបត្ដិការទីកន្លែងចំណត(៣),Unclassified,522,UNCLASSIFIED,unknown,MANUAL_REVIEW,51,51
+522,ប្រតិបត្តិការផែស្ងួត,Unclassified,522,UNCLASSIFIED,unknown,MANUAL_REVIEW,41,41
+522,សកម្មភាពគាំទ្រការដឹកជញ្ជូនដទៃផ្សេងទៀតដែល​មិនបានរាប់បញ្ចូល(៣),Unclassified,522,UNCLASSIFIED,unknown,MANUAL_REVIEW,735,735
+522,សកម្មភាពភ្នាក់ងាររៀបចំឯកសារគយ,Unclassified,522,UNCLASSIFIED,unknown,MANUAL_REVIEW,206,206
+522,សកម្មភាពសេវាកម្មអមផ្សេងទៀតសម្រាប់ការដឹកជញ្ជូនតាមផ្លូវទឹក​ដែលមិនបានរាប់បញ្ចូល,Unclassified,522,UNCLASSIFIED,unknown,MANUAL_REVIEW,84,84
+522,សកម្មភាពសេវាកម្មអមផ្សេងៗទៀតសម្រាប់ការដឹកជញ្ជូនផ្លូវគោកដែលមិនបានរាប់បញ្ចូល​(៥),Unclassified,522,UNCLASSIFIED,unknown,MANUAL_REVIEW,82,82
+522,សកម្មភាពសេវាកម្មអមសម្រាប់ការដឹកជញ្ជូនតាមផ្លូវអាកាស,Unclassified,522,UNCLASSIFIED,unknown,MANUAL_REVIEW,50,50
+522,សេវាកម្មជួយស្រង់ និងការដាក់បណ្ដែតទឹកកប៉ាល់ឡើងវិញ,Unclassified,522,UNCLASSIFIED,unknown,MANUAL_REVIEW,20,20
+522,សេវាកម្មប្រតិបត្ដិការកំពង់ផែ,Unclassified,522,UNCLASSIFIED,unknown,MANUAL_REVIEW,40,40
+52211,សកម្មភាពគាំទ្រការដឹកជញ្ជូន,Unclassified,522,UNCLASSIFIED,unknown,MANUAL_REVIEW,51,51
+52212,សកម្មភាពគាំទ្រការដឹកជញ្ជូន,Unclassified,522,UNCLASSIFIED,unknown,MANUAL_REVIEW,41,41
+52213,សកម្មភាពគាំទ្រការដឹកជញ្ជូន,Unclassified,522,UNCLASSIFIED,unknown,MANUAL_REVIEW,43,43
+52219,សកម្មភាពគាំទ្រការដឹកជញ្ជូន,Unclassified,522,UNCLASSIFIED,unknown,MANUAL_REVIEW,82,82
+52221,សកម្មភាពគាំទ្រការដឹកជញ្ជូន,Unclassified,522,UNCLASSIFIED,unknown,MANUAL_REVIEW,40,40
+52222,សកម្មភាពគាំទ្រការដឹកជញ្ជូន,Unclassified,522,UNCLASSIFIED,unknown,MANUAL_REVIEW,20,20
+52229,សកម្មភាពគាំទ្រការដឹកជញ្ជូន,Unclassified,522,UNCLASSIFIED,unknown,MANUAL_REVIEW,84,84
+52230,សកម្មភាពគាំទ្រការដឹកជញ្ជូន,Unclassified,522,UNCLASSIFIED,unknown,MANUAL_REVIEW,50,50
+52240,សកម្មភាពគាំទ្រការដឹកជញ្ជូន,Unclassified,522,UNCLASSIFIED,unknown,MANUAL_REVIEW,86,86
+52291,សកម្មភាពគាំទ្រការដឹកជញ្ជូន,Unclassified,522,UNCLASSIFIED,unknown,MANUAL_REVIEW,170,170
+52292,សកម្មភាពគាំទ្រការដឹកជញ្ជូន,Unclassified,522,UNCLASSIFIED,unknown,MANUAL_REVIEW,119,119
+52293,សកម្មភាពគាំទ្រការដឹកជញ្ជូន,Unclassified,522,UNCLASSIFIED,unknown,MANUAL_REVIEW,206,206
+52299,សកម្មភាពគាំទ្រការដឹកជញ្ជូន,Unclassified,522,UNCLASSIFIED,unknown,MANUAL_REVIEW,735,735
+531,សកម្មភាពសេវាកម្មប្រៃសណីយ៍(១),Unclassified,531,UNCLASSIFIED,unknown,MANUAL_REVIEW,4,4
+53100,សកម្មភាពសេវាកម្មប្រៃសណីយ៍​,Unclassified,531,UNCLASSIFIED,unknown,MANUAL_REVIEW,4,4
+532,សកម្មភាពអ្នកផ្តល់សេវាកម្មបញ្ញើ ក្រៅពីសកម្មភាពប្រៃសណីយ៍ជាតិ(៣),Unclassified,532,UNCLASSIFIED,unknown,MANUAL_REVIEW,22,22
+53200,សកម្មភាពអ្នកផ្តល់សេវាកម្ម​បញ្ញើ,Unclassified,532,UNCLASSIFIED,unknown,MANUAL_REVIEW,22,22
+551,ផ្ទះសំណាក់ ផ្ទះជួល(២),Tourism,551,RULE_MAPPING,provisional,MANUAL_REVIEW,109,109
+551,ផ្ទះស្នាក់អាស្រ័យ,Tourism,551,RULE_MAPPING,provisional,MANUAL_REVIEW,17,17
+551,ម៉ូតែល,Tourism,551,RULE_MAPPING,provisional,MANUAL_REVIEW,40,40
+551,សកម្មភាពសេវាកម្មស្នាក់នៅ ដទៃ​ទៀតដែលពុំ​បានរាប់បញ្ចូល,Tourism,551,RULE_MAPPING,provisional,MANUAL_REVIEW,52,52
+551,សណ្ឋាគារ និងសណ្ឋាគាររីសត,Tourism,551,RULE_MAPPING,provisional,MANUAL_REVIEW,953,953
+551,សណ្ឋាគារ អាផាតមិន,Tourism,551,RULE_MAPPING,provisional,MANUAL_REVIEW,159,159
+55101,សកម្មភាពសេវាកម្មស្នាក់នៅ,Tourism,551,RULE_MAPPING,provisional,MANUAL_REVIEW,953,953
+55102,សកម្មភាពសេវាកម្មស្នាក់នៅ,Tourism,551,RULE_MAPPING,provisional,MANUAL_REVIEW,40,40
+55103,សកម្មភាពសេវាកម្មស្នាក់នៅ,Tourism,551,RULE_MAPPING,provisional,MANUAL_REVIEW,159,159
+55104,សកម្មភាពសេវាកម្មស្នាក់នៅ,Tourism,551,RULE_MAPPING,provisional,MANUAL_REVIEW,109,109
+55105,សកម្មភាពសេវាកម្មស្នាក់នៅ,Tourism,551,RULE_MAPPING,provisional,MANUAL_REVIEW,17,17
+55109,សកម្មភាពសេវាកម្មស្នាក់នៅ,Tourism,551,RULE_MAPPING,provisional,MANUAL_REVIEW,52,52
+552,កន្លែងបោះជុំរំ ចំណតសម្រាប់យានយន្តទេសចរណ៍,Unclassified,552,UNCLASSIFIED,unknown,MANUAL_REVIEW,9,9
+55200,កន្លែងបោះជុំរំ ចំណតយានយន្តទេសចរណ៍ និងសណ្តោង,Unclassified,552,UNCLASSIFIED,unknown,MANUAL_REVIEW,9,9
+559,កន្លែងស្នាក់នៅរបស់និសិ្សត និងអន្តេវាសិកដ្ឋានសម្រាប់សិស្ស,Unclassified,559,UNCLASSIFIED,unknown,MANUAL_REVIEW,5,5
+559,អនេ្តវាសិកដ្ឋានផ្សេងៗទៀង(៣),Unclassified,559,UNCLASSIFIED,unknown,MANUAL_REVIEW,4,4
+55901,ការស្នាក់នៅផ្សេងៗទៀត,Unclassified,559,UNCLASSIFIED,unknown,MANUAL_REVIEW,5,5
+55909,ការស្នាក់នៅផ្សេងៗទៀត,Unclassified,559,UNCLASSIFIED,unknown,MANUAL_REVIEW,4,4
+561,កន្លែងលក់អាហាររហ័ស(២),Food and beverage,561,RULE_MAPPING,provisional,MANUAL_REVIEW,90,90
+561,ភោជនីដ្ឋាន និងកន្លែងស៊ីផឹករង្គសាល,Food and beverage,561,RULE_MAPPING,provisional,MANUAL_REVIEW,1319,1319
+561,រទេះចល័តលក់អាហារ,Food and beverage,561,RULE_MAPPING,provisional,MANUAL_REVIEW,18,18
+561,ស្ដង់លក់ម្ហូបអាហារ អ្នកដើរលក់ និងការរៀបចំលក់ម្ហូបអាហារ និងភេសជ្ជៈ ក្នុងផ្សារ,Food and beverage,561,RULE_MAPPING,provisional,MANUAL_REVIEW,36,36
+561,ហាងលក់ការ៉េម និងការដើរលក់តាមរថយន្ត,Food and beverage,561,RULE_MAPPING,provisional,MANUAL_REVIEW,18,18
+56101,សកម្មភាពសេវាកម្មភោជនីដ្ឋាន និងសេវាកម្មផ្គត់ផ្គង់អាហារចល័ត,Food and beverage,561,RULE_MAPPING,provisional,MANUAL_REVIEW,1319,1319
+56102,សកម្មភាពសេវាកម្មភោជនីដ្ឋាន និងសេវាកម្មផ្គត់ផ្គង់អាហារចល័ត,Food and beverage,561,RULE_MAPPING,provisional,MANUAL_REVIEW,90,90
+56103,សកម្មភាពសេវាកម្មភោជនីដ្ឋាន និងសេវាកម្មផ្គត់ផ្គង់អាហារចល័ត,Food and beverage,561,RULE_MAPPING,provisional,MANUAL_REVIEW,18,18
+56104,សកម្មភាពសេវាកម្មភោជនីដ្ឋាន និងសេវាកម្មផ្គត់ផ្គង់អាហារចល័ត,Food and beverage,561,RULE_MAPPING,provisional,MANUAL_REVIEW,18,18
+56105,សកម្មភាពសេវាកម្មភោជនីដ្ឋាន និងសេវាកម្មផ្គត់ផ្គង់អាហារចល័ត,Food and beverage,561,RULE_MAPPING,provisional,MANUAL_REVIEW,36,36
+562,ការផ្គត់ផ្គងម្ហូបដល់កម្មវិធី,Food and beverage,562,RULE_MAPPING,provisional,MANUAL_REVIEW,97,97
+562,សកម្មភាពផ្តល់សេវាកម្មម្ហូបអាហារដទៃទៀត(4),Food and beverage,562,RULE_MAPPING,provisional,MANUAL_REVIEW,101,101
+56210,ការផ្គត់ផ្គងម្ហូបអាហារដល់កម្មវិធី និងសកម្មភាពសេវាកម្មអាហារផ្សេងៗ,Food and beverage,562,RULE_MAPPING,provisional,MANUAL_REVIEW,97,97
+56290,ការផ្គត់ផ្គងម្ហូបអាហារដល់កម្មវិធី និងសកម្មភាពសេវាកម្មអាហារផ្សេងៗ,Food and beverage,562,RULE_MAPPING,provisional,MANUAL_REVIEW,101,101
+563,កន្លែងផ្តល់សេវាកម្មភេសជ្ជៈ និងអាហារផ្សេងៗ ដែលមិនរាប់បញ្ចូ​ល,Food and beverage,563,RULE_MAPPING,provisional,MANUAL_REVIEW,68,68
+563,តូបលក់ភេសជ្ជៈ,Food and beverage,563,RULE_MAPPING,provisional,MANUAL_REVIEW,35,35
+563,តៀមស្រា រង្គសាល ឌីស្កូ បៀរហ្គាដិន និងហាងខារ៉ាអូខេ,Food and beverage,563,RULE_MAPPING,provisional,MANUAL_REVIEW,176,176
+563,រទេះលក់ភេសជ្ជៈ ចល័ត,Food and beverage,563,RULE_MAPPING,provisional,MANUAL_REVIEW,25,25
+563,ហាងតែ និងកាហ្វេ,Food and beverage,563,RULE_MAPPING,provisional,MANUAL_REVIEW,232,232
+56301,សកម្មភាពបម្រើភេសជ្ជៈ,Food and beverage,563,RULE_MAPPING,provisional,MANUAL_REVIEW,176,176
+56302,សកម្មភាពបម្រើភេសជ្ជៈ,Food and beverage,563,RULE_MAPPING,provisional,MANUAL_REVIEW,232,232
+56303,សកម្មភាពបម្រើភេសជ្ជៈ,Food and beverage,563,RULE_MAPPING,provisional,MANUAL_REVIEW,35,35
+56304,សកម្មភាពបម្រើភេសជ្ជៈ,Food and beverage,563,RULE_MAPPING,provisional,MANUAL_REVIEW,25,25
+56309,សកម្មភាពបម្រើភេសជ្ជៈ,Food and beverage,563,RULE_MAPPING,provisional,MANUAL_REVIEW,68,68
+581,ការបោះពុម្ពផ្សាយកាសែត ព្រឹត្តិបត្រ ទស្សនាវដី្ត និងកាលិកបត្រ​ក្នុងទម្រង់ជាក្រដាស ឬអេឡិចត្រូនិច(៣),Unclassified,581,UNCLASSIFIED,unknown,MANUAL_REVIEW,8,8
+581,ការបោះពុម្ពផ្សាយបញ្ជីអាសយដ្ឋាន សៀវភៅលេខទូរស័ព្ទ និង​សៀវភៅ​រាយ​ឈ្មោះ​ផ្សេងទៀត ។ល។,Unclassified,581,UNCLASSIFIED,unknown,MANUAL_REVIEW,7,7
+581,ការបោះពុម្ពផ្សាយសៀវភៅ កូនសៀវភៅឃោសនា និង​ការ​បោះ​ពុម្ព​ផ្សាយ​ផ្សេងទៀត(២),Unclassified,581,UNCLASSIFIED,unknown,MANUAL_REVIEW,16,16
+581,ការបោះពុម្ពផ្សាយសៀវភៅម៉ូដ រូបថត ចម្លាក់ និងប្រៃសណីយ៍បត្រ លិខិតបដិសណ្ឋារកិច្ច ទម្រង់ ប័ណ្ណប្រកាស ការផលិត​ឡើង​វិញ​នូវ​ស្នា​ដៃ​សិល្បៈ សម្ភារៈផ្សាយពាណិជ្ជកម្ម និងសម្ភារៈបោះពុម្ពផ្សេងៗទៀត ដែលពុំបានរាប់បញ្ចូល,Unclassified,581,UNCLASSIFIED,unknown,MANUAL_REVIEW,23,23
+58110,ការបោះពុម្ពផ្សាយសៀវភៅ កាលិក​បត្រ និង​សកម្មភាពបោះពុម្ពផ្សាយផ្សេង​ទៀត,Unclassified,581,UNCLASSIFIED,unknown,MANUAL_REVIEW,16,16
+58120,ការបោះពុម្ពផ្សាយសៀវភៅ កាលិក​បត្រ និង​សកម្មភាពបោះពុម្ពផ្សាយផ្សេង​ទៀត,Unclassified,581,UNCLASSIFIED,unknown,MANUAL_REVIEW,7,7
+58130,ការបោះពុម្ពផ្សាយសៀវភៅ កាលិក​បត្រ និង​សកម្មភាពបោះពុម្ពផ្សាយផ្សេង​ទៀត,Unclassified,581,UNCLASSIFIED,unknown,MANUAL_REVIEW,8,8
+58190,ការបោះពុម្ពផ្សាយសៀវភៅ កាលិក​បត្រ និង​សកម្មភាពបោះពុម្ពផ្សាយផ្សេង​ទៀត,Unclassified,581,UNCLASSIFIED,unknown,MANUAL_REVIEW,23,23
+582,ការចេញ​ផ្សាយកម្មវិធីកុំព្យូទ័រដែលបង្កើតរួចស្រាប់(៣),Unclassified,582,UNCLASSIFIED,unknown,MANUAL_REVIEW,43,43
+58200,ការចេញ​​ផ្សាយកម្មវិធីកុំព្យូទ័រ,Unclassified,582,UNCLASSIFIED,unknown,MANUAL_REVIEW,43,43
+591,ប្រតិបត្តិការរបស់រោងភាពយន្ត សកម្មភាពចាក់បញ្ចាំងភាពយន្ត(៣),Unclassified,591,UNCLASSIFIED,unknown,MANUAL_REVIEW,9,9
+591,សកម្មភាពក្រោយការផលិត​ភាពយន្ត កម្មវិធី​ទូរទស្សន៍ និងវីដេអូ(៤),Unclassified,591,UNCLASSIFIED,unknown,MANUAL_REVIEW,12,12
+591,សកម្មភាពចែកចាយភាពយន្ត កម្មវិធីទូរទស្សន៍ និង​វីដេអូ(២),Unclassified,591,UNCLASSIFIED,unknown,MANUAL_REVIEW,18,18
+591,សកម្មភាព​ផលិត​ភាពយន្ត កម្មវិធីទូរទស្សន៍ និង​វីដេអូ(២),Unclassified,591,UNCLASSIFIED,unknown,MANUAL_REVIEW,79,79
+59110,សកម្មភាព​ភាពយន្ត កម្មវិធី​ទូរទស្សន៍​ និង​វីដេអូ,Unclassified,591,UNCLASSIFIED,unknown,MANUAL_REVIEW,79,79
+59120,សកម្មភាព​ភាពយន្ត កម្មវិធី​ទូរទស្សន៍​ និង​វីដេអូ,Unclassified,591,UNCLASSIFIED,unknown,MANUAL_REVIEW,12,12
+59130,សកម្មភាព​ភាពយន្ត កម្មវិធី​ទូរទស្សន៍​ និង​វីដេអូ,Unclassified,591,UNCLASSIFIED,unknown,MANUAL_REVIEW,18,18
+59140,សកម្មភាព​ភាពយន្ត កម្មវិធី​ទូរទស្សន៍​ និង​វីដេអូ,Unclassified,591,UNCLASSIFIED,unknown,MANUAL_REVIEW,9,9
+592,សកម្មភាពថតសំឡេង និងចេញ​ផ្សាយតន្ត្រី,Unclassified,592,UNCLASSIFIED,unknown,MANUAL_REVIEW,16,16
+59200,សកម្មភាពថតសំឡេង និង​ចេញ​ផ្សាយតន្ត្រី,Unclassified,592,UNCLASSIFIED,unknown,MANUAL_REVIEW,16,16
+601,ការផ្សាយវិទ្យុ,Unclassified,601,UNCLASSIFIED,unknown,MANUAL_REVIEW,3,3
+60100,ការផ្សាយវិទ្យុ,Unclassified,601,UNCLASSIFIED,unknown,MANUAL_REVIEW,3,3
+602,សកម្មភាពបង្កើតកម្មវិធី និងការផ្សាយទូរទស្សន៍,Unclassified,602,UNCLASSIFIED,unknown,MANUAL_REVIEW,2,2
+60200,សកម្មភាពបង្កើតកម្មវិធី និងការផ្សាយទូរទស្សន៍,Unclassified,602,UNCLASSIFIED,unknown,MANUAL_REVIEW,2,2
+611,សេវាទូរគមនាគមន៍មានខ្សែ,Unclassified,611,UNCLASSIFIED,unknown,MANUAL_REVIEW,2,2
+61100,សកម្មភាពទូរគមនាគមន៍មានខ្សែ,Unclassified,611,UNCLASSIFIED,unknown,MANUAL_REVIEW,2,2
+612,សេវាទូរគមនាគមន៍ឥតខ្សែ,Unclassified,612,UNCLASSIFIED,unknown,MANUAL_REVIEW,2,2
+61200,សកម្មភាពទូរគមនាគមន៍ឥតខ្សែ,Unclassified,612,UNCLASSIFIED,unknown,MANUAL_REVIEW,2,2
+613,សេវាទូរគមនាគមន៍ផ្កាយរណប,Unclassified,613,UNCLASSIFIED,unknown,MANUAL_REVIEW,1,1
+61300,សកម្មភាពទូរគមនាគមន៍ផ្កាយរណប,Unclassified,613,UNCLASSIFIED,unknown,MANUAL_REVIEW,1,1
+619,សកម្មភាពទូរគមនាគមន៍ផ្សេងទៀត ដែលពុំបានរាប់បញ្ចូល,Unclassified,619,UNCLASSIFIED,unknown,MANUAL_REVIEW,45,45
+619,ហាងកាហ្វេអ៊ីនធឺណែត ការ​ផ្តល់សេវាកម្ម​អ៊ីនធឺណែត​នៅ​កន្លែង​ដែល​បើក​ទូលាយ​ដល់​សាធារណជន,Unclassified,619,UNCLASSIFIED,unknown,MANUAL_REVIEW,30,30
+61901,សកម្មភាពទូរគមនាគមន៍ផ្សេងទៀត,Unclassified,619,UNCLASSIFIED,unknown,MANUAL_REVIEW,30,30
+61909,សកម្មភាពទូរគមនាគមន៍ផ្សេងទៀត,Unclassified,619,UNCLASSIFIED,unknown,MANUAL_REVIEW,45,45
+620,សកម្មភាពបង្កើតកម្មវិធីកុំព្យូទ័រ(២),Technology,620,RULE_MAPPING,provisional,MANUAL_REVIEW,714,714
+620,សកម្មភាពពិគ្រោះយោបល់កុំព្យូទ័រ និង​ការគ្រប់គ្រងសម្ភារៈកុំព្យូទ័រ(៤),Technology,620,RULE_MAPPING,provisional,MANUAL_REVIEW,197,197
+620,សកម្មភាពសេវាកម្មព័ត៌មានវិទ្យាផ្សេងទៀត ដែលពុំបានរាប់បញ្ចូល(៦),Technology,620,RULE_MAPPING,provisional,MANUAL_REVIEW,241,241
+62010,ការបង្កើតកម្មវិធីកុំព្យូទ័រ ការពិគ្រោះយោបល់ និងសកម្មភាពពាក់ព័ន្ធ,Technology,620,RULE_MAPPING,provisional,MANUAL_REVIEW,714,714
+62020,ការបង្កើតកម្មវិធីកុំព្យូទ័រ ការពិគ្រោះយោបល់ និងសកម្មភាពពាក់ព័ន្ធ,Technology,620,RULE_MAPPING,provisional,MANUAL_REVIEW,197,197
+62090,ការបង្កើតកម្មវិធីកុំព្យូទ័រ ការពិគ្រោះយោបល់ និងសកម្មភាពពាក់ព័ន្ធ,Technology,620,RULE_MAPPING,provisional,MANUAL_REVIEW,241,241
+631,ការបំប្លែង​ទិន្នន័យ ការដាក់ដំណើរការលើអ៊ីនធឺណែត និង​សកម្មភាពពាក់ព័ន្ធ(១),Unclassified,631,UNCLASSIFIED,unknown,MANUAL_REVIEW,111,111
+631,ប្រព័ន្ធ​ស្វែង​រក​តាម​អ៊ីនធឺណែត(២),Unclassified,631,UNCLASSIFIED,unknown,MANUAL_REVIEW,76,76
+63110,ការបំប្លែង​ទិន្នន័យ ការដាក់ដំណើរការលើអ៊ីនធឺណែតនិង​សកម្មភាពពាក់ព័ន្ធ​ និងប្រព័ន្ធស្វែង​រកតាម​អ៊ីនធឺណែត,Unclassified,631,UNCLASSIFIED,unknown,MANUAL_REVIEW,111,111
+63120,ការបំប្លែង​ទិន្នន័យ ការដាក់ដំណើរការលើអ៊ីនធឺណែតនិង​សកម្មភាពពាក់ព័ន្ធ​ និងប្រព័ន្ធស្វែង​រកតាម​អ៊ីនធឺណែត,Unclassified,631,UNCLASSIFIED,unknown,MANUAL_REVIEW,76,76
+639,បណ្តាញផ្សព្វផ្សាយព័ត៌មាន និង​សកម្មភាពរបស់ទីភ្នាក់ងារព័ត៌មាន​ ដូចជា ការផ្តល់ព័ត៌មាន រូបភាព និង​សាច់រឿងទៅដល់ប្រព័ន្ធ​ផ្សព្វផ្សាយ,Unclassified,639,UNCLASSIFIED,unknown,MANUAL_REVIEW,18,18
+639,សកម្មភាពសេវាកម្មព័ត៌មានផ្សេងទៀត ដែលពុំបានរាប់បញ្ចូល,Unclassified,639,UNCLASSIFIED,unknown,MANUAL_REVIEW,18,18
+63910,សកម្មភាពសេវាកម្មព័ត៌មានផ្សេងទៀត,Unclassified,639,UNCLASSIFIED,unknown,MANUAL_REVIEW,18,18
+63990,សកម្មភាពសេវាកម្មព័ត៌មានផ្សេងទៀត,Unclassified,639,UNCLASSIFIED,unknown,MANUAL_REVIEW,18,18
+642,សកម្មភាពរបស់ក្រុមហ៊ុនភាគហ៊ុន,Financial services,642,RULE_MAPPING,provisional,MANUAL_REVIEW,8,8
+64200,សកម្មភាពរបស់ក្រុមហ៊ុនភាគហ៊ុន,Financial services,642,RULE_MAPPING,provisional,MANUAL_REVIEW,8,8
+643,មូលនិធិវិនិយោគ មូលនិធិ និងស្ថាប័នហិរញ្ញវត្ថុប្រហាក់ប្រហែល,Financial services,643,RULE_MAPPING,provisional,MANUAL_REVIEW,18,18
+64300,មូលនិធិវិនិយោគ មូលនិធិ និងស្ថាប័នហិរញ្ញវត្ថុប្រហាក់ប្រហែល,Financial services,643,RULE_MAPPING,provisional,MANUAL_REVIEW,18,18
+649,ក្រុមហ៊ុន ឬ​ហាង​ទទួល​បញ្ចាំ(២),Financial services,649,RULE_MAPPING,provisional,MANUAL_REVIEW,397,397
+649,ក្រុមហ៊ុនមូលធនឯកជន រាប់បញ្ចូលទាំងក្រុមហ៊ុនផ្តល់ទុនវិនិយោគ,Financial services,649,RULE_MAPPING,provisional,MANUAL_REVIEW,22,22
+649,សកម្មភាពភតិសន្យាហិរញ្ញវត្ថុ,Financial services,649,RULE_MAPPING,provisional,MANUAL_REVIEW,4,4
+649,សកម្មភាពសេវាកម្មហិរញ្ញវត្ថុផ្សេងទៀត លើកលែងតែ​សកម្មភាព​ធានារ៉ាប់រង និងមូលនិធិសោធននិវត្តន៍ ដែលពុំបានរាប់បញ្ចូល,Financial services,649,RULE_MAPPING,provisional,MANUAL_REVIEW,12,12
+649,សេវាកម្មប្តូរប្រាក់,Financial services,649,RULE_MAPPING,provisional,MANUAL_REVIEW,145,145
+649,សេវាកម្មផ្ទេរប្រាក់មិនមែនធនាគារ,Financial services,649,RULE_MAPPING,provisional,MANUAL_REVIEW,5,5
+649,អ្នកចងការប្រាក់,Financial services,649,RULE_MAPPING,provisional,MANUAL_REVIEW,4,4
+64910,សកម្មភាពសេវាកម្មហិរញ្ញវត្ថុផ្សេងទៀត លើកលែងតែ​​សកម្មភាព​ធានារ៉ាប់រង និងមូលនិធិសោធននិវត្តន៍,Financial services,649,RULE_MAPPING,provisional,MANUAL_REVIEW,4,4
+64921,សកម្មភាពសេវាកម្មហិរញ្ញវត្ថុផ្សេងទៀត លើកលែងតែ​​សកម្មភាព​ធានារ៉ាប់រង និងមូលនិធិសោធននិវត្តន៍,Financial services,649,RULE_MAPPING,provisional,MANUAL_REVIEW,397,397
+64922,សកម្មភាពសេវាកម្មហិរញ្ញវត្ថុផ្សេងទៀត លើកលែងតែ​​សកម្មភាព​ធានារ៉ាប់រង និងមូលនិធិសោធននិវត្តន៍,Financial services,649,RULE_MAPPING,provisional,MANUAL_REVIEW,4,4
+64991,សកម្មភាពសេវាកម្មហិរញ្ញវត្ថុផ្សេងទៀត លើកលែងតែ​​សកម្មភាព​ធានារ៉ាប់រង និងមូលនិធិសោធននិវត្តន៍,Financial services,649,RULE_MAPPING,provisional,MANUAL_REVIEW,145,145
+64992,សកម្មភាពសេវាកម្មហិរញ្ញវត្ថុផ្សេងទៀត លើកលែងតែ​​សកម្មភាព​ធានារ៉ាប់រង និងមូលនិធិសោធននិវត្តន៍,Financial services,649,RULE_MAPPING,provisional,MANUAL_REVIEW,5,5
+64993,សកម្មភាពសេវាកម្មហិរញ្ញវត្ថុផ្សេងទៀត លើកលែងតែ​​សកម្មភាព​ធានារ៉ាប់រង និងមូលនិធិសោធននិវត្តន៍,Financial services,649,RULE_MAPPING,provisional,MANUAL_REVIEW,22,22
+64999,សកម្មភាពសេវាកម្មហិរញ្ញវត្ថុផ្សេងទៀត លើកលែងតែ​​សកម្មភាព​ធានារ៉ាប់រង និងមូលនិធិសោធននិវត្តន៍,Financial services,649,RULE_MAPPING,provisional,MANUAL_REVIEW,12,12
+661,កិច្ចសន្យាវត្ថុធាតុ​ដើម​ ឬ​អន្តរការីកម្ម​​វត្ថុធាតុដើម​,Unclassified,661,UNCLASSIFIED,unknown,MANUAL_REVIEW,4,4
+661,ផ្សារមូលបត្រ,Unclassified,661,UNCLASSIFIED,unknown,MANUAL_REVIEW,5,5
+661,ផ្សារវត្ថុ​ធាតុ​ដើម​,Unclassified,661,UNCLASSIFIED,unknown,MANUAL_REVIEW,4,4
+661,ពាណិជ្ជករ​ និងអន្តរការី​លោហធាតុ​មាស,Unclassified,661,UNCLASSIFIED,unknown,MANUAL_REVIEW,4,4
+661,ពាណិជ្ជករ​ អន្តរការី​(​ជើងសា) និង​អ្នកធានាទិញមូលបត្រ(៣),Unclassified,661,UNCLASSIFIED,unknown,MANUAL_REVIEW,11,11
+661,សកម្មភាពផ្សេងទៀតដែលគាំទ្រដល់​សកម្មភាពសេវាកម្មហិរញ្ញវត្ថុ,Unclassified,661,UNCLASSIFIED,unknown,MANUAL_REVIEW,20,20
+66111,សកម្មភាពគាំទ្រដល់សកម្មភាពសេវាកម្មហិរញ្ញវត្ថុ លើកលែងតែ​ការធានារ៉ាប់រង និង​មូលនិធិសោធននិវត្តន៍,Unclassified,661,UNCLASSIFIED,unknown,MANUAL_REVIEW,5,5
+66112,សកម្មភាពគាំទ្រដល់សកម្មភាពសេវាកម្មហិរញ្ញវត្ថុ លើកលែងតែ​ការធានារ៉ាប់រង និង​មូលនិធិសោធននិវត្តន៍,Unclassified,661,UNCLASSIFIED,unknown,MANUAL_REVIEW,4,4
+66121,សកម្មភាពគាំទ្រដល់សកម្មភាពសេវាកម្មហិរញ្ញវត្ថុ លើកលែងតែ​ការធានារ៉ាប់រង និង​មូលនិធិសោធននិវត្តន៍,Unclassified,661,UNCLASSIFIED,unknown,MANUAL_REVIEW,11,11
+66122,សកម្មភាពគាំទ្រដល់សកម្មភាពសេវាកម្មហិរញ្ញវត្ថុ លើកលែងតែ​ការធានារ៉ាប់រង និង​មូលនិធិសោធននិវត្តន៍,Unclassified,661,UNCLASSIFIED,unknown,MANUAL_REVIEW,4,4
+66191,សកម្មភាពគាំទ្រដល់សកម្មភាពសេវាកម្មហិរញ្ញវត្ថុ លើកលែងតែ​ការធានារ៉ាប់រង និង​មូលនិធិសោធននិវត្តន៍,Unclassified,661,UNCLASSIFIED,unknown,MANUAL_REVIEW,4,4
+66199,សកម្មភាពគាំទ្រដល់សកម្មភាពសេវាកម្មហិរញ្ញវត្ថុ លើកលែងតែ​ការធានារ៉ាប់រង និង​មូលនិធិសោធននិវត្តន៍,Unclassified,661,UNCLASSIFIED,unknown,MANUAL_REVIEW,20,20
+662,ការស៊ើបអង្កេតការខាតបង់ផ្នែកធានារ៉ាប់រង,Unclassified,662,UNCLASSIFIED,unknown,MANUAL_REVIEW,3,3
+662,សកម្មភាពផ្សេងទៀតគាំទ្រដល់សេវាកម្មធានារ៉ាប់រង និង​មូលនិធិសោធននិវត្តន៍,Unclassified,662,UNCLASSIFIED,unknown,MANUAL_REVIEW,4,4
+662,សកម្មភាពរបស់ភ្នាក់ងារធានារ៉ាប់រង,Unclassified,662,UNCLASSIFIED,unknown,MANUAL_REVIEW,5,5
+662,សកម្មភាពរបស់អន្តរការីធានារ៉ាប់រង,Unclassified,662,UNCLASSIFIED,unknown,MANUAL_REVIEW,4,4
+66210,សកម្មភាពគាំទ្រដល់សេវាកម្មធានារ៉ាប់រង និង​មូលនិធិសោធននិវត្តន៍,Unclassified,662,UNCLASSIFIED,unknown,MANUAL_REVIEW,3,3
+66221,សកម្មភាពគាំទ្រដល់សេវាកម្មធានារ៉ាប់រង និង​មូលនិធិសោធននិវត្តន៍,Unclassified,662,UNCLASSIFIED,unknown,MANUAL_REVIEW,5,5
+66222,សកម្មភាពគាំទ្រដល់សេវាកម្មធានារ៉ាប់រង និង​មូលនិធិសោធននិវត្តន៍,Unclassified,662,UNCLASSIFIED,unknown,MANUAL_REVIEW,4,4
+66290,សកម្មភាពគាំទ្រដល់សេវាកម្មធានារ៉ាប់រង និង​មូលនិធិសោធននិវត្តន៍,Unclassified,662,UNCLASSIFIED,unknown,MANUAL_REVIEW,4,4
+663,សកម្មភាពគ្រប់គ្រងមូលនិធិ​(៣),Unclassified,663,UNCLASSIFIED,unknown,MANUAL_REVIEW,7,7
+66300,សកម្មភាពគ្រប់គ្រងមូលនិធិ,Unclassified,663,UNCLASSIFIED,unknown,MANUAL_REVIEW,7,7
+681,ការទិញ ការលក់ ការជួល និង​ការ​ធ្វើ​អាជីវកម្ម​អចលនទ្រព្យ​ផ្ទាល់​​ខ្លួន​ ឬ​ជួល​ពី​គេ,Real estate,681,RULE_MAPPING,provisional,MANUAL_REVIEW,1230,1230
+681,ការអភិវឌ្ឍ​គម្រោងសាងសង់​អគារ សម្រាប់អាជីវកម្ម​ផ្ទាល់ខ្លួន (ឩ. សម្រាប់​ការ​ដាក់​ជួលផ្ទៃទំនេរនៅក្នុងអគារ(៣)),Real estate,681,RULE_MAPPING,provisional,MANUAL_REVIEW,529,529
+68101,សកម្មភាពអចលនទ្រព្យ ដោយ​ប្រើ​​អចលនទ្រព្យផ្ទាល់ខ្លួន ឬជួលពីគេ,Real estate,681,RULE_MAPPING,provisional,MANUAL_REVIEW,1230,1230
+68102,សកម្មភាពអចលនទ្រព្យ ដោយ​ប្រើ​​អចលនទ្រព្យផ្ទាល់ខ្លួន ឬជួលពីគេ,Real estate,681,RULE_MAPPING,provisional,MANUAL_REVIEW,529,529
+682,ការគ្រប់គ្រងអចលនទ្រព្យ ដោយយក​ថ្លៃ​ឈ្នួល​ជាក់​ស្តែង ឬ​តាម​​​កិច្ចសន្យា,Real estate,682,RULE_MAPPING,provisional,MANUAL_REVIEW,588,588
+682,សកម្មភាពរបស់ភ្នាក់ងារ ឬ​អន្តរការី​អចលនទ្រព្យ(៥),Real estate,682,RULE_MAPPING,provisional,MANUAL_REVIEW,883,883
+682,សកម្មភាពអចលនទ្រព្យ ដោយយកថ្លៃ​ឈ្នួល​ជាក់​ស្តែង​ ឬ​តាម​កិច្ច​សន្យា​​ដទៃ​ទៀត​ ដែលពុំបានរាប់បញ្ចូល(៧),Real estate,682,RULE_MAPPING,provisional,MANUAL_REVIEW,295,295
+682,សេវាកម្មវាយតម្លៃអចលនទ្រព្យ(៦),Real estate,682,RULE_MAPPING,provisional,MANUAL_REVIEW,259,259
+68201,សកម្មភាព​អចលនទ្រព្យ ដោយ​យកថ្លៃ​ឈ្នួលជាក់ស្តែង ឬតាម​កិច្ចសន្យា,Real estate,682,RULE_MAPPING,provisional,MANUAL_REVIEW,883,883
+68202,សកម្មភាព​អចលនទ្រព្យ ដោយ​យកថ្លៃ​ឈ្នួលជាក់ស្តែង ឬតាម​កិច្ចសន្យា,Real estate,682,RULE_MAPPING,provisional,MANUAL_REVIEW,588,588
+68203,សកម្មភាព​អចលនទ្រព្យ ដោយ​យកថ្លៃ​ឈ្នួលជាក់ស្តែង ឬតាម​កិច្ចសន្យា,Real estate,682,RULE_MAPPING,provisional,MANUAL_REVIEW,259,259
+68209,សកម្មភាព​អចលនទ្រព្យ ដោយ​យកថ្លៃ​ឈ្នួលជាក់ស្តែង ឬតាម​កិច្ចសន្យា,Real estate,682,RULE_MAPPING,provisional,MANUAL_REVIEW,295,295
+691,សកម្មភាពផ្នែកច្បាប់,Unclassified,691,UNCLASSIFIED,unknown,MANUAL_REVIEW,2,2
+69100,សកម្មភាពផ្នែកច្បាប់,Unclassified,691,UNCLASSIFIED,unknown,MANUAL_REVIEW,2,2
+692,"សកម្មភាពគណនេយ្យ ការកត់ត្រាគណនេយ្យ និងសវនកម្ម, ការពិគ្រោះយោបល់ផ្នែកពន្ធដារ",Unclassified,692,UNCLASSIFIED,unknown,MANUAL_REVIEW,377,377
+69200,"សកម្មភាពគណនេយ្យ ការកត់ត្រាគណនេយ្យ និងសវនកម្ម, ការពិគ្រោះយោបល់ផ្នែកពន្ធដារ",Unclassified,692,UNCLASSIFIED,unknown,MANUAL_REVIEW,377,377
+701,សកម្មភាពរបស់ការិយាល័យកណ្តាល,Professional services,701,RULE_MAPPING,provisional,MANUAL_REVIEW,41,41
+70100,សកម្មភាពរបស់ការិយាល័យកណ្តាល,Professional services,701,RULE_MAPPING,provisional,MANUAL_REVIEW,41,41
+702,សកម្មភាពពិគ្រោះយោបល់ផ្នែកគ្រប់គ្រង,Professional services,702,RULE_MAPPING,provisional,MANUAL_REVIEW,1621,1621
+70200,សកម្មភាពពិគ្រោះយោបល់ផ្នែកគ្រប់គ្រង,Professional services,702,RULE_MAPPING,provisional,MANUAL_REVIEW,1621,1621
+711,សេវាកម្មវិស្វកម្ម និងការពិគ្រោះយោបល់​បច្ចេកទេសផ្សេងទៀត(៣),Unclassified,711,UNCLASSIFIED,unknown,MANUAL_REVIEW,318,318
+711,សេវាកម្មស្ថាបត្យកម្ម(២),Unclassified,711,UNCLASSIFIED,unknown,MANUAL_REVIEW,278,278
+71101,សកម្មភាពសា្ថបត្យកម្ម​និងវិស្វកម្ម និងការពិគ្រោះយោបល់​បច្ចេកទេសដែលពាក់ព័ន្ធ,Unclassified,711,UNCLASSIFIED,unknown,MANUAL_REVIEW,278,278
+71102,សកម្មភាពសា្ថបត្យកម្ម​និងវិស្វកម្ម និងការពិគ្រោះយោបល់​បច្ចេកទេសដែលពាក់ព័ន្ធ,Unclassified,711,UNCLASSIFIED,unknown,MANUAL_REVIEW,318,318
+712,ការពិសោធ និងវិភាគបច្ចេកទេស(១),Unclassified,712,UNCLASSIFIED,unknown,MANUAL_REVIEW,58,58
+71200,ការពិសោធ និង​វិភាគបច្ចេកទេស,Unclassified,712,UNCLASSIFIED,unknown,MANUAL_REVIEW,58,58
+721,ការស្រាវជ្រាវ និងអភិវឌ្ឍន៍បែបពិសោធន៍ ផ្នែកវិទ្យាសាស្ដ្រសង្គមនិងមនុស្សសាស្ដ្រ,Unclassified,721,UNCLASSIFIED,unknown,MANUAL_REVIEW,17,17
+721,ការស្រាវជ្រាវ និងអភិវឌ្ឍន៍​បែបពិសោធន៍ ផ្នែកវិទ្យាសាស្ដ្រ​ធម្មជាតិ​ និង​វិស្វកម្ម(១),Unclassified,721,UNCLASSIFIED,unknown,MANUAL_REVIEW,30,30
+72100,ការស្រាវជ្រាវ និងអភិវឌ្ឍន៍​បែបពិសោធន៍ ផ្នែកវិទ្យាសាស្ដ្រ​ធម្មជាតិ​ និង​វិស្វកម្ម,Unclassified,721,UNCLASSIFIED,unknown,MANUAL_REVIEW,30,30
+72200,ការស្រាវជ្រាវ និងអភិវឌ្ឍន៍​បែបពិសោធន៍ ផ្នែកវិទ្យាសាស្ដ្រ​ធម្មជាតិ​ និង​វិស្វកម្ម,Unclassified,722,UNCLASSIFIED,unknown,MANUAL_REVIEW,17,17
+731,ការផ្សាយពាណិជ្ជកម្ម(១),Unclassified,731,UNCLASSIFIED,unknown,MANUAL_REVIEW,809,809
+73100,ការផ្សាយពាណិជ្ជកម្ម,Unclassified,731,UNCLASSIFIED,unknown,MANUAL_REVIEW,809,809
+732,ការស្រាវជ្រាវទីផ្សារ និងការស្ទង់មតិសាធារណៈ(២),Unclassified,732,UNCLASSIFIED,unknown,MANUAL_REVIEW,155,155
+73200,ការស្រាវជ្រាវទីផ្សារ និងការស្ទង់មតិសាធារណៈ,Unclassified,732,UNCLASSIFIED,unknown,MANUAL_REVIEW,155,155
+741,សកម្មភាពរចនាឯកទេស,Unclassified,741,UNCLASSIFIED,unknown,MANUAL_REVIEW,668,668
+74100,សកម្មភាពរចនាឯកទេស,Unclassified,741,UNCLASSIFIED,unknown,MANUAL_REVIEW,668,668
+742,សកម្មភាពថតរូប(៣),Unclassified,742,UNCLASSIFIED,unknown,MANUAL_REVIEW,24,24
+742,សកម្មភាពវិជ្ជាជីវៈ វិទ្យាសាស្ដ្រ និងបច្ចេកទេសផ្សេងទៀត ដែលពុំបានរាប់បញ្ចូល,Unclassified,742,UNCLASSIFIED,unknown,MANUAL_REVIEW,24,24
+74200,សកម្មភាពថតរូប,Unclassified,742,UNCLASSIFIED,unknown,MANUAL_REVIEW,24,24
+74900,សកម្មភាពថតរូប,Unclassified,749,UNCLASSIFIED,unknown,MANUAL_REVIEW,24,24
+750,សកម្មភាព​បសុព្យាបាល,Unclassified,750,UNCLASSIFIED,unknown,MANUAL_REVIEW,5,5
+75000,សកម្មភាព​បសុព្យាបាល,Unclassified,750,UNCLASSIFIED,unknown,MANUAL_REVIEW,5,5
+771,ការជួល និងភតិសន្យាខាង​ប្រតិបត្ដិការ នូវ​រថយន្ដដឹកទំនិញ រថយន្ដ​សណ្ដោង​ និង​រថយន្ដសម្រាប់កម្សាន្ត,Unclassified,771,UNCLASSIFIED,unknown,MANUAL_REVIEW,36,36
+771,ការជួល និងភតិសន្យាខាង​ប្រតិបត្ដិការ នូវ​រថយន្ដដឹកអ្នកដំណើរ ដោយ​មិន​យក​អ្នកបើកបរ,Unclassified,771,UNCLASSIFIED,unknown,MANUAL_REVIEW,66,66
+77101,ការជួល និងភតិសន្យាយានយន្ដ,Unclassified,771,UNCLASSIFIED,unknown,MANUAL_REVIEW,66,66
+77102,ការជួល និងភតិសន្យាយានយន្ដ,Unclassified,771,UNCLASSIFIED,unknown,MANUAL_REVIEW,36,36
+772,ការជួល និងភតិសន្យាទំនិញប្រើ​ផ្ទាល់ខ្លួន និង​សម្រាប់​​គ្រួសារ​​ដទៃទៀត ​ដែល​ពុំ​បាន​រាប់បញ្ចូល(៤),Unclassified,772,UNCLASSIFIED,unknown,MANUAL_REVIEW,6,6
+772,ការជួល និងភតិសន្យាសម្ភារៈ​កម្សាន្ត​និង​កីឡា,Unclassified,772,UNCLASSIFIED,unknown,MANUAL_REVIEW,4,4
+772,ការជួលកាសែតវីដេអូ កាសែត​ខ្សែអាត់​ ស៊ីឌី ឌីវីឌី។ល។,Unclassified,772,UNCLASSIFIED,unknown,MANUAL_REVIEW,3,3
+772,ផ្កា​ និង​រុក្ខជាតិ,Unclassified,772,UNCLASSIFIED,unknown,MANUAL_REVIEW,4,4
+772,សៀវភៅ ព្រឹត្តិបត្រ​ និង​ទស្សនាវដ្តី,Unclassified,772,UNCLASSIFIED,unknown,MANUAL_REVIEW,3,3
+772,សំពត់តង់ តុ​ កៅអី និង​ឧបករណ៍ផ្សេងទៀតសម្រាប់​ពិធីជប់លៀង និងពិធីផ្សេងៗ,Unclassified,772,UNCLASSIFIED,unknown,MANUAL_REVIEW,5,5
+77210,ការជួល និងភតិសន្យាទំនិញប្រើ​ផ្ទាល់ខ្លួននិង​សម្រាប់​​គ្រួសារ,Unclassified,772,UNCLASSIFIED,unknown,MANUAL_REVIEW,4,4
+77220,ការជួល និងភតិសន្យាទំនិញប្រើ​ផ្ទាល់ខ្លួននិង​សម្រាប់​​គ្រួសារ,Unclassified,772,UNCLASSIFIED,unknown,MANUAL_REVIEW,3,3
+77291,ការជួល និងភតិសន្យាទំនិញប្រើ​ផ្ទាល់ខ្លួននិង​សម្រាប់​​គ្រួសារ,Unclassified,772,UNCLASSIFIED,unknown,MANUAL_REVIEW,5,5
+77292,ការជួល និងភតិសន្យាទំនិញប្រើ​ផ្ទាល់ខ្លួននិង​សម្រាប់​​គ្រួសារ,Unclassified,772,UNCLASSIFIED,unknown,MANUAL_REVIEW,3,3
+77293,ការជួល និងភតិសន្យាទំនិញប្រើ​ផ្ទាល់ខ្លួននិង​សម្រាប់​​គ្រួសារ,Unclassified,772,UNCLASSIFIED,unknown,MANUAL_REVIEW,4,4
+77299,ការជួល និងភតិសន្យាទំនិញប្រើ​ផ្ទាល់ខ្លួននិង​សម្រាប់​​គ្រួសារ,Unclassified,772,UNCLASSIFIED,unknown,MANUAL_REVIEW,6,6
+773,ការជួល និងភតិសន្យាគ្រឿងយន្ត ឧបករណ៍ និង​ទំនិញ​រូបីយ៍​ដទៃ​​ទៀត​ដែល​ពុំបានរាប់បញ្ចូល(៥),Unclassified,773,UNCLASSIFIED,unknown,MANUAL_REVIEW,47,47
+773,ការជួល​ និង​ភតិសន្យាខាង​​ប្រតិបត្ដិការ នូវ​គ្រឿងយន្ត​និង​​ឧបករណ៍ សម្រាប់​សកម្មភាព​​សំណង់​​និងវិស្វកម្មស៊ីវិល(៣),Unclassified,773,UNCLASSIFIED,unknown,MANUAL_REVIEW,95,95
+773,ការជួល​ និង​ភតិសន្យាខាង​​ប្រតិបត្ដិការ នូវ​គ្រឿងយន្ត​និង​​ឧបករណ៍​ សម្រាប់​​កសិកម្ម​និងរុក្ខ​កម្ម​,Unclassified,773,UNCLASSIFIED,unknown,MANUAL_REVIEW,27,27
+773,ការជួល​ និង​ភតិសន្យាខាង​​ប្រតិបត្ដិការ នូវ​ឧបករណ៍​ដឹក​ជញ្ជូន​តាម​ផ្លូវគោក (ក្រៅពីយានយន្ដ)(២),Unclassified,773,UNCLASSIFIED,unknown,MANUAL_REVIEW,24,24
+773,ការជួល​ និង​ភតិសន្យាខាង​​ប្រតិបត្ដិការ នូវ​ឧបករណ៍​​ដឹក​ជញ្ជូន​តាម​ផ្លូវទឹក,Unclassified,773,UNCLASSIFIED,unknown,MANUAL_REVIEW,17,17
+773,ការជួល​ និង​ភតិសន្យា​ខាង​ប្រតិបត្ដិការ នូវ​គ្រឿងយន្ត គ្រឿង​សង្ហារិម និង​ឧបករណ៍​ការិយាល័យ(៤),Unclassified,773,UNCLASSIFIED,unknown,MANUAL_REVIEW,19,19
+77301,ការជួល និងភតិសន្យាគ្រឿងយន្ត ឧបករណ៍ និងទំនិញរូបីយ៍ផ្សេងទៀត,Unclassified,773,UNCLASSIFIED,unknown,MANUAL_REVIEW,24,24
+77302,ការជួល និងភតិសន្យាគ្រឿងយន្ត ឧបករណ៍ និងទំនិញរូបីយ៍ផ្សេងទៀត,Unclassified,773,UNCLASSIFIED,unknown,MANUAL_REVIEW,17,17
+77303,ការជួល និងភតិសន្យាគ្រឿងយន្ត ឧបករណ៍ និងទំនិញរូបីយ៍ផ្សេងទៀត,Unclassified,773,UNCLASSIFIED,unknown,MANUAL_REVIEW,27,27
+77304,ការជួល និងភតិសន្យាគ្រឿងយន្ត ឧបករណ៍ និងទំនិញរូបីយ៍ផ្សេងទៀត,Unclassified,773,UNCLASSIFIED,unknown,MANUAL_REVIEW,95,95
+77305,ការជួល និងភតិសន្យាគ្រឿងយន្ត ឧបករណ៍ និងទំនិញរូបីយ៍ផ្សេងទៀត,Unclassified,773,UNCLASSIFIED,unknown,MANUAL_REVIEW,19,19
+77309,ការជួល និងភតិសន្យាគ្រឿងយន្ត ឧបករណ៍ និងទំនិញរូបីយ៍ផ្សេងទៀត,Unclassified,773,UNCLASSIFIED,unknown,MANUAL_REVIEW,47,47
+774,ភតិសន្យាផលិតផលកម្មសិទ្ធិបញ្ញា និង​ផលិតផលប្រហាក់ប្រហែល លើកលែងតែការងារដែលបានរក្សាសិទ្ធិ(២),Unclassified,774,UNCLASSIFIED,unknown,MANUAL_REVIEW,20,20
+77400,ភតិសន្យាផលិតផលកម្មសិទ្ធិបញ្ញា និង​ផលិតផលប្រហាក់ប្រហែល លើកលែងតែការងារដែលបានរក្សាសិទ្ធិ,Unclassified,774,UNCLASSIFIED,unknown,MANUAL_REVIEW,20,20
+781,សកម្មភាពទីភ្នាក់ងារស្វែងរកការងារ(២),Unclassified,781,UNCLASSIFIED,unknown,MANUAL_REVIEW,351,351
+78100,សកម្មភាពទីភ្នាក់ងារស្វែងរកការងារ,Unclassified,781,UNCLASSIFIED,unknown,MANUAL_REVIEW,351,351
+782,សកម្មភាពទីភ្នាក់ងារស្វែង​រក​ការងារបណ្ដោះអាសន្ន(៣),Unclassified,782,UNCLASSIFIED,unknown,MANUAL_REVIEW,31,31
+78200,សកម្មភាពទីភ្នាក់ងារស្វែង​រកការងារបណ្ដោះអាសន្ន,Unclassified,782,UNCLASSIFIED,unknown,MANUAL_REVIEW,31,31
+783,ការផ្ដល់សេវាកម្មធនធានមនុស្សសម្រាប់​អតិថិជនជា​អាជីវកម្ម,Unclassified,783,UNCLASSIFIED,unknown,MANUAL_REVIEW,100,100
+78300,ការផ្ដល់សេវាកម្មធនធានមនុស្សផ្សេងទៀត,Unclassified,783,UNCLASSIFIED,unknown,MANUAL_REVIEW,100,100
+791,សកម្មភាពប្រតិបត្ដិករទេសចរណ៍(២),Unclassified,791,UNCLASSIFIED,unknown,MANUAL_REVIEW,220,220
+791,សកម្មភាព​ទី​ភ្នាក់ងារ​ទេសចរណ៍(១),Unclassified,791,UNCLASSIFIED,unknown,MANUAL_REVIEW,778,778
+79110,សកម្មភាពទីភា្នក់ងា​រ​ទេសចរ​ណ៍ និង​ប្រតិបត្ដិករ​ទេសចរណ៍,Unclassified,791,UNCLASSIFIED,unknown,MANUAL_REVIEW,778,778
+79120,សកម្មភាពទីភា្នក់ងា​រ​ទេសចរ​ណ៍ និង​ប្រតិបត្ដិករ​ទេសចរណ៍,Unclassified,791,UNCLASSIFIED,unknown,MANUAL_REVIEW,220,220
+799,សេវាកម្ម​កក់បម្រុងទុកផ្សេងទៀត និងសកម្មភាពពាក់ព័ន្ធ(៤),Unclassified,799,UNCLASSIFIED,unknown,MANUAL_REVIEW,45,45
+79900,សេវាកម្ម​កក់បម្រុងទុកផ្សេងទៀត និងសកម្មភាពពាក់ព័ន្ធ,Unclassified,799,UNCLASSIFIED,unknown,MANUAL_REVIEW,45,45
+801,សកម្មភាពរក្សា​សន្ដិសុខឯកជន(២),Unclassified,801,UNCLASSIFIED,unknown,MANUAL_REVIEW,132,132
+80100,សកម្មភាពរក្សា​សន្ដិសុខឯកជន,Unclassified,801,UNCLASSIFIED,unknown,MANUAL_REVIEW,132,132
+802,សកម្មភាពសេវាកម្ម​ប្រព័ន្ធសុវត្ថិភាព​(៤),Unclassified,802,UNCLASSIFIED,unknown,MANUAL_REVIEW,32,32
+80200,សកម្មភាពសេវា​កម្ម​ប្រព័ន្ធសុវត្ថិភាព,Unclassified,802,UNCLASSIFIED,unknown,MANUAL_REVIEW,32,32
+811,សេវាកម្ម​គាំទ្រ​ចម្រុះ​បែប​ដល់​ទី​​កន្លែង​​(២),Unclassified,811,UNCLASSIFIED,unknown,MANUAL_REVIEW,4,4
+81100,សេវាកម្ម​គាំទ្រ​ចម្រុះ​បែប​​​ដល់​ទីកន្លែង,Unclassified,811,UNCLASSIFIED,unknown,MANUAL_REVIEW,4,4
+812,ការសម្អាតតាមឯកទេស​ផ្សេង​ទៀត​លើ​អាគារ និង​ការសម្អាត​តំបន់ឧស្សាហកម្ម និងផ្លូវថ្នល់,Unclassified,812,UNCLASSIFIED,unknown,MANUAL_REVIEW,19,19
+812,ការសម្អាត​ទូទៅ​ចំពោះ​អាគារ​,Unclassified,812,UNCLASSIFIED,unknown,MANUAL_REVIEW,81,81
+812,សកម្មភាពសម្លាប់មេរោគក្នុងអាគារ,Unclassified,812,UNCLASSIFIED,unknown,MANUAL_REVIEW,38,38
+812,សេវាសម្អាត និងថែទាំអាងហែលទឹក,Unclassified,812,UNCLASSIFIED,unknown,MANUAL_REVIEW,16,16
+81210,សេវាកម្ម​សម្អាត,Unclassified,812,UNCLASSIFIED,unknown,MANUAL_REVIEW,81,81
+81291,សេវាកម្ម​សម្អាត,Unclassified,812,UNCLASSIFIED,unknown,MANUAL_REVIEW,16,16
+81292,សេវាកម្ម​សម្អាត,Unclassified,812,UNCLASSIFIED,unknown,MANUAL_REVIEW,38,38
+81299,សេវាកម្ម​សម្អាត,Unclassified,812,UNCLASSIFIED,unknown,MANUAL_REVIEW,19,19
+813,សកម្មភាព​រៀប​ចំ និង​ថែរក្សា​​សោភ័ណភាព(៣),Unclassified,813,UNCLASSIFIED,unknown,MANUAL_REVIEW,61,61
+81300,សកម្មភាព​រៀប​ចំ​ និងថែរក្សា​សោភ័ណភាព,Unclassified,813,UNCLASSIFIED,unknown,MANUAL_REVIEW,61,61
+821,សកម្មភាព​ថតចម្លងឯកសារ(៤),Unclassified,821,UNCLASSIFIED,unknown,MANUAL_REVIEW,13,13
+821,សកម្មភាព​រៀបចំឯកសារ និងសកម្មភាពឯកទេស​ផ្សេង​ទៀត​សម្រាប់​គាំទ្រ​​ការិយាល័យ​(៥),Unclassified,821,UNCLASSIFIED,unknown,MANUAL_REVIEW,55,55
+821,សេវាកម្ម​ចម្រុះ​បែប​ខាង​​រដ្ឋបាលការិយាល័យ​(២),Unclassified,821,UNCLASSIFIED,unknown,MANUAL_REVIEW,31,31
+82110,សកម្មភាព​ខាង​រដ្ឋបាលការិយាល័យ និងសកម្មភាពគាំទ្រ​ការិយាល័យ,Unclassified,821,UNCLASSIFIED,unknown,MANUAL_REVIEW,31,31
+82191,សកម្មភាព​ខាង​រដ្ឋបាលការិយាល័យ និងសកម្មភាពគាំទ្រ​ការិយាល័យ,Unclassified,821,UNCLASSIFIED,unknown,MANUAL_REVIEW,13,13
+82199,សកម្មភាព​ខាង​រដ្ឋបាលការិយាល័យ និងសកម្មភាពគាំទ្រ​ការិយាល័យ,Unclassified,821,UNCLASSIFIED,unknown,MANUAL_REVIEW,55,55
+822,សកម្មភាពរបស់​មជ្ឈមណ្ឌលការ​ហៅ​ទូរស័ព្ទ(១),Unclassified,822,UNCLASSIFIED,unknown,MANUAL_REVIEW,10,10
+82200,សកម្មភាព​របស់​មជ្ឈមណ្ឌល​​ការ​ហៅ​ទូរស័ព្ទ,Unclassified,822,UNCLASSIFIED,unknown,MANUAL_REVIEW,10,10
+823,សកម្មភាព​​រៀបចំសន្និបាទ និង​ពិព័រណ៍ពាណិជ្ជកម្ម(២),Unclassified,823,UNCLASSIFIED,unknown,MANUAL_REVIEW,95,95
+82300,សម្មភាព​​​រៀបចំសន្និបាត និងពិព័រណ៍ពាណិជ្ជកម្ម,Unclassified,823,UNCLASSIFIED,unknown,MANUAL_REVIEW,95,95
+829,សកម្មភាពភ្នាក់ងារប្រមូលប្រាក់បំណុល​ និងការិយាល័យព័ត៌មាន​ឥណទាន(១),Unclassified,829,UNCLASSIFIED,unknown,MANUAL_REVIEW,1,1
+829,សកម្មភាពវេចខ្ចប់ ដោយផ្អែក​តាម​​កិច្ច​សន្យា​​ឬ​​ការ​បង់​ថ្លៃឈ្នួល​ មិន​ប្រកាន់​ថា​ប្រើ​ប្រាស់​ប្រព័ន្ធ​​​ស្វ័យ​ប្រវត្តិឬ​អត់​,Unclassified,829,UNCLASSIFIED,unknown,MANUAL_REVIEW,41,41
+829,សកម្មភាពសេវាគាំទ្រដល់អាជីវកម្ម ដទៃ​ទៀត​ដែលពុំ​​បាន​រាប់​បញ្ចូល,Unclassified,829,UNCLASSIFIED,unknown,MANUAL_REVIEW,74,74
+82910,សកម្មភាព​សេវាកម្ម​​គាំទ្រ​ដល់​អាជីវកម្ម​ ដទៃទៀត​ដែលពុំ​​បានរាប់បញ្ចូល,Unclassified,829,UNCLASSIFIED,unknown,MANUAL_REVIEW,1,1
+82920,សកម្មភាព​សេវាកម្ម​​គាំទ្រ​ដល់​អាជីវកម្ម​ ដទៃទៀត​ដែលពុំ​​បានរាប់បញ្ចូល,Unclassified,829,UNCLASSIFIED,unknown,MANUAL_REVIEW,41,41
+82990,សកម្មភាព​សេវាកម្ម​​គាំទ្រ​ដល់​អាជីវកម្ម​ ដទៃទៀត​ដែលពុំ​​បានរាប់បញ្ចូល,Unclassified,829,UNCLASSIFIED,unknown,MANUAL_REVIEW,74,74
+842,សេវាកម្មសណ្តាប់ធ្នាប់​សាធារណៈ និងកិច្ចការទាក់ទងនឹង​សុវត្ថិភាព​ដទៃ​ទៀត(១),Unclassified,842,UNCLASSIFIED,unknown,MANUAL_REVIEW,1,1
+84239,ការផ្តល់សេវាកម្មដល់សហគមន៍ទាំងមូល,Unclassified,842,UNCLASSIFIED,unknown,MANUAL_REVIEW,1,1
+851,បឋមសិក្សា,Education,851,RULE_MAPPING,provisional,MANUAL_REVIEW,32,32
+851,មត្តេយ្យសិក្សា(២),Education,851,RULE_MAPPING,provisional,MANUAL_REVIEW,101,101
+85101,មត្តេយ្យសិក្សា និងបឋមសិក្សា,Education,851,RULE_MAPPING,provisional,MANUAL_REVIEW,101,101
+85102,មត្តេយ្យសិក្សា និងបឋមសិក្សា,Education,851,RULE_MAPPING,provisional,MANUAL_REVIEW,32,32
+852,ការអប់រំបណ្តុះបណ្តាលបចេ្ចកទេស និងវិជ្ជាជីវៈ កម្រិតក្រោមឧត្តមសិក្សា(៥),Education,852,RULE_MAPPING,provisional,MANUAL_REVIEW,31,31
+852,មធ្យមសិក្សាទុតិយភូមិ,Education,852,RULE_MAPPING,provisional,MANUAL_REVIEW,51,51
+852,មធ្យមសិក្សាបឋមភូមិ,Education,852,RULE_MAPPING,provisional,MANUAL_REVIEW,34,34
+85211,មធ្យមសិក្សា,Education,852,RULE_MAPPING,provisional,MANUAL_REVIEW,34,34
+85212,មធ្យមសិក្សា,Education,852,RULE_MAPPING,provisional,MANUAL_REVIEW,51,51
+85220,មធ្យមសិក្សា,Education,852,RULE_MAPPING,provisional,MANUAL_REVIEW,31,31
+853,វិទ្យាស្ថាន និងសាកលវិទ្យាល័យ (រដ្ឋ),Education,853,RULE_MAPPING,provisional,MANUAL_REVIEW,2,2
+853,វិទ្យាស្ថាន និងសាកលវិទ្យាល័យ (ឯកជន)(៧),Education,853,RULE_MAPPING,provisional,MANUAL_REVIEW,48,48
+85301,ឧត្តមសិក្សា,Education,853,RULE_MAPPING,provisional,MANUAL_REVIEW,2,2
+85302,ឧត្តមសិក្សា,Education,853,RULE_MAPPING,provisional,MANUAL_REVIEW,48,48
+854,ការបណ្តុះបណ្តាលកុំព្យូទ័រ,Education,854,RULE_MAPPING,provisional,MANUAL_REVIEW,29,29
+854,ការអប់រំកីឡា និងការកំសាន្ត(២),Education,854,RULE_MAPPING,provisional,MANUAL_REVIEW,26,26
+854,ការអប់រំបណ្តុះបណ្តាលបច្ចេកទេស និងវិជ្ជាជីវៈ មិនមានកម្រិត(៥),Education,854,RULE_MAPPING,provisional,MANUAL_REVIEW,136,136
+854,ការអប់រំផ្សេងទៀតដែលមិនបានរាប់ញ្ចូល(៦),Education,854,RULE_MAPPING,provisional,MANUAL_REVIEW,102,102
+854,ការអប់រំសាសនា,Education,854,RULE_MAPPING,provisional,MANUAL_REVIEW,6,6
+854,មជ្ឈមមណ្ឌលសិក្សាឯកជនក្រៅម៉ោង,Education,854,RULE_MAPPING,provisional,MANUAL_REVIEW,34,34
+854,សាលាតន្រ្តី និងរបាំ និងការអប់រំវប្បធម៌ផេ្សងទៀត(៣),Education,854,RULE_MAPPING,provisional,MANUAL_REVIEW,17,17
+854,សាលាបង្រៀនបើកបរ,Education,854,RULE_MAPPING,provisional,MANUAL_REVIEW,12,12
+85410,ការអប់រំផេ្សងទៀត,Education,854,RULE_MAPPING,provisional,MANUAL_REVIEW,26,26
+85420,ការអប់រំផេ្សងទៀត,Education,854,RULE_MAPPING,provisional,MANUAL_REVIEW,17,17
+85491,ការអប់រំផេ្សងទៀត,Education,854,RULE_MAPPING,provisional,MANUAL_REVIEW,34,34
+85492,ការអប់រំផេ្សងទៀត,Education,854,RULE_MAPPING,provisional,MANUAL_REVIEW,12,12
+85493,ការអប់រំផេ្សងទៀត,Education,854,RULE_MAPPING,provisional,MANUAL_REVIEW,6,6
+85494,ការអប់រំផេ្សងទៀត,Education,854,RULE_MAPPING,provisional,MANUAL_REVIEW,29,29
+85495,ការអប់រំផេ្សងទៀត,Education,854,RULE_MAPPING,provisional,MANUAL_REVIEW,136,136
+85499,ការអប់រំផេ្សងទៀត,Education,854,RULE_MAPPING,provisional,MANUAL_REVIEW,102,102
+855,សេវាគាំទ្រការអប់រំ,Education,855,RULE_MAPPING,provisional,MANUAL_REVIEW,140,140
+85500,សេវាគាំទ្រការអប់រំ,Education,855,RULE_MAPPING,provisional,MANUAL_REVIEW,140,140
+861,សកម្មភាពមន្ទីរពេទ្យ,Healthcare,861,RULE_MAPPING,provisional,MANUAL_REVIEW,84,84
+861,សេវាកម្មមាតុភាពនៅផ្ទះ (នៅក្នុង ឬនៅក្រៅមន្ទីរពេទ្យ),Healthcare,861,RULE_MAPPING,provisional,MANUAL_REVIEW,20,20
+86101,សកម្មភាពនៅមន្ទីរពេទ្យ,Healthcare,861,RULE_MAPPING,provisional,MANUAL_REVIEW,84,84
+86102,សកម្មភាពនៅមន្ទីរពេទ្យ,Healthcare,861,RULE_MAPPING,provisional,MANUAL_REVIEW,20,20
+862,វេជ្ជគ្រឹះ និងសេវាកម្មព្យាបាលជំងឺទូទៅ,Healthcare,862,RULE_MAPPING,provisional,MANUAL_REVIEW,109,109
+862,សេវាកម្មផ្នែកទន្តសាស្រ្ត(៣),Healthcare,862,RULE_MAPPING,provisional,MANUAL_REVIEW,34,34
+862,សេវាកម្មព្យាបាលជំងឺដោយឯកទេស,Healthcare,862,RULE_MAPPING,provisional,MANUAL_REVIEW,42,42
+86201,សកម្មភាពពិគ្រោះយោបល់ផ្នែកវេជ្ជសាស្រ្ត និងទន្តសាស្រ្ត,Healthcare,862,RULE_MAPPING,provisional,MANUAL_REVIEW,109,109
+86202,សកម្មភាពពិគ្រោះយោបល់ផ្នែកវេជ្ជសាស្រ្ត និងទន្តសាស្រ្ត,Healthcare,862,RULE_MAPPING,provisional,MANUAL_REVIEW,42,42
+86203,សកម្មភាពពិគ្រោះយោបល់ផ្នែកវេជ្ជសាស្រ្ត និងទន្តសាស្រ្ត,Healthcare,862,RULE_MAPPING,provisional,MANUAL_REVIEW,34,34
+869,ការព្យាបាលនិងថែទាំសុខភាពក្នុងពេលសម្រាលកូន,Healthcare,869,RULE_MAPPING,provisional,MANUAL_REVIEW,17,17
+869,មន្ទីរពិសោធន៍(២),Healthcare,869,RULE_MAPPING,provisional,MANUAL_REVIEW,28,28
+869,សេវាកម្មព្យាបាលជំងឺដោយការធ្វើសរសៃឬហាត់ប្រាណ(ជាជាងដោយការប្រើឱសថ) និងព្យាបាលដោយប្រើវិធី​ជាក់លាក់​ណា​មួយដើម្បីសម្រួលរាងកាយនិងផ្លូវចិត្ត,Healthcare,869,RULE_MAPPING,provisional,MANUAL_REVIEW,14,14
+869,សេវាកម្មព្យាបាលជំងឺផ្សេងទៀត ដែលមិនបានរាប់បញ្ចូល(៣),Healthcare,869,RULE_MAPPING,provisional,MANUAL_REVIEW,26,26
+869,សេវាកម្មព្យាបាលដោយម្ជុលវិជ្ជាសាស្រ្ត,Healthcare,869,RULE_MAPPING,provisional,MANUAL_REVIEW,10,10
+869,សេវាកម្មព្យាបាលដោយអ្នកតិណទេស,Healthcare,869,RULE_MAPPING,provisional,MANUAL_REVIEW,8,8
+86901,សកម្មភាពថែទាំសុខភាពផ្សេងទៀត,Healthcare,869,RULE_MAPPING,provisional,MANUAL_REVIEW,28,28
+86902,សកម្មភាពថែទាំសុខភាពផ្សេងទៀត,Healthcare,869,RULE_MAPPING,provisional,MANUAL_REVIEW,17,17
+86903,សកម្មភាពថែទាំសុខភាពផ្សេងទៀត,Healthcare,869,RULE_MAPPING,provisional,MANUAL_REVIEW,14,14
+86904,សកម្មភាពថែទាំសុខភាពផ្សេងទៀត,Healthcare,869,RULE_MAPPING,provisional,MANUAL_REVIEW,10,10
+86905,សកម្មភាពថែទាំសុខភាពផ្សេងទៀត,Healthcare,869,RULE_MAPPING,provisional,MANUAL_REVIEW,8,8
+86909,សកម្មភាពថែទាំសុខភាពផ្សេងទៀត,Healthcare,869,RULE_MAPPING,provisional,MANUAL_REVIEW,26,26
+871,គ្រឹះស្ថានថែទាំសុខភាពនៅតាមលំនៅដ្ឋាន,Unclassified,871,UNCLASSIFIED,unknown,MANUAL_REVIEW,9,9
+87100,គ្រឹះស្ថានថែទាំសុខភាពនៅតាមលំនៅដ្ឋាន,Unclassified,871,UNCLASSIFIED,unknown,MANUAL_REVIEW,9,9
+872,សកម្មភាពថែទាំសុខភាពតាមលំនៅដ្ឋានផ្សេងទៀតដល់អ្នក​មាន​ប្រាជ្ញាអន់ដែលមិនបានរាប់បញ្ចូល,Unclassified,872,UNCLASSIFIED,unknown,MANUAL_REVIEW,4,4
+87209,សកម្មភាពថែទាំសុខភាពតាមលំនៅដ្ឋានដល់អ្នកមានប្រាជ្ញាអន់ មានរោគផ្លូវចិត្ដ និងមានការប៉ះពាល់សុខភាពផ្លូវចិត្ដដោយអំពើហិង្សា,Unclassified,872,UNCLASSIFIED,unknown,MANUAL_REVIEW,4,4
+873,សកម្មភាពថែទាំសុខភាពតាមលំនៅដ្ឋានសម្រាប់មនុស្សចាស់ និងជនពិការ,Unclassified,873,UNCLASSIFIED,unknown,MANUAL_REVIEW,10,10
+87300,សកម្មភាពថែទាំសុខភាពតាមលំនៅដ្ឋានសម្រាប់មនុស្សចាស់ និងជន​ពិការ,Unclassified,873,UNCLASSIFIED,unknown,MANUAL_REVIEW,10,10
+879,ការថែទាំកុមារតាមលំនៅដ្ឋាន (រួមនិងមណ្ឌលកុមារកំព្រាដែរ),Unclassified,879,UNCLASSIFIED,unknown,MANUAL_REVIEW,4,4
+879,ការថែទាំសុខភាពតាមលំនៅដ្ឋានសម្រាប់មនុស្សពេញវ័យ ដែល​មិន​មែនជា​មនុស្សចាស់ ឬជនពិការ,Unclassified,879,UNCLASSIFIED,unknown,MANUAL_REVIEW,6,6
+87901,សកម្មភាពថែទាំសុខភាពតាមលំនៅដ្ឋានផ្សេងទៀត,Unclassified,879,UNCLASSIFIED,unknown,MANUAL_REVIEW,4,4
+87902,សកម្មភាពថែទាំសុខភាពតាមលំនៅដ្ឋានផ្សេងទៀត,Unclassified,879,UNCLASSIFIED,unknown,MANUAL_REVIEW,6,6
+881,សកម្មភាពសង្គមកិច្ចសម្រាប់មនុស្សចាស់ និងជនពិការ​ដោយ​មិនផ្តល់​កន្លែងស្នាក់នៅ (អនុវត្តដោយស្ថាប័នរដ្ឋ ឬឯកជន),Unclassified,881,UNCLASSIFIED,unknown,MANUAL_REVIEW,1,1
+88100,សកម្មភាពសង្គមកិច្ចសម្រាប់មនុស្សចាស់ និងជនពិការដោយ​មិនផ្តល់​កន្លែងស្នាក់នៅ,Unclassified,881,UNCLASSIFIED,unknown,MANUAL_REVIEW,1,1
+889,សកម្មភាពថែទាំកុមារនៅពេលថ្ងៃ(៣),Unclassified,889,UNCLASSIFIED,unknown,MANUAL_REVIEW,5,5
+889,សកម្មភាពសង្គមកិច្ចដោយមិនផ្តល់កន្លែងស្នាក់នៅ ដទៃ​ទៀតដែលពុំ​បាន​រាប់បញ្ចូល(៤),Unclassified,889,UNCLASSIFIED,unknown,MANUAL_REVIEW,3,3
+889,សេវាកម្មផ្តល់យោបល់,Unclassified,889,UNCLASSIFIED,unknown,MANUAL_REVIEW,45,45
+88901,សកម្មភាពសង្គមកិច្ចដោយមិនផ្តល់កន្លែងស្នាក់នៅ ដទៃ​ទៀត​ដែល​ពុំ​​បាន​រាប់បញ្ចូល,Unclassified,889,UNCLASSIFIED,unknown,MANUAL_REVIEW,45,45
+88902,សកម្មភាពសង្គមកិច្ចដោយមិនផ្តល់កន្លែងស្នាក់នៅ ដទៃ​ទៀត​ដែល​ពុំ​​បាន​រាប់បញ្ចូល,Unclassified,889,UNCLASSIFIED,unknown,MANUAL_REVIEW,5,5
+88909,សកម្មភាពសង្គមកិច្ចដោយមិនផ្តល់កន្លែងស្នាក់នៅ ដទៃ​ទៀត​ដែល​ពុំ​​បាន​រាប់បញ្ចូល,Unclassified,889,UNCLASSIFIED,unknown,MANUAL_REVIEW,3,3
+900,ដំណើរការនៅសាលប្រគំតន្ត្រីនិងល្ខោន និងកន្លែងសម្រាប់សិល្បៈដទៃទៀត(៣),Unclassified,900,UNCLASSIFIED,unknown,MANUAL_REVIEW,5,5
+900,ផលិតករល្ខោន អ្នកចម្រៀងប្រចាំក្រុមតន្រ្តី និងសេវាកម្ម​កម្សាន្ត​តាមល្ខោនអូប៉េរ៉ា(២),Unclassified,900,UNCLASSIFIED,unknown,MANUAL_REVIEW,7,7
+900,សកម្មភាពច្នៃប្រតិដ្ឋ សិល្បៈ និងការកម្សាន្ត ដែលមិនបានរាប់បញ្ចូល,Unclassified,900,UNCLASSIFIED,unknown,MANUAL_REVIEW,10,10
+900,សកម្មភាពជាងចម្លាក់ ជាងគំនូរ ជាងគំនូរកំប្លែង ជាងឆ្លាក់ក្បាច់ ជាងឆ្លាក់ដោយប្រើទឹកអាស៊ីដ(៤),Unclassified,900,UNCLASSIFIED,unknown,MANUAL_REVIEW,7,7
+900,សកម្មភាពអ្នកសារព័ត៌មានឯករាជ្យ និងអ្នកនិពន្ធលក្ខណៈ​បុគ្គល​ផ្សេងទៀត សម្រាប់គ្រប់រឿងនានា(៥),Unclassified,900,UNCLASSIFIED,unknown,MANUAL_REVIEW,5,5
+90001,សកម្មភាពច្នៃប្រតិដ្ឋ សិល្បៈ និងកម្សាន្ត,Unclassified,900,UNCLASSIFIED,unknown,MANUAL_REVIEW,7,7
+90002,សកម្មភាពច្នៃប្រតិដ្ឋ សិល្បៈ និងកម្សាន្ត,Unclassified,900,UNCLASSIFIED,unknown,MANUAL_REVIEW,5,5
+90003,សកម្មភាពច្នៃប្រតិដ្ឋ សិល្បៈ និងកម្សាន្ត,Unclassified,900,UNCLASSIFIED,unknown,MANUAL_REVIEW,7,7
+90004,សកម្មភាពច្នៃប្រតិដ្ឋ សិល្បៈ និងកម្សាន្ត,Unclassified,900,UNCLASSIFIED,unknown,MANUAL_REVIEW,5,5
+90009,សកម្មភាពច្នៃប្រតិដ្ឋ សិល្បៈ និងកម្សាន្ត,Unclassified,900,UNCLASSIFIED,unknown,MANUAL_REVIEW,10,10
+910,សកម្មភាពបណា្ណល័យ និងប័ណ្ណសារដ្ឋាន,Unclassified,910,UNCLASSIFIED,unknown,MANUAL_REVIEW,1,1
+910,សកម្មភាពសារមន្ទីរ និងដំណើរការអាគារនិងទីប្រវត្គិសាស្ដ្រ,Unclassified,910,UNCLASSIFIED,unknown,MANUAL_REVIEW,2,2
+910,សកម្មភាពសួនរុក្ខជាតិ សួនសត្វ និងអភិរក្សធម្មជាតិ,Unclassified,910,UNCLASSIFIED,unknown,MANUAL_REVIEW,1,1
+91010,សកម្មភាពបណា្ណល័យ ប័ណ្ណាសារដ្ឋាន សារមន្ទីរ និងសកម្មភាពវប្បធម៌ដទៃទៀត,Unclassified,910,UNCLASSIFIED,unknown,MANUAL_REVIEW,1,1
+91020,សកម្មភាពបណា្ណល័យ ប័ណ្ណាសារដ្ឋាន សារមន្ទីរ និងសកម្មភាពវប្បធម៌ដទៃទៀត,Unclassified,910,UNCLASSIFIED,unknown,MANUAL_REVIEW,2,2
+91030,សកម្មភាពបណា្ណល័យ ប័ណ្ណាសារដ្ឋាន សារមន្ទីរ និងសកម្មភាពវប្បធម៌ដទៃទៀត,Unclassified,910,UNCLASSIFIED,unknown,MANUAL_REVIEW,1,1
+920,សកម្មភាពល្បែងស៊ីសង និងល្បែងភ្នាល់,Unclassified,920,UNCLASSIFIED,unknown,MANUAL_REVIEW,7,7
+92000,សកម្មភាពល្បែងស៊ីសង និងល្បែងភ្នាល់,Unclassified,920,UNCLASSIFIED,unknown,MANUAL_REVIEW,7,7
+931,ដំណើរការគ្រឹះស្ថានកីឡា,Unclassified,931,UNCLASSIFIED,unknown,MANUAL_REVIEW,20,20
+931,ដំណើរការរបស់ក្រុមកីឡា ដូចជាក្រុមបាល់ទាត់ ក្រុមកីឡា​ប៊ូលីង ក្រុមកីឡាហែលទឹក ។ល។,Unclassified,931,UNCLASSIFIED,unknown,MANUAL_REVIEW,17,17
+931,មជ្ឈមណ្ឌលហាត់ប្រាណ,Unclassified,931,UNCLASSIFIED,unknown,MANUAL_REVIEW,46,46
+931,សកម្មភាពកីឡាផ្សេងទៀតដែលមិនបានរាប់បញ្ចូល(១),Unclassified,931,UNCLASSIFIED,unknown,MANUAL_REVIEW,37,37
+931,សកម្មភាពរបស់អ្នកផលិតឬអ្នកផ្សព្វផ្សាយព្រឹត្តិការណ៍កីឡា ទោះមាន​ ឬមិនមានគ្រឹះស្ថានក៏ដោយ,Unclassified,931,UNCLASSIFIED,unknown,MANUAL_REVIEW,12,12
+931,សកម្មភាពសម្ពន្ធកីឡា និងគណៈដែលចេញបទបញ្ញត្ត,Unclassified,931,UNCLASSIFIED,unknown,MANUAL_REVIEW,5,5
+93111,សកម្មភាពកីឡា,Unclassified,931,UNCLASSIFIED,unknown,MANUAL_REVIEW,20,20
+93112,សកម្មភាពកីឡា,Unclassified,931,UNCLASSIFIED,unknown,MANUAL_REVIEW,46,46
+93120,សកម្មភាពកីឡា,Unclassified,931,UNCLASSIFIED,unknown,MANUAL_REVIEW,17,17
+93191,សកម្មភាពកីឡា,Unclassified,931,UNCLASSIFIED,unknown,MANUAL_REVIEW,12,12
+93192,សកម្មភាពកីឡា,Unclassified,931,UNCLASSIFIED,unknown,MANUAL_REVIEW,5,5
+93199,សកម្មភាពកីឡា,Unclassified,931,UNCLASSIFIED,unknown,MANUAL_REVIEW,37,37
+932,សកម្មភាពកម្សាន្ត និងសម្រាកដទៃផ្សេងទៀតដែលមិនបាន​រាប់បញ្ចូល(៥),Unclassified,932,UNCLASSIFIED,unknown,MANUAL_REVIEW,33,33
+932,សកម្មភាពសួនកម្សាន្ត និងកន្លែងកម្សាន្តសាធារណៈ(២),Unclassified,932,UNCLASSIFIED,unknown,MANUAL_REVIEW,31,31
+932,សកម្មភាពសួនសម្រាក និងឆ្នេរសមុទ្រ(៤),Unclassified,932,UNCLASSIFIED,unknown,MANUAL_REVIEW,13,13
+93210,សកម្មភាពកម្សាន្ត និងសម្រាកផ្សេងទៀត,Unclassified,932,UNCLASSIFIED,unknown,MANUAL_REVIEW,31,31
+93291,សកម្មភាពកម្សាន្ត និងសម្រាកផ្សេងទៀត,Unclassified,932,UNCLASSIFIED,unknown,MANUAL_REVIEW,13,13
+93299,សកម្មភាពកម្សាន្ត និងសម្រាកផ្សេងទៀត,Unclassified,932,UNCLASSIFIED,unknown,MANUAL_REVIEW,33,33
+941,សកម្មភាពរបស់អង្គការដែលមានសមាជិកជាអ្នកមាន​វិជ្ជាជីវៈ,Unclassified,941,UNCLASSIFIED,unknown,MANUAL_REVIEW,1,1
+941,សកម្មភាពរបស់អាជីវកម្ម និងអង្គការដែលមានសមាជិកជា​និយោជិក,Unclassified,941,UNCLASSIFIED,unknown,MANUAL_REVIEW,1,1
+94110,សកម្មភាពរបស់អាជីវកម្ម អង្គការដែលមានសមាជិកជានិយោជិក និងជាអ្នកមានជំនាញវិជ្ជាជីវៈ,Unclassified,941,UNCLASSIFIED,unknown,MANUAL_REVIEW,1,1
+94120,សកម្មភាពរបស់អាជីវកម្ម អង្គការដែលមានសមាជិកជានិយោជិក និងជាអ្នកមានជំនាញវិជ្ជាជីវៈ,Unclassified,941,UNCLASSIFIED,unknown,MANUAL_REVIEW,1,1
+942,សកម្មភាពរបស់សហជីពពាណិជ្ជកម្ម,Unclassified,942,UNCLASSIFIED,unknown,MANUAL_REVIEW,1,1
+94200,សកម្មភាពរបស់សហជីពពាណិជ្ជកម្ម,Unclassified,942,UNCLASSIFIED,unknown,MANUAL_REVIEW,1,1
+951,ការជួសជុលនិងថែទាំទូរស័ព្ទដៃ,Unclassified,951,UNCLASSIFIED,unknown,MANUAL_REVIEW,12,12
+951,ការជួសជុលនិងថែទាំបរិក្ខារគមនាគមន៍​ដទៃ​ទៀតដែលពុំ​បានរាប់បញ្ចូល,Unclassified,951,UNCLASSIFIED,unknown,MANUAL_REVIEW,21,21
+951,ការរជួសជុលកំព្យូទ័រ និងបរិក្ខារគមនាគមន៍(២),Unclassified,951,UNCLASSIFIED,unknown,MANUAL_REVIEW,26,26
+95111,ការជួសជុលកុំព្យូទ័រ និងបរិក្ខារគមនាគមន៍,Unclassified,951,UNCLASSIFIED,unknown,MANUAL_REVIEW,26,26
+95121,ការជួសជុលកុំព្យូទ័រ និងបរិក្ខារគមនាគមន៍,Unclassified,951,UNCLASSIFIED,unknown,MANUAL_REVIEW,12,12
+95129,ការជួសជុលកុំព្យូទ័រ និងបរិក្ខារគមនាគមន៍,Unclassified,951,UNCLASSIFIED,unknown,MANUAL_REVIEW,21,21
+952,ការកែសម្រួលសំលៀកបំពាក់,Unclassified,952,UNCLASSIFIED,unknown,MANUAL_REVIEW,7,7
+952,ការជួសជុល និងកែច្នែគ្រឿងអលង្ការ,Unclassified,952,UNCLASSIFIED,unknown,MANUAL_REVIEW,7,7
+952,ការជួសជុល និងត្រួតពិនិត្យប្រដាប់ប្រើប្រាស់ក្នុងផ្ទះ រាប់បញ្ចូលទាំងបរិក្ខារក្នុងសួនច្បារ(២),Unclassified,952,UNCLASSIFIED,unknown,MANUAL_REVIEW,13,13
+952,ការជួសជុល និងថែទាំបរិក្ខារថតវីឌេអូនិងសំឡេង,Unclassified,952,UNCLASSIFIED,unknown,MANUAL_REVIEW,6,6
+952,ការជួសជុល និងថែទាំបរិក្ខារអគ្គិសនី​ប្រើប្រាស់ជាប្រចាំ​ផ្សេងទៀត,Unclassified,952,UNCLASSIFIED,unknown,MANUAL_REVIEW,21,21
+952,ការជួសជុលកង់,Unclassified,952,UNCLASSIFIED,unknown,MANUAL_REVIEW,3,3
+952,ការជួសជុលទំនិញប្រើប្រាស់ផ្ទាល់ខ្លួន និងក្នុងផ្ទះផ្សេងទៀត ដែលមិនបានរាប់បញ្វូល(២),Unclassified,952,UNCLASSIFIED,unknown,MANUAL_REVIEW,10,10
+952,ការជួសជុលវត្ថុធើ្វពីស្បែកនិងស្បែកជើង ដូចជា​ស្បែក​ជើង​ក​វែង​ ស្បែក​ជើង កែងស្បែកជើង ហឹបដាក់ឥវ៉ាន់ឬខោអាវ និងវត្ថុប្រហាក់ប្រហែលនេះ,Unclassified,952,UNCLASSIFIED,unknown,MANUAL_REVIEW,5,5
+952,ការជួសជុលសង្ហារិមនិងគ្រឿងតុទូក្នុងផ្ទះ(៣),Unclassified,952,UNCLASSIFIED,unknown,MANUAL_REVIEW,4,4
+95211,ការជួសជុលទំនិញប្រើប្រាស់ផ្ទាល់ខ្លួននិងក្នុងផ្ទះ,Unclassified,952,UNCLASSIFIED,unknown,MANUAL_REVIEW,6,6
+95219,ការជួសជុលទំនិញប្រើប្រាស់ផ្ទាល់ខ្លួននិងក្នុងផ្ទះ,Unclassified,952,UNCLASSIFIED,unknown,MANUAL_REVIEW,21,21
+95220,ការជួសជុលទំនិញប្រើប្រាស់ផ្ទាល់ខ្លួននិងក្នុងផ្ទះ,Unclassified,952,UNCLASSIFIED,unknown,MANUAL_REVIEW,13,13
+95230,ការជួសជុលទំនិញប្រើប្រាស់ផ្ទាល់ខ្លួននិងក្នុងផ្ទះ,Unclassified,952,UNCLASSIFIED,unknown,MANUAL_REVIEW,5,5
+95240,ការជួសជុលទំនិញប្រើប្រាស់ផ្ទាល់ខ្លួននិងក្នុងផ្ទះ,Unclassified,952,UNCLASSIFIED,unknown,MANUAL_REVIEW,4,4
+95291,ការជួសជុលទំនិញប្រើប្រាស់ផ្ទាល់ខ្លួននិងក្នុងផ្ទះ,Unclassified,952,UNCLASSIFIED,unknown,MANUAL_REVIEW,3,3
+95292,ការជួសជុលទំនិញប្រើប្រាស់ផ្ទាល់ខ្លួននិងក្នុងផ្ទះ,Unclassified,952,UNCLASSIFIED,unknown,MANUAL_REVIEW,7,7
+95293,ការជួសជុលទំនិញប្រើប្រាស់ផ្ទាល់ខ្លួននិងក្នុងផ្ទះ,Unclassified,952,UNCLASSIFIED,unknown,MANUAL_REVIEW,7,7
+95299,ការជួសជុលទំនិញប្រើប្រាស់ផ្ទាល់ខ្លួននិងក្នុងផ្ទះ,Unclassified,952,UNCLASSIFIED,unknown,MANUAL_REVIEW,10,10
+960,ការធ្វើសរសៃជើង កន្លែងធ្វើសរសៃ ។ល។,Unclassified,960,UNCLASSIFIED,unknown,MANUAL_REVIEW,81,81
+960,ការបោកគក់ និងសម្អាតផលិតផលវាយន​ភណ្ឌ​ ដែលពុំបានរាប់បញ្ចូល,Unclassified,960,UNCLASSIFIED,unknown,MANUAL_REVIEW,26,26
+960,ការបោកសម្អាតសម្លៀកបំពាក់ និងបោកអ៊ុតស្ងួតរហ័ស​។ល។,Unclassified,960,UNCLASSIFIED,unknown,MANUAL_REVIEW,62,62
+960,សកម្មភាពបុណ្យសពមនុស្ស(ឬសត្វ) និងសកម្មភាព​ពាក់ព័ន្ធនានា,Unclassified,960,UNCLASSIFIED,unknown,MANUAL_REVIEW,6,6
+960,សកម្មភាពសង្គម ដូចជាការិយាល័យ​ណែនាំដៃគូ​រៀប​អាពាហ៍ពិពាហ៍ សេវាកម្មហែហម សេវាកម្មសែ្វងរកដៃគូ,Unclassified,960,UNCLASSIFIED,unknown,MANUAL_REVIEW,1,1
+960,សកម្មភាពសេវាកម្ម ដទៃទៀតដែលពុំ​បានរាប់បញ្ចូល(៦),Unclassified,960,UNCLASSIFIED,unknown,MANUAL_REVIEW,29,29
+960,សកម្មភាពហោរាសាស្រ្តនិងចិត្តសាស្រ្ត,Unclassified,960,UNCLASSIFIED,unknown,MANUAL_REVIEW,6,6
+960,សេវាកម្មថែរក្សាសត្វចិញ្ចឹម(៥),Unclassified,960,UNCLASSIFIED,unknown,MANUAL_REVIEW,8,8
+960,អ៊ុតសក់និងការថែរក្សាសម្ផស្សផេ្សងទៀត,Unclassified,960,UNCLASSIFIED,unknown,MANUAL_REVIEW,185,185
+96011,សកម្មភាពសេវាកម្មផ្ទាល់ខ្លួនផ្សេងទៀត,Unclassified,960,UNCLASSIFIED,unknown,MANUAL_REVIEW,62,62
+96019,សកម្មភាពសេវាកម្មផ្ទាល់ខ្លួនផ្សេងទៀត,Unclassified,960,UNCLASSIFIED,unknown,MANUAL_REVIEW,26,26
+96020,សកម្មភាពសេវាកម្មផ្ទាល់ខ្លួនផ្សេងទៀត,Unclassified,960,UNCLASSIFIED,unknown,MANUAL_REVIEW,185,185
+96030,សកម្មភាពសេវាកម្មផ្ទាល់ខ្លួនផ្សេងទៀត,Unclassified,960,UNCLASSIFIED,unknown,MANUAL_REVIEW,6,6
+96091,សកម្មភាពសេវាកម្មផ្ទាល់ខ្លួនផ្សេងទៀត,Unclassified,960,UNCLASSIFIED,unknown,MANUAL_REVIEW,81,81
+96092,សកម្មភាពសេវាកម្មផ្ទាល់ខ្លួនផ្សេងទៀត,Unclassified,960,UNCLASSIFIED,unknown,MANUAL_REVIEW,6,6
+96093,សកម្មភាពសេវាកម្មផ្ទាល់ខ្លួនផ្សេងទៀត,Unclassified,960,UNCLASSIFIED,unknown,MANUAL_REVIEW,1,1
+96094,សកម្មភាពសេវាកម្មផ្ទាល់ខ្លួនផ្សេងទៀត,Unclassified,960,UNCLASSIFIED,unknown,MANUAL_REVIEW,8,8
+96099,សកម្មភាពសេវាកម្មផ្ទាល់ខ្លួនផ្សេងទៀត,Unclassified,960,UNCLASSIFIED,unknown,MANUAL_REVIEW,29,29
+970,សកម្មភាពគ្រួសារជានិយោជិតរបស់បុគ្គលិកធ្វើការតាមផ្ទះ(២),Unclassified,970,UNCLASSIFIED,unknown,MANUAL_REVIEW,3,3
+97000,សកម្មភាពគ្រួសារជានិយោជិតរបស់បុគ្គលិកធ្វើការតាមផ្ទះ,Unclassified,970,UNCLASSIFIED,unknown,MANUAL_REVIEW,3,3

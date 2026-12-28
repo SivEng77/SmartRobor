@@ -1,0 +1,12 @@
+{
+  "version": "7.1.0",
+  "tests_total": 401,
+  "failures": 0,
+  "errors": 0,
+  "skipped": 0,
+  "passed": 401,
+  "time_seconds": 207.006,
+  "live_ollama_enabled": true,
+  "excel_com_recalculation_enabled": true,
+  "warnings": 0
+}

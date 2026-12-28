@@ -1,0 +1,801 @@
+case,engine,province,ms,rss_mb,returned,violations,reserve_violations,preference_hits,location_match,ids
+0,V6,Banteay Meanchey,4.706,202.24,0,0,0,0,1,
+0,V6_pref,Banteay Meanchey,0.715,202.24,0,0,0,0,1,
+0,V5.1_province,Banteay Meanchey,0.891,202.27,0,0,0,0,1,
+0,V4_site,Banteay Meanchey,0.863,202.27,0,0,0,0,1,
+1,V6,Battambang,6.342,202.91,0,0,0,0,1,
+1,V6_pref,Battambang,0.664,202.91,0,0,0,0,1,
+1,V5.1_province,Battambang,0.91,202.91,0,0,0,0,1,
+1,V4_site,Battambang,0.871,202.91,0,0,0,0,1,
+2,V6,Kampong Cham,3.765,202.99,0,0,0,0,1,
+2,V6_pref,Kampong Cham,0.602,202.99,0,0,0,0,1,
+2,V5.1_province,Kampong Cham,0.86,202.99,0,0,0,0,1,
+2,V4_site,Kampong Cham,0.873,202.99,0,0,0,0,1,
+3,V6,Kampong Chhnang,3.184,203.01,0,0,0,0,1,
+3,V6_pref,Kampong Chhnang,0.604,203.01,0,0,0,0,1,
+3,V5.1_province,Kampong Chhnang,0.958,203.01,0,0,0,0,1,
+3,V4_site,Kampong Chhnang,0.943,203.01,0,0,0,0,1,
+4,V6,Kampong Speu,6.578,203.02,0,0,0,0,1,
+4,V6_pref,Kampong Speu,0.788,203.02,0,0,0,0,1,
+4,V5.1_province,Kampong Speu,0.943,203.02,0,0,0,0,1,
+4,V4_site,Kampong Speu,0.866,203.02,0,0,0,0,1,
+5,V6,Kampong Thom,3.176,203.02,0,0,0,0,1,
+5,V6_pref,Kampong Thom,0.767,203.02,0,0,0,0,1,
+5,V5.1_province,Kampong Thom,0.98,203.02,0,0,0,0,1,
+5,V4_site,Kampong Thom,0.892,203.02,0,0,0,0,1,
+6,V6,Kampot,5.929,203.02,0,0,0,0,1,
+6,V6_pref,Kampot,0.64,203.02,0,0,0,0,1,
+6,V5.1_province,Kampot,1.115,203.02,0,0,0,0,1,
+6,V4_site,Kampot,0.977,203.02,0,0,0,0,1,
+7,V6,Kandal,9.335,203.03,0,0,0,0,1,
+7,V6_pref,Kandal,0.759,203.03,0,0,0,0,1,
+7,V5.1_province,Kandal,0.921,203.03,0,0,0,0,1,
+7,V4_site,Kandal,0.988,203.03,0,0,0,0,1,
+8,V6,Koh Kong,3.983,203.03,0,0,0,0,1,
+8,V6_pref,Koh Kong,0.696,203.03,0,0,0,0,1,
+8,V5.1_province,Koh Kong,0.935,203.03,0,0,0,0,1,
+8,V4_site,Koh Kong,1.099,203.03,0,0,0,0,1,
+9,V6,Kratie,3.335,203.03,0,0,0,0,1,
+9,V6_pref,Kratie,0.624,203.03,0,0,0,0,1,
+9,V5.1_province,Kratie,0.977,203.03,0,0,0,0,1,
+9,V4_site,Kratie,0.981,203.03,0,0,0,0,1,
+10,V6,Mondul Kiri,2.587,203.04,0,0,0,0,1,
+10,V6_pref,Mondul Kiri,0.651,203.04,0,0,0,0,1,
+10,V5.1_province,Mondul Kiri,1.137,203.04,0,0,0,0,1,
+10,V4_site,Mondul Kiri,0.902,203.04,0,0,0,0,1,
+11,V6,Phnom Penh,50.871,203.37,0,0,0,0,1,
+11,V6_pref,Phnom Penh,0.629,203.37,0,0,0,0,1,
+11,V5.1_province,Phnom Penh,0.927,203.37,0,0,0,0,1,
+11,V4_site,Phnom Penh,0.894,203.37,0,0,0,0,1,
+12,V6,Preah Vihear,2.599,203.38,0,0,0,0,1,
+12,V6_pref,Preah Vihear,0.616,203.38,0,0,0,0,1,
+12,V5.1_province,Preah Vihear,0.877,203.38,0,0,0,0,1,
+12,V4_site,Preah Vihear,0.852,203.38,0,0,0,0,1,
+13,V6,Prey Veng,2.418,203.41,0,0,0,0,1,
+13,V6_pref,Prey Veng,0.629,203.41,0,0,0,0,1,
+13,V5.1_province,Prey Veng,0.863,203.41,0,0,0,0,1,
+13,V4_site,Prey Veng,0.856,203.41,0,0,0,0,1,
+14,V6,Pursat,2.382,203.41,0,0,0,0,1,
+14,V6_pref,Pursat,0.617,203.41,0,0,0,0,1,
+14,V5.1_province,Pursat,0.871,203.41,0,0,0,0,1,
+14,V4_site,Pursat,0.843,203.41,0,0,0,0,1,
+15,V6,Ratanak Kiri,2.477,203.42,0,0,0,0,1,
+15,V6_pref,Ratanak Kiri,0.706,203.42,0,0,0,0,1,
+15,V5.1_province,Ratanak Kiri,0.879,203.46,0,0,0,0,1,
+15,V4_site,Ratanak Kiri,0.859,203.46,0,0,0,0,1,
+16,V6,Siem Reap,8.318,203.53,0,0,0,0,1,
+16,V6_pref,Siem Reap,0.619,203.53,0,0,0,0,1,
+16,V5.1_province,Siem Reap,0.889,203.53,0,0,0,0,1,
+16,V4_site,Siem Reap,0.862,203.53,0,0,0,0,1,
+17,V6,Preah Sihanouk,7.94,203.53,0,0,0,0,1,
+17,V6_pref,Preah Sihanouk,0.621,203.53,0,0,0,0,1,
+17,V5.1_province,Preah Sihanouk,0.896,203.53,0,0,0,0,1,
+17,V4_site,Preah Sihanouk,0.856,203.53,0,0,0,0,1,
+18,V6,Stung Treng,2.272,203.53,0,0,0,0,1,
+18,V6_pref,Stung Treng,0.614,203.53,0,0,0,0,1,
+18,V5.1_province,Stung Treng,0.864,203.53,0,0,0,0,1,
+18,V4_site,Stung Treng,0.861,203.53,0,0,0,0,1,
+19,V6,Svay Rieng,4.237,203.58,0,0,0,0,1,
+19,V6_pref,Svay Rieng,0.668,203.58,0,0,0,0,1,
+19,V5.1_province,Svay Rieng,0.884,203.58,0,0,0,0,1,
+19,V4_site,Svay Rieng,0.852,203.58,0,0,0,0,1,
+20,V6,Takeo,3.897,203.58,0,0,0,0,1,
+20,V6_pref,Takeo,0.628,203.58,0,0,0,0,1,
+20,V5.1_province,Takeo,0.864,203.58,0,0,0,0,1,
+20,V4_site,Takeo,0.859,203.58,0,0,0,0,1,
+21,V6,Oddar Meanchey,1.896,203.58,0,0,0,0,1,
+21,V6_pref,Oddar Meanchey,0.619,203.58,0,0,0,0,1,
+21,V5.1_province,Oddar Meanchey,0.868,203.58,0,0,0,0,1,
+21,V4_site,Oddar Meanchey,0.858,203.58,0,0,0,0,1,
+22,V6,Kep,2.445,203.58,0,0,0,0,1,
+22,V6_pref,Kep,0.614,203.58,0,0,0,0,1,
+22,V5.1_province,Kep,0.887,203.58,0,0,0,0,1,
+22,V4_site,Kep,0.843,203.58,0,0,0,0,1,
+23,V6,Pailin,1.856,203.58,0,0,0,0,1,
+23,V6_pref,Pailin,0.625,203.58,0,0,0,0,1,
+23,V5.1_province,Pailin,0.862,203.58,0,0,0,0,1,
+23,V4_site,Pailin,0.858,203.58,0,0,0,0,1,
+24,V6,Tboung Khmum,2.891,203.58,0,0,0,0,1,
+24,V6_pref,Tboung Khmum,0.617,203.58,0,0,0,0,1,
+24,V5.1_province,Tboung Khmum,0.871,203.58,0,0,0,0,1,
+24,V4_site,Tboung Khmum,0.847,203.58,0,0,0,0,1,
+25,V6,Banteay Meanchey,0.746,203.59,2,0,0,0,1,fast_food clothes
+25,V6_pref,Banteay Meanchey,0.732,203.59,2,0,0,0,1,fast_food clothes
+25,V5.1_province,Banteay Meanchey,6.233,203.6,2,0,0,0,1,fast_food clothes
+25,V4_site,Banteay Meanchey,214.904,214.89,2,0,0,0,1,clothes fast_food
+26,V6,Battambang,0.786,214.9,3,0,0,0,1,clothes fast_food cafe
+26,V6_pref,Battambang,0.728,214.9,3,0,0,0,1,clothes fast_food cafe
+26,V5.1_province,Battambang,8.642,214.88,2,0,0,0,1,fast_food clothes
+26,V4_site,Battambang,17.708,214.92,2,0,0,0,1,fast_food clothes
+27,V6,Kampong Cham,0.689,214.92,0,0,0,0,1,
+27,V6_pref,Kampong Cham,0.612,214.92,0,0,0,0,1,
+27,V5.1_province,Kampong Cham,0.859,214.92,0,0,0,0,1,
+27,V4_site,Kampong Cham,0.965,214.92,0,0,0,0,1,
+28,V6,Kampong Chhnang,0.729,214.92,3,0,0,0,1,clothes fast_food cafe
+28,V6_pref,Kampong Chhnang,0.71,214.92,3,0,0,0,1,clothes fast_food cafe
+28,V5.1_province,Kampong Chhnang,3.442,214.92,3,0,0,0,1,fast_food clothes cafe
+28,V4_site,Kampong Chhnang,29.247,215.03,3,0,0,0,1,clothes cafe fast_food
+29,V6,Kampong Speu,0.747,215.04,2,0,0,0,1,clothes fast_food
+29,V6_pref,Kampong Speu,0.684,215.04,2,0,0,0,1,clothes fast_food
+29,V5.1_province,Kampong Speu,9.791,215.03,2,0,0,0,1,fast_food clothes
+29,V4_site,Kampong Speu,14.762,215.04,2,0,0,0,1,fast_food clothes
+30,V6,Kampong Thom,0.752,215.04,3,0,0,1,1,fast_food clothes cafe
+30,V6_pref,Kampong Thom,0.717,215.04,3,0,0,1,1,fast_food clothes cafe
+30,V5.1_province,Kampong Thom,3.578,215.04,2,0,0,1,1,fast_food clothes
+30,V4_site,Kampong Thom,13.421,215.05,2,0,0,1,1,fast_food clothes
+31,V6,Kampot,0.656,215.05,0,0,0,0,1,
+31,V6_pref,Kampot,0.626,215.05,0,0,0,0,1,
+31,V5.1_province,Kampot,0.859,215.05,0,0,0,0,1,
+31,V4_site,Kampot,0.853,215.05,0,0,0,0,1,
+32,V6,Kandal,0.733,215.05,3,0,0,0,1,clothes fast_food cafe
+32,V6_pref,Kandal,0.705,215.05,3,0,0,0,1,clothes fast_food cafe
+32,V5.1_province,Kandal,19.213,215.05,3,0,0,0,1,fast_food clothes cafe
+32,V4_site,Kandal,24.32,215.06,3,0,0,0,1,clothes fast_food cafe
+33,V6,Koh Kong,0.955,215.06,2,0,0,0,1,clothes fast_food
+33,V6_pref,Koh Kong,0.672,215.06,2,0,0,0,1,clothes fast_food
+33,V5.1_province,Koh Kong,3.68,215.06,2,0,0,0,1,fast_food clothes
+33,V4_site,Koh Kong,15.04,215.07,2,0,0,0,1,fast_food clothes
+34,V6,Kratie,0.812,215.07,3,0,0,0,1,clothes fast_food cafe
+34,V6_pref,Kratie,0.704,215.07,3,0,0,0,1,clothes fast_food cafe
+34,V5.1_province,Kratie,3.003,215.07,2,0,0,0,1,fast_food clothes
+34,V4_site,Kratie,14.62,215.08,2,0,0,0,1,fast_food clothes
+35,V6,Mondul Kiri,0.816,215.08,0,0,0,0,1,
+35,V6_pref,Mondul Kiri,0.885,215.08,0,0,0,0,1,
+35,V5.1_province,Mondul Kiri,1.036,215.08,0,0,0,0,1,
+35,V4_site,Mondul Kiri,0.909,215.08,0,0,0,0,1,
+36,V6,Phnom Penh,0.771,215.08,3,0,0,1,1,cafe clothes fast_food
+36,V6_pref,Phnom Penh,0.739,215.08,3,0,0,1,1,cafe clothes fast_food
+36,V5.1_province,Phnom Penh,137.076,215.08,3,0,0,1,1,cafe fast_food clothes
+36,V4_site,Phnom Penh,111.23,215.31,3,0,0,1,1,fast_food cafe clothes
+37,V6,Preah Vihear,0.737,215.31,2,0,0,0,1,fast_food clothes
+37,V6_pref,Preah Vihear,0.685,215.31,2,0,0,0,1,fast_food clothes
+37,V5.1_province,Preah Vihear,2.96,215.31,2,0,0,0,1,fast_food clothes
+37,V4_site,Preah Vihear,13.126,215.31,2,0,0,0,1,clothes fast_food
+38,V6,Prey Veng,0.897,215.31,3,0,0,0,1,clothes fast_food cafe
+38,V6_pref,Prey Veng,0.697,215.31,3,0,0,0,1,clothes fast_food cafe
+38,V5.1_province,Prey Veng,2.973,215.32,2,0,0,0,1,fast_food clothes
+38,V4_site,Prey Veng,14.409,215.37,2,0,0,0,1,fast_food clothes
+39,V6,Pursat,0.812,215.38,0,0,0,0,1,
+39,V6_pref,Pursat,0.73,215.38,0,0,0,0,1,
+39,V5.1_province,Pursat,1.04,215.38,0,0,0,0,1,
+39,V4_site,Pursat,0.862,215.38,0,0,0,0,1,
+40,V6,Ratanak Kiri,0.771,215.38,3,0,0,0,1,clothes fast_food cafe
+40,V6_pref,Ratanak Kiri,0.699,215.38,3,0,0,0,1,clothes fast_food cafe
+40,V5.1_province,Ratanak Kiri,3.682,215.37,3,0,0,0,1,fast_food clothes cafe
+40,V4_site,Ratanak Kiri,17.83,215.39,3,0,0,0,1,clothes cafe fast_food
+41,V6,Siem Reap,0.733,215.39,2,0,0,0,1,clothes fast_food
+41,V6_pref,Siem Reap,0.672,215.39,2,0,0,0,1,clothes fast_food
+41,V5.1_province,Siem Reap,13.548,215.38,2,0,0,0,1,fast_food clothes
+41,V4_site,Siem Reap,26.871,215.4,2,0,0,0,1,clothes fast_food
+42,V6,Preah Sihanouk,0.754,215.4,3,0,0,1,1,fast_food clothes cafe
+42,V6_pref,Preah Sihanouk,0.812,215.4,3,0,0,1,1,fast_food clothes cafe
+42,V5.1_province,Preah Sihanouk,13.666,215.4,2,0,0,1,1,fast_food clothes
+42,V4_site,Preah Sihanouk,22.516,215.41,2,0,0,1,1,fast_food clothes
+43,V6,Stung Treng,0.645,215.41,0,0,0,0,1,
+43,V6_pref,Stung Treng,0.604,215.41,0,0,0,0,1,
+43,V5.1_province,Stung Treng,0.895,215.41,0,0,0,0,1,
+43,V4_site,Stung Treng,0.845,215.41,0,0,0,0,1,
+44,V6,Svay Rieng,1.361,215.41,3,0,0,0,1,clothes fast_food cafe
+44,V6_pref,Svay Rieng,0.939,215.41,3,0,0,0,1,clothes fast_food cafe
+44,V5.1_province,Svay Rieng,9.17,215.41,3,0,0,0,1,fast_food clothes cafe
+44,V4_site,Svay Rieng,18.557,215.42,3,0,0,0,1,fast_food clothes cafe
+45,V6,Takeo,0.852,215.42,2,0,0,0,1,clothes fast_food
+45,V6_pref,Takeo,0.67,215.42,2,0,0,0,1,clothes fast_food
+45,V5.1_province,Takeo,6.237,215.42,2,0,0,0,1,fast_food clothes
+45,V4_site,Takeo,16.239,215.42,2,0,0,0,1,fast_food clothes
+46,V6,Oddar Meanchey,1.033,215.42,3,0,0,0,1,clothes fast_food cafe
+46,V6_pref,Oddar Meanchey,0.879,215.42,3,0,0,0,1,clothes fast_food cafe
+46,V5.1_province,Oddar Meanchey,2.595,215.42,2,0,0,0,1,fast_food clothes
+46,V4_site,Oddar Meanchey,15.952,215.43,2,0,0,0,1,fast_food clothes
+47,V6,Kep,0.733,215.43,0,0,0,0,1,
+47,V6_pref,Kep,0.71,215.43,0,0,0,0,1,
+47,V5.1_province,Kep,1.122,215.43,0,0,0,0,1,
+47,V4_site,Kep,1.093,215.43,0,0,0,0,1,
+48,V6,Pailin,1.276,215.43,3,0,0,1,1,cafe clothes fast_food
+48,V6_pref,Pailin,0.768,215.43,3,0,0,1,1,cafe clothes fast_food
+48,V5.1_province,Pailin,2.426,215.43,3,0,0,1,1,cafe fast_food clothes
+48,V4_site,Pailin,17.432,215.45,3,0,0,1,1,cafe fast_food clothes
+49,V6,Tboung Khmum,0.702,215.45,2,0,0,0,1,fast_food clothes
+49,V6_pref,Tboung Khmum,0.669,215.45,2,0,0,0,1,fast_food clothes
+49,V5.1_province,Tboung Khmum,3.095,215.45,2,0,0,0,1,fast_food clothes
+49,V4_site,Tboung Khmum,12.699,215.45,2,0,0,0,1,fast_food clothes
+50,V6,Banteay Meanchey,0.802,215.45,4,0,0,0,1,fast_food clothes cafe convenience
+50,V6_pref,Banteay Meanchey,0.755,215.45,4,0,0,0,1,fast_food clothes cafe convenience
+50,V5.1_province,Banteay Meanchey,8.15,215.45,3,0,0,0,1,fast_food clothes cafe
+50,V4_site,Banteay Meanchey,13.413,215.46,3,0,0,0,1,clothes cafe fast_food
+51,V6,Battambang,0.82,215.47,3,0,0,0,1,clothes fast_food cafe
+51,V6_pref,Battambang,0.742,215.47,3,0,0,0,1,clothes fast_food cafe
+51,V5.1_province,Battambang,10.538,215.47,3,0,0,0,1,fast_food clothes cafe
+51,V4_site,Battambang,15.794,215.47,3,0,0,0,1,fast_food clothes cafe
+52,V6,Kampong Cham,0.802,215.47,4,0,0,1,1,convenience fast_food clothes cafe
+52,V6_pref,Kampong Cham,0.76,215.47,4,0,0,1,1,convenience fast_food clothes cafe
+52,V5.1_province,Kampong Cham,4.615,215.47,3,0,0,0,1,fast_food clothes cafe
+52,V4_site,Kampong Cham,19.706,215.48,3,0,0,0,1,fast_food clothes cafe
+53,V6,Kampong Chhnang,0.774,215.48,3,0,0,0,1,fast_food clothes cafe
+53,V6_pref,Kampong Chhnang,0.719,215.48,3,0,0,0,1,fast_food clothes cafe
+53,V5.1_province,Kampong Chhnang,3.21,215.48,3,0,0,0,1,fast_food clothes cafe
+53,V4_site,Kampong Chhnang,11.674,215.49,3,0,0,0,1,clothes cafe fast_food
+54,V6,Kampong Speu,0.736,215.49,4,0,0,1,1,fast_food clothes cafe convenience
+54,V6_pref,Kampong Speu,0.713,215.49,4,0,0,1,1,fast_food clothes cafe convenience
+54,V5.1_province,Kampong Speu,13.984,215.49,3,0,0,1,1,fast_food clothes cafe
+54,V4_site,Kampong Speu,15.758,215.49,3,0,0,1,1,fast_food clothes cafe
+55,V6,Kampong Thom,0.749,215.49,3,0,0,1,1,clothes fast_food cafe
+55,V6_pref,Kampong Thom,0.738,215.49,3,0,0,1,1,clothes fast_food cafe
+55,V5.1_province,Kampong Thom,4.1,215.49,3,0,0,1,1,clothes fast_food cafe
+55,V4_site,Kampong Thom,12.361,215.49,3,0,0,1,1,clothes fast_food cafe
+56,V6,Kampot,1.027,215.49,4,0,0,0,1,fast_food clothes cafe convenience
+56,V6_pref,Kampot,0.706,215.49,4,0,0,0,1,fast_food clothes cafe convenience
+56,V5.1_province,Kampot,9.779,215.49,3,0,0,0,1,fast_food clothes cafe
+56,V4_site,Kampot,24.423,215.51,3,0,0,0,1,clothes fast_food cafe
+57,V6,Kandal,0.899,215.51,3,0,0,0,1,fast_food clothes cafe
+57,V6_pref,Kandal,0.68,215.51,3,0,0,0,1,fast_food clothes cafe
+57,V5.1_province,Kandal,15.972,215.51,3,0,0,0,1,fast_food clothes cafe
+57,V4_site,Kandal,16.859,215.52,3,0,0,0,1,clothes fast_food cafe
+58,V6,Koh Kong,0.795,215.52,4,0,0,0,1,fast_food clothes cafe convenience
+58,V6_pref,Koh Kong,0.739,215.52,4,0,0,0,1,fast_food clothes cafe convenience
+58,V5.1_province,Koh Kong,3.697,215.52,3,0,0,0,1,fast_food clothes cafe
+58,V4_site,Koh Kong,14.195,215.53,3,0,0,0,1,fast_food clothes cafe
+59,V6,Kratie,0.749,215.53,3,0,0,0,1,clothes fast_food cafe
+59,V6_pref,Kratie,0.713,215.53,3,0,0,0,1,clothes fast_food cafe
+59,V5.1_province,Kratie,3.126,215.52,3,0,0,0,1,fast_food clothes cafe
+59,V4_site,Kratie,11.372,215.53,3,0,0,0,1,fast_food clothes cafe
+60,V6,Mondul Kiri,0.784,215.53,4,0,0,1,1,cafe fast_food clothes convenience
+60,V6_pref,Mondul Kiri,0.742,215.53,4,0,0,1,1,cafe fast_food clothes convenience
+60,V5.1_province,Mondul Kiri,2.788,215.53,3,0,0,1,1,cafe fast_food clothes
+60,V4_site,Mondul Kiri,16.436,215.54,3,0,0,1,1,cafe clothes fast_food
+61,V6,Phnom Penh,0.742,215.54,3,0,0,0,1,fast_food clothes cafe
+61,V6_pref,Phnom Penh,0.723,215.54,3,0,0,0,1,fast_food clothes cafe
+61,V5.1_province,Phnom Penh,124.665,215.54,3,0,0,0,1,fast_food clothes cafe
+61,V4_site,Phnom Penh,92.738,215.82,3,0,0,0,1,fast_food clothes cafe
+62,V6,Preah Vihear,0.785,215.82,4,0,0,0,1,fast_food clothes cafe convenience
+62,V6_pref,Preah Vihear,0.724,215.82,4,0,0,0,1,fast_food clothes cafe convenience
+62,V5.1_province,Preah Vihear,2.943,215.91,3,0,0,0,1,fast_food clothes cafe
+62,V4_site,Preah Vihear,10.424,215.92,3,0,0,0,1,clothes fast_food cafe
+63,V6,Prey Veng,0.727,215.92,3,0,0,0,1,clothes fast_food cafe
+63,V6_pref,Prey Veng,0.691,215.92,3,0,0,0,1,clothes fast_food cafe
+63,V5.1_province,Prey Veng,2.838,215.92,3,0,0,0,1,fast_food clothes cafe
+63,V4_site,Prey Veng,12.419,215.92,3,0,0,0,1,fast_food clothes cafe
+64,V6,Pursat,0.754,215.92,4,0,0,1,1,convenience fast_food clothes cafe
+64,V6_pref,Pursat,0.731,215.92,4,0,0,1,1,convenience fast_food clothes cafe
+64,V5.1_province,Pursat,2.907,215.92,3,0,0,0,1,fast_food clothes cafe
+64,V4_site,Pursat,17.178,215.93,3,0,0,0,1,fast_food clothes cafe
+65,V6,Ratanak Kiri,0.724,215.93,3,0,0,0,1,fast_food clothes cafe
+65,V6_pref,Ratanak Kiri,0.736,215.93,3,0,0,0,1,fast_food clothes cafe
+65,V5.1_province,Ratanak Kiri,3.169,215.93,3,0,0,0,1,fast_food clothes cafe
+65,V4_site,Ratanak Kiri,10.756,215.94,3,0,0,0,1,clothes cafe fast_food
+66,V6,Siem Reap,0.755,215.94,4,0,0,1,1,fast_food clothes cafe convenience
+66,V6_pref,Siem Reap,0.915,215.94,4,0,0,1,1,fast_food clothes cafe convenience
+66,V5.1_province,Siem Reap,17.881,215.93,3,0,0,1,1,fast_food clothes cafe
+66,V4_site,Siem Reap,23.897,215.93,3,0,0,1,1,fast_food clothes cafe
+67,V6,Preah Sihanouk,0.738,215.93,3,0,0,1,1,clothes fast_food cafe
+67,V6_pref,Preah Sihanouk,0.686,215.93,3,0,0,1,1,clothes fast_food cafe
+67,V5.1_province,Preah Sihanouk,18.474,215.93,3,0,0,1,1,clothes fast_food cafe
+67,V4_site,Preah Sihanouk,22.016,215.94,3,0,0,1,1,clothes fast_food cafe
+68,V6,Stung Treng,0.763,215.94,4,0,0,0,1,fast_food clothes cafe convenience
+68,V6_pref,Stung Treng,0.708,215.94,4,0,0,0,1,fast_food clothes cafe convenience
+68,V5.1_province,Stung Treng,2.695,215.94,3,0,0,0,1,fast_food clothes cafe
+68,V4_site,Stung Treng,18.119,215.95,3,0,0,0,1,clothes fast_food cafe
+69,V6,Svay Rieng,0.723,215.95,3,0,0,0,1,fast_food clothes cafe
+69,V6_pref,Svay Rieng,0.788,215.95,3,0,0,0,1,fast_food clothes cafe
+69,V5.1_province,Svay Rieng,7.764,215.95,3,0,0,0,1,fast_food clothes cafe
+69,V4_site,Svay Rieng,10.858,215.95,3,0,0,0,1,fast_food clothes cafe
+70,V6,Takeo,0.743,215.96,4,0,0,0,1,fast_food clothes cafe convenience
+70,V6_pref,Takeo,0.723,215.96,4,0,0,0,1,fast_food clothes cafe convenience
+70,V5.1_province,Takeo,7.098,215.96,3,0,0,0,1,fast_food clothes cafe
+70,V4_site,Takeo,11.885,215.96,3,0,0,0,1,fast_food clothes cafe
+71,V6,Oddar Meanchey,0.718,215.96,3,0,0,0,1,clothes fast_food cafe
+71,V6_pref,Oddar Meanchey,0.688,215.96,3,0,0,0,1,clothes fast_food cafe
+71,V5.1_province,Oddar Meanchey,2.303,215.96,3,0,0,0,1,fast_food clothes cafe
+71,V4_site,Oddar Meanchey,10.488,215.96,3,0,0,0,1,fast_food clothes cafe
+72,V6,Kep,0.737,215.96,4,0,0,1,1,cafe fast_food clothes convenience
+72,V6_pref,Kep,1.009,215.96,4,0,0,1,1,cafe fast_food clothes convenience
+72,V5.1_province,Kep,2.834,215.96,3,0,0,1,1,cafe fast_food clothes
+72,V4_site,Kep,16.078,215.97,3,0,0,1,1,cafe fast_food clothes
+73,V6,Pailin,0.752,215.97,3,0,0,0,1,fast_food clothes cafe
+73,V6_pref,Pailin,0.743,215.97,3,0,0,0,1,fast_food clothes cafe
+73,V5.1_province,Pailin,2.069,215.97,3,0,0,0,1,fast_food clothes cafe
+73,V4_site,Pailin,10.399,215.97,3,0,0,0,1,fast_food clothes cafe
+74,V6,Tboung Khmum,0.934,215.97,4,0,0,0,1,fast_food clothes cafe convenience
+74,V6_pref,Tboung Khmum,0.835,215.97,4,0,0,0,1,fast_food clothes cafe convenience
+74,V5.1_province,Tboung Khmum,3.178,215.97,3,0,0,0,1,fast_food clothes cafe
+74,V4_site,Tboung Khmum,10.899,215.97,3,0,0,0,1,fast_food clothes cafe
+75,V6,Banteay Meanchey,0.766,215.97,5,0,0,0,1,fast_food clothes cafe convenience car_repair
+75,V6_pref,Banteay Meanchey,0.726,215.97,5,0,0,0,1,fast_food clothes cafe convenience car_repair
+75,V5.1_province,Banteay Meanchey,12.021,215.97,5,0,0,0,1,fast_food clothes cafe convenience car_repair
+75,V4_site,Banteay Meanchey,38.013,215.99,5,0,0,0,1,clothes cafe convenience fast_food car_repair
+76,V6,Battambang,0.823,215.99,5,0,0,1,1,convenience fast_food clothes cafe car_repair
+76,V6_pref,Battambang,0.797,215.99,5,0,0,1,1,convenience fast_food clothes cafe car_repair
+76,V5.1_province,Battambang,16.0,215.99,5,0,0,1,1,convenience fast_food clothes cafe car_repair
+76,V4_site,Battambang,39.449,216.01,5,0,0,1,1,convenience fast_food clothes cafe car_repair
+77,V6,Kampong Cham,0.803,216.01,5,0,0,0,1,convenience fast_food clothes cafe car_repair
+77,V6_pref,Kampong Cham,0.757,216.01,5,0,0,0,1,convenience fast_food clothes cafe car_repair
+77,V5.1_province,Kampong Cham,5.458,216.01,5,0,0,0,1,fast_food clothes cafe convenience car_repair
+77,V4_site,Kampong Cham,23.942,216.01,5,0,0,0,1,fast_food clothes cafe convenience car_repair
+78,V6,Kampong Chhnang,0.798,216.01,5,0,0,1,1,fast_food clothes cafe convenience restaurant
+78,V6_pref,Kampong Chhnang,0.781,216.01,5,0,0,1,1,fast_food restaurant clothes cafe convenience
+78,V5.1_province,Kampong Chhnang,3.455,216.01,5,0,0,1,1,fast_food clothes cafe convenience car_repair
+78,V4_site,Kampong Chhnang,21.585,216.02,5,0,0,1,1,fast_food clothes cafe convenience restaurant
+79,V6,Kampong Speu,0.813,216.02,5,0,0,1,1,clothes fast_food cafe convenience car_repair
+79,V6_pref,Kampong Speu,0.74,216.02,5,0,0,1,1,clothes fast_food cafe convenience car_repair
+79,V5.1_province,Kampong Speu,18.833,216.02,5,0,0,1,1,clothes fast_food cafe convenience car_repair
+79,V4_site,Kampong Speu,21.367,216.03,5,0,0,1,1,clothes fast_food cafe convenience car_repair
+80,V6,Kampong Thom,0.798,216.03,5,0,0,1,1,car_repair fast_food clothes cafe convenience
+80,V6_pref,Kampong Thom,0.761,216.03,5,0,0,1,1,car_repair fast_food clothes cafe convenience
+80,V5.1_province,Kampong Thom,4.443,216.03,5,0,0,1,1,fast_food clothes cafe car_repair convenience
+80,V4_site,Kampong Thom,18.939,216.03,5,0,0,1,1,fast_food cafe clothes convenience car_repair
+81,V6,Kampot,0.8,216.03,5,0,0,0,1,fast_food clothes cafe convenience car_repair
+81,V6_pref,Kampot,0.771,216.03,5,0,0,0,1,fast_food clothes cafe convenience car_repair
+81,V5.1_province,Kampot,13.155,216.02,5,0,0,0,1,fast_food clothes cafe convenience car_repair
+81,V4_site,Kampot,30.876,216.03,5,0,0,0,1,clothes cafe fast_food convenience restaurant
+82,V6,Kandal,0.814,216.03,5,0,0,0,1,fast_food clothes cafe convenience car_repair
+82,V6_pref,Kandal,0.996,216.03,5,0,0,0,1,fast_food clothes cafe convenience car_repair
+82,V5.1_province,Kandal,27.151,216.03,5,0,0,0,1,fast_food clothes cafe convenience car_repair
+82,V4_site,Kandal,30.363,216.04,5,0,0,0,1,fast_food clothes cafe convenience car_repair
+83,V6,Koh Kong,1.567,216.04,5,0,0,0,1,fast_food clothes cafe convenience car_repair
+83,V6_pref,Koh Kong,0.876,216.04,5,0,0,0,1,fast_food clothes cafe convenience car_repair
+83,V5.1_province,Koh Kong,7.337,216.04,5,0,0,0,1,fast_food clothes cafe convenience car_repair
+83,V4_site,Koh Kong,26.166,216.04,5,0,0,0,1,fast_food clothes cafe convenience car_repair
+84,V6,Kratie,0.934,216.04,5,0,0,1,1,cafe fast_food clothes convenience car_repair
+84,V6_pref,Kratie,0.805,216.04,5,0,0,1,1,cafe fast_food clothes convenience car_repair
+84,V5.1_province,Kratie,4.123,216.04,5,0,0,1,1,cafe fast_food clothes convenience car_repair
+84,V4_site,Kratie,23.485,216.04,5,0,0,1,1,cafe fast_food clothes convenience restaurant
+85,V6,Mondul Kiri,1.1,216.04,5,0,0,1,1,fast_food clothes restaurant cafe convenience
+85,V6_pref,Mondul Kiri,0.791,216.04,5,0,0,1,1,restaurant fast_food clothes cafe convenience
+85,V5.1_province,Mondul Kiri,3.224,216.04,5,0,0,1,1,fast_food clothes cafe convenience restaurant
+85,V4_site,Mondul Kiri,21.179,216.05,5,0,0,1,1,clothes cafe fast_food restaurant convenience
+86,V6,Phnom Penh,0.863,216.05,5,0,0,0,1,fast_food clothes cafe convenience car_repair
+86,V6_pref,Phnom Penh,0.813,216.05,5,0,0,0,1,fast_food clothes cafe convenience car_repair
+86,V5.1_province,Phnom Penh,209.04,216.05,5,0,0,0,1,fast_food clothes cafe convenience car_repair
+86,V4_site,Phnom Penh,157.047,216.55,5,0,0,0,1,fast_food clothes convenience cafe car_repair
+87,V6,Preah Vihear,0.807,216.55,5,0,0,0,1,fast_food clothes cafe convenience car_repair
+87,V6_pref,Preah Vihear,1.056,216.55,5,0,0,0,1,fast_food clothes cafe convenience car_repair
+87,V5.1_province,Preah Vihear,3.51,216.58,5,0,0,0,1,fast_food clothes cafe convenience car_repair
+87,V4_site,Preah Vihear,16.024,216.59,5,0,0,0,1,clothes cafe fast_food convenience car_repair
+88,V6,Prey Veng,0.861,216.59,5,0,0,1,1,convenience fast_food clothes cafe car_repair
+88,V6_pref,Prey Veng,0.785,216.59,5,0,0,1,1,convenience fast_food clothes cafe car_repair
+88,V5.1_province,Prey Veng,3.319,216.59,5,0,0,1,1,convenience fast_food clothes cafe car_repair
+88,V4_site,Prey Veng,22.227,216.59,5,0,0,1,1,convenience fast_food clothes cafe car_repair
+89,V6,Pursat,0.859,216.59,5,0,0,0,1,convenience fast_food clothes cafe car_repair
+89,V6_pref,Pursat,0.778,216.59,5,0,0,0,1,convenience fast_food clothes cafe car_repair
+89,V5.1_province,Pursat,3.31,216.59,5,0,0,0,1,fast_food clothes cafe convenience car_repair
+89,V4_site,Pursat,20.699,216.6,5,0,0,0,1,fast_food cafe clothes convenience restaurant
+90,V6,Ratanak Kiri,0.834,216.6,5,0,0,1,1,fast_food clothes cafe convenience restaurant
+90,V6_pref,Ratanak Kiri,0.779,216.6,5,0,0,1,1,fast_food clothes restaurant cafe convenience
+90,V5.1_province,Ratanak Kiri,3.524,216.59,5,0,0,1,1,fast_food clothes cafe convenience car_repair
+90,V4_site,Ratanak Kiri,22.56,216.6,5,0,0,1,1,fast_food clothes cafe convenience restaurant
+91,V6,Siem Reap,0.804,216.6,5,0,0,1,1,clothes fast_food cafe convenience car_repair
+91,V6_pref,Siem Reap,0.755,216.6,5,0,0,1,1,clothes fast_food cafe convenience car_repair
+91,V5.1_province,Siem Reap,28.515,216.59,5,0,0,1,1,clothes fast_food cafe convenience car_repair
+91,V4_site,Siem Reap,38.083,216.6,5,0,0,1,1,clothes fast_food cafe convenience car_repair
+92,V6,Preah Sihanouk,0.835,216.6,5,0,0,1,1,car_repair fast_food clothes cafe convenience
+92,V6_pref,Preah Sihanouk,0.798,216.6,5,0,0,1,1,car_repair fast_food clothes cafe convenience
+92,V5.1_province,Preah Sihanouk,30.082,216.6,5,0,0,1,1,fast_food clothes cafe car_repair convenience
+92,V4_site,Preah Sihanouk,38.957,216.6,5,0,0,1,1,convenience clothes fast_food cafe car_repair
+93,V6,Stung Treng,0.924,216.6,5,0,0,0,1,fast_food clothes cafe convenience car_repair
+93,V6_pref,Stung Treng,0.766,216.6,5,0,0,0,1,fast_food clothes cafe convenience car_repair
+93,V5.1_province,Stung Treng,3.078,216.6,5,0,0,0,1,fast_food clothes cafe convenience car_repair
+93,V4_site,Stung Treng,23.352,216.62,5,0,0,0,1,clothes cafe fast_food convenience restaurant
+94,V6,Svay Rieng,0.99,216.62,5,0,0,0,1,fast_food clothes cafe convenience car_repair
+94,V6_pref,Svay Rieng,0.846,216.62,5,0,0,0,1,fast_food clothes cafe convenience car_repair
+94,V5.1_province,Svay Rieng,11.174,216.6,5,0,0,0,1,fast_food clothes cafe convenience car_repair
+94,V4_site,Svay Rieng,22.434,216.61,5,0,0,0,1,fast_food clothes cafe convenience car_repair
+95,V6,Takeo,0.789,216.61,5,0,0,0,1,fast_food clothes cafe convenience car_repair
+95,V6_pref,Takeo,0.747,216.61,5,0,0,0,1,fast_food clothes cafe convenience car_repair
+95,V5.1_province,Takeo,10.904,216.6,5,0,0,0,1,fast_food clothes cafe convenience car_repair
+95,V4_site,Takeo,18.792,216.61,5,0,0,0,1,fast_food clothes cafe convenience car_repair
+96,V6,Oddar Meanchey,0.826,216.61,5,0,0,1,1,cafe fast_food clothes convenience car_repair
+96,V6_pref,Oddar Meanchey,0.864,216.61,5,0,0,1,1,cafe fast_food clothes convenience car_repair
+96,V5.1_province,Oddar Meanchey,2.54,216.61,5,0,0,1,1,cafe fast_food clothes convenience car_repair
+96,V4_site,Oddar Meanchey,18.879,216.61,5,0,0,1,1,cafe fast_food clothes convenience car_repair
+97,V6,Kep,0.831,216.61,5,0,0,1,1,fast_food clothes restaurant cafe convenience
+97,V6_pref,Kep,0.776,216.61,5,0,0,1,1,restaurant fast_food clothes cafe convenience
+97,V5.1_province,Kep,3.378,216.61,5,0,0,1,1,fast_food clothes cafe convenience restaurant
+97,V4_site,Kep,20.401,216.62,5,0,0,1,1,fast_food clothes cafe convenience restaurant
+98,V6,Pailin,0.945,216.62,5,0,0,0,1,fast_food clothes cafe convenience car_repair
+98,V6_pref,Pailin,0.789,216.62,5,0,0,0,1,fast_food clothes cafe convenience car_repair
+98,V5.1_province,Pailin,2.41,216.62,5,0,0,0,1,fast_food clothes cafe convenience car_repair
+98,V4_site,Pailin,18.873,216.63,5,0,0,0,1,fast_food clothes cafe convenience car_repair
+99,V6,Tboung Khmum,0.781,216.63,5,0,0,0,1,fast_food clothes cafe convenience car_repair
+99,V6_pref,Tboung Khmum,0.762,216.63,5,0,0,0,1,fast_food clothes cafe convenience car_repair
+99,V5.1_province,Tboung Khmum,3.837,216.62,5,0,0,0,1,fast_food clothes cafe convenience car_repair
+99,V4_site,Tboung Khmum,16.595,216.62,5,0,0,0,1,fast_food clothes cafe convenience car_repair
+100,V6,Banteay Meanchey,0.86,216.62,5,0,0,1,1,convenience fast_food clothes cafe car_repair
+100,V6_pref,Banteay Meanchey,0.838,216.62,5,0,0,1,1,convenience fast_food clothes cafe car_repair
+100,V5.1_province,Banteay Meanchey,11.775,216.62,5,0,0,1,1,convenience fast_food clothes cafe car_repair
+100,V4_site,Banteay Meanchey,45.066,216.65,5,0,0,1,1,convenience clothes cafe fast_food restaurant
+101,V6,Battambang,0.932,216.65,5,0,0,0,1,convenience fast_food clothes cafe car_repair
+101,V6_pref,Battambang,1.211,216.65,5,0,0,0,1,convenience fast_food clothes cafe car_repair
+101,V5.1_province,Battambang,16.196,216.65,5,0,0,0,1,fast_food clothes cafe convenience car_repair
+101,V4_site,Battambang,31.83,216.65,5,0,0,0,1,fast_food clothes convenience cafe car_repair
+102,V6,Kampong Cham,0.92,216.65,5,0,0,1,1,fast_food restaurant clothes cafe convenience
+102,V6_pref,Kampong Cham,0.905,216.65,5,0,0,1,1,fast_food restaurant clothes cafe convenience
+102,V5.1_province,Kampong Cham,6.916,216.65,5,0,0,1,1,fast_food clothes cafe convenience car_repair
+102,V4_site,Kampong Cham,28.617,216.66,5,0,0,1,1,fast_food clothes cafe convenience car_repair
+103,V6,Kampong Chhnang,0.87,216.66,5,0,0,1,1,clothes fast_food cafe convenience car_repair
+103,V6_pref,Kampong Chhnang,0.82,216.66,5,0,0,1,1,clothes fast_food cafe convenience car_repair
+103,V5.1_province,Kampong Chhnang,3.803,216.66,5,0,0,1,1,clothes fast_food cafe convenience car_repair
+103,V4_site,Kampong Chhnang,25.199,216.66,5,0,0,1,1,clothes cafe fast_food convenience restaurant
+104,V6,Kampong Speu,0.856,216.66,5,0,0,1,1,car_repair fast_food clothes cafe convenience
+104,V6_pref,Kampong Speu,0.828,216.66,5,0,0,1,1,car_repair fast_food clothes cafe convenience
+104,V5.1_province,Kampong Speu,18.911,216.66,5,0,0,1,1,fast_food clothes cafe car_repair convenience
+104,V4_site,Kampong Speu,28.337,216.67,5,0,0,1,1,fast_food clothes cafe car_repair convenience
+105,V6,Kampong Thom,0.866,216.67,5,0,0,0,1,fast_food clothes cafe convenience car_repair
+105,V6_pref,Kampong Thom,0.837,216.67,5,0,0,0,1,fast_food clothes cafe convenience car_repair
+105,V5.1_province,Kampong Thom,4.303,216.67,5,0,0,0,1,fast_food clothes cafe convenience car_repair
+105,V4_site,Kampong Thom,22.376,216.67,5,0,0,0,1,fast_food cafe clothes convenience restaurant
+106,V6,Kampot,0.856,216.67,5,0,0,0,1,fast_food clothes cafe convenience car_repair
+106,V6_pref,Kampot,0.828,216.67,5,0,0,0,1,fast_food clothes cafe convenience car_repair
+106,V5.1_province,Kampot,13.126,216.67,5,0,0,0,1,fast_food clothes cafe convenience car_repair
+106,V4_site,Kampot,34.284,216.67,5,0,0,0,1,clothes cafe fast_food convenience restaurant
+107,V6,Kandal,0.844,216.67,5,0,0,1,1,bar fast_food clothes cafe convenience
+107,V6_pref,Kandal,0.819,216.67,5,0,0,1,1,bar fast_food clothes cafe convenience
+107,V5.1_province,Kandal,25.983,216.67,5,0,0,1,1,fast_food clothes cafe convenience bar
+107,V4_site,Kandal,33.262,216.67,5,0,0,1,1,fast_food clothes cafe convenience bar
+108,V6,Koh Kong,0.86,216.67,5,0,0,1,1,cafe fast_food clothes convenience car_repair
+108,V6_pref,Koh Kong,0.816,216.67,5,0,0,1,1,cafe fast_food clothes convenience car_repair
+108,V5.1_province,Koh Kong,4.273,216.67,5,0,0,1,1,cafe fast_food clothes convenience car_repair
+108,V4_site,Koh Kong,27.809,216.68,5,0,0,1,1,cafe fast_food clothes convenience car_repair
+109,V6,Kratie,0.844,216.68,5,0,0,1,1,restaurant fast_food clothes cafe convenience
+109,V6_pref,Kratie,0.802,216.68,5,0,0,1,1,restaurant fast_food clothes cafe convenience
+109,V5.1_province,Kratie,3.636,216.68,5,0,0,1,1,fast_food clothes cafe restaurant convenience
+109,V4_site,Kratie,23.897,216.68,5,0,0,1,1,restaurant cafe fast_food clothes convenience
+110,V6,Mondul Kiri,0.849,216.68,5,0,0,0,1,fast_food clothes cafe convenience car_repair
+110,V6_pref,Mondul Kiri,0.805,216.68,5,0,0,0,1,fast_food clothes cafe convenience car_repair
+110,V5.1_province,Mondul Kiri,3.299,216.68,5,0,0,0,1,fast_food clothes cafe convenience car_repair
+110,V4_site,Mondul Kiri,24.071,216.69,5,0,0,0,1,clothes cafe fast_food convenience restaurant
+111,V6,Phnom Penh,0.884,216.69,5,0,0,1,1,pharmacy fast_food clothes cafe convenience
+111,V6_pref,Phnom Penh,0.993,216.69,5,0,0,1,1,pharmacy fast_food clothes cafe convenience
+111,V5.1_province,Phnom Penh,205.963,216.68,5,0,0,0,1,fast_food clothes cafe convenience car_repair
+111,V4_site,Phnom Penh,158.645,216.68,5,0,0,0,1,fast_food clothes convenience cafe car_repair
+112,V6,Preah Vihear,0.877,216.68,5,0,0,1,1,convenience fast_food clothes cafe car_repair
+112,V6_pref,Preah Vihear,0.828,216.68,5,0,0,1,1,convenience fast_food clothes cafe car_repair
+112,V5.1_province,Preah Vihear,3.52,216.69,5,0,0,1,1,convenience fast_food clothes cafe car_repair
+112,V4_site,Preah Vihear,21.154,216.69,5,0,0,1,1,convenience fast_food clothes cafe car_repair
+113,V6,Prey Veng,1.071,216.69,5,0,0,0,1,convenience fast_food clothes cafe car_repair
+113,V6_pref,Prey Veng,0.818,216.69,5,0,0,0,1,convenience fast_food clothes cafe car_repair
+113,V5.1_province,Prey Veng,3.445,216.69,5,0,0,0,1,fast_food clothes cafe convenience car_repair
+113,V4_site,Prey Veng,25.788,216.7,5,0,0,0,1,fast_food clothes cafe convenience car_repair
+114,V6,Pursat,0.887,216.7,5,0,0,1,1,fast_food restaurant clothes cafe convenience
+114,V6_pref,Pursat,0.955,216.7,5,0,0,1,1,fast_food restaurant clothes cafe convenience
+114,V5.1_province,Pursat,3.329,216.7,5,0,0,1,1,fast_food clothes cafe convenience car_repair
+114,V4_site,Pursat,23.937,216.7,5,0,0,1,1,fast_food cafe clothes convenience restaurant
+115,V6,Ratanak Kiri,0.851,216.7,5,0,0,1,1,clothes fast_food cafe convenience car_repair
+115,V6_pref,Ratanak Kiri,0.839,216.7,5,0,0,1,1,clothes fast_food cafe convenience car_repair
+115,V5.1_province,Ratanak Kiri,3.729,216.7,5,0,0,1,1,clothes fast_food cafe convenience car_repair
+115,V4_site,Ratanak Kiri,24.558,216.7,5,0,0,1,1,clothes fast_food cafe convenience car_repair
+116,V6,Siem Reap,0.862,216.7,5,0,0,1,1,car_repair fast_food clothes cafe convenience
+116,V6_pref,Siem Reap,0.843,216.7,5,0,0,1,1,car_repair fast_food clothes cafe convenience
+116,V5.1_province,Siem Reap,27.899,216.69,5,0,0,1,1,fast_food clothes cafe car_repair convenience
+116,V4_site,Siem Reap,44.316,216.69,5,0,0,1,1,clothes fast_food car_repair cafe convenience
+117,V6,Preah Sihanouk,0.855,216.69,5,0,0,0,1,fast_food clothes cafe convenience car_repair
+117,V6_pref,Preah Sihanouk,0.802,216.69,5,0,0,0,1,fast_food clothes cafe convenience car_repair
+117,V5.1_province,Preah Sihanouk,30.446,216.69,5,0,0,0,1,fast_food clothes cafe convenience car_repair
+117,V4_site,Preah Sihanouk,42.252,216.7,5,0,0,0,1,convenience clothes fast_food cafe car_repair
+118,V6,Stung Treng,0.931,216.7,5,0,0,0,1,fast_food clothes cafe convenience car_repair
+118,V6_pref,Stung Treng,0.813,216.7,5,0,0,0,1,fast_food clothes cafe convenience car_repair
+118,V5.1_province,Stung Treng,3.139,216.7,5,0,0,0,1,fast_food clothes cafe convenience car_repair
+118,V4_site,Stung Treng,33.717,216.7,5,0,0,0,1,cafe clothes fast_food convenience restaurant
+119,V6,Svay Rieng,1.419,216.7,5,0,0,1,1,bar fast_food clothes cafe convenience
+119,V6_pref,Svay Rieng,1.162,216.7,5,0,0,1,1,bar fast_food clothes cafe convenience
+119,V5.1_province,Svay Rieng,14.184,216.69,5,0,0,1,1,fast_food clothes cafe convenience bar
+119,V4_site,Svay Rieng,28.865,216.69,5,0,0,1,1,fast_food clothes cafe convenience bar
+120,V6,Takeo,0.925,216.69,5,0,0,1,1,cafe fast_food clothes convenience car_repair
+120,V6_pref,Takeo,0.85,216.69,5,0,0,1,1,cafe fast_food clothes convenience car_repair
+120,V5.1_province,Takeo,12.008,216.69,5,0,0,1,1,cafe fast_food clothes convenience car_repair
+120,V4_site,Takeo,28.353,216.69,5,0,0,1,1,cafe fast_food clothes convenience car_repair
+121,V6,Oddar Meanchey,1.104,216.69,5,0,0,1,1,restaurant fast_food clothes cafe convenience
+121,V6_pref,Oddar Meanchey,0.855,216.69,5,0,0,1,1,restaurant fast_food clothes cafe convenience
+121,V5.1_province,Oddar Meanchey,2.828,216.69,5,0,0,1,1,fast_food clothes cafe restaurant convenience
+121,V4_site,Oddar Meanchey,29.744,216.69,5,0,0,1,1,fast_food clothes cafe restaurant convenience
+122,V6,Kep,0.909,216.69,5,0,0,0,1,fast_food clothes cafe convenience car_repair
+122,V6_pref,Kep,0.869,216.69,5,0,0,0,1,fast_food clothes cafe convenience car_repair
+122,V5.1_province,Kep,3.48,216.69,5,0,0,0,1,fast_food clothes cafe convenience car_repair
+122,V4_site,Kep,26.597,216.7,5,0,0,0,1,fast_food clothes cafe convenience car_repair
+123,V6,Pailin,1.039,216.7,5,0,0,1,1,pharmacy fast_food clothes cafe convenience
+123,V6_pref,Pailin,0.865,216.7,5,0,0,1,1,pharmacy fast_food clothes cafe convenience
+123,V5.1_province,Pailin,3.181,216.7,5,0,0,0,1,fast_food clothes cafe convenience car_repair
+123,V4_site,Pailin,26.752,216.7,5,0,0,0,1,fast_food clothes cafe convenience car_repair
+124,V6,Tboung Khmum,0.912,216.7,5,0,0,1,1,convenience fast_food clothes cafe car_repair
+124,V6_pref,Tboung Khmum,0.874,216.7,5,0,0,1,1,convenience fast_food clothes cafe car_repair
+124,V5.1_province,Tboung Khmum,4.074,216.69,5,0,0,1,1,convenience fast_food clothes cafe car_repair
+124,V4_site,Tboung Khmum,26.457,216.69,5,0,0,1,1,convenience fast_food clothes cafe car_repair
+125,V6,Banteay Meanchey,0.949,216.69,5,0,0,0,1,convenience fast_food clothes cafe car_repair
+125,V6_pref,Banteay Meanchey,0.879,216.69,5,0,0,0,1,convenience fast_food clothes cafe car_repair
+125,V5.1_province,Banteay Meanchey,12.305,216.69,5,0,0,0,1,fast_food clothes cafe convenience car_repair
+125,V4_site,Banteay Meanchey,41.445,216.71,5,0,0,0,1,clothes convenience cafe restaurant fast_food
+126,V6,Battambang,0.941,216.71,5,0,0,1,1,fast_food restaurant clothes cafe convenience
+126,V6_pref,Battambang,0.88,216.71,5,0,0,1,1,fast_food restaurant clothes cafe convenience
+126,V5.1_province,Battambang,16.723,216.71,5,0,0,1,1,fast_food clothes cafe convenience car_repair
+126,V4_site,Battambang,32.725,216.71,5,0,0,1,1,fast_food clothes convenience cafe car_repair
+127,V6,Kampong Cham,0.906,216.71,5,0,0,1,1,clothes fast_food cafe convenience car_repair
+127,V6_pref,Kampong Cham,0.953,216.71,5,0,0,1,1,clothes fast_food cafe convenience car_repair
+127,V5.1_province,Kampong Cham,6.17,216.71,5,0,0,1,1,clothes fast_food cafe convenience car_repair
+127,V4_site,Kampong Cham,30.388,216.71,5,0,0,1,1,clothes fast_food cafe convenience car_repair
+128,V6,Kampong Chhnang,0.927,216.71,5,0,0,1,1,car_repair fast_food clothes cafe convenience
+128,V6_pref,Kampong Chhnang,0.862,216.71,5,0,0,1,1,car_repair fast_food clothes cafe convenience
+128,V5.1_province,Kampong Chhnang,3.65,216.71,5,0,0,1,1,car_repair fast_food clothes cafe convenience
+128,V4_site,Kampong Chhnang,29.186,216.71,5,0,0,1,1,clothes cafe car_repair fast_food convenience
+129,V6,Kampong Speu,0.908,216.71,5,0,0,0,1,fast_food clothes cafe convenience car_repair
+129,V6_pref,Kampong Speu,0.863,216.71,5,0,0,1,1,guest_house fast_food clothes cafe convenience
+129,V5.1_province,Kampong Speu,20.234,216.71,5,0,0,0,1,fast_food clothes cafe convenience car_repair
+129,V4_site,Kampong Speu,30.999,216.71,5,0,0,0,1,fast_food clothes cafe convenience car_repair
+130,V6,Kampong Thom,0.909,216.71,5,0,0,0,1,fast_food clothes cafe convenience car_repair
+130,V6_pref,Kampong Thom,0.857,216.71,5,0,0,0,1,fast_food clothes cafe convenience car_repair
+130,V5.1_province,Kampong Thom,4.364,216.71,5,0,0,0,1,fast_food clothes cafe convenience car_repair
+130,V4_site,Kampong Thom,23.094,216.71,5,0,0,0,1,cafe fast_food clothes restaurant convenience
+131,V6,Kampot,0.89,216.71,5,0,0,1,1,bar fast_food clothes cafe convenience
+131,V6_pref,Kampot,0.835,216.71,5,0,0,1,1,bar fast_food clothes cafe convenience
+131,V5.1_province,Kampot,14.019,216.7,5,0,0,1,1,fast_food clothes cafe convenience bar
+131,V4_site,Kampot,37.665,216.7,5,0,0,1,1,cafe clothes bar fast_food restaurant
+132,V6,Kandal,0.929,216.7,5,0,0,1,1,cafe fast_food clothes convenience car_repair
+132,V6_pref,Kandal,0.872,216.7,5,0,0,1,1,cafe fast_food clothes convenience car_repair
+132,V5.1_province,Kandal,26.965,216.7,5,0,0,1,1,cafe fast_food clothes convenience car_repair
+132,V4_site,Kandal,37.846,216.7,5,0,0,1,1,cafe fast_food clothes convenience car_repair
+133,V6,Koh Kong,0.998,216.7,5,0,0,1,1,restaurant fast_food clothes cafe convenience
+133,V6_pref,Koh Kong,0.897,216.7,5,0,0,1,1,restaurant fast_food clothes cafe convenience
+133,V5.1_province,Koh Kong,5.218,216.7,5,0,0,1,1,restaurant fast_food clothes cafe convenience
+133,V4_site,Koh Kong,37.488,216.71,5,0,0,1,1,restaurant fast_food clothes cafe convenience
+134,V6,Kratie,1.183,216.71,5,0,0,0,1,fast_food clothes cafe convenience car_repair
+134,V6_pref,Kratie,0.882,216.71,5,0,0,0,1,fast_food clothes cafe convenience guest_house
+134,V5.1_province,Kratie,4.298,216.71,5,0,0,0,1,fast_food clothes cafe convenience car_repair
+134,V4_site,Kratie,27.684,216.71,5,0,0,0,1,cafe fast_food clothes restaurant convenience
+135,V6,Mondul Kiri,1.244,216.71,5,0,0,1,1,pharmacy fast_food clothes cafe convenience
+135,V6_pref,Mondul Kiri,0.947,216.71,5,0,0,1,1,pharmacy fast_food clothes cafe convenience
+135,V5.1_province,Mondul Kiri,3.981,216.71,5,0,0,1,1,fast_food clothes cafe convenience pharmacy
+135,V4_site,Mondul Kiri,27.367,216.71,5,0,0,0,1,cafe clothes fast_food restaurant convenience
+136,V6,Phnom Penh,0.931,216.71,5,0,0,1,1,convenience fast_food clothes cafe car_repair
+136,V6_pref,Phnom Penh,1.087,216.71,5,0,0,1,1,convenience fast_food clothes cafe car_repair
+136,V5.1_province,Phnom Penh,243.532,216.71,5,0,0,1,1,convenience fast_food clothes cafe car_repair
+136,V4_site,Phnom Penh,202.913,216.7,5,0,0,1,1,convenience fast_food clothes car_repair cafe
+137,V6,Preah Vihear,0.963,216.7,5,0,0,0,1,convenience fast_food clothes cafe car_repair
+137,V6_pref,Preah Vihear,0.883,216.7,5,0,0,0,1,convenience fast_food clothes cafe car_repair
+137,V5.1_province,Preah Vihear,3.644,216.7,5,0,0,0,1,fast_food clothes cafe convenience car_repair
+137,V4_site,Preah Vihear,24.342,216.71,5,0,0,0,1,fast_food clothes cafe convenience car_repair
+138,V6,Prey Veng,1.029,216.71,5,0,0,1,1,fast_food restaurant clothes cafe convenience
+138,V6_pref,Prey Veng,0.928,216.71,5,0,0,1,1,fast_food restaurant clothes cafe convenience
+138,V5.1_province,Prey Veng,3.64,216.71,5,0,0,1,1,fast_food clothes cafe convenience car_repair
+138,V4_site,Prey Veng,28.562,216.72,5,0,0,1,1,fast_food clothes cafe convenience car_repair
+139,V6,Pursat,0.907,216.72,5,0,0,1,1,clothes fast_food cafe convenience car_repair
+139,V6_pref,Pursat,0.896,216.72,5,0,0,1,1,clothes fast_food cafe convenience car_repair
+139,V5.1_province,Pursat,3.481,216.72,5,0,0,1,1,clothes fast_food cafe convenience car_repair
+139,V4_site,Pursat,26.113,216.72,5,0,0,1,1,clothes cafe fast_food convenience restaurant
+140,V6,Ratanak Kiri,0.93,216.72,5,0,0,1,1,car_repair fast_food clothes cafe convenience
+140,V6_pref,Ratanak Kiri,0.891,216.72,5,0,0,1,1,car_repair fast_food clothes cafe convenience
+140,V5.1_province,Ratanak Kiri,3.796,216.71,5,0,0,1,1,car_repair fast_food clothes cafe convenience
+140,V4_site,Ratanak Kiri,29.358,216.72,5,0,0,1,1,car_repair fast_food clothes cafe convenience
+141,V6,Siem Reap,0.926,216.72,5,0,0,0,1,fast_food clothes cafe convenience car_repair
+141,V6_pref,Siem Reap,0.865,216.72,5,0,0,1,1,guest_house fast_food clothes cafe convenience
+141,V5.1_province,Siem Reap,30.495,216.72,5,0,0,0,1,fast_food clothes cafe convenience car_repair
+141,V4_site,Siem Reap,49.197,216.72,5,0,0,0,1,clothes fast_food convenience cafe car_repair
+142,V6,Preah Sihanouk,0.919,216.72,5,0,0,0,1,fast_food clothes cafe convenience car_repair
+142,V6_pref,Preah Sihanouk,0.87,216.72,5,0,0,0,1,fast_food clothes cafe convenience car_repair
+142,V5.1_province,Preah Sihanouk,31.937,216.72,5,0,0,0,1,fast_food clothes cafe convenience car_repair
+142,V4_site,Preah Sihanouk,49.595,216.72,5,0,0,0,1,convenience clothes fast_food cafe car_repair
+143,V6,Stung Treng,1.5,216.72,5,0,0,1,1,bar fast_food clothes cafe convenience
+143,V6_pref,Stung Treng,0.968,216.72,5,0,0,1,1,bar fast_food clothes cafe convenience
+143,V5.1_province,Stung Treng,3.984,216.72,5,0,0,1,1,fast_food clothes cafe convenience bar
+143,V4_site,Stung Treng,28.723,216.72,5,0,0,1,1,cafe bar clothes fast_food restaurant
+144,V6,Svay Rieng,0.943,216.72,5,0,0,1,1,cafe fast_food clothes convenience car_repair
+144,V6_pref,Svay Rieng,0.873,216.72,5,0,0,1,1,cafe fast_food clothes convenience car_repair
+144,V5.1_province,Svay Rieng,16.733,216.71,5,0,0,1,1,cafe fast_food clothes convenience car_repair
+144,V4_site,Svay Rieng,32.05,216.71,5,0,0,1,1,cafe fast_food clothes convenience car_repair
+145,V6,Takeo,0.941,216.71,5,0,0,1,1,restaurant fast_food clothes cafe convenience
+145,V6_pref,Takeo,1.086,216.71,5,0,0,1,1,restaurant fast_food clothes cafe convenience
+145,V5.1_province,Takeo,15.639,216.71,5,0,0,1,1,restaurant fast_food clothes cafe convenience
+145,V4_site,Takeo,29.588,216.71,5,0,0,1,1,restaurant fast_food clothes cafe convenience
+146,V6,Oddar Meanchey,0.947,216.71,5,0,0,0,1,fast_food clothes cafe convenience car_repair
+146,V6_pref,Oddar Meanchey,0.876,216.71,5,0,0,0,1,fast_food clothes cafe convenience guest_house
+146,V5.1_province,Oddar Meanchey,3.025,216.71,5,0,0,0,1,fast_food clothes cafe convenience car_repair
+146,V4_site,Oddar Meanchey,23.678,216.71,5,0,0,0,1,fast_food clothes cafe convenience car_repair
+147,V6,Kep,1.026,216.71,5,0,0,1,1,pharmacy fast_food clothes cafe convenience
+147,V6_pref,Kep,0.873,216.71,5,0,0,1,1,pharmacy fast_food clothes cafe convenience
+147,V5.1_province,Kep,3.483,216.71,5,0,0,1,1,fast_food clothes cafe convenience pharmacy
+147,V4_site,Kep,24.906,216.72,5,0,0,1,1,fast_food clothes cafe convenience pharmacy
+148,V6,Pailin,0.949,216.72,5,0,0,1,1,convenience fast_food clothes cafe car_repair
+148,V6_pref,Pailin,0.894,216.72,5,0,0,1,1,convenience fast_food clothes cafe car_repair
+148,V5.1_province,Pailin,2.603,216.72,5,0,0,1,1,convenience fast_food clothes cafe car_repair
+148,V4_site,Pailin,30.257,216.72,5,0,0,1,1,convenience fast_food clothes cafe car_repair
+149,V6,Tboung Khmum,1.06,216.72,5,0,0,0,1,convenience fast_food clothes cafe car_repair
+149,V6_pref,Tboung Khmum,1.032,216.72,5,0,0,0,1,convenience fast_food clothes cafe car_repair
+149,V5.1_province,Tboung Khmum,5.213,216.72,5,0,0,0,1,fast_food clothes cafe convenience car_repair
+149,V4_site,Tboung Khmum,31.639,216.72,5,0,0,0,1,fast_food clothes cafe convenience car_repair
+150,V6,Banteay Meanchey,0.954,216.72,5,0,0,1,1,fast_food restaurant clothes cafe convenience
+150,V6_pref,Banteay Meanchey,0.88,216.72,5,0,0,1,1,fast_food restaurant clothes cafe convenience
+150,V5.1_province,Banteay Meanchey,13.037,216.72,5,0,0,1,1,fast_food clothes cafe convenience car_repair
+150,V4_site,Banteay Meanchey,32.466,216.72,5,0,0,1,1,fast_food clothes convenience cafe restaurant
+151,V6,Battambang,1.145,216.72,5,0,0,1,1,clothes fast_food cafe convenience car_repair
+151,V6_pref,Battambang,0.938,216.72,5,0,0,1,1,clothes fast_food cafe convenience car_repair
+151,V5.1_province,Battambang,17.889,216.72,5,0,0,1,1,clothes fast_food cafe convenience car_repair
+151,V4_site,Battambang,35.977,216.72,5,0,0,1,1,clothes fast_food convenience cafe bar
+152,V6,Kampong Cham,0.909,216.72,5,0,0,1,1,car_repair fast_food clothes cafe convenience
+152,V6_pref,Kampong Cham,0.852,216.72,5,0,0,1,1,car_repair fast_food clothes cafe convenience
+152,V5.1_province,Kampong Cham,5.873,216.72,5,0,0,1,1,car_repair fast_food clothes cafe convenience
+152,V4_site,Kampong Cham,30.222,216.72,5,0,0,1,1,fast_food car_repair clothes cafe bar
+153,V6,Kampong Chhnang,0.912,216.72,5,0,0,1,1,guest_house fast_food clothes cafe convenience
+153,V6_pref,Kampong Chhnang,0.873,216.72,5,0,0,1,1,guest_house fast_food clothes cafe convenience
+153,V5.1_province,Kampong Chhnang,3.661,216.72,5,0,0,0,1,fast_food clothes cafe convenience car_repair
+153,V4_site,Kampong Chhnang,29.342,216.72,5,0,0,0,1,clothes cafe restaurant fast_food convenience
+154,V6,Kampong Speu,1.022,216.72,5,0,0,0,1,fast_food clothes cafe convenience car_repair
+154,V6_pref,Kampong Speu,0.967,216.72,5,0,0,0,1,fast_food clothes cafe convenience car_repair
+154,V5.1_province,Kampong Speu,26.269,216.72,5,0,0,0,1,fast_food clothes cafe convenience car_repair
+154,V4_site,Kampong Speu,32.02,216.72,5,0,0,0,1,fast_food clothes cafe convenience car_repair
+155,V6,Kampong Thom,0.95,216.72,5,0,0,1,1,bar fast_food clothes cafe convenience
+155,V6_pref,Kampong Thom,1.278,216.72,5,0,0,1,1,bar fast_food clothes cafe convenience
+155,V5.1_province,Kampong Thom,5.742,216.72,5,0,0,1,1,fast_food clothes bar cafe convenience
+155,V4_site,Kampong Thom,28.122,216.72,5,0,0,1,1,cafe bar fast_food clothes restaurant
+156,V6,Kampot,0.942,216.72,5,0,0,1,1,cafe fast_food clothes convenience car_repair
+156,V6_pref,Kampot,1.198,216.72,5,0,0,1,1,cafe fast_food clothes convenience car_repair
+156,V5.1_province,Kampot,18.112,216.71,5,0,0,1,1,cafe fast_food clothes convenience car_repair
+156,V4_site,Kampot,50.387,216.71,5,0,0,1,1,cafe clothes fast_food restaurant bar
+157,V6,Kandal,1.394,216.71,5,0,0,1,1,restaurant fast_food clothes cafe convenience
+157,V6_pref,Kandal,1.374,216.71,5,0,0,1,1,restaurant fast_food clothes cafe convenience
+157,V5.1_province,Kandal,38.428,216.71,5,0,0,1,1,restaurant fast_food clothes cafe convenience
+157,V4_site,Kandal,38.767,216.71,5,0,0,1,1,restaurant fast_food clothes cafe convenience
+158,V6,Koh Kong,0.978,216.71,5,0,0,0,1,guest_house fast_food clothes cafe convenience
+158,V6_pref,Koh Kong,0.928,216.71,5,0,0,0,1,guest_house fast_food clothes cafe convenience
+158,V5.1_province,Koh Kong,4.759,216.71,5,0,0,0,1,fast_food clothes cafe convenience car_repair
+158,V4_site,Koh Kong,33.179,216.72,5,0,0,0,1,fast_food clothes cafe convenience car_repair
+159,V6,Kratie,0.969,216.72,5,0,0,1,1,pharmacy fast_food clothes cafe convenience
+159,V6_pref,Kratie,0.946,216.72,5,0,0,1,1,pharmacy fast_food clothes cafe convenience
+159,V5.1_province,Kratie,4.475,216.72,5,0,0,1,1,fast_food clothes cafe pharmacy convenience
+159,V4_site,Kratie,27.678,216.72,5,0,0,0,1,cafe fast_food restaurant clothes bar
+160,V6,Mondul Kiri,0.983,216.72,5,0,0,1,1,convenience fast_food clothes cafe car_repair
+160,V6_pref,Mondul Kiri,0.999,216.72,5,0,0,1,1,convenience fast_food clothes cafe car_repair
+160,V5.1_province,Mondul Kiri,3.525,216.72,5,0,0,1,1,convenience fast_food clothes cafe car_repair
+160,V4_site,Mondul Kiri,27.993,216.72,5,0,0,1,1,convenience cafe clothes restaurant fast_food
+161,V6,Phnom Penh,0.928,216.72,5,0,0,0,1,convenience fast_food clothes cafe car_repair
+161,V6_pref,Phnom Penh,0.885,216.72,5,0,0,0,1,convenience fast_food clothes cafe car_repair
+161,V5.1_province,Phnom Penh,241.666,216.72,5,0,0,0,1,fast_food clothes cafe convenience car_repair
+161,V4_site,Phnom Penh,169.528,216.72,5,0,0,0,1,fast_food convenience clothes car_repair cafe
+162,V6,Preah Vihear,0.998,216.72,5,0,0,1,1,fast_food restaurant clothes cafe convenience
+162,V6_pref,Preah Vihear,0.892,216.72,5,0,0,1,1,fast_food restaurant clothes cafe convenience
+162,V5.1_province,Preah Vihear,3.64,216.72,5,0,0,1,1,fast_food clothes cafe convenience car_repair
+162,V4_site,Preah Vihear,23.96,216.72,5,0,0,1,1,fast_food clothes cafe convenience car_repair
+163,V6,Prey Veng,1.138,216.72,5,0,0,1,1,clothes fast_food cafe convenience car_repair
+163,V6_pref,Prey Veng,0.934,216.72,5,0,0,1,1,clothes fast_food cafe convenience car_repair
+163,V5.1_province,Prey Veng,3.955,216.72,5,0,0,1,1,clothes fast_food cafe convenience car_repair
+163,V4_site,Prey Veng,30.853,216.72,5,0,0,1,1,clothes fast_food cafe convenience car_repair
+164,V6,Pursat,0.931,216.72,5,0,0,1,1,car_repair fast_food clothes cafe convenience
+164,V6_pref,Pursat,0.87,216.72,5,0,0,1,1,car_repair fast_food clothes cafe convenience
+164,V5.1_province,Pursat,3.727,216.72,5,0,0,1,1,car_repair fast_food clothes cafe convenience
+164,V4_site,Pursat,27.925,216.72,5,0,0,0,1,cafe fast_food convenience clothes restaurant
+165,V6,Ratanak Kiri,0.925,216.72,5,0,0,1,1,guest_house fast_food clothes cafe convenience
+165,V6_pref,Ratanak Kiri,0.877,216.72,5,0,0,1,1,guest_house fast_food clothes cafe convenience
+165,V5.1_province,Ratanak Kiri,3.772,216.72,5,0,0,0,1,fast_food clothes cafe convenience car_repair
+165,V4_site,Ratanak Kiri,30.011,216.73,5,0,0,0,1,fast_food clothes cafe convenience car_repair
+166,V6,Siem Reap,0.928,216.73,5,0,0,0,1,fast_food clothes cafe convenience car_repair
+166,V6_pref,Siem Reap,0.878,216.73,5,0,0,0,1,fast_food clothes cafe convenience car_repair
+166,V5.1_province,Siem Reap,28.918,216.72,5,0,0,0,1,fast_food clothes cafe convenience car_repair
+166,V4_site,Siem Reap,47.755,216.72,5,0,0,0,1,clothes fast_food convenience cafe car_repair
+167,V6,Preah Sihanouk,0.914,216.72,5,0,0,1,1,bar fast_food clothes cafe convenience
+167,V6_pref,Preah Sihanouk,0.869,216.72,5,0,0,1,1,bar fast_food clothes cafe convenience
+167,V5.1_province,Preah Sihanouk,30.511,216.72,5,0,0,1,1,fast_food clothes bar cafe convenience
+167,V4_site,Preah Sihanouk,46.678,216.71,5,0,0,1,1,convenience bar clothes fast_food cafe
+168,V6,Stung Treng,1.084,216.71,5,0,0,1,1,cafe fast_food clothes convenience car_repair
+168,V6_pref,Stung Treng,0.894,216.71,5,0,0,1,1,cafe fast_food clothes convenience car_repair
+168,V5.1_province,Stung Treng,3.939,216.71,5,0,0,1,1,cafe fast_food clothes convenience car_repair
+168,V4_site,Stung Treng,33.43,216.71,5,0,0,1,1,cafe clothes restaurant fast_food convenience
+169,V6,Svay Rieng,0.999,216.71,5,0,0,1,1,restaurant fast_food clothes cafe convenience
+169,V6_pref,Svay Rieng,0.834,216.71,5,0,0,1,1,restaurant fast_food clothes cafe convenience
+169,V5.1_province,Svay Rieng,12.624,216.71,5,0,0,1,1,restaurant fast_food clothes cafe convenience
+169,V4_site,Svay Rieng,26.764,216.71,5,0,0,1,1,restaurant fast_food clothes cafe convenience
+170,V6,Takeo,0.887,216.71,5,0,0,0,1,guest_house fast_food clothes cafe convenience
+170,V6_pref,Takeo,0.849,216.71,5,0,0,0,1,guest_house fast_food clothes cafe convenience
+170,V5.1_province,Takeo,10.859,216.72,5,0,0,0,1,fast_food clothes cafe convenience car_repair
+170,V4_site,Takeo,26.978,216.72,5,0,0,0,1,fast_food clothes cafe convenience car_repair
+171,V6,Oddar Meanchey,0.93,216.72,5,0,0,1,1,pharmacy fast_food clothes cafe convenience
+171,V6_pref,Oddar Meanchey,0.836,216.72,5,0,0,1,1,pharmacy fast_food clothes cafe convenience
+171,V5.1_province,Oddar Meanchey,2.595,216.72,5,0,0,1,1,fast_food clothes cafe pharmacy convenience
+171,V4_site,Oddar Meanchey,24.338,216.72,5,0,0,1,1,fast_food clothes cafe pharmacy convenience
+172,V6,Kep,0.884,216.72,5,0,0,1,1,convenience fast_food clothes cafe car_repair
+172,V6_pref,Kep,0.879,216.72,5,0,0,1,1,convenience fast_food clothes cafe car_repair
+172,V5.1_province,Kep,3.323,216.72,5,0,0,1,1,convenience fast_food clothes cafe car_repair
+172,V4_site,Kep,25.508,216.72,5,0,0,1,1,convenience fast_food clothes cafe car_repair
+173,V6,Pailin,0.915,216.72,5,0,0,0,1,convenience fast_food clothes cafe car_repair
+173,V6_pref,Pailin,0.836,216.72,5,0,0,0,1,convenience fast_food clothes cafe car_repair
+173,V5.1_province,Pailin,2.437,216.72,5,0,0,0,1,fast_food clothes cafe convenience car_repair
+173,V4_site,Pailin,23.966,216.72,5,0,0,0,1,fast_food clothes cafe convenience car_repair
+174,V6,Tboung Khmum,0.998,216.72,5,0,0,1,1,fast_food restaurant clothes cafe convenience
+174,V6_pref,Tboung Khmum,0.931,216.72,5,0,0,1,1,fast_food restaurant clothes cafe convenience
+174,V5.1_province,Tboung Khmum,3.683,216.72,5,0,0,1,1,fast_food clothes cafe convenience car_repair
+174,V4_site,Tboung Khmum,24.647,216.72,5,0,0,1,1,fast_food clothes cafe convenience car_repair
+175,V6,Banteay Meanchey,1.171,216.72,5,0,0,1,1,clothes fast_food cafe convenience car_repair
+175,V6_pref,Banteay Meanchey,1.007,216.72,5,0,0,1,1,clothes fast_food cafe convenience car_repair
+175,V5.1_province,Banteay Meanchey,11.964,216.71,5,0,0,1,1,clothes fast_food cafe convenience car_repair
+175,V4_site,Banteay Meanchey,51.853,216.75,5,0,0,1,1,clothes convenience restaurant cafe bar
+176,V6,Battambang,0.924,216.75,5,0,0,1,1,car_repair fast_food clothes cafe convenience
+176,V6_pref,Battambang,0.977,216.75,5,0,0,1,1,car_repair fast_food clothes cafe convenience
+176,V5.1_province,Battambang,15.446,216.74,5,0,0,1,1,car_repair fast_food clothes cafe convenience
+176,V4_site,Battambang,37.017,216.74,5,0,0,1,1,car_repair fast_food bar convenience clothes
+177,V6,Kampong Cham,0.916,216.74,5,0,0,1,1,guest_house fast_food clothes cafe convenience
+177,V6_pref,Kampong Cham,0.887,216.74,5,0,0,1,1,guest_house fast_food clothes cafe convenience
+177,V5.1_province,Kampong Cham,5.606,216.74,5,0,0,1,1,fast_food clothes cafe convenience guest_house
+177,V4_site,Kampong Cham,33.026,216.74,5,0,0,1,1,fast_food clothes cafe convenience guest_house
+178,V6,Kampong Chhnang,0.942,216.74,5,0,0,1,1,clinic fast_food clothes cafe convenience
+178,V6_pref,Kampong Chhnang,0.919,216.74,5,0,0,1,1,clinic fast_food clothes cafe convenience
+178,V5.1_province,Kampong Chhnang,3.653,216.74,5,0,0,0,1,fast_food clothes cafe convenience car_repair
+178,V4_site,Kampong Chhnang,30.236,216.75,5,0,0,0,1,fast_food clothes cafe convenience car_repair
+179,V6,Kampong Speu,0.926,216.75,5,0,0,1,1,bar fast_food clothes cafe convenience
+179,V6_pref,Kampong Speu,0.951,216.75,5,0,0,1,1,bar fast_food clothes cafe convenience
+179,V5.1_province,Kampong Speu,18.794,216.74,5,0,0,1,1,bar fast_food clothes cafe convenience
+179,V4_site,Kampong Speu,33.837,216.74,5,0,0,1,1,bar fast_food clothes cafe convenience
+180,V6,Kampong Thom,1.414,216.74,5,0,0,1,1,cafe fast_food clothes convenience car_repair
+180,V6_pref,Kampong Thom,1.721,216.74,5,0,0,1,1,cafe fast_food clothes convenience car_repair
+180,V5.1_province,Kampong Thom,4.871,216.74,5,0,0,1,1,cafe fast_food clothes convenience car_repair
+180,V4_site,Kampong Thom,31.06,216.74,5,0,0,1,1,cafe fast_food restaurant clothes bar
+181,V6,Kampot,0.921,216.74,5,0,0,1,1,restaurant fast_food clothes cafe convenience
+181,V6_pref,Kampot,0.908,216.74,5,0,0,1,1,restaurant fast_food clothes cafe convenience
+181,V5.1_province,Kampot,13.759,216.74,5,0,0,1,1,restaurant fast_food clothes cafe convenience
+181,V4_site,Kampot,45.223,216.75,5,0,0,1,1,restaurant cafe clothes fast_food bar
+182,V6,Kandal,1.011,216.75,5,0,0,0,1,guest_house fast_food clothes cafe convenience
+182,V6_pref,Kandal,0.912,216.75,5,0,0,1,1,hotel guest_house fast_food clothes cafe
+182,V5.1_province,Kandal,28.679,216.75,5,0,0,0,1,fast_food clothes cafe convenience car_repair
+182,V4_site,Kandal,46.538,216.75,5,0,0,0,1,fast_food clothes cafe convenience car_repair
+183,V6,Koh Kong,0.99,216.75,5,0,0,1,1,pharmacy fast_food clothes cafe convenience
+183,V6_pref,Koh Kong,0.917,216.75,5,0,0,1,1,pharmacy fast_food clothes cafe convenience
+183,V5.1_province,Koh Kong,4.528,216.75,5,0,0,1,1,pharmacy fast_food clothes cafe convenience
+183,V4_site,Koh Kong,35.641,216.76,5,0,0,1,1,pharmacy fast_food clothes cafe convenience
+184,V6,Kratie,0.984,216.76,5,0,0,1,1,convenience fast_food clothes cafe car_repair
+184,V6_pref,Kratie,0.997,216.76,5,0,0,1,1,convenience fast_food clothes cafe car_repair
+184,V5.1_province,Kratie,3.783,216.76,5,0,0,1,1,convenience fast_food clothes cafe car_repair
+184,V4_site,Kratie,30.081,216.76,5,0,0,1,1,convenience fast_food clothes cafe car_repair
+185,V6,Mondul Kiri,0.993,216.76,5,0,0,0,1,convenience fast_food clothes cafe car_repair
+185,V6_pref,Mondul Kiri,0.924,216.76,5,0,0,1,1,supermarket convenience fast_food clothes cafe
+185,V5.1_province,Mondul Kiri,3.441,216.75,5,0,0,0,1,fast_food clothes cafe convenience car_repair
+185,V4_site,Mondul Kiri,29.625,216.76,5,0,0,0,1,restaurant cafe bar clothes fast_food
+186,V6,Phnom Penh,0.971,216.76,5,0,0,1,1,fast_food restaurant clothes cafe convenience
+186,V6_pref,Phnom Penh,0.925,216.76,5,0,0,1,1,fast_food restaurant clothes cafe convenience
+186,V5.1_province,Phnom Penh,218.173,216.76,5,0,0,1,1,fast_food clothes cafe convenience car_repair
+186,V4_site,Phnom Penh,180.106,216.76,5,0,0,1,1,fast_food car_repair convenience clothes pharmacy
+187,V6,Preah Vihear,0.974,216.76,5,0,0,1,1,clothes fast_food cafe convenience car_repair
+187,V6_pref,Preah Vihear,0.93,216.76,5,0,0,1,1,clothes fast_food cafe convenience car_repair
+187,V5.1_province,Preah Vihear,3.718,216.76,5,0,0,1,1,clothes fast_food cafe convenience car_repair
+187,V4_site,Preah Vihear,27.925,216.76,5,0,0,1,1,clothes fast_food cafe convenience car_repair
+188,V6,Prey Veng,0.978,216.76,5,0,0,1,1,car_repair fast_food clothes cafe convenience
+188,V6_pref,Prey Veng,0.951,216.76,5,0,0,1,1,car_repair fast_food clothes cafe convenience
+188,V5.1_province,Prey Veng,3.624,216.76,5,0,0,1,1,car_repair fast_food clothes cafe convenience
+188,V4_site,Prey Veng,31.928,216.76,5,0,0,1,1,car_repair fast_food clothes cafe convenience
+189,V6,Pursat,0.988,216.76,5,0,0,1,1,guest_house fast_food clothes cafe convenience
+189,V6_pref,Pursat,0.889,216.76,5,0,0,1,1,guest_house fast_food clothes cafe convenience
+189,V5.1_province,Pursat,3.422,216.76,5,0,0,1,1,fast_food clothes cafe convenience guest_house
+189,V4_site,Pursat,30.186,216.76,5,0,0,0,1,cafe convenience restaurant fast_food clothes
+190,V6,Ratanak Kiri,0.998,216.76,5,0,0,1,1,clinic fast_food clothes cafe convenience
+190,V6_pref,Ratanak Kiri,0.917,216.76,5,0,0,1,1,clinic fast_food clothes cafe convenience
+190,V5.1_province,Ratanak Kiri,3.522,216.76,5,0,0,0,1,fast_food clothes cafe convenience car_repair
+190,V4_site,Ratanak Kiri,30.443,216.77,5,0,0,0,1,fast_food clothes cafe convenience car_repair
+191,V6,Siem Reap,0.919,216.77,5,0,0,1,1,bar fast_food clothes cafe convenience
+191,V6_pref,Siem Reap,0.884,216.77,5,0,0,1,1,bar fast_food clothes cafe convenience
+191,V5.1_province,Siem Reap,28.879,216.76,5,0,0,1,1,bar fast_food clothes cafe convenience
+191,V4_site,Siem Reap,51.271,216.76,5,0,0,1,1,bar clothes fast_food convenience car_repair
+192,V6,Preah Sihanouk,0.955,216.76,5,0,0,1,1,cafe fast_food clothes convenience car_repair
+192,V6_pref,Preah Sihanouk,1.057,216.76,5,0,0,1,1,cafe fast_food clothes convenience car_repair
+192,V5.1_province,Preah Sihanouk,30.378,216.76,5,0,0,1,1,cafe fast_food clothes convenience car_repair
+192,V4_site,Preah Sihanouk,49.24,216.76,5,0,0,1,1,convenience cafe clothes fast_food bar
+193,V6,Stung Treng,1.21,216.76,5,0,0,1,1,restaurant fast_food clothes cafe convenience
+193,V6_pref,Stung Treng,0.941,216.76,5,0,0,1,1,restaurant fast_food clothes cafe convenience
+193,V5.1_province,Stung Treng,3.235,216.76,5,0,0,1,1,restaurant fast_food clothes cafe convenience
+193,V4_site,Stung Treng,32.551,216.76,5,0,0,1,1,restaurant cafe bar clothes fast_food
+194,V6,Svay Rieng,0.923,216.76,5,0,0,0,1,guest_house fast_food clothes cafe convenience
+194,V6_pref,Svay Rieng,0.891,216.76,5,0,0,1,1,hotel guest_house fast_food clothes cafe
+194,V5.1_province,Svay Rieng,11.908,216.75,5,0,0,0,1,fast_food clothes cafe convenience car_repair
+194,V4_site,Svay Rieng,31.955,216.75,5,0,0,0,1,fast_food clothes cafe convenience car_repair
+195,V6,Takeo,0.928,216.75,5,0,0,1,1,pharmacy fast_food clothes cafe convenience
+195,V6_pref,Takeo,0.892,216.75,5,0,0,1,1,pharmacy fast_food clothes cafe convenience
+195,V5.1_province,Takeo,11.303,216.76,5,0,0,1,1,pharmacy fast_food clothes cafe convenience
+195,V4_site,Takeo,37.273,216.76,5,0,0,1,1,pharmacy fast_food clothes cafe convenience
+196,V6,Oddar Meanchey,1.35,216.76,5,0,0,1,1,convenience fast_food clothes cafe car_repair
+196,V6_pref,Oddar Meanchey,0.953,216.76,5,0,0,1,1,convenience fast_food clothes cafe car_repair
+196,V5.1_province,Oddar Meanchey,3.16,216.76,5,0,0,1,1,convenience fast_food clothes cafe car_repair
+196,V4_site,Oddar Meanchey,31.645,216.76,5,0,0,1,1,convenience fast_food clothes cafe car_repair
+197,V6,Kep,1.686,216.76,5,0,0,0,1,convenience fast_food clothes cafe car_repair
+197,V6_pref,Kep,1.029,216.76,5,0,0,1,1,supermarket convenience fast_food clothes cafe
+197,V5.1_province,Kep,4.27,216.76,5,0,0,0,1,fast_food clothes cafe convenience car_repair
+197,V4_site,Kep,31.895,216.76,5,0,0,0,1,fast_food clothes cafe convenience car_repair
+198,V6,Pailin,1.161,216.76,5,0,0,1,1,fast_food restaurant clothes cafe convenience
+198,V6_pref,Pailin,1.2,216.76,5,0,0,1,1,fast_food restaurant clothes cafe convenience
+198,V5.1_province,Pailin,2.983,216.76,5,0,0,1,1,fast_food clothes cafe convenience car_repair
+198,V4_site,Pailin,34.954,216.76,5,0,0,1,1,fast_food clothes cafe convenience car_repair
+199,V6,Tboung Khmum,0.96,216.76,5,0,0,1,1,clothes fast_food cafe convenience car_repair
+199,V6_pref,Tboung Khmum,0.924,216.76,5,0,0,1,1,clothes fast_food cafe convenience car_repair
+199,V5.1_province,Tboung Khmum,4.063,216.76,5,0,0,1,1,clothes fast_food cafe convenience car_repair
+199,V4_site,Tboung Khmum,29.915,216.76,5,0,0,1,1,clothes fast_food cafe convenience car_repair

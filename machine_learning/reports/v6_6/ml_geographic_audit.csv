@@ -1,0 +1,5 @@
+scheme,feature_set,n_samples,roc_auc,pr_auc,precision,recall,f1,brier
+stratified_5fold,with_city,1515,0.8306,0.8811,0.8015,0.9703,0.8779,0.1361
+leave_one_city_out_pooled,with_city,1515,0.1535,0.4666,0.643,0.9836,0.7777,0.3119
+stratified_5fold,without_city,1515,0.5482,0.679,0.6443,0.9836,0.7786,0.229
+leave_one_city_out_pooled,without_city,1515,0.214,0.4831,0.632,0.908,0.7453,0.2989

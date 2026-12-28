@@ -1,0 +1,9 @@
+﻿scenario,expected,status
+browser_refresh_sessionStorage,"Restores step, language, Likert answers",VERIFIED_ALL_5_VIEWPORTS
+manual_resume_participant_id_plus_token,Restores full session after shared-device clear,VERIFIED_ALL_5_VIEWPORTS
+participant_id_alone_rejected,HTTP 422 missing resume_token,VERIFIED_PYTEST
+invalid_resume_credential,HTTP 403 Forbidden,VERIFIED_PYTEST
+expired_session_ttl,HTTP 410 Gone,VERIFIED_PYTEST
+concurrent_multi_tab_stale_draft_version,HTTP 409 Conflict,VERIFIED_PYTEST
+withdrawn_session_resume_blocked,HTTP 403 Forbidden,VERIFIED_PYTEST
+submitted_session_readonly,Read-only view; draft/submit modification blocked (422),VERIFIED_PYTEST

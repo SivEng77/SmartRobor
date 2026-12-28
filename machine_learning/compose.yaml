@@ -1,0 +1,7 @@
+services:
+  analysis:
+    build: .
+    ports:
+      - "127.0.0.1:8000:8000"
+    environment:
+      SMARTROBOR_TOKEN: ${SMARTROBOR_TOKEN:?Set a private service token}

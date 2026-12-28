@@ -1,0 +1,323 @@
+[
+  {
+    "id": "Q101",
+    "mode": "keyword",
+    "expected": "break-even",
+    "ids": [
+      "break-even",
+      "1",
+      "2",
+      "3",
+      "cash"
+    ],
+    "first": true,
+    "unique": true
+  },
+  {
+    "id": "Q101",
+    "mode": "vector",
+    "expected": "break-even",
+    "ids": [
+      "break-even",
+      "2",
+      "3"
+    ],
+    "first": true,
+    "unique": true
+  },
+  {
+    "id": "Q101",
+    "mode": "hybrid",
+    "expected": "break-even",
+    "ids": [
+      "break-even",
+      "2",
+      "3",
+      "1",
+      "cash"
+    ],
+    "first": true,
+    "unique": true
+  },
+  {
+    "id": "Q102",
+    "mode": "keyword",
+    "expected": "break-even",
+    "ids": [
+      "break-even",
+      "cash",
+      "bar",
+      "clinic",
+      "hotel"
+    ],
+    "first": true,
+    "unique": true
+  },
+  {
+    "id": "Q102",
+    "mode": "vector",
+    "expected": "break-even",
+    "ids": [
+      "break-even",
+      "suppliers",
+      "funding",
+      "cash",
+      "682:\u179f\u1780\u1798\u17d2\u1798\u1797\u17b6\u1796\u17a2\u1785\u179b\u1793\u1791\u17d2\u179a\u1796\u17d2\u1799 \u178a\u17c4\u1799\u1799\u1780\u1790\u17d2\u179b\u17c3\u200b\u1788\u17d2\u1793\u17bd\u179b\u200b\u1787\u17b6\u1780\u17cb\u200b\u179f\u17d2\u178f\u17c2\u1784\u200b \u17ac\u200b\u178f\u17b6\u1798\u200b\u1780\u17b7\u1785\u17d2\u1785\u200b\u179f\u1793\u17d2\u1799\u17b6\u200b\u200b\u178a\u1791\u17c3\u200b\u1791\u17c0\u178f\u200b \u178a\u17c2\u179b\u1796\u17bb\u17c6\u1794\u17b6\u1793\u179a\u17b6\u1794\u17cb\u1794\u1789\u17d2\u1785\u17bc\u179b(\u17e7)"
+    ],
+    "first": true,
+    "unique": true
+  },
+  {
+    "id": "Q102",
+    "mode": "hybrid",
+    "expected": "break-even",
+    "ids": [
+      "break-even",
+      "cash",
+      "car_repair",
+      "fast_food",
+      "clothes"
+    ],
+    "first": true,
+    "unique": true
+  },
+  {
+    "id": "Q103",
+    "mode": "keyword",
+    "expected": "reserve",
+    "ids": [
+      "reserve",
+      "1",
+      "2"
+    ],
+    "first": true,
+    "unique": true
+  },
+  {
+    "id": "Q103",
+    "mode": "vector",
+    "expected": "reserve",
+    "ids": [
+      "reserve",
+      "1",
+      "2",
+      "fast_food",
+      "restaurant"
+    ],
+    "first": true,
+    "unique": true
+  },
+  {
+    "id": "Q103",
+    "mode": "hybrid",
+    "expected": "reserve",
+    "ids": [
+      "reserve",
+      "1",
+      "2"
+    ],
+    "first": true,
+    "unique": true
+  },
+  {
+    "id": "Q104",
+    "mode": "keyword",
+    "expected": "reserve",
+    "ids": [
+      "reserve",
+      "profit",
+      "464:\u1780\u17b6\u179a\u179b\u1780\u17cb\u178a\u17bb\u17c6\u179f\u1798\u17d2\u179b\u17c0\u1780\u1794\u17c6\u1796\u17b6\u1780\u17cb \u1793\u17b7\u1784\u1782\u17d2\u179a\u17bf\u1784\u1794\u1793\u17d2\u1791\u17b6\u1794\u17cb\u1794\u1793\u17d2\u179f\u17c6(\u17e2)",
+      "453:\u1780\u17b6\u179a\u179b\u1780\u17cb\u178a\u17bb\u17c6 \u1793\u17b7\u1784\u179b\u1780\u17cb\u179a\u17b6\u1799\u179a\u17b6\u179b\u17cb\u1782\u17d2\u179a\u17bf\u1784\u1794\u1793\u17d2\u179b\u17b6\u179f\u17cb\u1799\u17b6\u1793\u1799\u1793\u17d2\u178f \u1782\u17d2\u179a\u17bf\u1784\u1794\u1793\u17d2\u179b\u17b6\u179f\u17cb \u1782\u17d2\u179a\u17bf\u1784\u1794\u179a\u17b7\u1780\u17d2\u1781\u17b6\u179a\u200b \u17a7\u1794\u1780\u179a\u178e\u17cd \u1793\u17b7\u1784\u1782\u17d2\u179a\u17bf\u1784\u1794\u1793\u17d2\u1791\u17b6\u1794\u17cb\u1794\u1793\u17d2\u179f\u17c6\u179f\u1798\u17d2\u179a\u17b6\u1794\u17cb\u1799\u17b6\u1793\u1799\u1793\u17d2\u178f(\u17e5)",
+      "464:\u1780\u17b6\u179a\u179b\u1780\u17cb\u178a\u17bb\u17c6\u1782\u17d2\u179a\u17bf\u1784\u179f\u1784\u17d2\u17a0\u17b6\u179a\u17b9\u1798\u1794\u17d2\u179a\u17be\u1794\u17d2\u179a\u17b6\u179f\u17cb\u1780\u17d2\u1793\u17bb\u1784\u1795\u17d2\u1791\u17c7"
+    ],
+    "first": true,
+    "unique": true
+  },
+  {
+    "id": "Q104",
+    "mode": "vector",
+    "expected": "reserve",
+    "ids": [
+      "cash",
+      "reserve",
+      "break-even",
+      "suppliers",
+      "funding"
+    ],
+    "first": false,
+    "unique": true
+  },
+  {
+    "id": "Q104",
+    "mode": "hybrid",
+    "expected": "reserve",
+    "ids": [
+      "reserve",
+      "profit",
+      "cash",
+      "break-even",
+      "453:\u1780\u17b6\u179a\u179b\u1780\u17cb\u178a\u17bb\u17c6 \u1793\u17b7\u1784\u179b\u1780\u17cb\u179a\u17b6\u1799\u179a\u17b6\u179b\u17cb\u1782\u17d2\u179a\u17bf\u1784\u1794\u1793\u17d2\u179b\u17b6\u179f\u17cb\u1799\u17b6\u1793\u1799\u1793\u17d2\u178f \u1782\u17d2\u179a\u17bf\u1784\u1794\u1793\u17d2\u179b\u17b6\u179f\u17cb \u1782\u17d2\u179a\u17bf\u1784\u1794\u179a\u17b7\u1780\u17d2\u1781\u17b6\u179a\u200b \u17a7\u1794\u1780\u179a\u178e\u17cd \u1793\u17b7\u1784\u1782\u17d2\u179a\u17bf\u1784\u1794\u1793\u17d2\u1791\u17b6\u1794\u17cb\u1794\u1793\u17d2\u179f\u17c6\u179f\u1798\u17d2\u179a\u17b6\u1794\u17cb\u1799\u17b6\u1793\u1799\u1793\u17d2\u178f(\u17e5)"
+    ],
+    "first": true,
+    "unique": true
+  },
+  {
+    "id": "Q105",
+    "mode": "keyword",
+    "expected": "cash",
+    "ids": [
+      "cash",
+      "2",
+      "2",
+      "4",
+      "5"
+    ],
+    "first": true,
+    "unique": true
+  },
+  {
+    "id": "Q105",
+    "mode": "vector",
+    "expected": "cash",
+    "ids": [
+      "cash",
+      "2",
+      "pharmacy",
+      "clinic",
+      "supermarket"
+    ],
+    "first": true,
+    "unique": true
+  },
+  {
+    "id": "Q105",
+    "mode": "hybrid",
+    "expected": "cash",
+    "ids": [
+      "cash",
+      "2",
+      "2",
+      "4",
+      "5"
+    ],
+    "first": true,
+    "unique": true
+  },
+  {
+    "id": "Q106",
+    "mode": "keyword",
+    "expected": "cash",
+    "ids": [
+      "cash",
+      "351:\u1780\u17b6\u179a\u200b\u1794\u17d2\u179a\u178f\u17b7\u1794\u178f\u17d2\u178f\u17b7\u1780\u17b6\u179a\u1793\u17c3\u1780\u17b6\u179a\u1785\u17c2\u1780\u1785\u17b6\u1799\u1793\u17b7\u1784\u179b\u1780\u17cb\u1790\u17b6\u1798\u1796\u179b\u17a2\u1782\u17d2\u1782\u17b7\u179f\u1793\u17b8",
+      "099:\u179f\u17c1\u179c\u17b6\u1782\u17b6\u17c6\u1791\u17d2\u179a\u200b \u178a\u17c4\u1799\u200b\u1795\u17d2\u17a2\u17c2\u1780\u200b\u179b\u17be\u200b\u1780\u17b6\u179a\u200b\u1794\u1784\u17cb\u200b\u1790\u17d2\u179b\u17c3\u200b\u1788\u17d2\u1793\u17bd\u179b\u200b\u17ac\u200b\u178f\u17b6\u1798\u200b\u1780\u17b7\u1785\u17d2\u1785\u200b\u179f\u1793\u17d2\u1799\u17b6 \u178a\u17c2\u179b\u200b\u1787\u17b6\u200b\u178f\u1798\u17d2\u179a\u17bc\u179c\u200b\u200b\u200b\u1780\u17b6\u179a\u200b\u200b\u179a\u1794\u179f\u17cb\u200b\u1794\u17d2\u179a\u178f\u17b7\u1794\u178f\u17d2\u178f\u17b7\u1780\u17b6\u179a\u200b\u1792\u1793\u1792\u17b6\u1793\u200b\u179a\u17c9\u17c2\u200b \u1793\u17c3\u200b\u1795\u17d2\u1793\u17c2\u1780\u200b \u17e0\u17e5 \u17e0\u17e7 \u1793\u17b7\u1784 \u17e0\u17e8(\u17e4)",
+      "791:\u179f\u1780\u1798\u17d2\u1798\u1797\u17b6\u1796\u1794\u17d2\u179a\u178f\u17b7\u1794\u178f\u17d2\u178a\u17b7\u1780\u179a\u1791\u17c1\u179f\u1785\u179a\u178e\u17cd(\u17e2)",
+      "461:\u1780\u17b6\u179a\u179b\u1780\u17cb\u178a\u17bb\u17c6\u178a\u17c4\u1799\u1791\u1791\u17bd\u179b\u1794\u17d2\u179a\u17b6\u1780\u17cb\u1780\u1798\u17d2\u179a\u17c3 \u17ac\u1795\u17d2\u17a2\u17c2\u1780\u179b\u17be\u1780\u17b7\u1785\u17d2\u1785\u179f\u1793\u17d2\u1799\u17b6"
+    ],
+    "first": true,
+    "unique": true
+  },
+  {
+    "id": "Q106",
+    "mode": "vector",
+    "expected": "cash",
+    "ids": [
+      "cash",
+      "suppliers",
+      "break-even",
+      "522:\u1780\u17b6\u179a\u1794\u1789\u17d2\u1787\u17bc\u1793\u1791\u17c6\u1793\u17b7\u1789",
+      "522:\u179f\u1780\u1798\u17d2\u1798\u1797\u17b6\u1796\u1797\u17d2\u1793\u17b6\u1780\u17cb\u1784\u17b6\u179a\u179a\u17c0\u1794\u1785\u17c6\u17af\u1780\u179f\u17b6\u179a\u1782\u1799"
+    ],
+    "first": true,
+    "unique": true
+  },
+  {
+    "id": "Q106",
+    "mode": "hybrid",
+    "expected": "cash",
+    "ids": [
+      "cash",
+      "351:\u1780\u17b6\u179a\u200b\u1794\u17d2\u179a\u178f\u17b7\u1794\u178f\u17d2\u178f\u17b7\u1780\u17b6\u179a\u1793\u17c3\u1780\u17b6\u179a\u1785\u17c2\u1780\u1785\u17b6\u1799\u1793\u17b7\u1784\u179b\u1780\u17cb\u1790\u17b6\u1798\u1796\u179b\u17a2\u1782\u17d2\u1782\u17b7\u179f\u1793\u17b8",
+      "break-even",
+      "reserve",
+      "463:\u179b\u1780\u17cb\u178a\u17bb\u17c6\u1793\u17bc\u179c\u17a2\u17b6\u17a0\u17b6\u179a\u1782\u17d2\u179a\u1794\u17cb\u1794\u17d2\u179a\u1797\u17c1\u1791(\u17e2)"
+    ],
+    "first": true,
+    "unique": true
+  },
+  {
+    "id": "Q107",
+    "mode": "keyword",
+    "expected": "funding",
+    "ids": [
+      "funding",
+      "1",
+      "2"
+    ],
+    "first": true,
+    "unique": true
+  },
+  {
+    "id": "Q107",
+    "mode": "vector",
+    "expected": "funding",
+    "ids": [
+      "funding"
+    ],
+    "first": true,
+    "unique": true
+  },
+  {
+    "id": "Q107",
+    "mode": "hybrid",
+    "expected": "funding",
+    "ids": [
+      "funding",
+      "1",
+      "2"
+    ],
+    "first": true,
+    "unique": true
+  },
+  {
+    "id": "Q108",
+    "mode": "keyword",
+    "expected": "funding",
+    "ids": [
+      "funding",
+      "reserve",
+      "bar",
+      "clinic",
+      "hotel"
+    ],
+    "first": true,
+    "unique": true
+  },
+  {
+    "id": "Q108",
+    "mode": "vector",
+    "expected": "funding",
+    "ids": [
+      "funding",
+      "suppliers",
+      "reserve",
+      "profit"
+    ],
+    "first": true,
+    "unique": true
+  },
+  {
+    "id": "Q108",
+    "mode": "hybrid",
+    "expected": "funding",
+    "ids": [
+      "funding",
+      "reserve",
+      "bar",
+      "clinic",
+      "hotel"
+    ],
+    "first": true,
+    "unique": true
+  }
+]

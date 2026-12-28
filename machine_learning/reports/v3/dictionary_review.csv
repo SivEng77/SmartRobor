@@ -1,0 +1,340 @@
+no,Field Attribute,English,Khmer,ambiguous,column_exists,profile
+1,pcode,Province Code,កូដខេត្ត,False,False,False
+2,province,Province,រាជធានី/ខេត្ត,False,True,False
+3,province_k,Province in Khmer,រាជធានី/ខេត្ត,False,True,False
+4,bos_est,Number of establishments both sexes,ចំនួនអង្គភាពសេដ្ឋកិច្ច បែងចែកតាមភេទនៃអ្នកតំណាង ទាំងពីរភេទ,False,True,True
+5,male_est,Male establishment,ចំនួនអង្គភាពសេដ្ឋកិច្ច ភេទប្រុស,False,True,False
+6,fema_est,Female establishment,ចំនួនអង្គភាពសេដ្ឋកិច្ច ភេទស្រី,False,True,False
+7,p_bos,Percentage of both sexes establishment,ភាគរយអង្គភាពសេដ្ឋកិច្ច ទាំងពីរភេទ,False,True,False
+8,p_male,Percentage of male establishment,ភាគរយអង្គភាពសេដ្ឋកិច្ច ភេទប្រុស,False,True,False
+9,p_female,Percentage of female establishment,ភាគរយអង្គភាពសេដ្ឋកិច្ច ភេទស្រី,False,True,False
+10,t_cam_no,Total number of establishment Cambodian owner or not,សរុបម្ចាស់អង្គភាពសេដ្ឋកិច្ចមានសញ្ញាតិខ្មែរ ឬបរទេស,False,True,False
+11,cam,Cambodian establishment,មា្ចស់អង្គភាពសេដ្ឋកិច្ចមានសញ្ញាតិខ្មែរ,False,True,True
+12,foreign,Foreigner establishment,មា្ចស់អង្គភាពសេដ្ឋកិច្ចមានសញ្ញាតិបរទេស,False,True,True
+13,p_t_cam_no,Total percentage of establishment Cambodian owner or not,ភាគរយអង្គភាពសេដ្ឋកិច្ចបានមានសញ្ញាតិខ្មែរ ឬបរទេស,False,True,False
+14,p_cam,Percentage of Cambodian establishment,ភាគរយអង្គភាពសេដ្ឋកិច្ចមានសញ្ញាតិខ្មែរ,False,True,False
+15,p_foreign,Percentage of foreigner establishment,ភាគរយអង្គភាពសេដ្ឋកិច្ចមានសញ្ញាតិបរទេស,False,True,False
+16,t_na_own,Total number of establishment by nationality owner,ចំនួនសរុបសញ្ញាតិម្ចាស់អង្គភាពសេដ្ឋកិច្ច,False,True,False
+17,cam_na,Cambodian establishment nationality,ចំនួនសញ្ជាតិម្ចាស់អង្គភាពសេដ្ឋកិច្ចកម្ពុជា,False,True,False
+18,chinese,Chinese establishment nationality,ចំនួនសញ្ជាតិម្ចាស់អង្គភាពសេដ្ឋកិច្ចចិន,False,True,False
+19,south_kore,South Korean establishment nationality,ចំនួនសញ្ជាតិម្ចាស់អង្គភាពសេដ្ឋកិច្ចកូរ៉េខាងត្បូង,False,True,False
+20,vietnam,Vietnamese establishment nationality,ចំនួនសញ្ជាតិម្ចាស់អង្គភាពសេដ្ឋកិច្ចវៀតណាម,False,True,False
+21,other_asi,Other Asian establishment nationality,ចំនួនសញ្ជាតិម្ចាស់អង្គភាពសេដ្ឋកិច្ចប្រទេសអាស៊ានផ្សេងទៀត,False,True,False
+22,north_amer,North American and European establishment nationality,ចំនួនសញ្ជាតិម្ចាស់អង្គភាពសេដ្ឋកិច្ចសហរដ្ឋអាមេរិកនិងអឺរ៉ុប,False,True,False
+23,other,Other establsihment nationality,ចំនួនអង្គភាពសេដ្ឋកិច្ចដែរបានចុះបញ្ជី,True,True,False
+24,p_t_na_own,Percentage total number of establishment by nationality owner,ភាគរយចំនួនសរុបសញ្ញាតិម្ចាស់អង្គភាពសេដ្ឋកិច្ច,False,True,False
+25,p_cam_na,Percentage cambodian establishment nationality,ភាគរយចំនួនសញ្ជាតិម្ចាស់អង្គភាពសេដ្ឋកិច្ចកម្ពុជា,False,True,False
+26,p_chinese,Percentage chinese establishment nationality,ភាគរយចំនួនសញ្ជាតិម្ចាស់អង្គភាពសេដ្ឋកិច្ចចិន,False,True,False
+27,p_south_ko,Percentage south Korean establishment nationality,ភាគរយចំនួនសញ្ជាតិម្ចាស់អង្គភាពសេដ្ឋកិច្ចកូរ៉េខាងត្បូង,False,True,False
+28,p_vietnam,Percentage vietnamese establishment nationality,ភាគរយចំនួនសញ្ជាតិម្ចាស់អង្គភាពសេដ្ឋកិច្ចវៀតណាម,False,True,False
+29,p_other_as,Percentage other Asian establishment nationality,ភាគរយចំនួនសញ្ជាតិម្ចាស់អង្គភាពសេដ្ឋកិច្ចប្រទេសអាស៊ានផ្សេងទៀត,False,True,False
+30,p_north_am,Percentage north American and European establishment nationality,ភាគរយចំនួនសញ្ជាតិម្ចាស់អង្គភាពសេដ្ឋកិច្ចសហរដ្ឋអាមេរិកនិងអឺរ៉ុប,False,True,False
+31,p_other,Percentage other establsihment nationality,ភាគរយចំនួនអង្គភាពសេដ្ឋកិច្ចដែរបានចុះបញ្ជី,True,True,False
+32,t_reg_n,Total number of establishment registered or not,ចំនួនសរុបនៃអង្គភាពសេដ្ឋកិច្ចដែរបានចុះបញ្ជីឬុមិនបានចុះបញ្ជី (ក្រសួងពាណិជ្ជកម្ម),True,True,False
+33,reg,Number of establishments registered,ចំនួនអង្គភាពសេដ្ឋកិច្ចដែរបានចុះបញ្ជី,False,True,False
+34,not_reg,Number of establishments not registered,ចំ​នួនអង្គភាពសេដ្ឋកិច្ចដែរមិនបានចុះបញ្ជី,True,True,False
+35,p_reg_n,Total percentage of establishment registered or not ,ភាគរយសរុបនៃអង្គភាពសេដ្ឋកិច្ចដែរបានចុះបញ្ជីឬុមិនបានចុះបញ្ជី,False,True,False
+36,p_reg,Percentage of establishments registered,ភាគរយចំនួនអង្គភាពសេដ្ឋកិច្ចដែរបានចុះបញ្ជី,True,True,False
+37,p_not_reg,Percentage of establishments not registered,ភាគរយចំនួនអង្គភាពសេដ្ឋកិច្ចដែរមិនបានចុះបញ្ជី,True,True,False
+38,t_reg_n,Total number of establishment registered or not,ចំនួនសរុបនៃអង្គភាពសេដ្ឋកិច្ចដែរបានចុះបញ្ជីឬុមិនបានចុះបញ្ជី (នៅក្រសួង និងទីភ្នាក់ងារ និងតាមរាជធានី ខេត្ត),True,True,False
+39,t_reg_n,Number of establishments registered,ចំនួនអង្គភាពសេដ្ឋកិច្ចដែរបានចុះបញ្ជី,True,True,False
+40,not_reg,Number of establishments not registered,ចំ​នួនអង្គភាពសេដ្ឋកិច្ចដែរមិនបានចុះបញ្ជី,True,True,False
+41,p_t_reg_n,Total percentage of establishment registered or not ,ភាគរយសរុបនៃអង្គភាពសេដ្ឋកិច្ចដែរបានចុះបញ្ជីឬុមិនបានចុះបញ្ជី,True,True,False
+42,p_reg,Percentage of establishments registered,ភាគរយចំនួនអង្គភាពសេដ្ឋកិច្ចដែរបានចុះបញ្ជី,True,True,False
+43,p_not_reg,Percentage of establishments not registered,ភាគរយចំនួនអង្គភាពសេដ្ឋកិច្ចដែរមិនបានចុះបញ្ជី,True,True,False
+44,t_own,Total number of establishment of ownership,ភាគរយសរុបនៃអង្គភាពសេដ្ឋកិច្ចដែរបានចុះបញ្ជីឬុមិនបានចុះបញ្ជី,False,True,False
+45,s_p_not_re,Number of establishment sole proprietorship/physical person without registration,ចំនួនអង្គភាពសេដ្ឋកិច្ចសហគ្រាសឯកបុគ្គល/រូបវន្តបុគ្គលមិនបានចុះបញ្ជី,False,True,False
+46,s_p_reg, Number of establishment sole proprietorship/physical person with registration,ចំនួនអង្គភាពសេដ្ឋកិច្ចសហគ្រាសឯកបុគ្គល/រូបវន្តបុគ្គលបានចុះបញ្ជី,False,True,False
+47,ge_part,Number of establishment general partnership,ចំនួនអង្គភាពសេដ្ឋកិច្ចក្រុមហ៊ុនសហកម្មសិទ្ធិទូទៅ,False,True,False
+48,li_part,Number of establishment limited partnership,ចំនួនអង្គភាពសេដ្ឋកិច្ចក្រុមហ៊ុនសហកម្មសិទ្ធិមានកម្រិត,False,True,False
+49,si_pri_com,Number of establishment single member private limited company,ចំនួនអង្គភាពសេដ្ឋកិច្ចសហគ្រាសេកបុគ្គលទទួលខុសត្រូវត្រូវមានកម្រិត,False,True,False
+50,pri_com,Number of establishment ownership of Private limited company,ចំនួនអង្គភាពសេដ្ឋកិច្ចម្ចាស់កម្មសិទ្ធិរបស់ក្រុមហ៊ុនឯកជនទទួលខុសត្រូវមានកម្រិត,False,True,False
+51,pub_com,Number of establishment ownership of public limited company ,ចំនួនអង្គភាពសេដ្ឋកិច្ចម្ចាស់កម្មសិទ្ធិរបស់ក្រុមហ៊ុនមហាជនទទួលខុសត្រូវមានកម្រិត,False,True,False
+52,in_ven,Number of establishment ownership of interest in joint venture,ចំនួនអង្គភាពសេដ្ឋកិច្ចម្ចាស់កម្មសិទ្ធិរបស់ផលប្រយោជន៏ក្នុងសម្ព័ន្ធអាជីវកម្ម,False,True,False
+53,pub_en,Number of establishment ownership of public enterprise,ចំនួនអង្គភាពសេដ្ឋកិច្ចម្ចាស់កម្មសិទ្ធិរបស់សហគ្រាសសាធារណៈ,False,True,False
+54,state_en,Number of establishment ownership of  state enterprise,ចំនួនអង្គភាពសេដ្ឋកិច្ចម្ចាស់កម្មសិទ្ធិរបស់សហគ្រាសរដ្ឋ,False,True,False
+55,state_ven,Number of establishment ownership of state venture,ចំនួនអង្គភាពសេដ្ឋកិច្ចម្ចាស់កម្មសិទ្ធិរបស់ក្រុមហ៊ុនចម្រុះរដ្ឋ,False,True,False
+56,sub_com,Number of owner of establishment subsidiary of foreign company,ភាគរចំនួនអង្គភាពសេដ្ឋកិច្ចបុត្រសម្ព័ន្ធក្រុមហ៊ុនពាណិជ្ជកម្មបរទេស,False,True,False
+57,bra_com,Number of ownership of establishment branch of freign company,ចំនួនអង្គភាពសេដ្ឋកិច្ចសាខាក្រុមហ៊ុនបរទេស,False,True,False
+58,rep_off,Number owner of establishment representative office,ចំនួនអង្គភាពសេដ្ឋកិច្ចការិយាល័យតំណាង,False,True,False
+59,coo_tive,Number of owner of establishment cooperative,ចំនួនអង្គភាពសេដ្ឋកិច្ចសហករណ៏,False,True,False
+60,non_org,Number of owner of non-governmental organization,ចំនួនអង្គភាពសេដ្ឋកិច្ចសមាគម/អង្គការមិនមែនរដ្ឋាភិបាល,False,True,False
+61,other,Number of owner of establishments others,ចំនួនអង្គភាពសេដ្ឋកិច្ចសហគ្រាសដទៃទៀត,True,True,False
+62,p_t_own,Total percentage number of establishment of ownership,ភាគរយអង្គភាពសេដ្ឋកិច្ចនៃភាពជាម្ចាស់កម្មសិទ្ធិ,False,True,False
+63,p_sp_n_reg,Percentage number of establishment sole proprietorship/physical person without registration,ភាគរយចំនួនអង្គភាពសេដ្ឋកិច្ចសហគ្រាសឯកបុគ្គល/រូបវន្តបុគ្គលមិនបានចុះបញ្ជី,False,True,False
+64,p_sp_w_reg,Percentage number of establishment sole proprietorship/physical person with registration,ភាគរយចំនួនអង្គភាពសេដ្ឋកិច្ចសហគ្រាសឯកបុគ្គល/រូបវន្តបុគ្គលបានចុះបញ្ជី,False,True,False
+65,p_ge_part,Percentage number of establishment general partnership,ភាគរយចំនួនអង្គភាពសេដ្ឋកិច្ចក្រុមហ៊ុនសហកម្មសិទ្ធិទូទៅ,False,True,False
+66,p_li_part,Percentage number of establishment limited partnership,ភាគរយចំនួនអង្គភាពសេដ្ឋកិច្ចក្រុមហ៊ុនសហកម្មសិទ្ធិមានកម្រិត,False,True,False
+67,p_sing_com,Percentage number of establishment single member private limited company,ភាគរយចំនួនអង្គភាពសេដ្ឋកិច្ចសហគ្រាសេកបុគ្គលទទួលខុសត្រូវត្រូវមានកម្រិត,False,True,False
+68,p_pri_com,Percentage ownership number of establishment private limited company,ចំនួនអង្គភាពសេដ្ឋកិច្ចក្រុមហ៊ុនឯកជនទទួលខុសត្រូវមានកម្រិត,False,True,False
+69,p_pub_com,Percentage  ownership number of establishment public limited company,ភាគរយអង្គភាពសេដ្ឋកិច្ចក្រុមហ៊ុនមហាជនទទួលខុសត្រូវមានកម្រិត,False,True,False
+70,p_in_ven,Percentage  ownership number of establishment interest in joint venture,ភាគរយចំនួនអង្គភាពសេដ្ឋកិច្ចផលប្រយោជន៏ក្នុងសម្ព័ន្ធអាជីវកម្ម,False,True,False
+71,p_pub_en,Percentage  ownership number of establishment public enterprise,ភាគរយចំនួនអង្គភាពសេដ្ឋកិច្ចសហគ្រាសសាធារណៈ,False,True,False
+72,p_sta_en,Percentage  ownership number of establishment state enterprise,ភាគរយចំនួនអង្គភាពសេដ្ឋកិច្ចក្រុមហ៊ុនសហគ្រាសរដ្ឋ,False,True,False
+73,p_sta_ven,Percentage  ownership number of establishment state joint venture,ភាគរយចំនួនអង្គភាពសេដ្ឋកិច្ចចម្រុះរដ្ឋ,False,True,False
+74,p_sub_com,Percentage ownership number of establishment subsidiary of foreign company,ភាគរយចំនួនអង្គភាពសេដ្ឋកិច្ចបុត្រសម្ព័ន្ធក្រុមហ៊ុនពាណិជ្ជកម្មបរទេស,False,True,False
+75,p_bra_com,Percentage ownership number of establishment branch of freign company,ភាគរយចំនួនអង្គភាពសេដ្ឋកិច្ចសាខាក្រុមហ៊ុនបរទេស,False,True,False
+76,p_rep_off,Percentage ownership number of establishment representative office,ភាគរយចំនួនអង្គភាពសេដ្ឋកិច្ចការិយាល័យតំណាង,False,True,False
+77,p_coo_tive,Percentage ownership number of establishment cooperative,ភាគរយចំនួនអង្គភាពសេដ្ឋកិច្ចសហករណ៏,False,True,False
+78,p_non_org,Percentage ownership number of non-governmental organization,ភាគរយចំនួនអង្គភាពសេដ្ឋកិច្ចសមាគម/អង្គការមិនមែនរដ្ឋាភិបាល,False,True,False
+79,p_other,Percentage ownership number of establishments others,ភាគរយចំនួនអង្គភាពសេដ្ឋកិច្ចសហគ្រាសដទៃទៀត,True,True,False
+80,t_he_br,Total number of establishment of head office or branch,ចំនួនសរុបនៃអង្គភាពសេដ្ឋកិច្ចទីស្នាក់ការកណ្តាលឬសាខា,False,True,False
+81,sin_un,Number of establishment single unit,ចំនួនសរុបនៃអង្គភាពសេដ្ឋកិច្ចអង្គភាពទោល,False,True,False
+82,head_off,Number of establishment head office,ចំនួនសរុបនៃអង្គភាពសេដ្ឋកិច្ចទីស្នាក់់ការកណ្តាល,False,True,False
+83,br_ch,Number of establishment branch,ចំនួនសរុបនៃអង្គភាពសេដ្ឋកិច្ចសាខា,False,True,False
+84,p_t_cam,Total percentage of establishment head office or branch,ភាគរយចំនួនសរុបនៃអង្គភាពសេដ្ឋកិច្ចទីស្នាក់ការកណ្តាលឬសាខា,False,True,False
+85,p_si_un,Percentage of single unit ,ភាគរយចំនួនសរុបនៃអង្គភាពសេដ្ឋកិច្ចអង្គភាពទោល,False,True,False
+86,p_head_un,Percentage of head office,ភាគរយចំនួនសរុបនៃអង្គភាពសេដ្ឋកិច្ចទីស្នាក់់ការកណ្តាល,False,True,False
+87,p_br_ch,Percentage of branch,ភាគរយចំនួនសរុបនៃអង្គភាពសេដ្ឋកិច្ចសាខា,False,True,False
+88,t_ten_bu,Total number of establishment tenture of business place,ចំនួនសរុបនៃអង្គភាពសេដ្ឋកិច្ចការកាន់កាប់កន្លែងអាជីវកម្ម,False,True,False
+89,own,Number of establishment owned tenture of business place,ចំនួនម្ចាស់នៃអង្គភាពសេដ្ឋកិច្ចការកាន់កាប់កន្លែងអាជីវកម្ម,False,True,False
+90,ren,Number of establishment rented tenture of bussiness place ,ចំនួនជួលនៃអង្គភាពសេដ្ឋកិច្ចការកាន់កាប់កន្លែងអាជីវកម្ម,False,True,True
+91,oth,Number of establishment others tenture of bussiness place ,ចំនួនផ្សេងៗនៃអង្គភាពសេដ្ឋកិច្ចការកាន់កាប់កន្លែងអាជីវកម្ម,True,True,False
+92,p_t_ten_bu,Percentage total number of establishment tenture of business place,ភាគរយសរុបនៃអង្គភាពសេដ្ឋកិច្ចការកាន់កាប់កន្លែងអាជីវកម្ម,False,True,False
+93,p_own,Percentage  number of establishment owned tenture of business place,ភាគរយចំនួនម្ចាស់នៃអង្គភាពសេដ្ឋកិច្ចការកាន់កាប់កន្លែងអាជីវកម្ម,False,True,False
+94,p_ren,Percentage number of establishment rented tenture of bussiness place ,ភាគរយចំនួនជួលនៃអង្គភាពសេដ្ឋកិច្ចការកាន់កាប់កន្លែងអាជីវកម្ម,False,True,False
+95,p_oth,Percentage number of establishment others tenture of bussiness place ,ភាគរយចំនួនផ្សេងៗនៃអង្គភាពសេដ្ឋកិច្ចការកាន់កាប់កន្លែងអាជីវកម្ម,False,True,False
+96,t_ty_bu,Total number of establishment type of business place ,ចំនួនសរុបនៃអង្គភាពសេដ្ឋកិច្ចប្រភេទកន្លែងអាជីវកម្ម,False,True,False
+97,St_bu,Number of establishment type of business place of street business,ចំនួនអង្គភាពសេដ្ឋកិច្ចប្រភេទកន្លែងអាជីវកម្មតាមដងផ្លូវ,False,True,True
+98,ho_me,Number of establishments types of business place of home,ចំនួនអង្គភាពសេដ្ឋកិច្ចប្រភេទកន្លែងអាជីវកម្មផ្ទះ,False,True,True
+99,a_ment,Number of establishments types of business place of apartment,ចំនួនអង្គភាពសេដ្ឋកិច្ចប្រភេទកន្លែងអាជីវកម្មអគារពាណិជ្ជកម្ម,False,True,False
+100,tra_ma,Number of establishment types of business place of traditional market,ចំនួនអង្គភាពសេដ្ឋកិច្ចប្រភេទកន្លែងអាជីវកម្មផ្សារប្រពៃណី,False,True,True
+101,mo_mall,Number of establishment types of business place of modern shopping mall,ចំនួនអង្គភាពសេដ្ឋកិច្ចប្រភេទកន្លែងអាជីវកម្មផ្សារទំនើប,False,True,True
+102,ex_buil,Number of establishment type of business place of exclusive block or building,ចំនួនអង្គភាពសេដ្ឋកិច្ចប្រភេទកន្លែងអាជីវកម្មទីតាំងដាច់ដោយឡែកឬអគារមួយតែឯង,False,True,False
+103,oth,Number of establishment type of business place of other,ចំនួនអង្គភាពសេដ្ឋកិច្ចប្រភេទកន្លែងអាជីវកម្មផ្សេងទៀត,True,True,False
+104,p_t_ty_bu,Percentage oftotal number of establishment type of business place ,ភាគរយចំនួនសរុបនៃអង្គភាពសេដ្ឋកិច្ចប្រភេទកន្លែងអាជីវកម្ម,False,True,False
+105,p_st_bu,Percentage number of establishment type of business place of street business,ភាគរយចំនួនអង្គភាពសេដ្ឋកិច្ចប្រភេទកន្លែងអាជីវកម្មតាមដងផ្លូវ,False,True,False
+106,p_ho_me,Percentage number of establishments types of business place of home,ភាគរយ​ចំនួនអង្គភាពសេដ្ឋកិច្ចប្រភេទកន្លែងអាជីវកម្មផ្ទះ,False,True,False
+107,p_a_ment,Percentage number of establishments types of business place of apartment,ភាគរយចំនួនអង្គភាពសេដ្ឋកិច្ចប្រភេទកន្លែងអាជីវកម្មអគារពាណិជ្ជកម្ម,False,True,False
+108,p_tra_ma,Percentage number of establishment types of business place of traditional market,ភាគរយចំនួនអង្គភាពសេដ្ឋកិច្ចប្រភេទកន្លែងអាជីវកម្មផ្សារប្រពៃណី,False,True,False
+109,p_mo_mall,Percentaghe number of establishment types of business place of modern shopping mall,ភាគរយចំនួនអង្គភាពសេដ្ឋកិច្ចប្រភេទកន្លែងអាជីវកម្មផ្សារទំនើប,False,True,False
+110,p_ex_buil,Percentage number of establishment type of business place of exclusive block or building,ភាគរយចំនួនអង្គភាពសេដ្ឋកិច្ចប្រភេទកន្លែងអាជីវកម្មទីតាំងដាច់ដោយឡែកឬអគារមួយតែឯង,False,True,False
+111,p_other,Percentage number of establishment type of business place of other,ភាគរយចំនួនអង្គភាពសេដ្ឋកិច្ចប្រភេទកន្លែងអាជីវកម្មផ្សេងទៀត,True,True,False
+112,t_ar_bu,Total number of establishments area of business place ,ចំនួនសរុបនៃអង្គភាពសេដ្ឋកិច្ចនៃទំហំទីកន្លែងអាជីវកម្ម,False,True,False
+113,ar_<0.5,Number of establishment area of business place smaller than 5 meter square,ចំនួនអង្គភាពសេដ្ឋកិច្ចនៃទំហំទីកន្លែងអាជីវកម្មតូចជាង៥ម៉ែត្រការេ,False,True,False
+114,ar_0.5_1,Number of establishment area of business place between 5 to 10 meter square,ចំនួនអង្គភាពសេដ្ឋកិច្ចនៃទំហំទីកន្លែងអាជីវកម្មចន្លោះពី៥ទៅ១០ម៉ែត្រការេ,False,True,False
+115,ar_1_3,Number of establishment area of business place 10 to 30 meter square,ចំនួនអង្គភាពសេដ្ឋកិច្ចនៃទំហំទីកន្លែងអាជីវកម្មតូចជាង១០ទៅ៣០ម៉ែត្រការេ,False,True,False
+116,ar_3_5,Number of establishment area of business place between 30 to 50 meter square,ចំនួនអង្គភាពសេដ្ឋកិច្ចនៃទំហំទីកន្លែងអាជីវកម្មពី៣០ទៅ៥០ម៉ែត្រការេ,False,True,False
+117,ar_5_10,Number of establishment area of business place between 50 to 100 meter square,ចំនួនអង្គភាពសេដ្ឋកិច្ចនៃទំហំទីកន្លែងអាជីវកម្មពី៥០ទៅ១០០ម៉ែត្រការេ,False,True,False
+118,ar_10_20,Number of establishment area of business place between 100 to 200 meter square,ចំនួនអង្គភាពសេដ្ឋកិច្ចនៃទំហំទីកន្លែងអាជីវកម្មពី១០០ទៅ២០០ម៉ែត្រការេ,False,True,False
+119,ar_20_50,Number of establishment area of business place between 200 to 500 meter square,ចំនួនអង្គភាពសេដ្ឋកិច្ចនៃទំហំទីកន្លែងអាជីវកម្មពី២០០ទៅ៥០០ម៉ែត្រការេ,False,True,False
+120,ar_50_100,Number of establishment area of business place between 500 to 1000 meter square,ចំនួនអង្គភាពសេដ្ឋកិច្ចនៃទំហំទីកន្លែងអាជីវកម្មពី៥០០ទៅ១០០០ម៉ែត្រការេ,False,True,False
+121,ar_>100,Number of establishment area of business place biggest than 1000 meter square,ចំនួនអង្គភាពសេដ្ឋកិច្ចនៃទំហំទីកន្លែងអាជីវកម្មធំជាង១០០០ម៉ែត្រការេ,False,True,False
+122,p_t_ar_bu,Percentage total number of establishments area of business place ,ភាគរយចំនួនសរុបនៃអង្គភាពសេដ្ឋកិច្ចនៃទំហំទីកន្លែងអាជីវកម្ម,False,True,False
+123,p_ar_<0.5,Percentage number of establishment area of business place smaller than 5 meter square,ភាគរយចំនួនអង្គភាពសេដ្ឋកិច្ចនៃទំហំទីកន្លែងអាជីវកម្មតូចជាង៥ម៉ែត្រការេ,False,True,False
+124,p_ar_0.5_1,Percentage number of establishment area of business place between 5 to 10 meter square,ភាគរយចំនួនអង្គភាពសេដ្ឋកិច្ចនៃទំហំទីកន្លែងអាជីវកម្មចន្លោះពី៥ទៅ១០ម៉ែត្រការេ,False,True,False
+125,p_ar_1_3,Percentage number of establishment area of business place 10 to 30 meter square,ភាគរយចំនួនអង្គភាពសេដ្ឋកិច្ចនៃទំហំទីកន្លែងអាជីវកម្មតូចជាង១០ទៅ៣០ម៉ែត្រការេ,False,True,False
+126,p_ar_3_5,Percentage number of establishment area of business place between 30 to 50 meter square,ភាគរយចំនួនអង្គភាពសេដ្ឋកិច្ចនៃទំហំទីកន្លែងអាជីវកម្មពី៣០ទៅ៥០ម៉ែត្រការេ,False,True,False
+127,p_ar_5_10,Percentage number of establishment area of business place between 50 to 100 meter square,ភាគរយចំនួនអង្គភាពសេដ្ឋកិច្ចនៃទំហំទីកន្លែងអាជីវកម្មពី៥០ទៅ១០០ម៉ែត្រការេ,False,True,False
+128,p_ar_10_20,Percentage number of establishment area of business place between 100 to 200 meter square,ភាគរយចំនួនអង្គភាពសេដ្ឋកិច្ចនៃទំហំទីកន្លែងអាជីវកម្មពី១០០ទៅ២០០ម៉ែត្រការេ,False,True,False
+129,p_ar_20_50,Percentage number of establishment area of business place between 200 to 500 meter square,ភាគរយចំនួនអង្គភាពសេដ្ឋកិច្ចនៃទំហំទីកន្លែងអាជីវកម្មពី២០០ទៅ៥០០ម៉ែត្រការេ,False,True,False
+130,p_ar_50_100,Percentage number of establishment area of business place between 500 to 1000 meter square,ភាគរយចំនួនអង្គភាពសេដ្ឋកិច្ចនៃទំហំទីកន្លែងអាជីវកម្មពី៥០០ទៅ១០០០ម៉ែត្រការេ,False,True,False
+131,p_ar_>100,Percentage number of establishment area of business place biggest than 1000 meter square,ភាគរយចំនួនអង្គភាពសេដ្ឋកិច្ចនៃទំហំទីកន្លែងអាជីវកម្មធំជាង១០០០ម៉ែត្រការេ,False,True,False
+132,t_y_bu,Total number of establishment year business started ,ចំនួនសរុបអង្គភាពសេដ្ឋកិច្ចឆ្នាំចាប់ផ្តើមធ្វើអាជីវកម្ម,False,True,False
+133,y_2022,Number of establishment year business started in 2022,ចំនួនអង្គភាពសេដ្ឋកិច្ចឆ្នាំចាប់ផ្តើមធ្វើអាជីវកម្មឆ្នាំ២០២២,False,True,False
+134,y_2021,Number of establishment year business started in 2021,ចំនួនអង្គភាពសេដ្ឋកិច្ចឆ្នាំចាប់ផ្តើមធ្វើអាជីវកម្មឆ្នាំ២០២១,False,True,False
+135,y_2020,Number of establishment year business started in 2020,ចំនួនអង្គភាពសេដ្ឋកិច្ចឆ្នាំចាប់ផ្តើមធ្វើអាជីវកម្មឆ្នាំ២០២០,False,True,False
+136,y_15_19,Number of establishment year business started in 2015-2019,ចំនួនអង្គភាពសេដ្ឋកិច្ចឆ្នាំចាប់ផ្តើមធ្វើអាជីវកម្មឆ្នាំ២០១៥ដល់២០២០១៩,False,True,False
+137,y_10_14,Number of establishment year business started in 2010-2014,ចំនួនអង្គភាពសេដ្ឋកិច្ចឆ្នាំចាប់ផ្តើមធ្វើអាជីវកម្មឆ្នាំ២០១០ដល់២០១៤,False,True,False
+138,y_00_09,Number of establishment year business started in 2000-2009,ចំនួនអង្គភាពសេដ្ឋកិច្ចឆ្នាំចាប់ផ្តើមធ្វើអាជីវកម្មឆ្នាំ២០២០ដល់២០០៩,False,True,False
+139,y_99_be_1,Number of establishment year business started in 1999 or before 1,ចំនួនអង្គភាពសេដ្ឋកិច្ចឆ្នាំចាប់ផ្តើមធ្វើអាជីវកម្មឆ្នាំ១៩៩៩ដល់មុន២០០១,False,True,False
+140,p_t_y_bu,Percentage total number of establishment year business started ,ភាគរយចំនួនសរុបអង្គភាពសេដ្ឋកិច្ចឆ្នាំចាប់ផ្តើមធ្វើអាជីវកម្ម,False,True,False
+141,p_y_2022,Percentage number of establishment year business started in 2022,ភាគរយចំនួនអង្គភាពសេដ្ឋកិច្ចឆ្នាំចាប់ផ្តើមធ្វើអាជីវកម្មឆ្នាំ២០២២,False,True,False
+142,p_y_2021,Percentage number of establishment year business started in 2021,ភាគរយចំនួនអង្គភាពសេដ្ឋកិច្ចឆ្នាំចាប់ផ្តើមធ្វើអាជីវកម្មឆ្នាំ២០២១,False,True,False
+143,p_y_2020,Percentagenumber of establishment year business started in 2020,ភាគរយចំនួនអង្គភាពសេដ្ឋកិច្ចឆ្នាំចាប់ផ្តើមធ្វើអាជីវកម្មឆ្នាំ២០២០,False,True,False
+144,p_y_15_19,Percentage number of establishment year business started in 2015-2019,ភាគរយចំនួនអង្គភាពសេដ្ឋកិច្ចឆ្នាំចាប់ផ្តើមធ្វើអាជីវកម្មឆ្នាំ២០១៥ដល់២០២០១៩,False,True,False
+145,p_y_10_14,Percentage number of establishment year business started in 2010-2014,ភាគរយចំនួនអង្គភាពសេដ្ឋកិច្ចឆ្នាំចាប់ផ្តើមធ្វើអាជីវកម្មឆ្នាំ២០១០ដល់២០១៤,False,True,False
+146,p_y_00_09,Percentage number of establishment year business started in 2000-2009,ភាគរយចំនួនអង្គភាពសេដ្ឋកិច្ចឆ្នាំចាប់ផ្តើមធ្វើអាជីវកម្មឆ្នាំ២០២០ដល់២០០៩,False,True,False
+147,p_y_99_be_1,Percentage number of establishment year business started in 1999 or before 1,ភាគរយចំនួនអង្គភាពសេដ្ឋកិច្ចឆ្នាំចាប់ផ្តើមធ្វើអាជីវកម្មឆ្នាំ១៩៩៩ដល់មុន២០០១,False,True,False
+148,bos_eng,Number of person engaged for both sexes,ចំនួនសរុបនៃទំហំនៃអ្នកចលរួមការងារទាំងពីរភេទ,False,True,True
+149,male_eng,Number of person engaged for male,ចំនួនទំហំនៃអ្នកចូលរួមការងារភេទប្រុស,False,True,False
+150,fema_eng,Number of person engaged for female,ចំនួនទំហំនៃអ្នកចូលរួមការងារភេទស្រី,False,True,False
+151,p_bos_eng,Percentage number of person engaged for both sexes,ភាគរយចំនួនសរុបនៃទំហំនៃអ្នកចលរួមការងារទាំងពីរភេទ,False,True,False
+152,p_male_eng,Percentage number of person engaged for male,ភាគរយចំនួនទំហំនៃអ្នកចូលរួមការងារភេទប្រុស,False,True,False
+153,p_fema_eng,Percentage number of person engaged for female,ភាគរយចំនួនទំហំនៃអ្នកចូលរួមការងារភេទស្រី,False,True,False
+154,bos_rep,Number of persons engaged for sex of representative,ចំនួនសរុបនៃទំហំនៃអ្នកចលរួមការងារទាំងពីរភេទ,False,True,False
+155,male_rep,Number of persons engaged for male representative,ចំនួនទំហំនៃអ្នកចូលរួមការងារភេទប្រុស,False,True,False
+156,fema_rep,Number of persons engaged for female representative,ចំនួនទំហំនៃអ្នកចូលរួមការងារភេទស្រី,False,True,False
+157,p_bos_rep,Percentage number of persons engaged for sex of representative,ភាគរយចំនួនសរុបនៃទំហំនៃអ្នកចលរួមការងារទាំងពីរភេទ,False,True,False
+158,p_male_rep,Percentage number of persons engaged for male representative,ភាគរយចំនួនទំហំនៃអ្នកចូលរួមការងារភេទប្រុស,False,True,False
+159,p_fema_rep,Percentage number of persons engaged for female representative,ភាគរយចំនួនទំហំនៃអ្នកចូលរួមការងារភេទស្រី,False,True,False
+160,t_cam_eng,Total number of person engaged cambodian owner or not ,ចំនួនសរុបនៃអ្នកចូលរួមការងារម្ចាស់អង្គភាពសេដ្ឋកិច្ចជាជនជាតិខ្មែរឬបរទេស,False,True,False
+161,cam_eng,Number of persomns engaged for cambodian ,ចំនួនសរុបនៃអ្នកចូលរួមការងារម្ចាស់អង្គភាពសេដ្ឋកិច្ចជាជនជាតិខ្មែរ,True,True,False
+162,for_eng,Number of persomns engaged for foreigner,ចំនួនសរុបនៃអ្នកចូលរួមការងារម្ចាស់អង្គភាពសេដ្ឋកិច្ចជាជនជាតិបរទេស,False,True,False
+163,p_t_ca_eng,Percentage total number of person engaged cambodian owner or not ,ភាគរយសរុបនៃអ្នកចូលរួមការងារម្ចាស់អង្គភាពសេដ្ឋកិច្ចជាជនជាតិខ្មែរឬបរទេស,False,True,False
+164,p_cam_eng,Percentage number of persomns engaged for cambodian ,ភាគរយចំនួនសរុបនៃអ្នកចូលរួមការងារម្ចាស់អង្គភាពសេដ្ឋកិច្ចជាជនជាតិខ្មែរ,False,True,False
+165,p_for_eng,Percentage number of persomns engaged for foreigner,ភាគរយចំនួនសរុបនៃអ្នកចូលរួមការងារម្ចាស់អង្គភាពសេដ្ឋកិច្ចជាជនជាតិបរទេស,False,True,False
+166,t_own_eng,Total number of persons engaged nationality of owner,ចំនួនសរុបនៃទំំហំអ្នកចូលរួមការងារជាសញ្ជាតិម្ចាស់អង្គភាពសេដ្ឋកិច្ច,False,True,False
+167,cam_eng,Number of persons engaged cambodian nationality of owner,ចំនួនៃទំំហំអ្នកចូលរួមការងារជាសញ្ជាតិខ្មែរនៃម្ចាស់អង្គភាពសេដ្ឋកិច្ច,True,True,False
+168,chi_eng,Number of persons engaged chinese nationality of owner,ចំនួននៃទំំហំអ្នកចូលរួមការងារជាសញ្ជាតិចិននៃម្ចាស់អង្គភាពសេដ្ឋកិច្ច,False,True,False
+169,south_eng,Number of persons engaged south Korean nationality of owner,ចំនួននៃទំំហំអ្នកចូលរួមការងារជាសញ្ជាតិកូរ៉េខាងត្បូងនៃម្ចាស់អង្គភាពសេដ្ឋកិច្ច,False,True,False
+170,viet_eng,Number of persons engaged vietnamese nationality of owner,ចំនួននៃទំំហំអ្នកចូលរួមការងារជាសញ្ជាតិវៀតណាមនៃម្ចាស់អង្គភាពសេដ្ឋកិច្ច,False,True,False
+171,oth_a_eng,Number of persons engaged other Asian Nationalities nationality of owner,ចំនួនសរុបនៃទំំហំអ្នកចូលរួមការងារជាសញ្ជាតិប្រទេសអាស៊ានដទៃទៀតនៃម្ចាស់អង្គភាពសេដ្ឋកិច្ច,False,True,False
+172,north_eng,Number of persons engaged north amerixan and european nationality of owner,ចំនួនសរុបនៃទំំហំអ្នកចូលរួមការងារជាសញ្ជាតិអាមេរិកនិងអឺរ៉ុបនៃម្ចាស់អង្គភាពសេដ្ឋកិច្ច,False,True,False
+173,oth_eng,Number of persons engaged other nationality of owner,ចំនួនសរុបនៃទំំហំអ្នកចូលរួមការងារជាសញ្ជាតិផ្សេងដទៃទៀតនៃម្ចាស់អង្គភាពសេដ្ឋកិច្ច,False,True,False
+174,p_t_own_eng,Percentage total number of persons engaged nationality of owner,ភាគរយសរុបនៃទំំហំអ្នកចូលរួមការងារជាសញ្ជាតិម្ចាស់អង្គភាពសេដ្ឋកិច្ច,False,True,False
+175,p_cam_own_eng,Percentage number of persons engaged cambodian nationality of owner,ភាគរយនៃទំំហំអ្នកចូលរួមការងារជាសញ្ជាតិខ្មែរនៃម្ចាស់អង្គភាពសេដ្ឋកិច្ច,False,True,False
+176,p_chi_own_eng,Percentage number of persons engaged chinese nationality of owner,ភាគរយនៃទំំហំអ្នកចូលរួមការងារជាសញ្ជាតិចិននៃម្ចាស់អង្គភាពសេដ្ឋកិច្ច,False,True,False
+177,p_south_own_eng,Percentage number of persons engaged south Korean nationality of owner,ភាគរយនៃទំំហំអ្នកចូលរួមការងារជាសញ្ជាតិកូរ៉េខាងត្បូងនៃម្ចាស់អង្គភាពសេដ្ឋកិច្ច,False,True,False
+178,p_viet_own_eng,Percentage number of persons engaged vietnamese nationality of owner,ភាគរយនៃទំំហំអ្នកចូលរួមការងារជាសញ្ជាតិវៀតណាមនៃម្ចាស់អង្គភាពសេដ្ឋកិច្ច,False,True,False
+179,p_oth_asia_own_eng,Percentage number of persons engaged other Asian Nationalities nationality of owner,ភាគរយនៃទំំហំអ្នកចូលរួមការងារជាសញ្ជាតិប្រទេសអាស៊ានដទៃទៀតនៃម្ចាស់អង្គភាពសេដ្ឋកិច្ច,False,True,False
+180,p_north_own_eng,Percentage number of persons engaged north amerixan and european nationality of owner,ភាគរយនៃទំំហំអ្នកចូលរួមការងារជាសញ្ជាតិអាមេរិកនិងអឺរ៉ុបនៃម្ចាស់អង្គភាពសេដ្ឋកិច្ច,False,True,False
+181,p_oth_own_eng,Percentage number of persons engaged other nationality of owner,ភាគរយនៃទំំហំអ្នកចូលរួមការងារជាសញ្ជាតិផ្សេងដទៃទៀតនៃម្ចាស់អង្គភាពសេដ្ឋកិច្ច,False,True,False
+182,t_reg_n,Total number of persons engaged registered or not ,ចំនួននៃទំហំំអ្នកចូមរួមការងារដែរបានចុះបញ្ជីនិងមិនបានចុះបញ្ជី,True,True,False
+183,reg_eng,Number of persons engaged registered ,ចំនួនសរុបនៃទំហំំអ្នកចូមរួមការងារដែរបានចុះបញ្ជី,False,True,False
+184,n_reg_eng,Number of persons engaged not registered ,ចំនួននៃទំហំំអ្នកចូមរួមការងារដែរមិនបានចុះបញ្ជី,False,True,False
+185,p_t_reg_n,Percentage total number of persons engaged registered or not ,ភាគរយចំនួននៃទំហំំអ្នកចូមរួមការងារដែរបានចុះបញ្ជីនិងមិនបានចុះបញ្ជី,True,True,False
+186,p_reg_eng,Percentage number of persons engaged registered ,ភាគរយចំនួននៃទំហំំអ្នកចូមរួមការងារដែរបានចុះបញ្ជី,False,True,False
+187,p_n_re_eng,Percentage number of persons engaged not registered ,ភាគរយចំនួននៃទំហំំអ្នកចូមរួមការងារដែរមិនបានចុះបញ្ជី,False,True,False
+188,person_total,total Number of Persons Engaged by Ownership,ចំនួនសរុបអ្នកចូលរួមការងារបែងចែកតាមម្ចាស់កម្មសិទ្ធិ,False,True,False
+189,s_p_not_reg,Number of Persons Engaged by Ownership Sole Proprietorship/ Physical Person without Registration,ចំនួនអ្នកចូលរួមការងារបែងចែកតាមម្ចាស់កម្មសិទ្ធិ​ សហគ្រាសឯកជនបុគ្គល/ រូបវន្តបុគ្គល មិនបានចុះបញ្ជី,False,True,False
+190,s_p_with_reg,Number of Persons Engaged by Ownership Sole Proprietorship/P hysical Person with Registration of ownership,ចំនួនអ្នកចូលរួមការងារបែងចែកតាមម្ចាស់កម្មសិទ្ធិ​ សហគ្រាសឯកជនបុគ្គល/ រូបវន្តបុគ្គល​ បានចុះបញ្ជី,False,True,False
+191,gen_par,Number of Persons Engaged by Ownership General Partnership,ចំនួនអ្នកចូលរួមការងារបែងចែកតាមម្ចាស់កម្មសិទ្ធិ​ ក្រុមហ៊ុនសហកម្មសិទ្ធិទួទៅ,False,True,False
+192,lim_par,Number of Persons Engaged by Ownership Limited Partnership ownership,ចំនួនអ្នកចូលរួមការងារបែងចែកតាមម្ចាស់កម្មសិទ្ធិ​ ក្រុមហ៊ុនសហកម្មសិទ្ធិមានកម្រិត,False,True,False
+193,s_me_pri,Number of Persons Engaged by Ownership Single Member Private Limited Company ,ចំនួនអ្នកចូលរួមការងារបែងចែកតាមម្ចាស់កម្មសិទ្ធិ​ សហគ្រាសឯបុគ្គលទទួលខុសគ្រូវមានកម្រិត,False,True,False
+194,pr_li_com,Number of Persons Engaged by Ownership Private Limited Company ,ចំនួនអ្នកចូលរួមការងារបែងចែកតាមម្ចាស់កម្មសិទ្ធិ​ ក្រុមហ៊ុនឯកជនទទួលខុសត្រូវមានកម្រិត,False,True,False
+195,pu_li_com,Number of Persons Engaged by Ownership Public Limited Company,ចំនួនអ្នកចូលរួមការងារបែងចែកតាមម្ចាស់កម្មសិទ្ធិ​ ក្រុមហ៊ុនមហាជនទទួលខុសត្រូវមានកម្រិត,False,True,False
+196,i_jo_ven,Number of Persons Engaged by Ownership Interest in Joint Venture,ចំនួនអ្នកចូលរួមការងារបែងចែកតាមម្ចាស់កម្មសិទ្ធិ​ ផលប្រយៅជន៍ក្នុងសម្ព័ន្ធអាជីវកម្ម,False,True,False
+197,pu_ent,Number of Persons Engaged by Ownership Public Enterprise,ចំនួនអ្នកចូលរួមការងារបែងចែកតាមម្ចាស់កម្មសិទ្ធិ​ សហគ្រាសសាធារណ,False,True,False
+198,st_ent,Number of Persons Engaged by Ownership State Enterprise,ចំនួនអ្នកចូលរួមការងារបែងចែកតាមម្ចាស់កម្មសិទ្ធិ​ សហគ្រាសរដ្ឋ,False,True,False
+199,s_jo_ven,Number of Persons Engaged by Ownership State Joint Venture,ចំនួនអ្នកចូលរួមការងារបែងចែកតាមម្ចាស់កម្មសិទ្ធិ​ ក្រុមហ៊ុនចំណុះរដ្ឋ,False,True,False
+200,s_fo_com,Number of Persons Engaged by Ownership Subsidiary of Foreign Company,ចំនួនអ្នកចូលរួមការងារបែងចែកតាមម្ចាស់កម្មសិទ្ធិ​ បុត្រសម្ព័ន្ធក្រុមហ៊ុនពាណីជ្ជកម្មបរទេស,False,True,False
+201,b_fo_com,Number of Persons Engaged by Ownership Branch of Foreign Company ,ចំនួនអ្នកចូលរួមការងារបែងចែកតាមម្ចាស់កម្មសិទ្ធិ​ សាខាក្រុមហ៊ុនបរទេស,False,True,False
+202,r_at_off,Number of Persons Engaged by Ownership Represent- ative Office 1) ,ចំនួនអ្នកចូលរួមការងារបែងចែកតាមម្ចាស់កម្មសិទ្ធិ​ ការរិយាល័យតំណាង 1),False,True,False
+203,c_at_own,Number of Persons Engaged by Ownership Cooper- ative of owner,ចំនួនអ្នកចូលរួមការងារបែងចែកតាមម្ចាស់កម្មសិទ្ធិ​ សហករណ៍,False,True,False
+204,n_g_o,Number of Persons Engaged by Ownership Non- governmental Organization,ចំនួនអ្នកចូលរួមការងារបែងចែកតាមម្ចាស់កម្មសិទ្ធិ​ អង្គការមិនមែនរដ្ឋាភិបាល,False,True,False
+205,by_other,number of persons engaged by ownership Other,ចំនួនអ្នកចូលរួមការងារបែងចែកតាមម្ចាស់កម្មសិទ្ធិ​ សហគ្រាសដទៃទៀត,False,True,False
+206,p_person_total,Total Percentage Distribution of Persons by ownership Engaged,ភាគរយចំនួនសរុបអ្នកចូលរួមការងារបែងចែកតាមម្ចាស់កម្មសិទ្ធិ,False,True,False
+207,p_s_p_not_reg,Percentage Distribution of Persons Engaged by Ownership Sole Proprietorship Physical Person without Registration,ភាគរយអ្នកចូលរួមការងារបែងចែកតាមម្ចាស់កម្មសិទ្ធិ​ សហគ្រាសឯកជនបុគ្គល/ រូបវន្តបុគ្គល មិនបានចុះបញ្ជី,False,True,False
+208,p_s_p_with_reg,Percentage Distribution of Persons Engaged by Ownership Sole Proprietorship Physical Person with Registration ,ភាគរយអ្នកចូលរួមការងារបែងចែកតាមម្ចាស់កម្មសិទ្ធិ​ សហគ្រាសឯកជនបុគ្គល/ រូបវន្តបុគ្គល​ បានចុះបញ្ជី,False,True,False
+209,p_gen_par,Percentage Distribution of Persons Engaged by Ownership General Partner- ship ,ភាគរយអ្នកចូលរួមការងារបែងចែកតាមម្ចាស់កម្មសិទ្ធិ​ ក្រុមហ៊ុនសហកម្មសិទ្ធិទួទៅ,False,True,False
+210,p_lim_par,Percentage Distribution of Persons Engaged by Ownership Limited Partner- ship ,ភាគរយអ្នកចូលរួមការងារបែងចែកតាមម្ចាស់កម្មសិទ្ធិ​ ក្រុមហ៊ុនសហកម្មសិទ្ធិមានកម្រិត,False,True,False
+211,p_s_me_pri,Percentage Distribution of Persons Engaged by Ownership Single Member Private Limited Company ,ភាគរយអ្នកចូលរួមការងារបែងចែកតាមម្ចាស់កម្មសិទ្ធិ​ សហគ្រាសឯបុគ្គលទទួលខុសគ្រូវមានកម្រិត,False,True,False
+212,p_pr_li_com,Percentage Distribution of Persons Engaged by Ownership Private Limited Company of ownership,ភាគរយអ្នកចូលរួមការងារបែងចែកតាមម្ចាស់កម្មសិទ្ធិ​ ក្រុមហ៊ុនឯកជនទទួលខុសត្រូវមានកម្រិត,False,True,False
+213,p_pu_li_com,Percentage Distribution of Persons Engaged by Ownership Public Limited Company ,ភាគរយអ្នកចូលរួមការងារបែងចែកតាមម្ចាស់កម្មសិទ្ធិ​ ក្រុមហ៊ុនមហាជនទទួលខុសត្រូវមានកម្រិត,False,True,False
+214,p_i_jo_ven,Percentage Distribution of Persons Engaged by Ownership Interest in Joint Venture ,ភាគរយអ្នកចូលរួមការងារបែងចែកតាមម្ចាស់កម្មសិទ្ធិ​ ផលប្រយៅជន៍ក្នុងសម្ព័ន្ធអាជីវកម្ម,False,True,False
+215,p_pu_ent,Percentage Distribution of Persons Engaged by Ownership Public Enterprise ,ភាគរយអ្នកចូលរួមការងារបែងចែកតាមម្ចាស់កម្មសិទ្ធិ​ សហគ្រាសសាធារណ,False,True,False
+216,p_st_ent,Percentage Distribution of Persons Engaged by Ownership State Enterprise ,ភាគរយអ្នកចូលរួមការងារបែងចែកតាមម្ចាស់កម្មសិទ្ធិ​ សហគ្រាសរដ្ឋ,False,True,False
+217,p_s_jo_ven,Percentage Distribution of Persons Engaged by Ownership State Joint Venture ,ភាគរយអ្នកចូលរួមការងារបែងចែកតាមម្ចាស់កម្មសិទ្ធិ​ ក្រុមហ៊ុនចំណុះរដ្ឋ,False,True,False
+218,p_s_fo_com,Percentage Distribution of Persons Engaged by Ownership Subsidiary of Foreign Company,ភាគរយអ្នកចូលរួមការងារបែងចែកតាមម្ចាស់កម្មសិទ្ធិ​ បុត្រសម្ព័ន្ធក្រុមហ៊ុនពាណីជ្ជកម្មបរទេស,False,True,False
+219,p_b_fo_com,Percentage Distribution of Persons Engaged by OwnershipBranch of Foreign Company ,ភាគរយអ្នកចូលរួមការងារបែងចែកតាមម្ចាស់កម្មសិទ្ធិ​ សាខាក្រុមហ៊ុនបរទេស,False,True,False
+220,p_r_at_off,Percentage Distribution of Persons Engaged by Ownership Represent- ative Office 1),ភាគរយអ្នកចូលរួមការងារបែងចែកតាមម្ចាស់កម្មសិទ្ធិ​ ការរិយាល័យតំណាង 1),False,True,False
+221,p_c_at_own,Percentage Distribution of Persons Engaged by Ownership Cooper- ative ,ភាគរយអ្នកចូលរួមការងារបែងចែកតាមម្ចាស់កម្មសិទ្ធិ​ សហករណ៍,False,True,False
+222,p_n_g_o,Percentage Distribution of Persons Engaged by Ownership Non- governmental Organization of ownership,ភាគរយអ្នកចូលរួមការងារបែងចែកតាមម្ចាស់កម្មសិទ្ធិ​ អង្គការមិនមែនរដ្ឋាភិបាល,False,True,False
+223,p_by_other,Percentage Distribution of Persons Engaged by Ownership Other,ភាគរយអ្នកចូលរួមការងារបែងចែកតាមម្ចាស់កម្មសិទ្ធិ​ សហគ្រាសដទៃទៀត,False,True,False
+224,h_of_br,Total Number of Persons Engaged by Head Office or Branch,ចំនួនសរុបនៃអ្នកចូលរួមការងារបែងចែកតាម ទីស្នាក់ការកណ្ដាល ឬសាខា,False,True,False
+225,sin_uni,Number of Persons Engaged by Head Office or Branch Single Unit,ចំនួននៃអ្នកចូលរួមការងារបែងចែកតាម អង្គភាពទោល,False,True,False
+226,h_office,Number of Persons Engaged by Head Office,ចំនួននៃអ្នកចូលរួមការងារបែងចែកតាម ទីស្នាក់ការកណ្តាល,False,True,False
+227,branch,Number of Persons Engaged by Branch,ចំនួននៃអ្នកចូលរួមការងារបែងចែកតាម សាខា,False,True,False
+228,p_h_of_br,Total percentage of Persons Engaged by Head Office or Branch,ភាគរយសរុបនៃអ្នកចូលរួមការងារបែងចែកតាមទីស្នាក់ការកណ្ដាល ឬសាខា,False,True,False
+229,p_sin_uni,percenage of Persons Engaged by Head Office or Branch Single Unit,ភាគរយនៃអ្នកចូលរួមការងារបែងចែកតាម អង្គភាពទោល,False,True,False
+230,p_h_office,percenage of Persons Engaged by Head Office,ភាគរយនៃអ្នកចូលរួមការងារបែងចែកតាម ទីស្នាក់ការកណ្តាល,False,True,False
+231,p_branch,percenage of Persons Engaged by Branch,ភាគរយនៃអ្នកចូលរួមការងារបែងចែកតាម សាខា,False,True,False
+232,t_bu_pl,total Number of Persons Engaged by Tenure of Business Place,ចំនួនសរុបនៃអ្នកចូលរួមការងារបែងចែកតាមការកាន់កាប់ទីកន្លែងអាជីវកម្ម,False,True,False
+233,owned,Number of Persons Engaged by Tenure of Business Place Owned,ចំនួននៃអ្នកចូលរួមការងារបែងចែកតាមការកាន់កាប់ទីកន្លែងអាជីវកម្ម ជាម្ចាស់,False,True,False
+234,rented,Number of Persons Engaged by Tenure of Business Place Rented,ចំនួននៃអ្នកចូលរួមការងារបែងចែកតាមការកាន់កាប់ទីកន្លែងអាជីវកម្ម ជួល,False,True,False
+235,other,Number of Persons Engaged by Tenure of Business Place Other,ចំនួននៃអ្នកចូលរួមការងារបែងចែកតាមការកាន់កាប់ទីកន្លែងអាជីវកម្ម ផ្សេងៗ,True,True,False
+236,p_t_bu_pl,Total percentage of Persons Engaged by Tenure of Business Place,ភាគរយសរុបនៃអ្នកចូលរួមការងារ បែងចែកតាមការកាន់កាប់ទីកន្លែងអាជីវកម្ម,False,True,False
+237,p_owned,percentage of Persons Engaged by Tenure of Business Place Owned,ភាគរយនៃអ្នកចូលរួមការងារបែងចែកតាមការកាន់កាប់ទីកន្លែងអាជីវកម្ម​ ជាម្ចាស់,False,True,False
+238,p_rented,percentage of Persons Engaged by Tenure of Business Place Rented,ភាគរយនៃអ្នកចូលរួមការងារបែងចែកតាមការកាន់កាប់ទីកន្លែងអាជីវកម្ម​ ជួល,False,True,False
+239,p_other,percentage of Persons Engaged by Tenure of Business Place Other,ភាគរយនៃអ្នកចូលរួមការងារបែងចែកតាមការកាន់កាប់ទីកន្លែងអាជីវកម្ម​ ផ្សេងៗ,True,True,False
+240,t_bu_pla,total Number of Persons Engaged by Type of Business Place,ចំនួនសរុបនៃអ្នកចូលរួមការងារបែងចែកតាម ប្រភេទទីកន្លែងអាជីវកម្ម,False,True,False
+241,st_bus,Number of Persons Engaged by Type of Business Place Street Business,ចំនួននៃអ្នកចូលរួមការងារបែងចែកតាម អាជីវកម្មតាមចិញ្ចឹមផ្លូវ,False,True,False
+242,ho_bus,Number of Persons Engaged by Type of Business Place Home,ចំនួននៃអ្នកចូលរួមការងារបែងចែកតាម​ ​ផ្ទះ,False,True,False
+243,apart,Number of Persons Engaged by Type of Business Apartment,ចំនួននៃអ្នកចូលរួមការងារបែងចែកតាម អគារពាណិជ្ជកម្ម,False,True,False
+244,tra_mar,Number of Persons Engaged by Type of Business Traditional Market,ចំនួននៃអ្នកចូលរួមការងារបែងចែកតាម ផ្សារប្រពៃណី,False,True,False
+245,m_sh_mal,Number of Persons Engaged by Type of Business Modern Shopping Mall,ចំនួននៃអ្នកចូលរួមការងារបែងចែកតាម ផ្សារទំនើប,False,True,False
+246,e_bl_bui,Number of Persons Engaged by Type of Business Exclusive Block or Building,ចំនួននៃអ្នកចូលរួមការងារបែងចែកតាម អគារដាច់ដោយឡែក ឬអគារតែឯង,False,True,False
+247,other,Number of Persons Engaged by Type of Business Other,ចំនួននៃអ្នកចូលរួមការងារបែងចែកតាម ផ្សេងៗទៀត,True,True,False
+248,p_t_bu_pla,total percentage of Persons Engaged by Type of Business Place,ភាគរយសរុបនៃអ្នកចូលរួមការងារបែងចែកតាម ប្រភេទទីកន្លែងអាជីវកម្ម,False,True,False
+249,p_st_bus,percentage of Persons Engaged by Type of Business Place Street Business,ភាគរយនៃអ្នកចូលរួមការងារបែងចែកតាម អាជីវកម្មតាមចិញ្ចឹមផ្លូវ,False,True,False
+250,p_ho_bus,percentage of Persons Engaged by Type of Business Place Home,ភាគរយនៃអ្នកចូលរួមការងារបែងចែកតាម ផ្ទះ,False,True,False
+251,p_apart,percentage of Persons Engaged by Type of Business Place Apartment,ភាគរយនៃអ្នកចូលរួមការងារបែងចែកតាម អគារពាណិជ្ជកម្ម,False,True,False
+252,p_tra_mar,percentage of Persons Engaged by Type of Business Place Traditional Market,ភាគរយនៃអ្នកចូលរួមការងារបែងចែកតាម ផ្សារប្រពៃណី,False,True,False
+253,p_m_sh_mal,percentage of Persons Engaged by Type of Business Place Modern Shopping Mall,ភាគរយនៃអ្នកចូលរួមការងារបែងចែកតាម ផ្សារទំនើប,False,True,False
+254,p_e_bl_bui,percentage of Persons Engaged by Type of Business Place Exclusive Block or Building,ភាគរយនៃអ្នកចូលរួមការងារបែងចែកតាម អគារដាច់ដោយឡែក ឬអគារតែឯង,False,True,False
+255,p_other,percentage of Persons Engaged by Type of Business Place Other,ភាគរយនៃអ្នកចូលរួមការងារបែងចែកតាម ផ្សេងៗទៀត,True,True,False
+256,t_ar_b,total Number of Persons Engaged by Area of Business Place area of business place,ចំនួនសរុបនៃអ្នកចូលរួមការងារបែងចែកតាមទំហំទីកន្លែងអាជីវកម្ម,False,True,False
+257,a<5m2,Number of Persons Engaged by Area of Business Place area of business place smaller than 5 meters square,ចំនួននៃអ្នកចូលរួមការងារបែងចែកតាមទំហំទីកន្លែងអាជីវកម្ម តូចជាង៥មែត្រការ៉េ,False,True,False
+258,5-10m2,Number of Persons Engaged by Area of Business Place area of business place between 5 to 10 meters square,ចំនួននៃអ្នកចូលរួមការងារបែងចែកតាមទំហំទីកន្លែងអាជីវកម្ម ពី៥ទៅ១០មែត្រការ៉េ,False,False,False
+259,10-30m2,Number of Persons Engaged by Area of Business Place area of business place between 10 to 30 meters square,ចំនួននៃអ្នកចូលរួមការងារបែងចែកតាមទំហំទីកន្លែងអាជីវកម្ម ពី១០ទៅ៣០មែត្រការ៉េ,False,False,False
+260,30-50m2,Number of Persons Engaged by Area of Business Place area of business place between 30 to 50 meters square,ចំនួននៃអ្នកចូលរួមការងារបែងចែកតាមទំហំទីកន្លែងអាជីវកម្ម ពី៣០ទៅ៥០មែត្រការ៉េ,False,False,False
+261,50-100m2,Number of Persons Engaged by Area of Business Place area of business place between 50 to 100 meters square,ចំនួននៃអ្នកចូលរួមការងារបែងចែកតាមទំហំទីកន្លែងអាជីវកម្ម ពី៥០ទៅ១០០មែត្រការ៉េ,False,False,False
+262,100-200m2,Number of Persons Engaged by Area of Business Place area of business place between 100 to 200 meters square,ចំនួននៃអ្នកចូលរួមការងារបែងចែកតាមទំហំទីកន្លែងអាជីវកម្ម ពី១០០ទៅ២០០មែត្រការ៉ែ,True,False,False
+263,200-500m2,Number of Persons Engaged by Area of Business Place area of business place between 200 to 500 meters square,ចំនួននៃអ្នកចូលរួមការងារបែងចែកតាមទំហំទីកន្លែងអាជីវកម្ម ពី២០០ទៅ៥០០មែត្រការ៉េ,False,False,False
+264,500-1000m2,Number of Persons Engaged by Area of Business Place area of business place place between 500 to 1000 meters square,ចំនួននៃអ្នកចូលរួមការងារបែងចែកតាមទំហំទីកន្លែងអាជីវកម្ម ពី៥០០ទៅ១០០០មែត្រការ៉េ,False,False,False
+265,>1000m2,Number of Persons Engaged by Area of Business Place area of business place bigger than 1000 meters square,ចំនួននៃអ្នកចូលរួមការងារបែងចែកតាមទំហំទីកន្លែងអាជីវកម្ម ធំជាង១០០០ម៉ែត្រការ៉េ,False,True,False
+266,P_ar_b,total percentage of Persons Engaged by Area of Business Place area of business place,ភាគរយសរុបនៃអ្នកចូលរួមការងារបែងចែកតាមទំហំទីកន្លែងអាជីវកម្ម,False,True,False
+267,P_<5m2,percentage of Persons Engaged by Area of Business Place area of business place smaller than 5 meters square,ភាគរយនៃអ្នកចូលរួមការងារបែងចែកតាមទំហំទីកន្លែងអាជីវកម្ម តូចជាង៥មែត្រការ៉េ,False,True,False
+268,P_5-10m2,percentage of Persons Engaged by Area of Business Place area of business place between 5 to 10 meters square,ភាគរយនៃអ្នកចូលរួមការងារបែងចែកតាមទំហំទីកន្លែងអាជីវកម្ម ពី៥ទៅ១០មែត្រការ៉េ,False,False,False
+269,P_10-30m2,percentage of Persons Engaged by Area of Business Place area of business place between 10 to 30 meters square,ភាគរយនៃអ្នកចូលរួមការងារបែងចែកតាមទំហំទីកន្លែងអាជីវកម្ម ពី១០ទៅ៣០មែត្រការ៉េ,False,False,False
+270,P_30-50m2,percentage of Persons Engaged by Area of Business Place area of business place place between 30 to 50 meters square,ភាគរយនៃអ្នកចូលរួមការងារបែងចែកតាមទំហំទីកន្លែងអាជីវកម្ម ពី៣០ទៅ៥០មែត្រការ៉េ,False,False,False
+271,P_50-100m2,percentage of Persons Engaged by Area of Business Place area of business place between 50 to 100 meters square,ភាគរយនៃអ្នកចូលរួមការងារបែងចែកតាមទំហំទីកន្លែងអាជីវកម្ម ពី៥០ទៅ១០០មែត្រការ៉េ,False,False,False
+272,100-200m2,percentage of Persons Engaged by Area of Business Place area of business place between 100 to 200 meters square,ភាគរយនៃអ្នកចូលរួមការងារបែងចែកតាមទំហំទីកន្លែងអាជីវកម្ម ពី១០០ទៅ២០០មែត្រការ៉ែ,True,False,False
+273,P_200-500m2,percentage of Persons Engaged by Area of Business Place area of business place between 200 to 500 meters square,ភាគរយនៃអ្នកចូលរួមការងារបែងចែកតាមទំហំទីកន្លែងអាជីវកម្ម ពី២០០ទៅ៥០០មែត្រការ៉េ,False,False,False
+274,P_500-1000m2,percentage of Persons Engaged by Area of Business Place area of business place between 500 to 1000 meters square,ភាគរយនៃអ្នកចូលរួមការងារបែងចែកតាមទំហំទីកន្លែងអាជីវកម្ម ពី៥០០ទៅ១០០០មែត្រការ៉េ,False,False,False
+275,P_>1000m2,percentage of Persons Engaged by Area of Business Place area of business place bigger than 1000 meters square,ភាគរយនៃអ្នកចូលរួមការងារបែងចែកតាមទំហំទីកន្លែងអាជីវកម្ម ធំជាង១០០០ម៉ែត្រការ៉េ,False,True,False
+276,y_bu_sta,total Number of Persons Engaged by Year Business Started,ចំនួនសរុបនៃអ្នកចូលរួមការងារ បែងចែកតាមឆ្នាំចាប់ផ្តើមធ្វើអាជីវកម្ម,False,True,False
+277,in_22,Number of Persons Engaged by Year Business Started in 2022,ចំនួននៃអ្នកចូលរួមការងារ បែងចែកតាមឆ្នាំចាប់ផ្តើមធ្វើអាជីវកម្ម ក្នុងឆ្នាំ២០២២,False,True,False
+278,in_21,Number of Persons Engaged by Year Business Started in 2021,ចំនួននៃអ្នកចូលរួមការងារ បែងចែកតាមឆ្នាំចាប់ផ្តើមធ្វើអាជីវកម្ម ក្នុងឆ្នាំ២០២១,False,True,False
+279,in_20,Number of Persons Engaged by Year Business Started in 2020,ចំនួននៃអ្នកចូលរួមការងារ បែងចែកតាមឆ្នាំចាប់ផ្តើមធ្វើអាជីវកម្ម ក្នុងឆ្នាំ២០២០,False,True,False
+280,in15-19,Number of Persons Engaged by Year Business Started in 2015-2019,ចំនួននៃអ្នកចូលរួមការងារ បែងចែកតាមឆ្នាំចាប់ផ្តើមធ្វើអាជីវកម្ម ពីឆ្នាំ២០១៥ទៅ២០១៩,False,False,False
+281,in10-14,Number of Persons Engaged by Year Business Started in 2010-2014,ចំនួននៃអ្នកចូលរួមការងារ បែងចែកតាមឆ្នាំចាប់ផ្តើមធ្វើអាជីវកម្ម ពីឆ្នាំ២០១០ទៅ២០១៤,False,False,False
+282,in_0-9,Number of Persons Engaged by Year Business Started in 2000-2009,ចំនួននៃអ្នកចូលរួមការងារ បែងចែកតាមឆ្នាំចាប់ផ្តើមធ្វើអាជីវកម្ម ពីឆ្នាំ២០០០ទៅ២០០៩,False,False,False
+283,in_99,Number of Persons Engaged by Year Business Started in 1999 or before 1),ចំនួននៃអ្នកចូលរួមការងារ បែងចែកតាមឆ្នាំចាប់ផ្តើមធ្វើអាជីវកម្ម ក្នុងឆ្នាំ១៩៩៩ ឬមុន 1),False,True,False
+284,p_y_bu_sta,total percentage of Persons Engaged by Year Business Started,ភាគរយសរុបនៃអ្នកចូលរួមការងារ បែងចែកតាមឆ្នាំចាប់ផ្តើមធ្វើអាជីវកម្ម,False,True,False
+285,p_in_22,percentage of Persons Engaged by Year Business Started in 2022,ភាគរយនៃអ្នកចូលរួមការងារបែងចែកតាមឆ្នាំចាប់ផ្តើមធ្វើអាជីវកម្ម ក្នុងឆ្នាំ២០២២,False,True,False
+286,p_in_21,percentage of Persons Engaged by Year Business Started in 2021,ភាគរយនៃអ្នកចូលរួមការងារបែងចែកតាមឆ្នាំចាប់ផ្តើមធ្វើអាជីវកម្ម ក្នុងឆ្នាំ២០២១,False,True,False
+287,p_in_20,percentage of Persons Engaged by Year Business Started in 2020,ភាគរយនៃអ្នកចូលរួមការងារបែងចែកតាមឆ្នាំចាប់ផ្តើមធ្វើអាជីវកម្ម ក្នុងឆ្នាំ២០២០,False,True,False
+288,pin15-19,percentage of Persons Engaged by Year Business Started in 2015-2019,ភាគរយនៃអ្នកចូលរួមការងារបែងចែកតាមឆ្នាំចាប់ផ្តើមធ្វើអាជីវកម្ម ពីឆ្នាំ២០១៥ទៅ២០១៩,False,False,False
+289,p_in10-14,percentage of Persons Engaged by Year Business Started in 2010-2014,ភាគរយនៃអ្នកចូលរួមការងារបែងចែកតាមឆ្នាំចាប់ផ្តើមធ្វើអាជីវកម្ម ពីឆ្នាំ២០១០ទៅ២០១៤,False,False,False
+290,p_in_0-9,percentage of Persons Engaged by Year Business Started in 2000-2009,ភាគរយនៃអ្នកចូលរួមការងារបែងចែកតាមឆ្នាំចាប់ផ្តើមធ្វើអាជីវកម្ម ពីឆ្នាំ២០០០ទៅ២០០៩,False,False,False
+291,p_in_99,percentage of Persons Engaged by Year Business Started in 1999 or before 1),ភាគរយនៃអ្នកចូលរួមការងារបែងចែកតាមឆ្នាំចាប់ផ្តើមធ្វើអាជីវកម្ម ក្នុងឆ្នាំ១៩៩៩ ឬមុន 1),False,True,False
+292,a_sa_b,Annual Sales by Both Sexes (USD million),ចំណូលពីការលក់ប្រចាំឆ្នាំបែងចែកតាមភេទនៃអ្នកចូលរួមការងារ ទាំងពីភេទ (ដុល្លាសហរដ្ឋអាមេរិក),False,True,False
+293,a_sa_m,Annual Sales by Male (USD million),ចំណូលពីការលក់ប្រចាំឆ្នាំបែងចែកតាមភេទនៃអ្នកចូលរួមការងារ ភេទប្រុស (ដុល្លាសហរដ្ឋអាមេរិក),False,True,False
+294,a_sa_f,Annual Sales by Female (USD million),ចំណូលពីការលក់ប្រចាំឆ្នាំ បែងចែកតាមភេទនៃអ្នកចូលរួមការងារ ភេទស្រី (ដុល្លាសហរដ្ឋអាមេរិក),False,True,False
+295,p_a_sa_b,Percentage of Annual Sales by both sexs,ភាគរយនៃចំណូលពីការលក់ប្រចាំឆ្នាំ បែងចែកតាមភេទនៃអ្នកចូលរួមការងារ ទាំងពីភេទ,False,True,False
+296,p_a_sa_m,Percentage of Annual Sales by Male,ភាគរយនៃចំណូលពីការលក់ប្រចាំឆ្នាំ បែងចែកតាមភេទនៃអ្នកចូលរួមការងារ ភេទប្រុស,False,True,False
+297,p_a_sa_f,Percentage of Annual Sales by Female,ភាគរយនៃចំណូលពីការលក់ប្រចាំឆ្នាំ បែងចែកតាមភេទនៃអ្នកចូលរួមការងារ ភេទស្រី,False,True,False
+298,a_e_b,Annual Expenses by Both Sexes(USD million),ចំណាយប្រចាំឆ្នាំ បែងចែកតាមភេទនៃអ្នកតំណាង ទាំងពីភេទ (ដុល្លាសហរដ្ឋអាមេរិក),False,True,False
+299,a_e_m,Annual Expenses by Male(USD million),ចំណាយប្រចាំឆ្នាំ បែងចែកតាមភេទនៃអ្នកតំណាង ភេទប្រុស (ដុល្លាសហរដ្ឋអាមេរិក),False,True,False
+300,a_e_f,Annual Expenses by Female(USD million),ចំណាយប្រចាំឆ្នាំ បែងចែកតាមភេទនៃអ្នកតំណាង ភេទស្រី (ដុល្លាសហរដ្ឋអាមេរិក),False,True,False
+301,p_a_e_b,Percentage of Annual Expenses by Both Sexes,ភាគរយនៃចំណាយប្រចាំឆ្នាំ បែងចែកតាមភេទនៃអ្នកតំណាង ទាំងពីភេទ,False,True,False
+302,p_a_e_m,percentage of Annual Expenses by Male,ភាគរយនៃចំណាយប្រចាំឆ្នាំ បែងចែកតាមភេទនៃអ្នកតំណាង ភេទប្រុស,False,True,False
+303,p_a_e_f,Percentage of Annual Sales by Female,ភាគរយនៃចំណាយប្រចាំឆ្នាំ បែងចែកតាមភេទនៃអ្នកតំណាង ភេទស្រី,False,True,False
+304,a_p_b,Annual Profit and Loss by Both Sexes,ប្រាក់ចំណេញ និងខាតប្រចាំឆ្នាំ បែងចែកតាមភេទនៃអ្នកតំណាង ទាំងពីភេទ​ (ដុល្លាសហរដ្ឋអាមេរិក),False,True,False
+305,a_p_m,Annual Profit and Loss by Male,ប្រាក់ចំណេញ និងខាតប្រចាំឆ្នាំ បែងចែកតាមភេទនៃអ្នកតំណាង ភេទប្រុស (ដុល្លាសហរដ្ឋអាមេរិក),False,True,False
+306,a_p_f,Annual Profit and Loss by Female,ប្រាក់ចំណេញ និងខាតប្រចាំឆ្នាំ បែងចែកតាមភេទនៃអ្នកតំណាង ភេទស្រី (ដុល្លាសហរដ្ឋអាមេរិក),False,True,False
+307,p_a_p_b,percentage of Annual Profit and Loss by Both Sexes,ភាគរយនៃប្រាក់ចំណេញ និងខាតប្រចាំឆ្នាំ បែងចែកតាមភេទនៃអ្នកតំណាង ទាំងពីភេទ​,False,True,False
+308,p_a_p_m,percentage of Annual Profit and Loss by Male,ភាគរយនៃប្រាក់ចំណេញ និងខាតប្រចាំឆ្នាំ បែងចែកតាមភេទនៃអ្នកតំណាង ភេទប្រុស,False,True,False
+309,p_a_p_f,percentage of Annual Profit and Loss by Female,ភាគរយនៃប្រាក់ចំណេញ និងខាតប្រចាំឆ្នាំ បែងចែកតាមភេទនៃអ្នកតំណាង ភេទស្រី,False,True,False
+310,e_e_co,Total Number of Establishments Effects of Covid-19,ចំនួនសរុបនៃអង្គភាពសេដ្ឋកិច្ចរងផលប៉ះពាល់ពីជំងឺកូវីដ១៩,False,True,False
+311,no_eff,Number of Establishments Effects of Covid-19 Not affected,ចំនួននៃអង្គភាពសេដ្ឋកិច្ចរងផលប៉ះពាល់ពីជំងឺកូវីដ១៩ មិនប៉ះពាល់,False,True,False
+312,ge_bet,Number of Establishments Effects of Covid-19 Business getting better,ចំនួននៃអង្គភាពសេដ្ឋកិច្ចរងផលប៉ះពាល់ពីជំងឺកូវីដ១៩ អាជីវកម្មមានភាពប្រសើរឡើង,False,True,False
+313,de_rev,Number of Establishments Effects of Covid-19 Decline in revenue,ចំនួននៃអង្គភាពសេដ្ឋកិច្ចរងផលប៉ះពាល់ពីជំងឺកូវីដ១៩ ការថយចុះនៃចំណូល,False,True,False
+314,de_mar,Number of Establishments Effects of Covid-19 Decline in market demand,ចំនួននៃអង្គភាពសេដ្ឋកិច្ចរងផលប៉ះពាល់ពីជំងឺកូវីដ១៩ ការថយចុះតម្រូវការទីផ្សា,False,True,False
+315,in_ex,Number of Establishments by Effects of Covid-19 Increase in expenditure,ចំនួននៃអង្គភាពសេដ្ឋកិច្ចរងផលប៉ះពាល់ពីជំងឺកូវីដ១៩ ការកើនឡើងចំណាយ,False,True,False
+316,in_pri,Number of Establishments by Effects of Covid-19 Increasing price of raw materials,ចំនួននៃអង្គភាពសេដ្ឋកិច្ចរងផលប៉ះពាល់ពីជំងឺកូវីដ១៩ ការកើនថ្លៃវត្ថុធាតុដើម,False,True,False
+317,l_raw,Number of Establishments by Effects of Covid-19 Lack of raw materials,ចំនួននៃអង្គភាពសេដ្ឋកិច្ចរងផលប៉ះពាល់ពីជំងឺកូវីដ១៩ កង្វះវត្ថុធាតុដើម,False,True,False
+318,l_sta,Number of Establishments by Effects of Covid-19 Lack of staff or workers,ចំនួននៃអង្គភាពសេដ្ឋកិច្ចរងផលប៉ះពាល់ពីជំងឺកូវីដ១៩ កង្វះនិយោជិត ឬកម្មករ,False,True,False
+319,l_wor,Number of Establishments by Effects of Covid-19 Lack of working capital,ចំនួននៃអង្គភាពសេដ្ឋកិច្ចរងផលប៉ះពាល់ពីជំងឺកូវីដ១៩ កង្វះខាតទុនបង្វិល,False,True,False
+320,d_a_cr,Number of Establishments by Effects of Covid-19 Difficult access to credit,ចំនួននៃអង្គភាពសេដ្ឋកិច្ចរងផលប៉ះពាល់ពីជំងឺកូវីដ១៩ ពិបាកដំណើរការឥណទាន,False,True,False
+321,h_in,Number of Establishments by Effects of Covid-19 High interest rate,ចំនួននៃអង្គភាពសេដ្ឋកិច្ចរងផលប៉ះពាល់ពីជំងឺកូវីដ១៩ អត្រាការប្រាក់ខ្ពស់,False,True,False
+322,pro_su,Number of Establishments by Effects of Covid-19 Problems in supply chain or logistics,ចំនួននៃអង្គភាពសេដ្ឋកិច្ចរងផលប៉ះពាល់ពីជំងឺកូវីដ១៩ បញ្ហាផ្នែកសង្វាក់ផ្គត់ផ្គង់ ឬភស្តភាកម្ម,False,True,False
+323,red_nu,Number of Establishments by Effects of Covid-19 Reduce number of staff,ចំនួននៃអង្គភាពសេដ្ឋកិច្ចរងផលប៉ះពាល់ពីជំងឺកូវីដ១៩ បន្ថយទំហំនៃបុគ្គលិក,False,True,False
+324,other,Number of Establishments by effect of Other,ចំនួននៃអង្គភាពសេដ្ឋកិច្ចរងផលប៉ះពាល់ពីជំងឺកូវីដ១៩ ផ្សេងៗ,True,True,False
+325,p_e_e_co,Total Percentage of Establishments by Effects of Covid-19,ភាគរយសរុបនៃអង្គភាពសេដ្ឋកិច្ចរងផលប៉ះពាល់ពីជំងឺកូវីដ១៩,False,True,False
+326,p_no_eff,Percentage of Establishments by Effects of Covid-19 Not affected,ភាគរយនៃអង្គភាពសេដ្ឋកិច្ចរងផលប៉ះពាល់ពីជំងឺកូវីដ១៩ មិនប៉ះពាល់,False,True,False
+327,p_ge_bet,Percentage of Establishments by Effects of Covid-19 Business gets better,ភាគរយនៃអង្គភាពសេដ្ឋកិច្ចរងផលប៉ះពាល់ពីជំងឺកូវីដ១៩ អាជីវកម្មមានភាពប្រសើរឡើង,False,True,False
+328,p_de_rev,Percentage of Establishments by Effects of Covid-19 Decline in revenue,ភាគរយនៃអង្គភាពសេដ្ឋកិច្ចរងផលប៉ះពាល់ពីជំងឺកូវីដ១៩ ការថយចុះនៃចំណូល,False,True,False
+329,p_de_mar,Percentage of Establishments by Effects of Covid-19 Decline in market demand,ភាគរយនៃអង្គភាពសេដ្ឋកិច្ចរងផលប៉ះពាល់ពីជំងឺកូវីដ១៩ ការថយចុះតម្រូវការទីផ្សា,False,True,False
+330,p_in_ex,Percentage of Establishments by Effects of Covid-19 Increase in expenditure,ភាគរយនៃអង្គភាពសេដ្ឋកិច្ចរងផលប៉ះពាល់ពីជំងឺកូវីដ១៩ ការកើនឡើងចំណាយ,False,True,False
+331,p_in_pri,Percentage of Establishments by Effects of Covid-19 Increasing price of raw materials,ភាគរយនៃអង្គភាពសេដ្ឋកិច្ចរងផលប៉ះពាល់ពីជំងឺកូវីដ១៩ ការកើនថ្លៃវត្ថុធាតុដើម,False,True,False
+332,p_l_raw,Percentage of Establishments by Effects of Covid-19 Lack of raw materials,ភាគរយនៃអង្គភាពសេដ្ឋកិច្ចរងផលប៉ះពាល់ពីជំងឺកូវីដ១៩ កង្វះវត្ថុធាតុដើម,False,True,False
+333,p_l_sta,Percentage of Establishments by Effects of Covid-19 Lack of staff or workers,ភាគរយនៃអង្គភាពសេដ្ឋកិច្ចរងផលប៉ះពាល់ពីជំងឺកូវីដ១៩ កង្វះនិយោជិត ឬកម្មករ,False,True,False
+334,p_di_wor,Percentage of Establishments by Effects of Covid-19 Lack of working capital,ភាគរយនៃអង្គភាពសេដ្ឋកិច្ចរងផលប៉ះពាល់ពីជំងឺកូវីដ១៩ កង្វះខាតទុនបង្វិល,False,True,False
+335,p_d_a_cr,Percentage of Establishments by Effects of Covid-19 Difficult access to credit,ភាគរយនៃអង្គភាពសេដ្ឋកិច្ចរងផលប៉ះពាល់ពីជំងឺកូវីដ១៩ ពិបាកដំណើរការឥណទាន,False,True,False
+336,p_h_in,Percentage of Establishments by Effects of Covid-19 High interest rate,ភាគរយនៃអង្គភាពសេដ្ឋកិច្ចរងផលប៉ះពាល់ពីជំងឺកូវីដ១៩ អត្រាការប្រាក់ខ្ពស់,False,True,False
+337,p_pro_su,Percentage of Establishments by Effects of Covid-19 Problems in supply chain or logistics,ភាគរយនៃអង្គភាពសេដ្ឋកិច្ចរងផលប៉ះពាល់ពីជំងឺកូវីដ១៩ បញ្ហាផ្នែកសង្វាក់ផ្គត់ផ្គង់ ឬភស្តភាកម្ម,False,True,False
+338,p_red_nu,Percentage of Establishments by Effects of Covid-19 Reduce number of staff,ភាគរយនៃអង្គភាពសេដ្ឋកិច្ចរងផលប៉ះពាល់ពីជំងឺកូវីដ១៩ បន្ថយទំហំនៃបុគ្គលិក,False,True,False
+339,p_other,Percentage of Establishments by Others,ភាគរយនៃអង្គភាពសេដ្ឋកិច្ចរងផលប៉ះពាល់ពី ផ្សេងៗ,True,True,False

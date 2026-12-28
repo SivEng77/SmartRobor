@@ -1,0 +1,290 @@
+{
+  "version": "7.5.0",
+  "engine": "7.5",
+  "scoring_paradigm": "10_stage_deterministic_15_factor_explainable_decision_support",
+  "profitability_prediction_enabled": false,
+  "formula": "suitability_score = 100 * sum(w_i * s_i for available i) / sum(w_i for available i), where s_i in [0, 1]; missing factors are never imputed upward and reduce evidence_coverage_pct.",
+  "weights_15": {
+    "budget_compatibility": 14.0,
+    "working_capital_adequacy": 8.0,
+    "skill_compatibility": 11.0,
+    "experience_compatibility": 7.0,
+    "personal_interest": 8.0,
+    "time_availability": 7.0,
+    "location_suitability": 7.0,
+    "competition_conditions": 5.0,
+    "market_evidence": 4.0,
+    "operating_complexity": 5.0,
+    "equipment_availability": 5.0,
+    "financial_resilience": 6.0,
+    "risk_compatibility": 5.0,
+    "business_model_preference": 5.0,
+    "growth_potential": 3.0
+  },
+  "factor_orthogonality_notes": {
+    "budget_compatibility": "Measures initial launch capital coverage (available_capital / startup_cost_base).",
+    "working_capital_adequacy": "Measures post-startup operating runway ((available - startup) / recommended_working_capital).",
+    "financial_resilience": "Measures emergency reserve protection, max acceptable loss alignment, and monthly operating budget cushion — intentionally orthogonal to startup coverage."
+  },
+  "diversity_config": {
+    "same_sector_penalty_after_first": 4.5,
+    "same_model_penalty_after_second": 2.5
+  },
+  "evidence_levels": {
+    "HIGH": "Verified field cost observations + local GPS/OSM + Economic Census + MoC records + complete user profile (>=80% weighted coverage).",
+    "MODERATE": "Observed geographic/registry context (OSM/MoC/Economic Census) + simulated/documented assumptions + >=55% weighted factor coverage.",
+    "LIMITED": "Partial geographic or catalog evidence or illustrative financial assumptions with 30%-54% weighted coverage.",
+    "INSUFFICIENT": "Missing critical user inputs (e.g., budget or currency) or <30% weighted factor coverage."
+  },
+  "hard_constraints": [
+    "explicitly_excluded_by_user",
+    "insufficient_time_availability_zero_hours",
+    "incompatible_operating_mode",
+    "explicitly_lacks_mandatory_skills",
+    "missing_mandatory_license_skill (pharmacy / clinic)",
+    "insufficient_available_capital (available_capital < startup + working_capital)"
+  ],
+  "weight_sensitivity_analysis": {
+    "baseline_top_ids": [
+      "online_clothing_shop",
+      "it_support_service",
+      "local_delivery_service",
+      "mobile_coffee_cart",
+      "organic_food_distribution"
+    ],
+    "perturbation_pct": 0.2,
+    "mean_top_n_jaccard_stability": 1.0,
+    "top_1_stability_rate": 0.8333,
+    "experiments": [
+      {
+        "factor": "budget_compatibility",
+        "perturbation": "plus_20pct",
+        "modified_weight": 16.8,
+        "top_ids": [
+          "online_clothing_shop",
+          "it_support_service",
+          "local_delivery_service",
+          "mobile_coffee_cart",
+          "organic_food_distribution"
+        ],
+        "top_n_jaccard_overlap": 1.0,
+        "top_1_unchanged": true,
+        "exact_order_unchanged": true
+      },
+      {
+        "factor": "budget_compatibility",
+        "perturbation": "minus_20pct",
+        "modified_weight": 11.2,
+        "top_ids": [
+          "online_clothing_shop",
+          "it_support_service",
+          "local_delivery_service",
+          "mobile_coffee_cart",
+          "organic_food_distribution"
+        ],
+        "top_n_jaccard_overlap": 1.0,
+        "top_1_unchanged": true,
+        "exact_order_unchanged": true
+      },
+      {
+        "factor": "skill_compatibility",
+        "perturbation": "plus_20pct",
+        "modified_weight": 13.2,
+        "top_ids": [
+          "online_clothing_shop",
+          "it_support_service",
+          "local_delivery_service",
+          "mobile_coffee_cart",
+          "organic_food_distribution"
+        ],
+        "top_n_jaccard_overlap": 1.0,
+        "top_1_unchanged": true,
+        "exact_order_unchanged": true
+      },
+      {
+        "factor": "skill_compatibility",
+        "perturbation": "minus_20pct",
+        "modified_weight": 8.8,
+        "top_ids": [
+          "online_clothing_shop",
+          "it_support_service",
+          "local_delivery_service",
+          "mobile_coffee_cart",
+          "organic_food_distribution"
+        ],
+        "top_n_jaccard_overlap": 1.0,
+        "top_1_unchanged": true,
+        "exact_order_unchanged": true
+      },
+      {
+        "factor": "personal_interest",
+        "perturbation": "plus_20pct",
+        "modified_weight": 9.6,
+        "top_ids": [
+          "online_clothing_shop",
+          "it_support_service",
+          "local_delivery_service",
+          "mobile_coffee_cart",
+          "organic_food_distribution"
+        ],
+        "top_n_jaccard_overlap": 1.0,
+        "top_1_unchanged": true,
+        "exact_order_unchanged": true
+      },
+      {
+        "factor": "personal_interest",
+        "perturbation": "minus_20pct",
+        "modified_weight": 6.4,
+        "top_ids": [
+          "online_clothing_shop",
+          "it_support_service",
+          "local_delivery_service",
+          "mobile_coffee_cart",
+          "organic_food_distribution"
+        ],
+        "top_n_jaccard_overlap": 1.0,
+        "top_1_unchanged": true,
+        "exact_order_unchanged": true
+      },
+      {
+        "factor": "location_suitability",
+        "perturbation": "plus_20pct",
+        "modified_weight": 8.4,
+        "top_ids": [
+          "it_support_service",
+          "online_clothing_shop",
+          "local_delivery_service",
+          "mobile_coffee_cart",
+          "organic_food_distribution"
+        ],
+        "top_n_jaccard_overlap": 1.0,
+        "top_1_unchanged": false,
+        "exact_order_unchanged": false
+      },
+      {
+        "factor": "location_suitability",
+        "perturbation": "minus_20pct",
+        "modified_weight": 5.6,
+        "top_ids": [
+          "online_clothing_shop",
+          "it_support_service",
+          "local_delivery_service",
+          "mobile_coffee_cart",
+          "organic_food_distribution"
+        ],
+        "top_n_jaccard_overlap": 1.0,
+        "top_1_unchanged": true,
+        "exact_order_unchanged": true
+      },
+      {
+        "factor": "risk_compatibility",
+        "perturbation": "plus_20pct",
+        "modified_weight": 6.0,
+        "top_ids": [
+          "it_support_service",
+          "online_clothing_shop",
+          "local_delivery_service",
+          "mobile_coffee_cart",
+          "organic_food_distribution"
+        ],
+        "top_n_jaccard_overlap": 1.0,
+        "top_1_unchanged": false,
+        "exact_order_unchanged": false
+      },
+      {
+        "factor": "risk_compatibility",
+        "perturbation": "minus_20pct",
+        "modified_weight": 4.0,
+        "top_ids": [
+          "online_clothing_shop",
+          "it_support_service",
+          "local_delivery_service",
+          "mobile_coffee_cart",
+          "organic_food_distribution"
+        ],
+        "top_n_jaccard_overlap": 1.0,
+        "top_1_unchanged": true,
+        "exact_order_unchanged": true
+      },
+      {
+        "factor": "working_capital_adequacy",
+        "perturbation": "plus_20pct",
+        "modified_weight": 9.6,
+        "top_ids": [
+          "online_clothing_shop",
+          "it_support_service",
+          "local_delivery_service",
+          "mobile_coffee_cart",
+          "organic_food_distribution"
+        ],
+        "top_n_jaccard_overlap": 1.0,
+        "top_1_unchanged": true,
+        "exact_order_unchanged": true
+      },
+      {
+        "factor": "working_capital_adequacy",
+        "perturbation": "minus_20pct",
+        "modified_weight": 6.4,
+        "top_ids": [
+          "online_clothing_shop",
+          "it_support_service",
+          "local_delivery_service",
+          "mobile_coffee_cart",
+          "organic_food_distribution"
+        ],
+        "top_n_jaccard_overlap": 1.0,
+        "top_1_unchanged": true,
+        "exact_order_unchanged": true
+      }
+    ]
+  },
+  "automated_evaluation_summary": {
+    "dataset_label": "SYNTHETIC_EVALUATION",
+    "total_profiles_tested": 250,
+    "provinces_covered": 25,
+    "budgets_covered": [
+      100,
+      300,
+      500,
+      1000,
+      2000,
+      3000,
+      5000,
+      10000,
+      20000,
+      50000
+    ],
+    "profiles_with_eligible_recommendations": 162,
+    "profiles_zero_eligible_with_guidance": 88,
+    "budget_constraint_compliance_pct": 100.0,
+    "hard_constraint_compliance_pct": 100.0,
+    "duplicate_recommendation_rate_pct": 0.0,
+    "deterministic_ranking_stability_pct": 100.0,
+    "financial_consistency_pct": 100.0,
+    "missing_evidence_handling_pct": 100.0,
+    "explanation_consistency_pct": 100.0,
+    "source_attribution_pct": 100.0,
+    "geo_fallback_valid_pct": 100.0,
+    "mean_distinct_sectors_per_nonempty_top5": 3.167,
+    "latency_mean_ms": 358.33,
+    "latency_median_ms": 289.14,
+    "latency_p95_ms": 441.26,
+    "human_evaluation_metrics": {
+      "Precision@5": "NOT EVALUATED (awaiting independent human domain evaluators)",
+      "Recall@5": "NOT EVALUATED (awaiting independent human domain evaluators)",
+      "NDCG@5": "NOT EVALUATED (awaiting independent human domain evaluators)",
+      "business_suitability_rating": "NOT EVALUATED",
+      "explanation_usefulness_rating": "NOT EVALUATED",
+      "khmer_language_quality_rating": "NOT EVALUATED",
+      "user_satisfaction_rating": "NOT EVALUATED"
+    }
+  },
+  "catalog_summary": {
+    "taxonomy_categories_preserved": 115,
+    "documented_opportunity_profiles": 29,
+    "simulated_v6_templates": 12,
+    "documented_illustrative_profiles": 17,
+    "verified_field_cost_templates": 0,
+    "transparency_note": "SmartRobor preserves the exact 115-category taxonomy without inflating category count. 29 documented Cambodian business opportunity profiles (12 V6 simulated templates + 17 Phase-3 illustrative contexts) are supported for multi-stage screening; zero templates claim field-verified market prices."
+  }
+}

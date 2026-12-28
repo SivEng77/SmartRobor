@@ -1,0 +1,237 @@
+{
+  "version": "7.7.2",
+  "questionnaire_version": "V7.7.2-Q3",
+  "executed_at_utc": "2026-12-27T13:57:41Z",
+  "port": 8184,
+  "isolated_db": "C:\\Users\\NAMCHH~1\\AppData\\Local\\Temp\\sr_v772_e2e_0i9_nui7\\e2e_v772.sqlite",
+  "viewports": {
+    "1440x900": {
+      "overflow_px": 0,
+      "console_errors": 0,
+      "page_errors": 0,
+      "http_errors": 0,
+      "passed": true
+    },
+    "1920x1080": {
+      "overflow_px": 0,
+      "console_errors": 0,
+      "page_errors": 0,
+      "passed": true
+    },
+    "375x812": {
+      "overflow_px": 0,
+      "console_errors": 0,
+      "page_errors": 0,
+      "passed": true
+    },
+    "390x844": {
+      "overflow_px": 0,
+      "console_errors": 0,
+      "page_errors": 0,
+      "passed": true
+    },
+    "412x915": {
+      "overflow_px": 0,
+      "console_errors": 0,
+      "page_errors": 0,
+      "passed": true
+    }
+  },
+  "default_rating_audit": [
+    {
+      "location": "Screen 07",
+      "field_id": "task-outcome",
+      "previous_v771_default": "completed",
+      "v772_initial_value": "(unselected)",
+      "verified_neutral": true
+    },
+    {
+      "location": "Screen 07",
+      "field_id": "task-understood",
+      "previous_v771_default": "yes",
+      "v772_initial_value": "(unselected)",
+      "verified_neutral": true
+    },
+    {
+      "location": "Screen 08",
+      "field_id": "rec-rel",
+      "previous_v771_default": "4",
+      "v772_initial_value": "(unselected)",
+      "verified_neutral": true
+    },
+    {
+      "location": "Screen 08",
+      "field_id": "rec-bud",
+      "previous_v771_default": "4",
+      "v772_initial_value": "(unselected)",
+      "verified_neutral": true
+    },
+    {
+      "location": "Screen 08",
+      "field_id": "rec-real",
+      "previous_v771_default": "4",
+      "v772_initial_value": "(unselected)",
+      "verified_neutral": true
+    },
+    {
+      "location": "Screen 08",
+      "field_id": "rec-exp",
+      "previous_v771_default": "4",
+      "v772_initial_value": "(unselected)",
+      "verified_neutral": true
+    },
+    {
+      "location": "Screen 09",
+      "field_id": "fin-res",
+      "previous_v771_default": "4",
+      "v772_initial_value": "(unselected)",
+      "verified_neutral": true
+    },
+    {
+      "location": "Screen 09",
+      "field_id": "fin-cost",
+      "previous_v771_default": "4",
+      "v772_initial_value": "(unselected)",
+      "verified_neutral": true
+    },
+    {
+      "location": "Screen 09",
+      "field_id": "fin-risk",
+      "previous_v771_default": "4",
+      "v772_initial_value": "(unselected)",
+      "verified_neutral": true
+    },
+    {
+      "location": "Screen 09",
+      "field_id": "fin-sim-choice",
+      "previous_v771_default": "checked",
+      "v772_initial_value": "(unselected)",
+      "verified_neutral": true
+    },
+    {
+      "location": "Screen 10",
+      "field_id": "conv-kh",
+      "previous_v771_default": "4",
+      "v772_initial_value": "(unselected)",
+      "verified_neutral": true
+    },
+    {
+      "location": "Screen 10",
+      "field_id": "conv-clr",
+      "previous_v771_default": "4",
+      "v772_initial_value": "(unselected)",
+      "verified_neutral": true
+    },
+    {
+      "location": "Screen 10",
+      "field_id": "conv-grm",
+      "previous_v771_default": "4",
+      "v772_initial_value": "(unselected)",
+      "verified_neutral": true
+    },
+    {
+      "location": "Screen 10",
+      "field_id": "conv-voc",
+      "previous_v771_default": "4",
+      "v772_initial_value": "(unselected)",
+      "verified_neutral": true
+    },
+    {
+      "location": "Screen 10",
+      "field_id": "conv-int",
+      "previous_v771_default": "4",
+      "v772_initial_value": "(unselected)",
+      "verified_neutral": true
+    },
+    {
+      "location": "Screen 10",
+      "field_id": "conv-spd",
+      "previous_v771_default": "4",
+      "v772_initial_value": "(unselected)",
+      "verified_neutral": true
+    },
+    {
+      "location": "Screen 11",
+      "field_id": "likert_31_items",
+      "previous_v771_default": "0 checked (auto-NA on submit)",
+      "v772_initial_value": "0 checked (explicit UNANSWERED)",
+      "verified_neutral": true
+    },
+    {
+      "location": "Tab 2 (Expert)",
+      "field_id": "exp-rel-sel (all candidates)",
+      "previous_v771_default": "2",
+      "v772_initial_value": "(all 8 unselected)",
+      "verified_neutral": true
+    },
+    {
+      "location": "Tab 3 (Khmer)",
+      "field_id": "kh_crit_KR1..KR9",
+      "previous_v771_default": "4",
+      "v772_initial_value": "(all 9 unselected)",
+      "verified_neutral": true
+    }
+  ],
+  "missing_response_checks": [
+    {
+      "check": "clear_button_and_reload_preservation",
+      "passed": true,
+      "detail": "PU1=5, PU2=4, PU3=NA, PU4=UNANSWERED preserved across language switch and F5 reload"
+    },
+    {
+      "check": "partial_submission_db_5state",
+      "passed": true,
+      "detail": "2 ANSWERED, 1 NOT_APPLICABLE, 28 UNANSWERED; unselected dropdowns stored as NULL (0 zero-coercion)"
+    }
+  ],
+  "export_checks": [
+    {
+      "format": "csv",
+      "passed": true,
+      "secret_leak": false,
+      "detail": "bytes=661, filename=attachment; filename=\"smartrobor_v772_test_EXP-4B45B3DC09.csv\""
+    },
+    {
+      "format": "xlsx",
+      "passed": true,
+      "secret_leak": false,
+      "detail": "bytes=27456, filename=attachment; filename=\"smartrobor_v772_test_EXP-0B7D0B8ED1.xlsx\", sheets=14"
+    },
+    {
+      "format": "spss",
+      "passed": true,
+      "secret_leak": false,
+      "detail": "bytes=7798, filename=attachment; filename=\"smartrobor_v772_test_spss_EXP-58FF788995.zip\", files=4"
+    },
+    {
+      "format": "json",
+      "passed": true,
+      "secret_leak": false,
+      "detail": "bytes=83002, filename=attachment; filename=\"smartrobor_v772_test_EXP-CDE2A7951B.json\""
+    },
+    {
+      "format": "pdf",
+      "passed": true,
+      "secret_leak": false,
+      "detail": "bytes=521794, filename=attachment; filename=\"smartrobor_v772_test_EXP-61B7349755.pdf\""
+    }
+  ],
+  "privacy_checks": [
+    {
+      "check": "zero_localstorage_credentials",
+      "passed": true,
+      "detail": "localStorage keys=[]"
+    }
+  ],
+  "screenshots": [
+    "reports\\v7_7_2\\screenshots\\desktop_1440_screen08_neutral.png",
+    "reports\\v7_7_2\\screenshots\\desktop_1440_screen11_clear_counters.png",
+    "reports\\v7_7_2\\screenshots\\desktop_1440_unanswered_modal.png",
+    "reports\\v7_7_2\\screenshots\\desktop_1440_admin_filters.png",
+    "reports\\v7_7_2\\screenshots\\desktop_1920_expert_neutral.png",
+    "reports\\v7_7_2\\screenshots\\mobile_375_screen11.png",
+    "reports\\v7_7_2\\screenshots\\mobile_390_screen09_fin_guide.png",
+    "reports\\v7_7_2\\screenshots\\mobile_412_modal.png"
+  ],
+  "passed": true
+}

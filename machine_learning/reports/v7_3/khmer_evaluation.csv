@@ -1,0 +1,9 @@
+group,dataset_label,total,intent_accuracy,entity_accuracy
+khmer_budget_province,SYNTHETIC_EVALUATION,50,1.0,1.0
+khmer_scales,SYNTHETIC_EVALUATION,50,1.0,1.0
+financial_disambiguation,SYNTHETIC_EVALUATION,100,1.0,1.0
+preferences_and_negations,SYNTHETIC_EVALUATION,100,1.0,1.0
+conversational_references,SYNTHETIC_EVALUATION,100,1.0,1.0
+financial_what_if,SYNTHETIC_EVALUATION,60,1.0,1.0
+mixed_ambiguous_adversarial,SYNTHETIC_EVALUATION,60,1.0,1.0
+OVERALL,SYNTHETIC_EVALUATION,520,1.0,1.0

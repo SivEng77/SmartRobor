@@ -1,0 +1,3 @@
+ranking_mode,non_empty_profiles,unique_businesses_recommended,catalog_coverage_pct,unique_top1_businesses,top3_business_concentration_top1_pct,legacy_3_items_top1_share_pct,mean_distinct_categories_top5,mean_distinct_models_top5,mean_intra_list_diversity,top5_most_frequent_top1
+Original (Suitability Only),220,45,86.54,32,35.91,14.55,2.073,2.45,0.5084,online_clothing_shop:28; printing_brokerage_service:26; commission_based_selling:25; home_gardening_supplies:19; computer_maintenance_cleaning:16
+V7.5.1 MMR Diversity (lambda=0.85),220,45,86.54,32,35.91,14.55,3.582,3.709,0.8473,online_clothing_shop:28; printing_brokerage_service:26; commission_based_selling:25; home_gardening_supplies:19; computer_maintenance_cleaning:16

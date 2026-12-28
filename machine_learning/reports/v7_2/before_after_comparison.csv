@@ -1,0 +1,13 @@
+case,v71_behavior,v72_behavior,fixed
+Missing currency ($5000 Battambang),Silent 0 recs (combined_filter_constraints),Explicit CURRENCY_CLARIFICATION_REQUIRED (EN+KM),True
+Khmer reserve (ទុកលុយ ១០០០ ដុល្លារសម្រាប់បន្ទាន់),Overwrote investment_budget=1000,Sets emergency_reserve=1000; preserves budget=5000,True
+Khmer Top 3 (សូមណែនាំតែ ៣ មុខបានហើយ),requested_count=None,requested_count=3; returned_count=3,True
+Negative skill (ខ្ញុំអត់ចេះធ្វើម្ហូបទេ),Added 'cooking' to positive skills!,lacked_skills=['cooking']; excluded restaurant/fast_food,True
+Monthly income goal (ចង់បានចំណូល ៥០០ ដុល្លារក្នុងមួយខែ),Overwrote investment_budget=500,Sets expected_monthly_income=500; preserves budget,True
+Ordinal compare (ប្រៀបធៀបមុខរបរទី១ និងទី៣),"Ignored [1,3]; compared #1 and #2","compare_indices=[1,3]; compares actual #1 and #3",True
+Khmer scale (២ លានរៀល),Dropped amount (budget=None),"Parses investment_budget=2000000, currency=KHR",True
+Business plan request (ជួយធ្វើផែនការអាជីវកម្មឱ្យខ្ញុំមួយ),Misclassified as recommend,primary_intent=create_business_plan + handoff payload,True
+RAG prompt injection defense,No retrieved-text sanitization,sanitize_retrieved_text() neutralizes overrides & <think>,True
+Tenant/version cache isolation,Global cache key without owner_id/version,Scoped by owner_id + project_id + project_version,True
+Car Repair business plan archetype,Generic fallback prose,Dedicated car_repair workflow/QC/validation questions,True
+Depreciation & loan interest accounting,Lumped tax_interest only,Separate depreciation (non-cash) & loan_interest (cash),True

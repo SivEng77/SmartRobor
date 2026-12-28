@@ -1,0 +1,50 @@
+{
+  "version": "7.5.1",
+  "engine": "7.5",
+  "baseline_runtime_version": "7.3.1",
+  "previous_v75_version": "7.5.0",
+  "research_baseline_version": "7.4.1",
+  "profitability_prediction_enabled": false,
+  "scoring_paradigm": "10_stage_deterministic_15_factor_explainable_decision_support",
+  "exchange_rate_default": {
+    "khr_per_usd": 4100.0,
+    "source": "National Bank of Cambodia (NBC) indicative reference rate (configurable)",
+    "observed_on": "2026-12-26",
+    "note": "Users can supply a custom dated exchange_rate; conversions are always explicitly disclosed."
+  },
+  "weights_15": {
+    "budget_compatibility": 14.0,
+    "working_capital_adequacy": 8.0,
+    "skill_compatibility": 11.0,
+    "experience_compatibility": 7.0,
+    "personal_interest": 8.0,
+    "time_availability": 7.0,
+    "location_suitability": 7.0,
+    "competition_conditions": 5.0,
+    "market_evidence": 4.0,
+    "operating_complexity": 5.0,
+    "equipment_availability": 5.0,
+    "financial_resilience": 6.0,
+    "risk_compatibility": 5.0,
+    "business_model_preference": 5.0,
+    "growth_potential": 3.0
+  },
+  "factor_orthogonality_notes": {
+    "budget_compatibility": "Measures initial launch capital coverage (available_capital / startup_cost_base).",
+    "working_capital_adequacy": "Measures post-startup operating runway ((available - startup) / recommended_working_capital).",
+    "financial_resilience": "Measures emergency reserve protection, max acceptable loss alignment, and monthly operating budget cushion — intentionally orthogonal to startup coverage."
+  },
+  "diversity": {
+    "method": "maximal_marginal_relevance",
+    "mmr_lambda": 0.85,
+    "same_sector_penalty_after_first": 4.5,
+    "same_model_penalty_after_second": 2.5
+  },
+  "evidence_levels": {
+    "HIGH": "Verified field cost observations + local GPS/OSM + Economic Census + MoC records + complete user profile (>=80% weighted coverage).",
+    "MODERATE": "Observed geographic/registry context (OSM/MoC/Economic Census) + simulated/documented assumptions + >=55% weighted factor coverage.",
+    "LIMITED": "Partial geographic or catalog evidence or illustrative financial assumptions with 30%-54% weighted coverage.",
+    "INSUFFICIENT": "Missing critical user inputs (e.g., budget or currency) or <30% weighted factor coverage."
+  },
+  "supported_radii_m": [500, 1000, 3000, 5000, 10000]
+}

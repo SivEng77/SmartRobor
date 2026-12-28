@@ -1,0 +1,217 @@
+[
+  {
+    "payload": {
+      "message": "ខ្ញុំមានដើមទុន ៥០០០ ដុល្លារ ចង់បើកអាជីវកម្មនៅខេត្តបាត់ដំបង។\nតើខ្ញុំគួររកស៊ីអ្វី? សូមណែនាំអាជីវកម្មចំនួន ៣\nនិងវិភាគហានិភ័យ។",
+      "language": null,
+      "context": {
+        "top_n": 5
+      },
+      "use_rag": true,
+      "use_llm": true
+    },
+    "response": {
+      "context": {
+        "top_n": 5,
+        "province": "Battambang",
+        "district": "បាត់ដំបង",
+        "investment_budget": 5000.0,
+        "currency": "USD",
+        "language": "km",
+        "intent": "recommend_business"
+      },
+      "intent": "recommend_business",
+      "answer": "សូមបញ្ជាក់ រយៈទទឹង, រយៈបណ្ដោយ, ប្រាក់បម្រុង, ថ្លៃជួលអតិបរមា, ផ្ទៃក្រឡា (m²).",
+      "latency_ms": 18.06,
+      "provider": "deterministic",
+      "model": null,
+      "tokens": null,
+      "tools": [],
+      "citations": [],
+      "missing": [
+        "latitude",
+        "longitude",
+        "emergency_reserve",
+        "max_monthly_rent",
+        "available_space"
+      ]
+    },
+    "empty_tables": 0
+  },
+  {
+    "payload": {
+      "message": "Find registered companies named ZZZX000 in Phnom Penh",
+      "language": null,
+      "context": {
+        "top_n": 5,
+        "province": "Battambang",
+        "district": "បាត់ដំបង",
+        "investment_budget": 5000,
+        "currency": "USD",
+        "language": "km",
+        "intent": "recommend_business"
+      },
+      "use_rag": true,
+      "use_llm": true
+    },
+    "response": {
+      "context": {
+        "top_n": 5,
+        "province": "Phnom Penh",
+        "investment_budget": 5000,
+        "currency": "USD",
+        "language": "km",
+        "intent": "search_moc_companies",
+        "q": "zzzx000 in phnom penh"
+      },
+      "intent": "search_moc_companies",
+      "answer": "0 ក្រុមហ៊ុនចុះបញ្ជី. មិនបានបញ្ជាក់ការដំណើរការ។ ផ្ទៀងផ្ទាត់ការបើកដំណើរការជាមួយអាជីវកម្មផ្ទាល់។",
+      "latency_ms": 36699.23,
+      "provider": "ollama",
+      "model": "qwen3:4b",
+      "tokens": {
+        "input": 438,
+        "output": 29
+      },
+      "tools": [
+        "search_moc_companies"
+      ],
+      "citations": [
+        {
+          "id": "T0",
+          "source": "datasets/v4/directory.sqlite",
+          "status": "DERIVED",
+          "text": "search_moc_companies"
+        },
+        {
+          "id": "85870d65-a7e3-53cc-b7f7-e0d75eb2dc18",
+          "document_id": "75a82233-b1b9-5a11-8beb-3dad7a8b1f17",
+          "text": "ជំរឿនសេដ្ឋកិច្ចឆ្នាំ២០២២ នៅប៉ៃលិន មានមូលដ្ឋានអាជីវកម្មចំនួន 5053។",
+          "source": "datasets/processed/economic_census_clean.csv",
+          "source_type": "csv",
+          "record_id": "24",
+          "dataset_version": "V5.1",
+          "category": null,
+          "activity": null,
+          "province": "Pailin",
+          "district": null,
+          "language": "km",
+          "publication_date": null,
+          "collection_date": null,
+          "indexed_on": "2026-12-24",
+          "status": "OBSERVED",
+          "precision": "PROVINCE_ONLY",
+          "limitations": "2022 snapshot. No current demand measurement.",
+          "score": 0.016393,
+          "scores": {
+            "cosine": 0.82093
+          }
+        },
+        {
+          "id": "e636f181-c7f4-5a63-b455-bf48a4ef2e20",
+          "document_id": "f09cf6e3-83f1-5cec-8c1c-70947c4306b8",
+          "text": "សកម្មភាពចុះបញ្ជី 351 · ការប្រតិបត្តិការនៃការចែកចាយនិងលក់ថាមពលអគ្គិសនី",
+          "source": "datasets/raw/companies.sqlite",
+          "source_type": "sqlite",
+          "record_id": "351:ការ​ប្រតិបត្តិការនៃការចែកចាយនិងលក់ថាមពលអគ្គិសនី",
+          "dataset_version": "V5.1",
+          "category": null,
+          "activity": "351",
+          "province": null,
+          "district": null,
+          "language": "km",
+          "publication_date": null,
+          "collection_date": null,
+          "indexed_on": "2026-12-24",
+          "status": "OBSERVED",
+          "precision": "UNKNOWN",
+          "limitations": "Frequent registered descriptions only. No operating status.",
+          "score": 0.016129,
+          "scores": {
+            "cosine": 0.81744
+          }
+        },
+        {
+          "id": "7ba96695-85f2-5485-b6b5-cd927bdc1286",
+          "document_id": "adcddcc0-1dc1-538c-bbf6-a1c4c39e86e1",
+          "text": "សកម្មភាពចុះបញ្ជី 561 · ភោជនីដ្ឋាន និងកន្លែងស៊ីផឹករង្គសាល",
+          "source": "datasets/raw/companies.sqlite",
+          "source_type": "sqlite",
+          "record_id": "561:ភោជនីដ្ឋាន និងកន្លែងស៊ីផឹករង្គសាល",
+          "dataset_version": "V5.1",
+          "category": null,
+          "activity": "561",
+          "province": null,
+          "district": null,
+          "language": "km",
+          "publication_date": null,
+          "collection_date": null,
+          "indexed_on": "2026-12-24",
+          "status": "OBSERVED",
+          "precision": "UNKNOWN",
+          "limitations": "Frequent registered descriptions only. No operating status.",
+          "score": 0.015873,
+          "scores": {
+            "cosine": 0.81697
+          }
+        }
+      ],
+      "missing": [],
+      "data": {
+        "items": [],
+        "total": 0,
+        "page": 1,
+        "page_size": 5,
+        "suggestions": []
+      },
+      "request_tool": "search_moc_companies",
+      "explanation": "ផ្ទៀងផ្ទាត់ការបើកដំណើរការជាមួយអាជីវកម្មផ្ទាល់។",
+      "citation": null
+    },
+    "empty_tables": 1
+  },
+  {
+    "payload": {
+      "message": "ខ្ញុំមានដើមទុន ៥០០០ ដុល្លារ ចង់បើកអាជីវកម្មនៅខេត្តបាត់ដំបង។\nតើខ្ញុំគួររកស៊ីអ្វី? សូមណែនាំអាជីវកម្មចំនួន ៣\nនិងវិភាគហានិភ័យ។",
+      "language": null,
+      "context": {
+        "top_n": 5,
+        "province": "Phnom Penh",
+        "investment_budget": 5000,
+        "currency": "USD",
+        "language": "km",
+        "intent": "search_moc_companies",
+        "q": "zzzx000 in phnom penh"
+      },
+      "use_rag": true,
+      "use_llm": true
+    },
+    "response": {
+      "context": {
+        "top_n": 5,
+        "province": "Battambang",
+        "investment_budget": 5000.0,
+        "currency": "USD",
+        "language": "km",
+        "intent": "recommend_business",
+        "q": "zzzx000 in phnom penh",
+        "district": "បាត់ដំបង"
+      },
+      "intent": "recommend_business",
+      "answer": "សូមបញ្ជាក់ រយៈទទឹង, រយៈបណ្ដោយ, ប្រាក់បម្រុង, ថ្លៃជួលអតិបរមា, ផ្ទៃក្រឡា (m²).",
+      "latency_ms": 0.71,
+      "provider": "deterministic",
+      "model": null,
+      "tokens": null,
+      "tools": [],
+      "citations": [],
+      "missing": [
+        "latitude",
+        "longitude",
+        "emergency_reserve",
+        "max_monthly_rent",
+        "available_space"
+      ]
+    },
+    "empty_tables": 1
+  }
+]
