@@ -1,0 +1,14 @@
+{
+  "evaluation_type": "TRACEABLE_SYSTEM_GROUNDING_BENCHMARK",
+  "k": 5,
+  "relevant_queries": 10,
+  "irrelevant_queries": 2,
+  "recall_at_5": 1.0,
+  "precision_at_5": 0.3767,
+  "mrr": 0.87,
+  "ndcg_at_5": 0.8821,
+  "irrelevant_rejection_rate": 0.5,
+  "citation_hygiene_rate": 1.0,
+  "mean_latency_ms": 535.2,
+  "note": "Evaluated on traceable keyword-grounded project corpus queries; independent human relevance grading remains future work."
+}

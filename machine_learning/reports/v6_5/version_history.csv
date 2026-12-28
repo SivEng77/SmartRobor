@@ -1,0 +1,74 @@
+path,bytes_v65,sha256,dates,bytes_v6,difference
+datasets/processed/affordable_businesses_simulated.csv,779,c7a75758ac7a709fe2f1176a14330e130be254f12b04cc5858e977aeb8fcf31b,{},779,0
+datasets/processed/business_activities.csv,27856397,b01309e90ed0d200f470712bfabb3bcec360548c71924095ef3adcb684f57e39,"{""registered_date"": [""2018-12-12"", ""2026-12-16""], ""list_collected_at"": [""2026-12-16T18:34:03+00:00"", ""2026-12-16T20:08:37+00:00""]}",27856397,0
+datasets/processed/business_categories.csv,100860,df20620d7826250092e996bd8a02067c08039eacdfe6f617531f2850e7a6b0a7,{},100860,0
+datasets/processed/business_clusters.csv,7148,0bcdf3879ab6031bdfa83072ce34fbb45794397b9a4eb638883a524bef835f33,{},7148,0
+datasets/processed/business_competition.csv,309826,bb6d3ea3fe079cbf71ac29778acb0df73848209e5fb9f4d65ac7efd559cbb65e,{},309826,0
+datasets/processed/business_features.csv,32633,cfb9047f200757c07e138aa9510c6e66df1bc20ebcf7a71ae57ee0321220c764,{},32633,0
+datasets/processed/business_financial_analysis_simulated.csv,2542,de68b4bdfdcbc71f3c3e0f853a64fc9f377490597153b0345955e397bbc86e20,{},2542,0
+datasets/processed/business_market_analysis_simulated.csv,2989,ccc11d47fde5aab3b8c0f434b5bc64271fee3dd750fd39c5871953c2a2f173de,{},2989,0
+datasets/processed/cluster_profiles.csv,602,c4c489b1397edbec38aa3383ace41849436e813e70dfa6b5b2e162f7227ef165,{},602,0
+datasets/processed/companies_clean.csv,15149326,ec53e62ea219ef108708826cb50e601b3644bebeaf2cb91d68bb9d7371e227a1,"{""registered_date"": [""2018-12-12"", ""2026-12-16""], ""list_collected_at"": [""2026-12-16T18:34:03+00:00"", ""2026-12-16T20:08:37+00:00""]}",15149326,0
+datasets/processed/competition_multi_radius.csv,3207,2e62dbf168b96a4477d4af77e6031e73c3dff8f8313a09327f8b9c4fde81f7f2,{},3207,0
+datasets/processed/competition_scores.csv,1072,87355c6cab5cb96e1ca14dad9a7088aa4a3542d4e0b8c09f8c8023ba5c63b017,{},1072,0
+datasets/processed/economic_census_clean.csv,3774,1d82a97b9d02c6e2d1da078352eedfb5de00fcf7536afb22a99409d044bd57df,{},3774,0
+datasets/processed/financial_dataset_simulated.csv,2128,218ddca1c207a8b1065c27d8c7bed64ef41007a81617ea38bbdbf5b9bfbbe25f,{},2128,0
+datasets/processed/nearby_competitors.csv,13447,8e3964c514f0c8b1076ff77e5f464629c626fa3028d5c5187b1f8d2167efa7c0,{},13447,0
+datasets/processed/poi_clean.csv,1682877,624cb75770115501608bec84861c53e8cfeb270c97d5453de35973d0b5014e73,{},1682877,0
+datasets/processed/province_summary.csv,755,5f38545b0d48369b001c97a66be1d9cb93227bbdf7a71623f104c0c2b351b5b6,{},755,0
+datasets/processed/radius_analysis.csv,235,c4540991bfbd68016a3f812706df64e16bec1948f9c312abe3cd9d4b796b46e3,{},235,0
+datasets/processed/recommendations_simulated.csv,1968,b58832005e9092fb750cb6737e9abd0ae9e284e2187a1ea4913a9c621b067d7e,{},1968,0
+datasets/raw/Cambodia-2024-ISBS-full-data.dta,1022609,8283e83cad7c111b66f98ec908cf6b380568923393e6c191ffcf1ace54c9bec8,"{""a14y"": [""2024"", ""2024""]}",1022609,0
+datasets/raw/Cambodia_POI.csv,1682877,624cb75770115501608bec84861c53e8cfeb270c97d5453de35973d0b5014e73,{},1682877,0
+datasets/raw/companies.sqlite,71655424,a9e5a1030dd629c99895f16f14fdad7de7720640f97ac9f1a02b9787360bf8d1,,71655424,0
+datasets/raw/economic-census-2022-attribute.csv,87095,b4309b415907d230254d8332327158153a3c09c614c9f9b6db39bf4e61dc3758,{},87095,0
+datasets/raw/economic_census_2022.sqlite,7102464,8c2c84573d322bb4914397d279c42a14c89c792878686f5dce0ce26861c72014,,7102464,0
+datasets/templates/business_financial_survey.xlsx,22187,eefa95109d5455f5a6538c7ab750f097009446a1948e355034fe27d35cb54f53,,22187,0
+datasets/templates/business_training_template.csv,382,0100ee8662fae373059fa930538013a96969ec1eef91b6f4a9f01967b26e45c9,"{""collection_date"": [""nan"", ""nan""]}",382,0
+datasets/v2/analytic.csv,47115,150fe2a4ce59249dc2ad19a6e5a713dc3e41768d4b2b0fb6688be100b1f839eb,{},47115,0
+datasets/v2/grid.csv,6192,289efebdc683f2491e7280a8d702f43b5380ad3f04e2ee1f04b3ba8caa6f10e2,{},6192,0
+datasets/v2/launch_proxy.csv,4552,8a8fd75fc51ccf6731633fa7289c65b321c30b723d84fffd922ba6b6e7f93865,{},4552,0
+datasets/v3/osm.csv.gz,45570759,8292c740c4e31644b9742fa335a1880ca994e4b540089ae2e93aef28ba6e0ea7,,45570759,0
+datasets/v3/points.csv,15376380,acf037242870497e2f8f0fd19d268436f5091b7cb9e88da32fab82b22cc2af2d,{},15376380,0
+datasets/v3/source/2023 Cambodia ES_BEE questionnaire.pdf,1062040,76ba6c07b8ecf6b09a730b25bf03f01475c279289c7eb697fc87e31b7c925c5e,,1062040,0
+datasets/v3/source/316103533b_Notes on Panel Datasets.pdf,57684,316103533b28166cb5610ee498bcbebc6b6f41eedc2236384cd846c7fd144e91,,57684,0
+datasets/v3/source/Cambodia 2016 ES Implementation Report.pdf,649887,ca36af4f1d28868d09083c06016431938bcc55585bf5f6bd42f0e891d801bfd3,,649887,0
+datasets/v3/source/Cambodia 2023_ES_Implementation Report.pdf,377359,112b15fc1fac75740a5adf68d7beb546d07ebc358e93904d829ab08482cbef29,,377359,0
+datasets/v3/source/Cambodia _2013_2016_2023_.dta,10632636,b4ccbb5903bd203a2c6ef545c29779cc20e93d5c0564447cb9e11cd5f73f3e5f,"{""year"": [""2013.0"", ""2023.0""]}",10632636,0
+datasets/v3/source/Cambodia Implementation Report v3.pdf,500390,d71ec1e23c706d37edac8634de20017cc14143c1543e993a9c60634dee761693,,500390,0
+datasets/v3/source/Cambodia Implementation Report.pdf,500390,d71ec1e23c706d37edac8634de20017cc14143c1543e993a9c60634dee761693,,500390,0
+datasets/v3/source/Cambodia Informal Implementation Report.pdf,500390,d71ec1e23c706d37edac8634de20017cc14143c1543e993a9c60634dee761693,,500390,0
+datasets/v3/source/Cambodia Informal Sector Enterprise Survey_2024.pdf,560685,f563bbcb93c707f117f7de464ee4fc5baa04f806a28423662c6320e94e454f65,,560685,0
+datasets/v3/source/Cambodia-2007--full-data-1.dta,3457492,e779af610ca0ce466b45b1deaa110045741a2308e4054c6f271dc531b55810a0,{},3457492,0
+datasets/v3/source/Cambodia-2013-full-data.dta,1164748,de132a07f935612874566ef04f1fe6ee4e2ecca3252f91e77418cd6d8d387e34,{},1164748,0
+datasets/v3/source/Cambodia-2016-full-data.dta,1896993,c3b8fff91569a89633494c6686764452ad5db786853dfb6310e69d49d0250d59,"{""a14y"": [""2016"", ""2016""]}",1896993,0
+datasets/v3/source/Cambodia-2023-full-data.dta,755067,8bf98dad7c02a1bebfd812478fc0a6bcadd2ee20b6170e8e4da87340122b2125,"{""a14y"": [""2023"", ""2023""]}",755067,0
+datasets/v3/source/Cambodia-2024-ISBS-full-data.dta,1022609,8283e83cad7c111b66f98ec908cf6b380568923393e6c191ffcf1ace54c9bec8,"{""a14y"": [""2024"", ""2024""]}",1022609,0
+datasets/v3/source/cambodia-261218.osm (1).pbf,41576946,e18ad6a227f3e5254fcc4fd50b56fdb8b96bb403e77b139d9490ff20148d8831,,41576946,0
+datasets/v3/source/Cambodia-Informal-2013-full-data.dta,952836,2d5d121db8ee8edddbf84879b6d55341fdf2a4f9c7b6501096681be9dda30ad6,{},952836,0
+datasets/v3/source/Cambodia_2013_2016.dta,5592354,8f8a1f1c7c72048d14c80df0edc3bbda4029f919b717600127c4b22993880e7a,"{""year"": [""2013.0"", ""2016.0""]}",5592354,0
+datasets/v3/source/Cambodia_2016_ES_Questionnaire_ Manufacturing.pdf,1052520,3fdfffb59f790611e1040ca11cbc28591978b9e3a77bc81e698d61aadca41460,,1052520,0
+datasets/v3/source/Cambodia_2016_ES_Questionnaire_ Services.pdf,886782,64ee6404136d0d8df4d61508e30cdce4f456f59d640102f2b8e889dbc7e9ba42,,886782,0
+datasets/v3/source/Cambodia_POI.csv,1682877,624cb75770115501608bec84861c53e8cfeb270c97d5453de35973d0b5014e73,{},1682877,0
+datasets/v3/source/Cities in Cambodia2024_Informal Sector Enterprise Surveys_Implementation Report.pdf,801954,0a59128c1656649a4aab0288b28c90db8fe3ced46c8c9bd380d42758824c5d9b,,801954,0
+datasets/v3/source/companies.sqlite,71655424,a9e5a1030dd629c99895f16f14fdad7de7720640f97ac9f1a02b9787360bf8d1,,71655424,0
+datasets/v3/source/economic-census-2022-attribute.csv,87095,b4309b415907d230254d8332327158153a3c09c614c9f9b6db39bf4e61dc3758,{},87095,0
+datasets/v3/source/economic_census_2022 (1).sqlite,7102464,8c2c84573d322bb4914397d279c42a14c89c792878686f5dce0ce26861c72014,,7102464,0
+datasets/v3/source/missing_activity_ids.txt,175,ad46b706b57f5b232bf1699fa306d121ee55a44b75977b8a8c9923384103d119,,175,0
+datasets/v3/source/NewBusinessRegistrationfrom2022to2024 (1).csv,404,33775774a5ef9487fcd36a3a8d6a84d097bbb1989c792366d406812ce230c579,"{""year"": [""2022"", ""2024""]}",404,0
+datasets/v3/source/Notes on Panel Datasets.pdf,48681,1871d0271b0382d6d106c2164552b29acdb2f523a0a84f02d926eaf47a0d10cf,,48681,0
+datasets/v3/source/Q - WB - ICS 2007 Eng (FINAL) - Oct 270001.pdf,144354,fb47c1bde85e6d702e04794d6028742446d61586c3535eae7aba5d70c0d53830,,144354,0
+datasets/v3/source/Q_WB - ESR_FINAL_ToBeUsedForBriefings_PART1.pdf,109570,3cafea8098edeee70dc0652d384392e006af2816fafe1bb7bf7f7982f81f7602,,109570,0
+datasets/v3/source/Q_WB - ESR_FINAL_ToBeUsedForBriefings_PART2.pdf,27324,00390a0a1c1f8d8bc453475e6943e89e1327c7b45de6ca9daaebcaf425712d10,,27324,0
+datasets/v3/source/Q_WB - ESR_FINAL_ToBeUsedForBriefings_PART3.pdf,17117,2a38d4921d3ca0d3167b8412d304f1a51a246c2c7a3801ccd5f86dd772689646,,17117,0
+datasets/v3/source/README.txt,1251,1e5cb3e700295c84fae5af2dd1b53ac3d33f01482763d4ec0e32a485bf49655f,,1251,0
+datasets/v3/source/Sampling Procedure Cambodia ICA v9.pdf,93598,6c0758f7928e96d4834185df017bc7bc35a37e599c490cdd330a3a52fadba825,,93598,0
+datasets/v3/source/SmartRobor_MoC_Companies.xlsx,14393081,5459cf50b4e6538bd8a12fbb146c6eccb7d3b495e40efa02019cf8bb4cc7d30b,,14393081,0
+datasets/v3/source/START_HERE.txt,902,fded0df2b796e6fd7a91eb5495537716352a9dc5374f1962a1bf7bd69915e6c3,,902,0
+datasets/v4/directory.sqlite,129142784,cc511aad56b94e811ebb65daf718b953a3c2e9f92eb302ffc7ff6bff23c79b65,,129142784,0
+datasets/v4/osm.csv.gz,627854,a85753e78514828302f2e614744bc584bc8a1e424701006c7160ec011611a8ab,,627854,0
+datasets/v5/index-v1/qdrant/collection/knowledge_v1/storage.sqlite,1806336,38fe15abd91ea2fdd48eb2fe5cfa99dfa57b4ea9aa775cedb70255f03f2fb54e,,1806336,0
+datasets/v5/index-v1/qdrant/meta.json,613,8bc3594677f7ff38487fc7614e2222ff2bc2d219ae4afefcb5569a5ee5887e4e,{},613,0
+datasets/v5/index-v1/records.json,164798,770d202ba762098a3bb56ab7919e1b1b8c365592588a5ec7ea4fef8b2858930f,"{""collection_date"": [""nan"", ""nan""]}",164798,0
+datasets/v5/index-v1/status.json,224,ed49767ab0f5473e5f0c54a1ae8aa87294b66103946b2b5dd25439fa288b9719,{},224,0
+datasets/v5/questions.json,31231,543ec5d03ecfa99d6338f1a356eb4c20588f3d74a2f784f7cc7f5d07a38a4351,{},31231,0

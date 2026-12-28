@@ -1,0 +1,4 @@
+# Windows hardware · 24 December 2026
+Intel Core i7-10870H, 8 cores and 16 logical processors. Windows reported 15.84 GiB usable RAM and 6.81 GiB available at initial inspection. Drive D had 37.75 GiB free. Intel UHD graphics and GTX 1660 Ti. NVIDIA driver 610.91 reports CUDA driver API 13.3, 6144 MiB dedicated VRAM and 0 MiB allocated at inspection. This measures driver support, not PyTorch GPU availability. Python 3.12.10 in .venv. Ollama was absent from PATH.
+
+[Qwen3 tags](https://ollama.com/library/qwen3/tags) list 1.7B at 1.4 GB for constrained CPU use, 4B at 2.5 GB as the selected compromise, and 8B at 5.2 GB with little headroom for context and concurrent requests. Use one local model and short contexts. CPU embeddings use [multilingual E5-small](https://huggingface.co/intfloat/multilingual-e5-small). Only 4B and E5 were approved for download.

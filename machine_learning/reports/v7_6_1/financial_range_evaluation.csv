@@ -1,0 +1,23 @@
+﻿test_id,input_text,normalized_text,expected_json,actual_budget,actual_min,actual_max,actual_qualifier,actual_currency,actual_reserve,upper_bound_not_assumed,mismatches,status
+RNG_01,ខ្ញុំមានដើមទុនចន្លោះ ៥០០ និង ៨០០ ដុល្លារ,ខ្ញុំមានដើមទុនចន្លោះ 500 និង 800 USD,"{""budget_min"": 500.0, ""budget_max"": 800.0, ""budget_qualifier"": ""range"", ""currency"": ""USD""}",500.0,500.0,800.0,range,USD,,True,,PASS
+RNG_02,ខ្ញុំមានចន្លោះ ៥០០ និង ៨០០ ដុល្លារ,ខ្ញុំមានចន្លោះ 500 និង 800 USD,"{""budget_min"": 500.0, ""budget_max"": 800.0, ""budget_qualifier"": ""range"", ""currency"": ""USD""}",500.0,500.0,800.0,range,USD,,True,,PASS
+RNG_03,ខ្ញុំមានពី ៥០០ ទៅ ៨០០ ដុល្លារ,ខ្ញុំមានពី 500 ទៅ 800 USD,"{""budget_min"": 500.0, ""budget_max"": 800.0, ""budget_qualifier"": ""range"", ""currency"": ""USD""}",500.0,500.0,800.0,range,USD,,True,,PASS
+RNG_04,ខ្ញុំមានប្រហែល ៣០០០ ដុល្លារ,ខ្ញុំមានប្រហែល 3000 USD,"{""investment_budget"": 3000.0, ""budget_qualifier"": ""approximate"", ""currency"": ""USD""}",3000.0,,,approximate,USD,,True,,PASS
+RNG_05,ខ្ញុំមានមិនលើសពី ១០០០ ដុល្លារ,ខ្ញុំមានមិនលើសពី 1000 USD,"{""investment_budget"": 1000.0, ""budget_max"": 1000.0, ""budget_qualifier"": ""max_cap"", ""currency"": ""USD""}",1000.0,,1000.0,max_cap,USD,,True,,PASS
+RNG_06,ខ្ញុំមានយ៉ាងហោចណាស់ ២០០០ ដុល្លារ,ខ្ញុំមានយ៉ាងហោចណាស់ 2000 USD,"{""investment_budget"": 2000.0, ""budget_min"": 2000.0, ""budget_qualifier"": ""min_floor"", ""currency"": ""USD""}",2000.0,2000.0,,min_floor,USD,,True,,PASS
+RNG_07,ខ្ញុំមានតែ ៥០០ ដុល្លារប៉ុណ្ណោះ,ខ្ញុំមានតែ 500 USD ប៉ុណ្ណោះ,"{""investment_budget"": 500.0, ""budget_max"": 500.0, ""budget_qualifier"": ""max_cap"", ""currency"": ""USD""}",500.0,,500.0,max_cap,USD,,True,,PASS
+RNG_08,ខ្ញុំមាន ៣០០០ ដុល្លារ ប៉ុន្តែចង់ទុកបម្រុង ៥០០ ដុល្លារ,ខ្ញុំមាន 3000 USD ប៉ុន្តែចង់ទុកបម្រុង 500 USD,"{""investment_budget"": 3000.0, ""emergency_reserve"": 500.0, ""currency"": ""USD""}",3000.0,,,exact,USD,500.0,True,,PASS
+RNG_09,ខ្ញុំមាន ២លាន ៥សែនរៀល,ខ្ញុំមាន 2500000 KHR,"{""investment_budget"": 2500000.0, ""currency"": ""KHR""}",2500000.0,,,exact,KHR,,True,,PASS
+RNG_10,Between $500 and $800,Between 500 USD and 800 USD,"{""budget_min"": 500.0, ""budget_max"": 800.0, ""budget_qualifier"": ""range"", ""currency"": ""USD""}",500.0,500.0,800.0,range,USD,,True,,PASS
+RNG_11,"Around $3,000",Around 3000 USD,"{""investment_budget"": 3000.0, ""budget_qualifier"": ""approximate"", ""currency"": ""USD""}",3000.0,,,approximate,USD,,True,,PASS
+RNG_12,"At least $2,000",At least 2000 USD,"{""investment_budget"": 2000.0, ""budget_min"": 2000.0, ""budget_qualifier"": ""min_floor"", ""currency"": ""USD""}",2000.0,2000.0,,min_floor,USD,,True,,PASS
+RNG_13,"No more than $1,500",No more than 1500 USD,"{""investment_budget"": 1500.0, ""budget_max"": 1500.0, ""budget_qualifier"": ""max_cap"", ""currency"": ""USD""}",1500.0,,1500.0,max_cap,USD,,True,,PASS
+RNG_14,500–800 USD,500–800 USD,"{""budget_min"": 500.0, ""budget_max"": 800.0, ""budget_qualifier"": ""range"", ""currency"": ""USD""}",500.0,500.0,800.0,range,USD,,True,,PASS
+RNG_15,$1.5k,1500 USD,"{""investment_budget"": 1500.0, ""currency"": ""USD""}",1500.0,,,exact,USD,,True,,PASS
+RNG_16,2.5M KHR,2500000 KHR,"{""investment_budget"": 2500000.0, ""currency"": ""KHR""}",2500000.0,,,exact,KHR,,True,,PASS
+RNG_17,ខ្ញុំមានប្រាំរយដុល្លារ,ខ្ញុំមាន 500 USD,"{""investment_budget"": 500.0, ""currency"": ""USD""}",500.0,,,exact,USD,,True,,PASS
+RNG_18,ខ្ញុំមាន ៨០ម៉ឺនរៀល,ខ្ញុំមាន 800000 KHR,"{""investment_budget"": 800000.0, ""currency"": ""KHR""}",800000.0,,,exact,KHR,,True,,PASS
+RNG_19,ខ្ញុំមាន ១ពាន់លានរៀល,ខ្ញុំមាន 1000000000 KHR,"{""investment_budget"": 1000000000.0, ""currency"": ""KHR""}",1000000000.0,,,exact,KHR,,True,,PASS
+RNG_20,ខ្ញុំមាន ២លាន ទៅ ៤លានរៀល,ខ្ញុំមាន 2000000 ទៅ 4000000 KHR,"{""budget_min"": 2000000.0, ""budget_max"": 4000000.0, ""budget_qualifier"": ""range"", ""currency"": ""KHR""}",2000000.0,2000000.0,4000000.0,range,KHR,,True,,PASS
+RNG_21,ដើមទុន ៣០០០ ដុល្លារ ប្រាក់បម្រុង ៥០០ ដុល្លារ ចំណាយទិញសម្ភារៈ ៨០០ ដុល្លារ,ដើមទុន 3000 USD ប្រាក់បម្រុង 500 USD ចំណាយទិញសម្ភារៈ 800 USD,"{""investment_budget"": 3000.0, ""emergency_reserve"": 500.0, ""equipment_spending"": 800.0, ""currency"": ""USD""}",3000.0,,,exact,USD,500.0,True,,PASS
+RNG_22,My budget is ចន្លោះ 300 ទៅ 600 USD,My budget is ចន្លោះ 300 ទៅ 600 USD,"{""budget_min"": 300.0, ""budget_max"": 600.0, ""budget_qualifier"": ""range"", ""currency"": ""USD""}",300.0,300.0,600.0,range,USD,,True,,PASS

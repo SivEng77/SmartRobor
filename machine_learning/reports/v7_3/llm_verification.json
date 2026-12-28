@@ -1,0 +1,55 @@
+{
+  "health": {
+    "provider": "ollama",
+    "configured_provider": "ollama",
+    "model": "qwen3:4b",
+    "connection_status": "online",
+    "status": "Operational",
+    "model_available": true,
+    "installed_models": [
+      "qwen3:4b"
+    ],
+    "running_models": [
+      {
+        "name": "qwen3:4b",
+        "size_mb": 2740.9,
+        "vram_mb": 2740.9
+      }
+    ],
+    "generation_mode": "llm",
+    "probe_latency_ms": 374.25,
+    "last_latency_ms": 3989.59,
+    "last_successful_inference_utc": "2026-12-25T09:25:42.576253+00:00",
+    "last_successful_model": "qwen3:4b",
+    "fallback_reason": null,
+    "telemetry": {
+      "total_llm_success": 2,
+      "total_llm_fallbacks": 0,
+      "total_retries": 0,
+      "active_generations": 0,
+      "max_concurrent_generations": 1,
+      "gpu_profile": "GTX 1660 Ti 6GB VRAM (serial c=1 optimal)"
+    }
+  },
+  "gpu_snapshot": "NVIDIA GeForce GTX 1660 Ti, 6144 MiB, 3006 MiB, 2961 MiB",
+  "en_verification": {
+    "text": "To prevent depleting startup capital for unforeseen expenses, ensuring financial stability and operational continuity during crises.",
+    "provider": "ollama",
+    "model": "qwen3:4b",
+    "generation_mode": "llm",
+    "latency_ms": 1222.46,
+    "retries_used": 0,
+    "fallback_reason": null,
+    "eval_count": 29
+  },
+  "km_verification": {
+    "text": "សហគ្រិនត្រូវទុកប្រាក់បម្រុងសម្រាប់គ្រាអាសន្នដាច់ដោយឡែកពីដើមទុនចាប់ផ្តើមដើម្បីធានាការសុវត្ថិភាពនិងការប្រកាន់ប្រាក់ដែលមានសារៈសំខាន់សម្រាប់ការងារនិងការអភិវឌ្ឍន៍របស់សហគ្រិន។",
+    "provider": "ollama",
+    "model": "qwen3:4b",
+    "generation_mode": "llm",
+    "latency_ms": 3989.59,
+    "retries_used": 0,
+    "fallback_reason": null,
+    "eval_count": 206
+  }
+}

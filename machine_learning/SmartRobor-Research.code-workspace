@@ -1,0 +1,37 @@
+{
+  "folders": [
+    {
+      "name": "SmartRobor AI — Research & Thesis",
+      "path": "."
+    }
+  ],
+  "settings": {
+    "python.defaultInterpreterPath": "${workspaceFolder}/.venv/Scripts/python.exe",
+    "python.terminal.activateEnvironment": true,
+    "jupyter.notebookFileRoot": "${fileDirname}",
+    "files.exclude": {
+      "**/.git": true,
+      "**/__pycache__": true,
+      "**/*.pyc": true,
+      ".pytest_cache": true,
+      ".ruff_cache": true,
+      ".venv": true,
+      "**/.ipynb_checkpoints": true,
+      ".test-v4-*": true,
+      ".v6-{base,final,test}-*": true,
+      "*.log": true,
+      ".workbook/pytest-*": true,
+      ".baseline-v4-temp": true,
+      "catboost_info": true,
+      "backups": true,
+      "web": true
+    },
+    "search.exclude": {
+      ".venv/**": true,
+      "backups/**": true,
+      "models/v5/ollama/**": true,
+      "models/v5/e5/**": true,
+      ".workbook/**": true
+    }
+  }
+}

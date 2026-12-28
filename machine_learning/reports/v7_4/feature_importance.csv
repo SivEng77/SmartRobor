@@ -1,0 +1,23 @@
+feature_set,feature,taxonomy_group,pre_startup_safe,label,perm_importance_roc_auc_mean,perm_importance_roc_auc_std,shap_mean_abs,shap_std
+4_analytic_v2_no_city,ir4,B_POST_LAUNCH,False,Keeps written business records,0.12541,0.01499,0.57299,0.04689
+4_analytic_v2_no_city,d10,B_POST_LAUNCH,False,Hours of normal operation per week (36.8% missing),0.07872,0.02175,0.37976,0.03561
+4_analytic_v2_no_city,l2,B_POST_LAUNCH,False,Family members who worked last month,0.09667,0.02126,0.32568,0.04859
+4_analytic_v2_no_city,b1,A_PRE_STARTUP,True,Number of business owners,0.03168,0.01215,0.22714,0.02318
+4_analytic_v2_no_city,age,B_POST_LAUNCH,False,Business age in years (2024 - b3),0.02648,0.00615,0.21867,0.02907
+4_analytic_v2_no_city,b10,A_PRE_STARTUP,True,Owner years of experience,0.02419,0.01178,0.20548,0.02537
+4_analytic_v2_no_city,a41a1,A_PRE_STARTUP,True,Type of activity (Manufacturing / Reselling / Services),0.00451,0.0049,0.06886,0.01585
+4_analytic_v2_no_city,k11e,B_POST_LAUNCH,False,Uses digital money to receive customer payments (46.1% missing),-0.00014,0.00116,0.00937,0.00818
+6_pre_startup_compatible,c1a,A_PRE_STARTUP,True,Type of business premises,0.1048,0.0156,0.48573,0.01807
+6_pre_startup_compatible,c42a,A_PRE_STARTUP,True,Uses computers or tablets,0.06759,0.00912,0.24533,0.02882
+6_pre_startup_compatible,b10,A_PRE_STARTUP,True,Owner years of experience,0.03758,0.01617,0.23612,0.04195
+6_pre_startup_compatible,c31,A_PRE_STARTUP,True,Business requires electricity,0.03332,0.01179,0.13935,0.02981
+6_pre_startup_compatible,b11,A_PRE_STARTUP,True,Owner highest level of completed education,0.0079,0.00809,0.12696,0.02227
+6_pre_startup_compatible,c42c,A_PRE_STARTUP,True,Uses cellphone or smartphone,0.04171,0.01425,0.12003,0.01497
+6_pre_startup_compatible,c38,A_PRE_STARTUP,True,Business uses water,0.00844,0.0069,0.09617,0.01063
+6_pre_startup_compatible,a41a1,A_PRE_STARTUP,True,Type of activity (Manufacturing / Reselling / Services),-0.00046,0.00815,0.08405,0.02425
+6_pre_startup_compatible,b1,A_PRE_STARTUP,True,Number of business owners,0.00454,0.00551,0.07514,0.01274
+6_pre_startup_compatible,c4,A_PRE_STARTUP,True,Owner owns the business location,0.00726,0.00629,0.05048,0.00829
+6_pre_startup_compatible,b6a,A_PRE_STARTUP,True,Reason started: convenience of location/hours,0.00997,0.00332,0.04997,0.00783
+6_pre_startup_compatible,b6d,A_PRE_STARTUP,True,Reason started: unable to find other income (necessity),0.00147,0.00403,0.03945,0.01242
+6_pre_startup_compatible,b6c,A_PRE_STARTUP,True,Reason started: secondary income source,-0.00101,0.00191,0.00366,0.0054
+6_pre_startup_compatible,b6b,A_PRE_STARTUP,True,Reason started: opportunity for profitable business,-0.00077,0.00127,0.00219,0.00196

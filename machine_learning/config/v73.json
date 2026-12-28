@@ -1,0 +1,66 @@
+{
+  "version": "7.3.1",
+  "engine": "7.3",
+  "llm": {
+    "host": "http://127.0.0.1:11434/api/",
+    "provider": "ollama",
+    "baseline_model": "qwen3:4b",
+    "connect_timeout_sec": 3.0,
+    "generation_timeout_sec": 40.0,
+    "max_retries": 1,
+    "max_concurrent_generations": 1,
+    "keep_alive": "15m",
+    "num_ctx": 2048,
+    "num_predict": 280,
+    "temperature": 0.2,
+    "gpu_profile": "GTX 1660 Ti 6GB VRAM (serial c=1 optimal)"
+  },
+  "monetary_contract": {
+    "format": "decimal_string_and_numeric_pair",
+    "rounding": "ROUND_HALF_UP",
+    "usd_decimals": 2,
+    "khr_decimals": 0,
+    "canonical_fields": [
+      "total_capital",
+      "investment_budget",
+      "emergency_reserve",
+      "available_capital",
+      "monthly_revenue",
+      "monthly_profit",
+      "expected_monthly_income",
+      "monthly_expenses",
+      "max_monthly_rent",
+      "loan_amount",
+      "existing_debt",
+      "equipment_value"
+    ]
+  },
+  "recommendation_weights_15": {
+    "financial_feasibility": 20.0,
+    "skill_compatibility": 12.0,
+    "experience_compatibility": 8.0,
+    "location_suitability": 7.0,
+    "working_time_compatibility": 8.0,
+    "category_preferences": 10.0,
+    "premises_availability": 6.0,
+    "equipment_availability": 5.0,
+    "risk_tolerance": 6.0,
+    "recorded_competition": 4.0,
+    "market_evidence": 3.0,
+    "income_goal_feasibility": 4.0,
+    "operational_complexity": 3.0,
+    "seasonal_exposure": 2.0,
+    "evidence_reliability": 2.0
+  },
+  "diversity": {
+    "same_sector_penalty_after_first": 4.0,
+    "max_same_sector_in_top_3": 2
+  },
+  "self_check": {
+    "max_llm_retries": 1,
+    "strict_numeric_grounding": true,
+    "block_profit_guarantees": true,
+    "strip_think_tags": true,
+    "require_catalog_names": true
+  }
+}

@@ -1,0 +1,22 @@
+original_path,archived_path,reason,status,rollback
+.v6-base-01,archive/legacy_scratch_2026-12-26/.v6-base-01,Legacy V6 temporary test SQLite scratch folder,ARCHIVED,Move-Item 'archive/legacy_scratch_2026-12-26/.v6-base-01' '.v6-base-01'
+catboost_info,archive/legacy_scratch_2026-12-26/catboost_info,Auto-generated CatBoost training log folder,ARCHIVED,Move-Item 'archive/legacy_scratch_2026-12-26/catboost_info' 'catboost_info'
+baseline-v6.log,archive/legacy_scratch_2026-12-26/baseline-v6.log,Historical V6 baseline test log,ARCHIVED,Move-Item 'archive/legacy_scratch_2026-12-26/baseline-v6.log' 'baseline-v6.log'
+baseline-v6-host.log,archive/legacy_scratch_2026-12-26/baseline-v6-host.log,Historical V6 host baseline log,ARCHIVED,Move-Item 'archive/legacy_scratch_2026-12-26/baseline-v6-host.log' 'baseline-v6-host.log'
+baseline-verified.log,archive/legacy_scratch_2026-12-26/baseline-verified.log,Historical V6 verification log,ARCHIVED,Move-Item 'archive/legacy_scratch_2026-12-26/baseline-verified.log' 'baseline-verified.log'
+browser-v6.log,archive/legacy_scratch_2026-12-26/browser-v6.log,Historical V6 browser log,ARCHIVED,Move-Item 'archive/legacy_scratch_2026-12-26/browser-v6.log' 'browser-v6.log'
+delivery-v6.log,archive/legacy_scratch_2026-12-26/delivery-v6.log,Historical V6 delivery log,ARCHIVED,Move-Item 'archive/legacy_scratch_2026-12-26/delivery-v6.log' 'delivery-v6.log'
+eval-v6.log,archive/legacy_scratch_2026-12-26/eval-v6.log,Historical empty V6 eval log,ARCHIVED,Move-Item 'archive/legacy_scratch_2026-12-26/eval-v6.log' 'eval-v6.log'
+models-v6.log,archive/legacy_scratch_2026-12-26/models-v6.log,Historical empty V6 models log,ARCHIVED,Move-Item 'archive/legacy_scratch_2026-12-26/models-v6.log' 'models-v6.log'
+notebook-v6.log,archive/legacy_scratch_2026-12-26/notebook-v6.log,Historical V6 notebook run log,ARCHIVED,Move-Item 'archive/legacy_scratch_2026-12-26/notebook-v6.log' 'notebook-v6.log'
+v6-focus.log,archive/legacy_scratch_2026-12-26/v6-focus.log,Historical V6 focus log,ARCHIVED,Move-Item 'archive/legacy_scratch_2026-12-26/v6-focus.log' 'v6-focus.log'
+v6-tests.log,archive/legacy_scratch_2026-12-26/v6-tests.log,Historical V6 pytest log,ARCHIVED,Move-Item 'archive/legacy_scratch_2026-12-26/v6-tests.log' 'v6-tests.log'
+notebook-kernel-verification.csv,archive/legacy_scratch_2026-12-26/notebook-kernel-verification.csv,Historical V6 notebook kernel check CSV,ARCHIVED,Move-Item 'archive/legacy_scratch_2026-12-26/notebook-kernel-verification.csv' 'notebook-kernel-verification.csv'
+.baseline-v4-temp,,Empty legacy scratch folder with restricted Windows ACL; hidden via .vscode/settings.json & .gitignore (not bypassed),HIDDEN_IN_IDE_ACL_LOCKED,N/A
+.test-v4-1,,Empty legacy scratch folder with restricted Windows ACL; hidden via .vscode/settings.json & .gitignore (not bypassed),HIDDEN_IN_IDE_ACL_LOCKED,N/A
+.test-v4-2,,Empty legacy scratch folder with restricted Windows ACL; hidden via .vscode/settings.json & .gitignore (not bypassed),HIDDEN_IN_IDE_ACL_LOCKED,N/A
+.v6-final-a,,Empty legacy scratch folder with restricted Windows ACL; hidden via .vscode/settings.json & .gitignore (not bypassed),HIDDEN_IN_IDE_ACL_LOCKED,N/A
+.v6-final-b,,Empty legacy scratch folder with restricted Windows ACL; hidden via .vscode/settings.json & .gitignore (not bypassed),HIDDEN_IN_IDE_ACL_LOCKED,N/A
+.v6-final-c,,Empty legacy scratch folder with restricted Windows ACL; hidden via .vscode/settings.json & .gitignore (not bypassed),HIDDEN_IN_IDE_ACL_LOCKED,N/A
+.v6-test-a,,Empty legacy scratch folder with restricted Windows ACL; hidden via .vscode/settings.json & .gitignore (not bypassed),HIDDEN_IN_IDE_ACL_LOCKED,N/A
+.v6-test-c,,Empty legacy scratch folder with restricted Windows ACL; hidden via .vscode/settings.json & .gitignore (not bypassed),HIDDEN_IN_IDE_ACL_LOCKED,N/A

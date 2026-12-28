@@ -1,0 +1,273 @@
+province,district,sector,linked,companies,share
+Banteay Meanchey,ប៉ោយប៉ែត,cafe,1,46,0.021739130434782608
+Banteay Meanchey,ប៉ោយប៉ែត,hotel,7,46,0.15217391304347827
+Banteay Meanchey,ប៉ោយប៉ែត,restaurant,8,46,0.17391304347826086
+Banteay Meanchey,ម៉ាឡៃ,hotel,1,20,0.05
+Banteay Meanchey,ម៉ាឡៃ,restaurant,4,20,0.2
+Banteay Meanchey,សិរីសោភ័ណ,car_repair,2,77,0.025974025974025976
+Banteay Meanchey,អូរជ្រៅ,cafe,3,222,0.013513513513513514
+Banteay Meanchey,អូរជ្រៅ,car_repair,3,222,0.013513513513513514
+Banteay Meanchey,អូរជ្រៅ,clinic,2,222,0.009009009009009009
+Banteay Meanchey,អូរជ្រៅ,hotel,12,222,0.05405405405405406
+Banteay Meanchey,អូរជ្រៅ,restaurant,8,222,0.036036036036036036
+Battambang,កំរៀង,clinic,1,34,0.029411764705882353
+Battambang,កំរៀង,hotel,2,34,0.058823529411764705
+Battambang,ថ្មគោល,car_repair,1,20,0.05
+Battambang,ថ្មគោល,restaurant,1,20,0.05
+Battambang,បាត់ដំបង,car_repair,3,196,0.015306122448979591
+Battambang,បាត់ដំបង,hotel,5,196,0.025510204081632654
+Battambang,បាត់ដំបង,restaurant,5,196,0.025510204081632654
+Battambang,មោងឫស្សី,cafe,1,20,0.05
+Battambang,សំឡូត,hotel,1,11,0.09090909090909091
+Kampong Cham,កំពង់ចាម,hotel,2,49,0.04081632653061224
+Kampong Cham,កំពង់ចាម,restaurant,1,49,0.02040816326530612
+Kampong Cham,ចំការលើ,car_repair,1,12,0.08333333333333333
+Kampong Cham,បាធាយ,cafe,1,18,0.05555555555555555
+Kampong Cham,បាធាយ,hotel,1,18,0.05555555555555555
+Kampong Chhnang,កំពង់ត្រឡាច,cafe,1,47,0.02127659574468085
+Kampong Chhnang,រលាប្អៀរ,restaurant,1,22,0.045454545454545456
+Kampong Chhnang,សាមគ្គីមានជ័យ,car_repair,1,37,0.02702702702702703
+Kampong Speu,គងពិសី,cafe,1,385,0.0025974025974025974
+Kampong Speu,គងពិសី,car_repair,2,385,0.005194805194805195
+Kampong Speu,គងពិសី,hotel,4,385,0.01038961038961039
+Kampong Speu,គងពិសី,restaurant,2,385,0.005194805194805195
+Kampong Speu,ច្បារមន,hotel,1,104,0.009615384615384616
+Kampong Speu,ច្បារមន,restaurant,2,104,0.019230769230769232
+Kampong Speu,ថ្ពង,hotel,1,24,0.041666666666666664
+Kampong Speu,ថ្ពង,restaurant,1,24,0.041666666666666664
+Kampong Speu,បរសេដ្ឋ,cafe,1,92,0.010869565217391304
+Kampong Speu,បរសេដ្ឋ,hotel,1,92,0.010869565217391304
+Kampong Speu,ភ្នំស្រួច,hotel,2,125,0.016
+Kampong Speu,សំរោងទង,hotel,2,413,0.004842615012106538
+Kampong Speu,សំរោងទង,restaurant,2,413,0.004842615012106538
+Kampong Speu,ឱរ៉ាល់,restaurant,1,34,0.029411764705882353
+Kampong Thom,បារាយណ៍,cafe,1,17,0.058823529411764705
+Kampong Thom,ស្ទឹងសែន,hotel,1,46,0.021739130434782608
+Kampot,កំពង់ត្រាច,hotel,1,26,0.038461538461538464
+Kampot,កំពង់ត្រាច,restaurant,2,26,0.07692307692307693
+Kampot,កំពត,cafe,1,70,0.014285714285714285
+Kampot,កំពត,clinic,1,70,0.014285714285714285
+Kampot,កំពត,hotel,10,70,0.14285714285714285
+Kampot,កំពត,restaurant,5,70,0.07142857142857142
+Kampot,ឈូក,restaurant,1,17,0.058823529411764705
+Kampot,ដងទង់,car_repair,1,10,0.1
+Kampot,បូកគោ,hotel,1,33,0.030303030303030304
+Kandal,កណ្ដាលស្ទឹង,cafe,3,272,0.011029411764705883
+Kandal,កណ្ដាលស្ទឹង,hotel,3,272,0.011029411764705883
+Kandal,កណ្ដាលស្ទឹង,restaurant,3,272,0.011029411764705883
+Kandal,កៀនស្វាយ,hotel,3,88,0.03409090909090909
+Kandal,កៀនស្វាយ,restaurant,3,88,0.03409090909090909
+Kandal,កោះធំ,clinic,1,51,0.0196078431372549
+Kandal,កោះធំ,hotel,9,51,0.17647058823529413
+Kandal,កោះធំ,restaurant,3,51,0.058823529411764705
+Kandal,ខ្សាច់កណ្ដាល,cafe,1,63,0.015873015873015872
+Kandal,ខ្សាច់កណ្ដាល,hotel,1,63,0.015873015873015872
+Kandal,ខ្សាច់កណ្ដាល,restaurant,1,63,0.015873015873015872
+Kandal,តាខ្មៅ,cafe,6,351,0.017094017094017096
+Kandal,តាខ្មៅ,car_repair,4,351,0.011396011396011397
+Kandal,តាខ្មៅ,clinic,1,351,0.002849002849002849
+Kandal,តាខ្មៅ,hotel,10,351,0.02849002849002849
+Kandal,តាខ្មៅ,restaurant,11,351,0.03133903133903134
+Kandal,ពញាឮ,cafe,1,127,0.007874015748031496
+Kandal,ពញាឮ,hotel,1,127,0.007874015748031496
+Kandal,មុខកំពូល,cafe,1,85,0.011764705882352941
+Kandal,មុខកំពូល,car_repair,1,85,0.011764705882352941
+Kandal,មុខកំពូល,hotel,3,85,0.03529411764705882
+Kandal,មុខកំពូល,restaurant,2,85,0.023529411764705882
+Kandal,ល្វាឯម,hotel,2,40,0.05
+Kandal,ល្វាឯម,restaurant,1,40,0.025
+Kandal,សំពៅពូន,hotel,2,8,0.25
+Kandal,ស្អាង,cafe,1,60,0.016666666666666666
+Kandal,ស្អាង,hotel,2,60,0.03333333333333333
+Kandal,ស្អាង,restaurant,2,60,0.03333333333333333
+Kandal,អង្គស្នួល,cafe,1,537,0.00186219739292365
+Kandal,អង្គស្នួល,car_repair,1,537,0.00186219739292365
+Kandal,អង្គស្នួល,hotel,6,537,0.0111731843575419
+Kandal,អង្គស្នួល,restaurant,4,537,0.0074487895716946
+Kep,កែប,hotel,8,24,0.3333333333333333
+Kep,កែប,restaurant,1,24,0.041666666666666664
+Kep,ដំណាក់ចង្អើរ,hotel,1,15,0.06666666666666667
+Koh Kong,0908,hotel,2,21,0.09523809523809523
+Koh Kong,0908,restaurant,1,21,0.047619047619047616
+Koh Kong,កោះកុង,hotel,2,4,0.5
+Koh Kong,កោះកុង,restaurant,1,4,0.25
+Koh Kong,កំពង់សីលា,hotel,1,10,0.1
+Koh Kong,ខេមរភូមិន្ទ,hotel,1,4,0.25
+Koh Kong,គិរីសាគរ,hotel,10,40,0.25
+Koh Kong,គិរីសាគរ,restaurant,8,40,0.2
+Koh Kong,បុទុមសាគរ,hotel,1,10,0.1
+Koh Kong,បុទុមសាគរ,restaurant,1,10,0.1
+Koh Kong,មណ្ឌលសីមា,clinic,1,33,0.030303030303030304
+Koh Kong,មណ្ឌលសីមា,hotel,4,33,0.12121212121212122
+Koh Kong,មណ្ឌលសីមា,restaurant,5,33,0.15151515151515152
+Koh Kong,ស្រែ អំបិល,cafe,1,130,0.007692307692307693
+Koh Kong,ស្រែ អំបិល,hotel,2,130,0.015384615384615385
+Koh Kong,ស្រែ អំបិល,restaurant,2,130,0.015384615384615385
+Kratie,ក្រចេះ,hotel,2,31,0.06451612903225806
+Kratie,ក្រចេះ,restaurant,1,31,0.03225806451612903
+Kratie,ឆ្លូង,restaurant,1,3,0.3333333333333333
+Mondul Kiri,កោះញែក,hotel,1,3,0.3333333333333333
+Mondul Kiri,កោះញែក,restaurant,1,3,0.3333333333333333
+Mondul Kiri,សែនមនោរម្យ,hotel,4,34,0.11764705882352941
+Mondul Kiri,អូររាំង,hotel,2,5,0.4
+Oddar Meanchey,សំរោង,cafe,1,26,0.038461538461538464
+Oddar Meanchey,សំរោង,hotel,3,26,0.11538461538461539
+Oddar Meanchey,សំរោង,restaurant,2,26,0.07692307692307693
+Pailin,ប៉ៃលិន,hotel,1,36,0.027777777777777776
+Pailin,ប៉ៃលិន,restaurant,1,36,0.027777777777777776
+Pailin,សាលាក្រៅ,cafe,1,32,0.03125
+Pailin,សាលាក្រៅ,hotel,3,32,0.09375
+Pailin,សាលាក្រៅ,restaurant,5,32,0.15625
+Phnom Penh,កំបូល,car_repair,1,311,0.003215434083601286
+Phnom Penh,កំបូល,clinic,1,311,0.003215434083601286
+Phnom Penh,កំបូល,hotel,1,311,0.003215434083601286
+Phnom Penh,កំបូល,restaurant,3,311,0.00964630225080386
+Phnom Penh,ចំការមន,cafe,44,3236,0.013597033374536464
+Phnom Penh,ចំការមន,car_repair,16,3236,0.004944375772558714
+Phnom Penh,ចំការមន,clinic,20,3236,0.006180469715698393
+Phnom Penh,ចំការមន,hotel,116,3236,0.03584672435105068
+Phnom Penh,ចំការមន,restaurant,253,3236,0.07818294190358467
+Phnom Penh,ច្បារអំពៅ,cafe,10,1126,0.008880994671403197
+Phnom Penh,ច្បារអំពៅ,car_repair,6,1126,0.0053285968028419185
+Phnom Penh,ច្បារអំពៅ,clinic,3,1126,0.0026642984014209592
+Phnom Penh,ច្បារអំពៅ,hotel,24,1126,0.021314387211367674
+Phnom Penh,ច្បារអំពៅ,restaurant,47,1126,0.041740674955595025
+Phnom Penh,ជ្រោយចង្វារ,cafe,4,526,0.0076045627376425855
+Phnom Penh,ជ្រោយចង្វារ,car_repair,1,526,0.0019011406844106464
+Phnom Penh,ជ្រោយចង្វារ,clinic,3,526,0.005703422053231939
+Phnom Penh,ជ្រោយចង្វារ,hotel,12,526,0.022813688212927757
+Phnom Penh,ជ្រោយចង្វារ,restaurant,14,526,0.026615969581749048
+Phnom Penh,ដង្កោ,cafe,11,1781,0.006176305446378439
+Phnom Penh,ដង្កោ,car_repair,5,1781,0.002807411566535654
+Phnom Penh,ដង្កោ,clinic,2,1781,0.0011229646266142617
+Phnom Penh,ដង្កោ,hotel,27,1781,0.015160022459292532
+Phnom Penh,ដង្កោ,restaurant,34,1781,0.01909039865244245
+Phnom Penh,ដូនពេញ,cafe,36,1494,0.024096385542168676
+Phnom Penh,ដូនពេញ,car_repair,11,1494,0.007362784471218206
+Phnom Penh,ដូនពេញ,clinic,12,1494,0.008032128514056224
+Phnom Penh,ដូនពេញ,hotel,93,1494,0.06224899598393574
+Phnom Penh,ដូនពេញ,restaurant,135,1494,0.09036144578313253
+Phnom Penh,ទួលគោក,cafe,34,1526,0.022280471821756225
+Phnom Penh,ទួលគោក,car_repair,6,1526,0.003931847968545216
+Phnom Penh,ទួលគោក,clinic,13,1526,0.00851900393184797
+Phnom Penh,ទួលគោក,hotel,45,1526,0.02948885976408912
+Phnom Penh,ទួលគោក,restaurant,69,1526,0.045216251638269984
+Phnom Penh,បឹងកេងកង,cafe,7,390,0.017948717948717947
+Phnom Penh,បឹងកេងកង,clinic,3,390,0.007692307692307693
+Phnom Penh,បឹងកេងកង,hotel,15,390,0.038461538461538464
+Phnom Penh,បឹងកេងកង,restaurant,26,390,0.06666666666666667
+Phnom Penh,ពោធិ៍សែនជ័យ,cafe,26,3838,0.006774361646690985
+Phnom Penh,ពោធិ៍សែនជ័យ,car_repair,28,3838,0.007295466388744137
+Phnom Penh,ពោធិ៍សែនជ័យ,clinic,12,3838,0.003126628452318916
+Phnom Penh,ពោធិ៍សែនជ័យ,hotel,71,3838,0.01849921834288692
+Phnom Penh,ពោធិ៍សែនជ័យ,restaurant,93,3838,0.0242313705054716
+Phnom Penh,ព្រែកព្នៅ,cafe,1,98,0.01020408163265306
+Phnom Penh,ព្រែកព្នៅ,restaurant,1,98,0.01020408163265306
+Phnom Penh,មានជ័យ,cafe,13,1461,0.00889801505817933
+Phnom Penh,មានជ័យ,car_repair,14,1461,0.009582477754962354
+Phnom Penh,មានជ័យ,clinic,7,1461,0.004791238877481177
+Phnom Penh,មានជ័យ,hotel,42,1461,0.028747433264887063
+Phnom Penh,មានជ័យ,restaurant,62,1461,0.04243668720054757
+Phnom Penh,សែនសុខ,cafe,27,3501,0.007712082262210797
+Phnom Penh,សែនសុខ,car_repair,21,3501,0.005998286203941731
+Phnom Penh,សែនសុខ,clinic,18,3501,0.005141388174807198
+Phnom Penh,សែនសុខ,hotel,74,3501,0.021136818051985147
+Phnom Penh,សែនសុខ,restaurant,103,3501,0.0294201656669523
+Phnom Penh,ឫស្សីកែវ,cafe,19,1618,0.011742892459826947
+Phnom Penh,ឫស្សីកែវ,car_repair,10,1618,0.006180469715698393
+Phnom Penh,ឫស្សីកែវ,clinic,7,1618,0.004326328800988875
+Phnom Penh,ឫស្សីកែវ,hotel,50,1618,0.030902348578491966
+Phnom Penh,ឫស្សីកែវ,restaurant,49,1618,0.030284301606922127
+Phnom Penh,៧មករា,cafe,4,582,0.006872852233676976
+Phnom Penh,៧មករា,car_repair,3,582,0.005154639175257732
+Phnom Penh,៧មករា,clinic,9,582,0.015463917525773196
+Phnom Penh,៧មករា,hotel,18,582,0.030927835051546393
+Phnom Penh,៧មករា,restaurant,23,582,0.03951890034364261
+Preah Sihanouk,កោះរ៉ុង,hotel,5,10,0.5
+Preah Sihanouk,កោះរ៉ុង,restaurant,1,10,0.1
+Preah Sihanouk,កំពង់សោម,cafe,30,1483,0.020229265003371546
+Preah Sihanouk,កំពង់សោម,car_repair,16,1483,0.01078894133513149
+Preah Sihanouk,កំពង់សោម,clinic,8,1483,0.005394470667565745
+Preah Sihanouk,កំពង់សោម,hotel,177,1483,0.11935266351989211
+Preah Sihanouk,កំពង់សោម,restaurant,217,1483,0.14632501685772084
+Preah Sihanouk,ព្រៃនប់,cafe,1,325,0.003076923076923077
+Preah Sihanouk,ព្រៃនប់,car_repair,1,325,0.003076923076923077
+Preah Sihanouk,ព្រៃនប់,hotel,9,325,0.027692307692307693
+Preah Sihanouk,ព្រៃនប់,restaurant,5,325,0.015384615384615385
+Preah Sihanouk,ព្រះសីហនុ,cafe,11,237,0.046413502109704644
+Preah Sihanouk,ព្រះសីហនុ,car_repair,2,237,0.008438818565400843
+Preah Sihanouk,ព្រះសីហនុ,clinic,1,237,0.004219409282700422
+Preah Sihanouk,ព្រះសីហនុ,hotel,36,237,0.1518987341772152
+Preah Sihanouk,ព្រះសីហនុ,restaurant,28,237,0.11814345991561181
+Preah Sihanouk,ស្ទឹងហាវ,hotel,2,36,0.05555555555555555
+Preah Sihanouk,ស្ទឹងហាវ,restaurant,1,36,0.027777777777777776
+Prey Veng,កំចាយមារ,hotel,4,16,0.25
+Prey Veng,កំចាយមារ,restaurant,1,16,0.0625
+Prey Veng,បាភ្នំ,cafe,1,7,0.14285714285714285
+Prey Veng,បាភ្នំ,hotel,1,7,0.14285714285714285
+Prey Veng,បាភ្នំ,restaurant,1,7,0.14285714285714285
+Prey Veng,ពាមរក៍,cafe,2,17,0.11764705882352941
+Prey Veng,ពាមរក៍,hotel,1,17,0.058823529411764705
+Prey Veng,ពាមរក៍,restaurant,1,17,0.058823529411764705
+Prey Veng,ព្រៃវែង,cafe,1,17,0.058823529411764705
+Prey Veng,មេសាង,cafe,1,4,0.25
+Prey Veng,មេសាង,hotel,1,4,0.25
+Prey Veng,មេសាង,restaurant,1,4,0.25
+Pursat,កណ្ដៀង,hotel,1,5,0.2
+Pursat,កណ្ដៀង,restaurant,1,5,0.2
+Pursat,ក្រគរ,cafe,1,21,0.047619047619047616
+Pursat,ក្រគរ,hotel,1,21,0.047619047619047616
+Pursat,បាកាន,cafe,1,8,0.125
+Pursat,ពោធិ៍សាត់,hotel,1,23,0.043478260869565216
+Pursat,ពោធិ៍សាត់,restaurant,1,23,0.043478260869565216
+Pursat,វាលវែង,hotel,1,27,0.037037037037037035
+Pursat,វាលវែង,restaurant,3,27,0.1111111111111111
+Ratanak Kiri,បានលុង,car_repair,1,54,0.018518518518518517
+Ratanak Kiri,បានលុង,hotel,2,54,0.037037037037037035
+Ratanak Kiri,បានលុង,restaurant,1,54,0.018518518518518517
+Siem Reap,ក្រឡាញ់,cafe,1,3,0.3333333333333333
+Siem Reap,បន្ទាយស្រី,hotel,1,12,0.08333333333333333
+Siem Reap,ប្រាសាទបាគង,car_repair,1,61,0.01639344262295082
+Siem Reap,ប្រាសាទបាគង,hotel,3,61,0.04918032786885246
+Siem Reap,ប្រាសាទបាគង,restaurant,3,61,0.04918032786885246
+Siem Reap,ពួក,hotel,1,21,0.047619047619047616
+Siem Reap,សូទ្រនិគម,cafe,2,20,0.1
+Siem Reap,សូទ្រនិគម,hotel,2,20,0.1
+Siem Reap,សូទ្រនិគម,restaurant,2,20,0.1
+Siem Reap,សៀមរាប,cafe,11,539,0.02040816326530612
+Siem Reap,សៀមរាប,car_repair,1,539,0.0018552875695732839
+Siem Reap,សៀមរាប,clinic,5,539,0.00927643784786642
+Siem Reap,សៀមរាប,hotel,56,539,0.1038961038961039
+Siem Reap,សៀមរាប,restaurant,33,539,0.061224489795918366
+Stung Treng,ស្ទឹងត្រែង,cafe,1,24,0.041666666666666664
+Stung Treng,ស្ទឹងត្រែង,car_repair,1,24,0.041666666666666664
+Stung Treng,ស្ទឹងត្រែង,restaurant,1,24,0.041666666666666664
+Svay Rieng,កំពង់រោទិ៍,car_repair,1,123,0.008130081300813009
+Svay Rieng,កំពង់រោទិ៍,hotel,2,123,0.016260162601626018
+Svay Rieng,កំពង់រោទិ៍,restaurant,1,123,0.008130081300813009
+Svay Rieng,ចន្ទ្រា,car_repair,2,234,0.008547008547008548
+Svay Rieng,ចន្ទ្រា,clinic,1,234,0.004273504273504274
+Svay Rieng,ចន្ទ្រា,hotel,9,234,0.038461538461538464
+Svay Rieng,ចន្ទ្រា,restaurant,12,234,0.05128205128205128
+Svay Rieng,បាវិត,car_repair,2,98,0.02040816326530612
+Svay Rieng,បាវិត,clinic,2,98,0.02040816326530612
+Svay Rieng,បាវិត,hotel,3,98,0.030612244897959183
+Svay Rieng,បាវិត,restaurant,2,98,0.02040816326530612
+Svay Rieng,ស្វាយទាប,car_repair,2,110,0.01818181818181818
+Svay Rieng,ស្វាយទាប,hotel,1,110,0.00909090909090909
+Svay Rieng,ស្វាយរៀង,hotel,2,107,0.018691588785046728
+Svay Rieng,ស្វាយរៀង,restaurant,2,107,0.018691588785046728
+Takeo,គីរីវង់,cafe,1,17,0.058823529411764705
+Takeo,គីរីវង់,hotel,2,17,0.11764705882352941
+Takeo,គីរីវង់,restaurant,2,17,0.11764705882352941
+Takeo,ត្រាំកក់,cafe,1,73,0.0136986301369863
+Takeo,ត្រាំកក់,hotel,1,73,0.0136986301369863
+Takeo,បាទី,cafe,1,199,0.005025125628140704
+Takeo,បាទី,hotel,1,199,0.005025125628140704
+Takeo,បាទី,restaurant,1,199,0.005025125628140704
+Tboung Khmum,ត្បូងឃ្មុំ,cafe,2,71,0.028169014084507043
+Tboung Khmum,ត្បូងឃ្មុំ,hotel,1,71,0.014084507042253521
+Tboung Khmum,ត្បូងឃ្មុំ,restaurant,1,71,0.014084507042253521
+Tboung Khmum,ពញាក្រែក,hotel,1,57,0.017543859649122806
+Tboung Khmum,មេមត់,hotel,1,33,0.030303030303030304
+Tboung Khmum,មេមត់,restaurant,1,33,0.030303030303030304

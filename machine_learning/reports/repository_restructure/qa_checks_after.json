@@ -1,0 +1,145 @@
+{
+  "domain_imports": {
+    "src.core": {
+      "ok": true,
+      "export_count": 4,
+      "missing": []
+    },
+    "src.data": {
+      "ok": true,
+      "export_count": 14,
+      "missing": []
+    },
+    "src.ml": {
+      "ok": true,
+      "export_count": 5,
+      "missing": []
+    },
+    "src.recommendation": {
+      "ok": true,
+      "export_count": 5,
+      "missing": []
+    },
+    "src.financial": {
+      "ok": true,
+      "export_count": 11,
+      "missing": []
+    },
+    "src.geographic": {
+      "ok": true,
+      "export_count": 2,
+      "missing": []
+    },
+    "src.business_directory": {
+      "ok": true,
+      "export_count": 4,
+      "missing": []
+    },
+    "src.llm": {
+      "ok": true,
+      "export_count": 7,
+      "missing": []
+    },
+    "src.rag": {
+      "ok": true,
+      "export_count": 6,
+      "missing": []
+    },
+    "src.assistant": {
+      "ok": true,
+      "export_count": 10,
+      "missing": []
+    },
+    "src.business_planning": {
+      "ok": true,
+      "export_count": 11,
+      "missing": []
+    }
+  },
+  "openapi_diff": {
+    "before_path_count": 206,
+    "after_path_count": 206,
+    "added_paths": [],
+    "removed_paths": [],
+    "all_paths_byte_equal": true,
+    "semantic_openapi_equal": true,
+    "version_before": "7.3.0",
+    "version_after": "7.3.0"
+  },
+  "checksums": {
+    "total_checked": 284,
+    "total_matched": 284,
+    "by_scope": {
+      "datasets": {
+        "checked": 85,
+        "matched": 85
+      },
+      "models": {
+        "checked": 44,
+        "matched": 44
+      },
+      "notebooks": {
+        "checked": 155,
+        "matched": 155
+      }
+    },
+    "missing_files": [],
+    "mismatches": [],
+    "all_identical": true
+  },
+  "live_api_checks": {
+    "llm_health": {
+      "status": 200,
+      "provider": "ollama",
+      "model": "qwen3:4b",
+      "connection_status": "online",
+      "model_available": true,
+      "generation_mode": "llm"
+    },
+    "recommendations_top3": {
+      "status": 200,
+      "count": 3,
+      "all_within_available_capital": true,
+      "top_names": [
+        null,
+        null,
+        null
+      ]
+    },
+    "financial_validation_422": {
+      "status": 422
+    },
+    "khmer_conversation_and_concept": {
+      "turn1_status": 200,
+      "turn1_budget": null,
+      "turn1_reserve": null,
+      "turn1_province": null,
+      "turn1_rec_count": 3,
+      "turn2_status": 200,
+      "turn2_profile_preserved_budget": null,
+      "turn2_mentions_breakeven": true
+    },
+    "session_isolation": {
+      "status": 200,
+      "leaked_budget": false,
+      "leaked_province": false
+    },
+    "moc_search": {
+      "status": 200,
+      "result_count": 20,
+      "elapsed_ms": 61.65
+    },
+    "geographic_locations": {
+      "status": 200,
+      "province_count": 25
+    },
+    "rag_search": {
+      "status": 422,
+      "result_count": 0
+    },
+    "dashboard_ui": {
+      "status": 200,
+      "contains_v73": true
+    }
+  }
+}

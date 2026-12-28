@@ -1,0 +1,44 @@
+[
+  [
+    "reindex",
+    200,
+    {
+      "version": "v1",
+      "documents": 163,
+      "chunks": 211,
+      "changed": 211,
+      "removed": 0,
+      "checksum": "6f7ebe0ad9aae5095164dce9035a7dc31bd1d4b2f7aa9b0c6cf67da0e9a8ddb7",
+      "embedding": "intfloat/multilingual-e5-small",
+      "dimensions": 384
+    }
+  ],
+  [
+    "reindex",
+    200,
+    {
+      "version": "v1",
+      "documents": 163,
+      "chunks": 211,
+      "changed": 211,
+      "removed": 0,
+      "checksum": "6f7ebe0ad9aae5095164dce9035a7dc31bd1d4b2f7aa9b0c6cf67da0e9a8ddb7",
+      "embedding": "intfloat/multilingual-e5-small",
+      "dimensions": 384
+    }
+  ],
+  [
+    "refresh",
+    200,
+    {
+      "version": "v1",
+      "documents": 163,
+      "chunks": 211,
+      "changed": 0,
+      "removed": 0,
+      "checksum": "6f7ebe0ad9aae5095164dce9035a7dc31bd1d4b2f7aa9b0c6cf67da0e9a8ddb7",
+      "embedding": "intfloat/multilingual-e5-small",
+      "dimensions": 384
+    }
+  ]
+]

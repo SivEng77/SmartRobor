@@ -1,0 +1,6 @@
+# Open questions
+* Registry and mapped establishments have different coverage. Registration alone cannot confirm opening status, coordinates or supply relationships. No reviewed link was available at audit time.
+* Costs are simulated. USD physical profiles require coordinates. A complete finance scenario is required for numeric cash-flow analysis. Confirm local prices, margins and currency before decisions.
+* The assistant uses a constrained explanation selector and rule-based fields. Unknown wording, multi-intent prompts, incomplete language coverage and stale session context can lead to irrelevant responses. Some underlying field labels and technical terms remain English. Evidence can be tangential. Check original records.
+* The local database supports one process. The readiness checksum covers metadata only. Keep backups during maintenance. Report PDF generation requires local Chrome. Streaming releases validated text after the model completes.
+* Accuracy on generated scenarios is a regression measure. No blinded review, production traffic, end-to-end mobile deployment, cloud call, load test or prospective profitability evaluation has been completed. The research baselines sometimes repeat questions or emit invalid JSON.

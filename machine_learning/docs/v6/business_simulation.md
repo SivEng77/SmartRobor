@@ -1,0 +1,7 @@
+# Business Simulation
+
+Enter setup, inventory and equipment separately. Equipment credit cannot reduce equipment expense below zero. Starting cash is available capital less setup, net equipment and inventory. Required capital adds months times fixed costs to startup. Working cash remains in the cash balance.
+
+Monthly transactions equal daily customers times operating days times the scenario volume factor. Each customer represents one transaction. Average transaction overrides price. Product cost is per transaction. Fixed expenses include salary, electricity, rent, marketing, transportation and other. Operating profit subtracts product and fixed expenses. The monthly cash flow uses tax and interest if supplied. Twelve balances assume identical months. Part-time users should enter their actual days and expected volume.
+
+Break-even units round fixed costs divided by positive unit contribution upward. At zero or negative contribution there is no finite reported break-even. Payback requires positive cash flow and capital. Annual ROI divides twelve net cash flows by required capital. Downside and upside default to 0.8 and 1.2 and can be changed. Fixed stress probes cut sales value 10/20/30%, raise rent 10/20%, raise product costs 20%, cut volume 20%, or combine 30% fewer buyers with 20% higher rent and product costs. The three-month loss test assumes zero sales. These are scenarios, never forecasts.

@@ -1,0 +1,1 @@
+See ../reports/data_quality_report.md. No longitudinal outcomes, national startup sample, validated currency conversion, local prices, rent series, purchasing power, demand, population denominator or comparable growth series. Duplicate locations may represent distinct businesses. Map observations are subject to contributor and category bias.

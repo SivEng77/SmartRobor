@@ -1,0 +1,29 @@
+{
+  "frozen_before_v762_tuning": true,
+  "conversation_challenge": {
+    "dataset_version": "7.6.2_frozen_challenge",
+    "total_cases": 150,
+    "exact_duplicates": 0,
+    "categories": {
+      "financial_range_reserve": 30,
+      "negation_exclusion": 25,
+      "financial_calculation": 20,
+      "skill_equipment": 20,
+      "profile_correction": 20,
+      "ambiguous_context": 15,
+      "geographic_correction": 10,
+      "insufficient_evidence": 10
+    },
+    "sha256": "3080105bdb6089e599e498a77a8e94fc7a85b982130ce80c54a42c9d407cb1ca"
+  },
+  "conversation_exact_overlap_with_v761": [],
+  "rag_challenge": {
+    "dataset_version": "7.6.2_frozen_rag_challenge",
+    "total_queries": 60,
+    "answerable": 45,
+    "abstention": 15,
+    "sha256": "24548c81d14611d935ca91839f5154e963e6eae84a9aa008eae29a2e6c409d85"
+  },
+  "rag_exact_overlap_with_v761": [],
+  "multi_turn_stress_scenarios_count": 20
+}

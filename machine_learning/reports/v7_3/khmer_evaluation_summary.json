@@ -1,0 +1,46 @@
+{
+  "dataset_label": "SYNTHETIC_EVALUATION",
+  "total_utterances": 520,
+  "intent_accuracy": 1.0,
+  "entity_extraction_accuracy": 1.0,
+  "slot_precision": 1.0,
+  "slot_recall": 1.0,
+  "slot_f1": 1.0,
+  "by_group": {
+    "khmer_budget_province": {
+      "total": 50,
+      "intent_accuracy": 1.0,
+      "entity_accuracy": 1.0
+    },
+    "khmer_scales": {
+      "total": 50,
+      "intent_accuracy": 1.0,
+      "entity_accuracy": 1.0
+    },
+    "financial_disambiguation": {
+      "total": 100,
+      "intent_accuracy": 1.0,
+      "entity_accuracy": 1.0
+    },
+    "preferences_and_negations": {
+      "total": 100,
+      "intent_accuracy": 1.0,
+      "entity_accuracy": 1.0
+    },
+    "conversational_references": {
+      "total": 100,
+      "intent_accuracy": 1.0,
+      "entity_accuracy": 1.0
+    },
+    "financial_what_if": {
+      "total": 60,
+      "intent_accuracy": 1.0,
+      "entity_accuracy": 1.0
+    },
+    "mixed_ambiguous_adversarial": {
+      "total": 60,
+      "intent_accuracy": 1.0,
+      "entity_accuracy": 1.0
+    }
+  }
+}

@@ -1,0 +1,22 @@
+# Implementation Checklist
+
+- [x] 01 · Baseline, code-path audit, inventory and backups
+- [x] 02 · Optional typed profiles and missing-field indicator
+- [x] 03 · Bilingual guided conversation and five scenario flows
+- [x] 04 · Local session, consent, archive and deletion controls
+- [x] 05 · Single-currency calculations and dated optional conversion
+- [x] 06 · Hard screening, configurable weighting and sensitivity
+- [x] 07 · Evidence-limited discovery catalog
+- [x] 08 · Three scenarios, stress probes and cash chart
+- [x] 09 · Heuristic risk flags with missing-evidence treatment
+- [x] 10 · Candidate matching with separate MoC and map results
+- [x] 11 · Live Qwen probes, offline fallback and configurable comparison runner
+- [x] 12 · Scoped feedback and consent-filtered labels
+- [x] 13 · V6 method and path coverage
+- [x] 14 · Existing HTML shell and desktop/mobile smoke tests
+- [x] 15 · Synthetic comparison, expert workbook and UAT
+- [x] 16 · Executed notebooks and 300 DPI charts
+- [x] 17 · Full suite including the opt-in Ollama integration
+- [x] 18 · Documentation, report, Postman examples and launch check
+- [ ] Independent assessment, additional local models and verified costs
+- [ ] Production integration and remaining coverage gaps in remaining_limitations.md

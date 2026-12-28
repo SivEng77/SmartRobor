@@ -1,0 +1,27 @@
+{
+  "pytest": {
+    "name": "pytest",
+    "errors": "0",
+    "failures": "0",
+    "skipped": "0",
+    "tests": "353",
+    "time": "39.668",
+    "timestamp": "2026-12-24T18:57:06.308967+07:00",
+    "hostname": "DESKTOP-RQC1CA8"
+  },
+  "prior_tests": 317,
+  "new_tests": 36,
+  "mocked": "Availability and failure paths in tests/test_v65.py",
+  "live": "V5_LIVE=1, real Qwen3 4B benchmark and HTTP probe",
+  "browser_checks": 46,
+  "http_calls": 82,
+  "routes": 32,
+  "notebooks": 15,
+  "service": {
+    "version": "6.5.0",
+    "status": "ready",
+    "profitability_enabled": false,
+    "provider": "deterministic"
+  },
+  "legacy_checks": 58
+}

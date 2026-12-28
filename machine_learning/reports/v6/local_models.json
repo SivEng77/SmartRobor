@@ -1,0 +1,40 @@
+[
+  {
+    "model": "qwen3:4b",
+    "lang": "km",
+    "query": "ខ្ញុំមានដើមទុន ៥០០០ ដុល្លារ នៅបាត់ដំបង ចង់រកស៊ី",
+    "response": {
+      "language": "km",
+      "tool": "recommend",
+      "budget": 5000,
+      "province": "Battambang",
+      "answer": "ខ្ញុំមានដើមទុន ៥០០០ ដុល្លារ នៅបាត់ដំបង"
+    },
+    "seconds": 10.091009100025985,
+    "tool": true,
+    "entities": true,
+    "language": true,
+    "numbers": true,
+    "repeated": false,
+    "loaded_bytes": 3178149969
+  },
+  {
+    "model": "qwen3:4b",
+    "lang": "en",
+    "query": "Recommend a business in Battambang for $5000",
+    "response": {
+      "language": "km",
+      "tool": "recommend",
+      "budget": 5000,
+      "province": "Battambang",
+      "answer": "តម្លៃដែលអាចទីតាំងបានគឺ ៥០០០០"
+    },
+    "seconds": 1.4738766999798827,
+    "tool": true,
+    "entities": true,
+    "language": false,
+    "numbers": false,
+    "repeated": false,
+    "loaded_bytes": 3178149969
+  }
+]

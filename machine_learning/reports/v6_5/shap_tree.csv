@@ -1,0 +1,12 @@
+feature,mean_absolute_shap
+cat__city_1,0.0
+cat__city_2,0.06713768515803979
+cat__city_3,0.24437469790912084
+cat__city_4,0.01963164271007727
+cat__a41a1_1,0.0
+cat__a41a1_2,0.0
+cat__a41a1_3,0.0
+num__b10,0.016709868231356607
+num__age,0.011254431269426235
+num__b1,0.006538990929900111
+num__missingindicator_b10,0.0

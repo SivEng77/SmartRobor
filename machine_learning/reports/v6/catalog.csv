@@ -1,0 +1,116 @@
+id,name,group,records,geographic,financial,source
+011,ការដាំដុះដំណាំធញ្ញជាតិដទៃទៀត ដែលពុំ​​បាន​​រាប់​​បញ្ចូល,Agriculture,139,False,missing costs,MoC activity example
+012,ការដាំដុះក្រូចឃិ្វច និងក្រូចពោធិ៍សាត់,Agriculture,194,False,missing costs,MoC activity example
+013,ការបណ្តុះរុក្ខជាតិដោយគ្រាប់(៦),Agriculture,21,False,missing costs,MoC activity example
+014,ការចិញ្ចឹម ការបង្កាត់ពូជ និង​​ផលិតកម្ម​​ជ្រូក,Agriculture,86,False,missing costs,MoC activity example
+016,ការកែច្នៃគ្រាប់​ពូជសម្រាប់​បណ្ដុះ​​​,Agriculture,78,False,missing costs,MoC activity example
+017,ការប្រមាញ់ ការដាក់អន្ទាក់ និងសកម្មភាព​សេវាកម្ម​ដែលទាក់ទង,Agriculture,1,False,missing costs,MoC activity example
+410,អាគារមិនមែនលំនៅដ្ឋាន(៣),Construction,2360,False,missing costs,MoC activity example
+421,សំណង់ផ្លូវ ថ្នល់ ស្ពាន និងផ្លូវក្រោមដី២),Construction,531,False,missing costs,MoC activity example
+422,សំណង់គម្រោងសេវាកម្មអគ្គីសនី និងទូរគមនាគមន៍,Construction,141,False,missing costs,MoC activity example
+429,សំណង់ផ្លូវទឹក កំពង់ផែ ទំនប់ទឹក និងគម្រោងវិស្វកម្មនានាដែលមិនមែនជាសំណង់អាគារ,Construction,144,False,missing costs,MoC activity example
+431,ការវាយកម្ទេច​ឬ​បំផ្លាញ​ អាគារ​និងរចនាសម្ព័ន្ធផ្សេងៗទៀត,Construction,47,False,missing costs,MoC activity example
+432,ការដំឡើង​ប្រព័ន្ធទឹក ប្រព័ន្ធម៉ាស៊ីត្រជាក់ ប្រព័ន្ធកម្តៅ,Construction,478,False,missing costs,MoC activity example
+433,ការលាបថ្នាំ និងកិច្ចការពាក់ព័ន្ធ,Construction,134,False,missing costs,MoC activity example
+452,ការដំឡើងគ្រឿងបន្លាស់ និងគ្រឿងបន្ទាប់បន្សំផេ្សងៗដែលមិនបានដំឡើងពីរោងចក្រ,Repair and maintenance,172,False,missing costs,MoC activity example
+461,ការលក់ដុំដោយទទួលប្រាក់កម្រៃ ឬផ្អែកលើកិច្ចសន្យា,Wholesale,295,False,missing costs,MoC activity example
+462,លក់ដុំជ័រកៅស៊ូ,Wholesale,1049,False,missing costs,MoC activity example
+463,ការលក់ដុំកាហ្វេ តែ កាកាវ និងភេសជ្ជៈផេ្សងទៀត,Wholesale,1913,False,missing costs,MoC activity example
+464,ការលក់ដុំកង់ គ្រឿងបន្លាស់កង់ និងគ្រឿងបន្ទាប់បន្សំ,Wholesale,3135,False,missing costs,MoC activity example
+465,ការលក់ដុំ ឧបករណ៍អេឡិចត្រូនិចដទៃទៀត(៥),Wholesale,1686,False,missing costs,MoC activity example
+466,ការរុះកម្ទេចរថយន្ត កុំព្យូទ័រ ទូរទស្សន៍ និងឧបករណ៍ផ្សេងៗទៀត​ដើម្បីយក និងលក់បន្តនូវផ្នែកណាមួយដែលប្រើប្រាស់បាន(៤),Wholesale,2689,False,missing costs,MoC activity example
+469,ការលក់ដុំសម្រាប់ទំនិញទូទៅ ការលក់ដុំទំនិញច្រើនប្រភេទ​ដោយមិនមានឯកទេសណាមួយ,Wholesale,612,False,missing costs,MoC activity example
+471,ការលក់រាយនៅក្នុងហាងមិនឯកទេស,Retail,617,False,missing costs,MoC activity example
+472,ការលក់រាយ ផលិតផលនំបុ័ង,Retail,414,False,missing costs,MoC activity example
+473,លក់រាយនូវប្រេងឥន្ធនៈសម្រាប់យានយន្ត ឬទោច្រកយានយន្ត(២),Retail,171,False,missing costs,MoC activity example
+474,ការលក់រាយកម្មវិធីសម្រាប់ប្រើទូទៅ រួមមានវិឌីអូហ្គេម,Retail,143,False,missing costs,MoC activity example
+475,ការលក់រាយកម្រាលព្រំ និងក្រណាត់ជូតជើង,Retail,290,False,missing costs,MoC activity example
+476,ការលក់រាយកង់ និងគ្រឿងបន្លាស់ និងគ្រឿងបន្ទាប់បន្សំ,Retail,67,False,missing costs,MoC activity example
+477,ការលក់រាយត្រី សត្វចិញ្ចឹម និងចំណីសម្រាប់សត្វចិញ្ចឹម,Retail,530,False,missing costs,MoC activity example
+478,ការលក់រាយកម្រាលព្រំ និងកម្រាលជើងនៅតាមតូប ឬទីផ្សារ,Retail,79,False,missing costs,MoC activity example
+479,រលក់រាយតាមកន្លែងបញ្ជាទិញតាមសារ ឬតាមអ៊ីនធឺណេត,Retail,650,False,missing costs,MoC activity example
+491,ការដឹកជញ្ជូនទំនិញតាមផ្លូវដែករវាងទីប្រជុំជន​ តំបន់ជាយក្រុង រវាងទីប្រជុំជន,Transportation and logistics,45,False,missing costs,MoC activity example
+492,ការជួលរថយន្តដោយមានអ្នកបើកបរ,Transportation and logistics,951,False,missing costs,MoC activity example
+493,ការដឹកជញ្ជូនតាមប្រព័ន្ធបំពង់,Transportation and logistics,8,False,missing costs,MoC activity example
+551,ផ្ទះសំណាក់ ផ្ទះជួល(២),Tourism,1062,False,missing costs,MoC activity example
+561,កន្លែងលក់អាហាររហ័ស(២),Food and beverage,1339,False,missing costs,MoC activity example
+562,ការផ្គត់ផ្គងម្ហូបដល់កម្មវិធី,Food and beverage,122,False,missing costs,MoC activity example
+563,កន្លែងផ្តល់សេវាកម្មភេសជ្ជៈ និងអាហារផ្សេងៗ ដែលមិនរាប់បញ្ចូ​ល,Food and beverage,333,False,missing costs,MoC activity example
+620,សកម្មភាពបង្កើតកម្មវិធីកុំព្យូទ័រ(២),Technology and IT services,929,False,missing costs,MoC activity example
+642,សកម្មភាពរបស់ក្រុមហ៊ុនភាគហ៊ុន,Financial services,8,False,missing costs,MoC activity example
+643,មូលនិធិវិនិយោគ មូលនិធិ និងស្ថាប័នហិរញ្ញវត្ថុប្រហាក់ប្រហែល,Financial services,18,False,missing costs,MoC activity example
+649,ក្រុមហ៊ុន ឬ​ហាង​ទទួល​បញ្ចាំ(២),Financial services,520,False,missing costs,MoC activity example
+681,ការទិញ ការលក់ ការជួល និង​ការ​ធ្វើ​អាជីវកម្ម​អចលនទ្រព្យ​ផ្ទាល់​​ខ្លួន​ ឬ​ជួល​ពី​គេ,Real estate,1543,False,missing costs,MoC activity example
+682,ការគ្រប់គ្រងអចលនទ្រព្យ ដោយយក​ថ្លៃ​ឈ្នួល​ជាក់​ស្តែង ឬ​តាម​​​កិច្ចសន្យា,Real estate,1298,False,missing costs,MoC activity example
+701,សកម្មភាពរបស់ការិយាល័យកណ្តាល,Professional services,41,False,missing costs,MoC activity example
+702,សកម្មភាពពិគ្រោះយោបល់ផ្នែកគ្រប់គ្រង,Professional services,1621,False,missing costs,MoC activity example
+851,បឋមសិក្សា,Education and training,109,False,missing costs,MoC activity example
+852,ការអប់រំបណ្តុះបណ្តាលបចេ្ចកទេស និងវិជ្ជាជីវៈ កម្រិតក្រោមឧត្តមសិក្សា(៥),Education and training,73,False,missing costs,MoC activity example
+853,វិទ្យាស្ថាន និងសាកលវិទ្យាល័យ (រដ្ឋ),Education and training,49,False,missing costs,MoC activity example
+854,ការបណ្តុះបណ្តាលកុំព្យូទ័រ,Education and training,256,False,missing costs,MoC activity example
+855,សេវាគាំទ្រការអប់រំ,Education and training,140,False,missing costs,MoC activity example
+861,សកម្មភាពមន្ទីរពេទ្យ,Healthcare,85,False,missing costs,MoC activity example
+862,វេជ្ជគ្រឹះ និងសេវាកម្មព្យាបាលជំងឺទូទៅ,Healthcare,134,False,missing costs,MoC activity example
+869,ការព្យាបាលនិងថែទាំសុខភាពក្នុងពេលសម្រាលកូន,Healthcare,48,False,missing costs,MoC activity example
+apartment,apartment,Tourism and hospitality,193,True,missing costs,mapped tag
+bakery,bakery,Food and beverage,185,True,missing costs,mapped tag
+bank,bank,Financial services,570,True,missing costs,mapped tag
+bar,Bar,Food and beverage,426,True,simulated USD,mapped tag
+beauty,beauty,Beauty and personal care,113,True,missing costs,mapped tag
+bicycle,bicycle,Retail,58,True,missing costs,mapped tag
+biergarten,biergarten,Food and beverage,4,True,missing costs,mapped tag
+books,books,Retail,52,True,missing costs,mapped tag
+bureau_de_change,bureau de change,Financial services,146,True,missing costs,mapped tag
+cafe,Coffee Shop,Food and beverage,1292,True,simulated USD,mapped tag
+car_rental,car rental,Transportation and logistics,12,True,missing costs,mapped tag
+car_repair,Car Repair,Repair and maintenance,225,True,simulated USD,mapped tag
+car_wash,car wash,Repair and maintenance,84,True,missing costs,mapped tag
+cinema,cinema,Services,19,True,missing costs,mapped tag
+clinic,Clinic,Healthcare,245,True,simulated USD,mapped tag
+clothes,Clothing Shop,Retail,373,True,simulated USD,mapped tag
+computer,computer,Technology and IT services,63,True,missing costs,mapped tag
+convenience,Convenience Store,Retail,458,True,simulated USD,mapped tag
+cosmetics,cosmetics,Beauty and personal care,60,True,missing costs,mapped tag
+craft,craft,Creative and digital services,115,True,missing costs,mapped tag
+dentist,dentist,Healthcare,136,True,missing costs,mapped tag
+doctors,doctors,Healthcare,73,True,missing costs,mapped tag
+electronics,electronics,Technology and IT services,116,True,missing costs,mapped tag
+factory,factory,Manufacturing,109,True,missing costs,mapped tag
+fast_food,Fast Food,Food and beverage,282,True,simulated USD,mapped tag
+florist,florist,Retail,52,True,missing costs,mapped tag
+fuel,fuel,Retail,1650,True,missing costs,mapped tag
+furniture,furniture,Retail,98,True,missing costs,mapped tag
+guest_house,Guesthouse,Tourism and hospitality,1080,True,simulated USD,mapped tag
+hairdresser,hairdresser,Beauty and personal care,180,True,missing costs,mapped tag
+hardware,hardware,Retail,50,True,missing costs,mapped tag
+hospital,hospital,Healthcare,247,True,missing costs,mapped tag
+hostel,hostel,Tourism and hospitality,214,True,missing costs,mapped tag
+hotel,Hotel,Tourism and hospitality,1354,True,simulated USD,mapped tag
+ice_cream,ice cream,Food and beverage,22,True,missing costs,mapped tag
+laundry,laundry,Services,154,True,missing costs,mapped tag
+mall,mall,Retail,67,True,missing costs,mapped tag
+market,market,Retail,312,True,missing costs,mapped tag
+mobile_phone,mobile phone,Technology and IT services,212,True,missing costs,mapped tag
+money_transfer,money transfer,Financial services,6,True,missing costs,mapped tag
+motel,motel,Tourism and hospitality,36,True,missing costs,mapped tag
+office,office,Professional services,1,True,missing costs,mapped tag
+office_advertising_agency,office advertising agency,Creative and digital services,2,True,missing costs,mapped tag
+office_architect,office architect,Professional services,3,True,missing costs,mapped tag
+office_company,office company,Unclassified,199,True,missing costs,mapped tag
+office_consulting,office consulting,Professional services,2,True,missing costs,mapped tag
+office_estate_agent,office estate agent,Real estate,42,True,missing costs,mapped tag
+office_financial,office financial,Financial services,2,True,missing costs,mapped tag
+office_insurance,office insurance,Financial services,9,True,missing costs,mapped tag
+office_it,office it,Technology and IT services,7,True,missing costs,mapped tag
+office_lawyer,office lawyer,Professional services,22,True,missing costs,mapped tag
+office_logistics,office logistics,Transportation and logistics,8,True,missing costs,mapped tag
+office_telecommunication,office telecommunication,Technology,29,True,missing costs,mapped tag
+office_travel_agent,office travel agent,Tourism and hospitality,36,True,missing costs,mapped tag
+optician,optician,Retail,77,True,missing costs,mapped tag
+pharmacy,Pharmacy,Healthcare,665,True,simulated USD,mapped tag
+pub,pub,Food and beverage,85,True,missing costs,mapped tag
+resort,resort,Tourism and hospitality,1,True,missing costs,mapped tag
+restaurant,Restaurant,Food and beverage,3436,True,simulated USD,mapped tag
+shoes,shoes,Retail,63,True,missing costs,mapped tag
+supermarket,Supermarket,Retail,315,True,simulated USD,mapped tag
+veterinary,veterinary,Healthcare,12,True,missing costs,mapped tag

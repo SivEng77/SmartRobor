@@ -1,0 +1,103 @@
+﻿relative path,change
+.env.example,modified
+.gitignore,modified
+api/dashboard.py,modified
+api/main.py,modified
+api/v5.py,created
+datasets/v5/questions.json,created
+docs/v5/api_contract.md,created
+docs/v5/architecture.md,created
+docs/v5/evaluation_methodology.md,created
+docs/v5/flutter_integration.md,created
+docs/v5/guide.json,created
+docs/v5/installation.md,created
+docs/v5/knowledge_base.md,created
+docs/v5/limitations.md,created
+docs/v5/llm_integration.md,created
+docs/v5/ollama_setup.md,created
+docs/v5/openapi.json,created
+docs/v5/postman_collection.json,created
+docs/v5/rag_methodology.md,created
+docs/v5/security.md,created
+docs/v5/spring_boot_integration.md,created
+docs/v5/thesis_results_english.md,created
+docs/v5/thesis_results_khmer.md,created
+notebooks/12_recommendation_engine.ipynb,kernel metadata restored
+notebooks/13_model_validation.ipynb,kernel metadata restored
+notebooks/14_dataset_quality_audit.ipynb,kernel metadata restored
+notebooks/16_advanced_model_training.ipynb,kernel metadata restored
+notebooks/18_advanced_model_validation.ipynb,kernel metadata restored
+notebooks/19_explainable_ai.ipynb,kernel metadata restored
+notebooks/20_geospatial_intelligence.ipynb,kernel metadata restored
+notebooks/32_dataset_integration.ipynb,kernel metadata restored
+notebooks/49_v5_environment_audit.ipynb,created and executed
+notebooks/50_knowledge_base_preparation.ipynb,created and executed
+notebooks/51_multilingual_embeddings.ipynb,created and executed
+notebooks/52_vector_database_indexing.ipynb,created and executed
+notebooks/53_hybrid_information_retrieval.ipynb,created and executed
+notebooks/54_khmer_language_processing.ipynb,created and executed
+notebooks/55_intent_classification.ipynb,created and executed
+notebooks/56_llm_integration.ipynb,created and executed
+notebooks/57_rag_pipeline.ipynb,created and executed
+notebooks/58_ai_tool_calling.ipynb,created and executed
+notebooks/59_hybrid_ai_recommendation.ipynb,created and executed
+notebooks/60_grounded_response_generation.ipynb,created and executed
+notebooks/61_hallucination_evaluation.ipynb,created and executed
+notebooks/62_retrieval_evaluation.ipynb,created and executed
+notebooks/63_llm_performance_comparison.ipynb,created and executed
+notebooks/64_hybrid_ai_evaluation.ipynb,created and executed
+notebooks/65_v5_final_research_results.ipynb,created and executed
+outputs/smartrobor-v5/human_evaluation.xlsx,created
+PROJECT_PROGRESS.md,modified
+README.md,modified
+reports/v5/admin_checks.json,created
+reports/v5/audit_ml.json,created
+reports/v5/calibration.csv,created
+reports/v5/city.csv,created
+reports/v5/dataset_usage_inventory.csv,created
+reports/v5/evaluation.json,created
+reports/v5/existing_system_audit.md,created
+reports/v5/files.csv,created
+reports/v5/first_run/evaluation.json,created
+reports/v5/first_run/responses.jsonl,created
+reports/v5/geographic.csv,created
+reports/v5/hardware_analysis.md,created
+reports/v5/hybrid_recheck.jsonl,created
+reports/v5/implementation_plan.md,created
+reports/v5/implementation_report.md,created
+reports/v5/importance.csv,created
+reports/v5/latency.png,created
+reports/v5/missingness.csv,created
+reports/v5/ml.csv,created
+reports/v5/prompt_followup.jsonl,created
+reports/v5/responses.jsonl,created
+reports/v5/retrieval.json,created
+reports/v5/shap_city1.csv,created
+reports/v5/validation.png,created
+reports/v5/verification.json,created
+requirements-service.txt,modified
+requirements-v5.txt,created
+scripts/v5_eval.py,created
+scripts/v5_exports.py,created
+scripts/v5_ml.py,created
+scripts/v5_notebooks.py,created
+scripts/v5_questions.py,created
+scripts/v5_summary.py,created
+src/v5/__init__.py,created
+src/v5/intent.py,created
+src/v5/knowledge.py,created
+src/v5/llm/__init__.py,created
+src/v5/llm/providers.py,created
+src/v5/reports.py,created
+src/v5/service.py,created
+tests/browser_v5.py,created
+tests/test_v5.py,created
+tests/test_v5_live.py,created
+web/css/style.css,modified
+web/js/app.js,modified
+web/js/v5.js,created
+models/v5/e5/,created local directory
+models/v5/ollama/,created local directory
+datasets/v5/index-v1/,created local directory
+.workbook/v5/local/,created local directory
+backups/pre-v5-20261224/,created local directory

@@ -1,0 +1,117 @@
+{
+  "health": null,
+  "datasets": null,
+  "datasets/sources": null,
+  "datasets/quality": null,
+  "system/status": null,
+  "datasets/coverage": null,
+  "categories": null,
+  "categories/financial-coverage": null,
+  "survey/schema": null,
+  "admin/survey/responses": null,
+  "admin/survey/export": null,
+  "admin/history": null,
+  "admin/categories": null,
+  "models/availability": null,
+  "models": null,
+  "models/evaluation": null,
+  "recommend": {
+    "profile": {
+      "investment_budget": 6000,
+      "emergency_reserve": 800,
+      "currency": "USD",
+      "province": "Kampot",
+      "preferred_categories": [
+        "coffee shop"
+      ]
+    }
+  },
+  "recommend/explain": {
+    "profile": {
+      "investment_budget": 6000,
+      "emergency_reserve": 800,
+      "currency": "USD",
+      "province": "Kampot",
+      "preferred_categories": [
+        "coffee shop"
+      ]
+    }
+  },
+  "personalized": {
+    "profile": {
+      "investment_budget": 6000,
+      "emergency_reserve": 800,
+      "currency": "USD",
+      "province": "Kampot",
+      "preferred_categories": [
+        "coffee shop"
+      ]
+    }
+  },
+  "chat": {
+    "message": "I have $5000 in Kampot"
+  },
+  "chat/stream": {
+    "message": "I have $5000 in Kampot"
+  },
+  "financial/simulate": {
+    "business_type": "custom",
+    "profile": {
+      "investment_budget": 6000,
+      "emergency_reserve": 800,
+      "currency": "USD",
+      "province": "Kampot",
+      "preferred_categories": [
+        "coffee shop"
+      ]
+    },
+    "setup": 250,
+    "equipment": 100,
+    "inventory": 100,
+    "rent": 150,
+    "salary": 100,
+    "electricity": 50,
+    "transportation": 0,
+    "marketing": 0,
+    "other": 0,
+    "price": 5,
+    "product_cost": 2,
+    "customers": 10,
+    "days": 20,
+    "tax_interest": 0
+  },
+  "financial/estimate": {
+    "business_type": "custom",
+    "profile": {
+      "investment_budget": 6000,
+      "emergency_reserve": 800,
+      "currency": "USD",
+      "province": "Kampot",
+      "preferred_categories": [
+        "coffee shop"
+      ]
+    },
+    "setup": 250,
+    "equipment": 100,
+    "inventory": 100,
+    "rent": 150,
+    "salary": 100,
+    "electricity": 50,
+    "transportation": 0,
+    "marketing": 0,
+    "other": 0,
+    "price": 5,
+    "product_cost": 2,
+    "customers": 10,
+    "days": 20,
+    "tax_interest": 0
+  },
+  "knowledge/search": {
+    "query": "working capital",
+    "mode": "bm25"
+  },
+  "admin/models/benchmark": {
+    "question_id": "0-en",
+    "model": "qwen3:4b"
+  }
+}

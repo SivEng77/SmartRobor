@@ -1,0 +1,20 @@
+﻿location,field_id,previous_v771_default,v772_initial_value,verified_neutral
+Screen 07,task-outcome,completed,(unselected),True
+Screen 07,task-understood,yes,(unselected),True
+Screen 08,rec-rel,4,(unselected),True
+Screen 08,rec-bud,4,(unselected),True
+Screen 08,rec-real,4,(unselected),True
+Screen 08,rec-exp,4,(unselected),True
+Screen 09,fin-res,4,(unselected),True
+Screen 09,fin-cost,4,(unselected),True
+Screen 09,fin-risk,4,(unselected),True
+Screen 09,fin-sim-choice,checked,(unselected),True
+Screen 10,conv-kh,4,(unselected),True
+Screen 10,conv-clr,4,(unselected),True
+Screen 10,conv-grm,4,(unselected),True
+Screen 10,conv-voc,4,(unselected),True
+Screen 10,conv-int,4,(unselected),True
+Screen 10,conv-spd,4,(unselected),True
+Screen 11,likert_31_items,0 checked (auto-NA on submit),0 checked (explicit UNANSWERED),True
+Tab 2 (Expert),exp-rel-sel (all candidates),2,(all 8 unselected),True
+Tab 3 (Khmer),kh_crit_KR1..KR9,4,(all 9 unselected),True

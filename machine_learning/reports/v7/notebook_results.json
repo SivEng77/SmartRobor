@@ -1,0 +1,92 @@
+[
+  {
+    "notebook": "106_business_plan_architecture.ipynb",
+    "executed": true,
+    "seconds": 10.64,
+    "kernel": "smartrobor-ai-research"
+  },
+  {
+    "notebook": "107_business_profile_integration.ipynb",
+    "executed": true,
+    "seconds": 5.68,
+    "kernel": "smartrobor-ai-research"
+  },
+  {
+    "notebook": "108_market_research_generation.ipynb",
+    "executed": true,
+    "seconds": 18.47,
+    "kernel": "smartrobor-ai-research"
+  },
+  {
+    "notebook": "109_business_model_canvas.ipynb",
+    "executed": true,
+    "seconds": 7.5,
+    "kernel": "smartrobor-ai-research"
+  },
+  {
+    "notebook": "110_swot_analysis.ipynb",
+    "executed": true,
+    "seconds": 14.45,
+    "kernel": "smartrobor-ai-research"
+  },
+  {
+    "notebook": "111_marketing_strategy.ipynb",
+    "executed": true,
+    "seconds": 6.04,
+    "kernel": "smartrobor-ai-research"
+  },
+  {
+    "notebook": "112_financial_projection.ipynb",
+    "executed": true,
+    "seconds": 7.72,
+    "kernel": "smartrobor-ai-research"
+  },
+  {
+    "notebook": "113_cash_flow_analysis.ipynb",
+    "executed": true,
+    "seconds": 5.74,
+    "kernel": "smartrobor-ai-research"
+  },
+  {
+    "notebook": "114_financial_stress_testing.ipynb",
+    "executed": true,
+    "seconds": 7.77,
+    "kernel": "smartrobor-ai-research"
+  },
+  {
+    "notebook": "115_supplier_planning.ipynb",
+    "executed": true,
+    "seconds": 15.55,
+    "kernel": "smartrobor-ai-research"
+  },
+  {
+    "notebook": "116_business_roadmap.ipynb",
+    "executed": true,
+    "seconds": 5.59,
+    "kernel": "smartrobor-ai-research"
+  },
+  {
+    "notebook": "117_grounded_business_plan_generation.ipynb",
+    "executed": true,
+    "seconds": 5.59,
+    "kernel": "smartrobor-ai-research"
+  },
+  {
+    "notebook": "118_document_export_validation.ipynb",
+    "executed": true,
+    "seconds": 6.02,
+    "kernel": "smartrobor-ai-research"
+  },
+  {
+    "notebook": "119_business_plan_evaluation.ipynb",
+    "executed": true,
+    "seconds": 5.79,
+    "kernel": "smartrobor-ai-research"
+  },
+  {
+    "notebook": "120_v7_final_research_results.ipynb",
+    "executed": true,
+    "seconds": 5.55,
+    "kernel": "smartrobor-ai-research"
+  }
+]

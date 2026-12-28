@@ -1,0 +1,6 @@
+Profile,Budget,Recommendations,Budget Check,Rent Check,Space Check,Ranking Check,Count Check,Status
+Small Budget,2000,0,True,True,True,True,True,PASS
+Medium Budget,5000,3,True,True,True,True,True,PASS
+Large Budget,10000,5,True,True,True,True,True,PASS
+High Investment,30000,5,True,True,True,True,True,PASS
+Enterprise Budget,100000,5,True,True,True,True,True,PASS

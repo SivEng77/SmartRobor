@@ -1,0 +1,5 @@
+engine,cases,median_ms,p95_ms,peak_process_mb,returned,budget_errors,reserve_errors,preferred_present,province_matches,distinct_types
+V4_site,200,24.776,50.431,216.77,744,0,0,85,200,9
+V5.1_province,200,3.79,30.496,216.76,744,0,0,89,200,9
+V6,200,0.925,3.901,216.77,763,0,0,97,200,10
+V6_pref,200,0.831,1.056,216.77,763,0,0,103,200,12

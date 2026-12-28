@@ -1,0 +1,101 @@
+project_id,business_name,category,province,language,section_completeness_pct,sections_present,sections_expected,financial_computed,financial_numeric_consistent,cash_flow_reconciled,evidence_coverage_pct,citations_count,unsupported_claim_count,missing_info_handled,generation_time_ms,llm_sections,deterministic_sections
+proj_11fe5f3f2e0d,Synthetic Venture 001,cafe,Banteay Meanchey,km,100.0,17,17,True,True,True,100.0,5,0,True,7812.0,0,17
+proj_594ac44d7081,Synthetic Venture 002,restaurant,Battambang,en,100.0,17,17,True,True,True,100.0,5,0,True,596.4,0,17
+proj_855e16376c2d,Synthetic Venture 003,clothes,Kampong Cham,km,100.0,17,17,True,True,True,100.0,5,0,True,566.0,0,17
+proj_27e72af5951a,Synthetic Venture 004,office_it,Kampong Chhnang,en,100.0,17,17,True,True,True,100.0,5,0,True,478.5,0,17
+proj_289823692fcb,Synthetic Venture 005,012,Kampong Speu,km,100.0,17,17,True,True,True,100.0,5,0,True,335.8,0,17
+proj_b02cd60368b0,Synthetic Venture 006,beauty,Kampong Thom,en,100.0,17,17,True,True,True,100.0,5,0,True,477.0,0,17
+proj_c319a2c8c2aa,Synthetic Venture 007,custom,Kampot,km,100.0,17,17,True,True,True,100.0,5,0,True,473.7,0,17
+proj_f10e00653027,Synthetic Venture 008,car_repair,Kandal,en,100.0,17,17,True,True,True,100.0,5,0,True,527.5,0,17
+proj_f94b595b86a5,Synthetic Venture 009,fast_food,Kep,km,100.0,17,17,True,True,True,100.0,5,0,True,456.7,0,17
+proj_6eaff3627310,Synthetic Venture 010,convenience,Koh Kong,en,100.0,17,17,True,True,True,100.0,5,0,True,320.2,0,17
+proj_14c965b9b543,Synthetic Venture 011,cafe,Kratie,km,100.0,17,17,True,True,True,100.0,5,0,True,1380.7,0,17
+proj_d86a5c434626,Synthetic Venture 012,restaurant,Mondul Kiri,en,100.0,17,17,True,True,True,100.0,5,0,True,568.9,0,17
+proj_00978d7d6454,Synthetic Venture 013,clothes,Oddar Meanchey,km,100.0,17,17,True,True,True,100.0,5,0,True,756.8,0,17
+proj_2450f9acbae6,Synthetic Venture 014,office_it,Pailin,en,100.0,17,17,True,True,True,100.0,5,0,True,455.7,0,17
+proj_3df2ed60c101,Synthetic Venture 015,012,Phnom Penh,km,100.0,17,17,True,True,True,100.0,5,0,True,1394.3,0,17
+proj_36756ad110ad,Synthetic Venture 016,beauty,Preah Sihanouk,en,100.0,17,17,True,True,True,100.0,5,0,True,380.6,0,17
+proj_f375ea51d5b9,Synthetic Venture 017,custom,Preah Vihear,km,100.0,17,17,True,True,True,100.0,5,0,True,451.2,0,17
+proj_e8ee3ac4a4f5,Synthetic Venture 018,car_repair,Prey Veng,en,100.0,17,17,True,True,True,100.0,5,0,True,481.2,0,17
+proj_528dffe87ae0,Synthetic Venture 019,fast_food,Pursat,km,100.0,17,17,True,True,True,100.0,5,0,True,483.6,0,17
+proj_a9df80424b24,Synthetic Venture 020,convenience,Ratanak Kiri,en,100.0,17,17,True,True,True,100.0,5,0,True,287.2,0,17
+proj_fdbb9c34efbb,Synthetic Venture 021,cafe,Siem Reap,km,100.0,17,17,True,True,True,100.0,5,0,True,1450.3,0,17
+proj_c7edd6ddf762,Synthetic Venture 022,restaurant,Stung Treng,en,100.0,17,17,True,True,True,100.0,5,0,True,614.1,0,17
+proj_d354c70e540f,Synthetic Venture 023,clothes,Svay Rieng,km,100.0,17,17,True,True,True,100.0,5,0,True,615.5,0,17
+proj_d1ce2711cebb,Synthetic Venture 024,office_it,Takeo,en,100.0,17,17,True,True,True,100.0,5,0,True,509.9,0,17
+proj_abf3a03f790b,Synthetic Venture 025,012,Tboung Khmum,km,100.0,17,17,True,True,True,100.0,5,0,True,295.3,0,17
+proj_2be3c1e41807,Synthetic Venture 026,beauty,Banteay Meanchey,en,100.0,17,17,True,True,True,100.0,5,0,True,297.6,0,17
+proj_4788315ceed2,Synthetic Venture 027,custom,Battambang,km,100.0,17,17,True,True,True,100.0,5,0,True,300.6,0,17
+proj_c4f3713150b2,Synthetic Venture 028,car_repair,Kampong Cham,en,100.0,17,17,True,True,True,100.0,5,0,True,462.8,0,17
+proj_3117c2b0abde,Synthetic Venture 029,fast_food,Kampong Chhnang,km,100.0,17,17,True,True,True,100.0,5,0,True,508.3,0,17
+proj_014998aa66a9,Synthetic Venture 030,convenience,Kampong Speu,en,100.0,17,17,True,True,True,100.0,5,0,True,364.9,0,17
+proj_80b06b8de3d3,Synthetic Venture 031,cafe,Kampong Thom,km,100.0,17,17,True,True,True,100.0,5,0,True,1419.2,0,17
+proj_ee63f310df8a,Synthetic Venture 032,restaurant,Kampot,en,100.0,17,17,True,True,True,100.0,5,0,True,620.7,0,17
+proj_3af78b7fbad1,Synthetic Venture 033,clothes,Kandal,km,100.0,17,17,True,True,True,100.0,5,0,True,717.6,0,17
+proj_e9a38591187f,Synthetic Venture 034,office_it,Kep,en,100.0,17,17,True,True,True,100.0,5,0,True,534.0,0,17
+proj_e1a5ffcfa1e3,Synthetic Venture 035,012,Koh Kong,km,100.0,17,17,True,True,True,100.0,5,0,True,343.7,0,17
+proj_e5b23ca0254f,Synthetic Venture 036,beauty,Kratie,en,100.0,17,17,True,True,True,100.0,5,0,True,523.7,0,17
+proj_0f6e3cddc1e8,Synthetic Venture 037,custom,Mondul Kiri,km,100.0,17,17,True,True,True,100.0,5,0,True,521.9,0,17
+proj_46fb0c55031a,Synthetic Venture 038,car_repair,Oddar Meanchey,en,100.0,17,17,True,True,True,100.0,5,0,True,459.3,0,17
+proj_ff64e54804c2,Synthetic Venture 039,fast_food,Pailin,km,100.0,17,17,True,True,True,100.0,5,0,True,531.1,0,17
+proj_15128aadb5ec,Synthetic Venture 040,convenience,Phnom Penh,en,100.0,17,17,True,True,True,100.0,5,0,True,1552.0,0,17
+proj_2f436ccc91b2,Synthetic Venture 041,cafe,Preah Sihanouk,km,100.0,17,17,True,True,True,100.0,5,0,True,1503.1,0,17
+proj_c6ba1e6d8e3c,Synthetic Venture 042,restaurant,Preah Vihear,en,100.0,17,17,True,True,True,100.0,5,0,True,607.3,0,17
+proj_9835861334c5,Synthetic Venture 043,clothes,Prey Veng,km,100.0,17,17,True,True,True,100.0,5,0,True,624.1,0,17
+proj_dada51028e02,Synthetic Venture 044,office_it,Pursat,en,100.0,17,17,True,True,True,100.0,5,0,True,484.9,0,17
+proj_0e70f323ae35,Synthetic Venture 045,012,Ratanak Kiri,km,100.0,17,17,True,True,True,100.0,5,0,True,281.2,0,17
+proj_ef9816530880,Synthetic Venture 046,beauty,Siem Reap,en,100.0,17,17,True,True,True,100.0,5,0,True,355.0,0,17
+proj_4f8929caf13a,Synthetic Venture 047,custom,Stung Treng,km,100.0,17,17,True,True,True,100.0,5,0,True,480.4,0,17
+proj_9557de000b46,Synthetic Venture 048,car_repair,Svay Rieng,en,100.0,17,17,True,True,True,100.0,5,0,True,489.5,0,17
+proj_271021ad7657,Synthetic Venture 049,fast_food,Takeo,km,100.0,17,17,True,True,True,100.0,5,0,True,498.0,0,17
+proj_127e2cb88a87,Synthetic Venture 050,convenience,Tboung Khmum,en,100.0,17,17,True,True,True,100.0,5,0,True,287.8,0,17
+proj_fe3f8250b9a0,Synthetic Venture 051,cafe,Banteay Meanchey,km,100.0,17,17,True,True,True,100.0,5,0,True,1372.1,0,17
+proj_864335041110,Synthetic Venture 052,restaurant,Battambang,en,100.0,17,17,True,True,True,100.0,5,0,True,574.9,0,17
+proj_b507e0155423,Synthetic Venture 053,clothes,Kampong Cham,km,100.0,17,17,True,True,True,100.0,5,0,True,558.8,0,17
+proj_7381001b64cb,Synthetic Venture 054,office_it,Kampong Chhnang,en,100.0,17,17,True,True,True,100.0,5,0,True,449.4,0,17
+proj_c716d5759656,Synthetic Venture 055,012,Kampong Speu,km,100.0,17,17,True,True,True,100.0,5,0,True,310.8,0,17
+proj_16d09879cf8b,Synthetic Venture 056,beauty,Kampong Thom,en,100.0,17,17,True,True,True,100.0,5,0,True,445.3,0,17
+proj_434fb1c0be4e,Synthetic Venture 057,custom,Kampot,km,100.0,17,17,True,True,True,100.0,5,0,True,461.2,0,17
+proj_0d0fcb0c4b30,Synthetic Venture 058,car_repair,Kandal,en,100.0,17,17,True,True,True,100.0,5,0,True,505.0,0,17
+proj_5ac37d526cc9,Synthetic Venture 059,fast_food,Kep,km,100.0,17,17,True,True,True,100.0,5,0,True,420.7,0,17
+proj_671263ead84b,Synthetic Venture 060,convenience,Koh Kong,en,100.0,17,17,True,True,True,100.0,5,0,True,240.5,0,17
+proj_78eeecd0542f,Synthetic Venture 061,cafe,Kratie,km,100.0,17,17,True,True,True,100.0,5,0,True,1394.4,0,17
+proj_cc8b665a301a,Synthetic Venture 062,restaurant,Mondul Kiri,en,100.0,17,17,True,True,True,100.0,5,0,True,538.6,0,17
+proj_06009ddbd9c1,Synthetic Venture 063,clothes,Oddar Meanchey,km,100.0,17,17,True,True,True,100.0,5,0,True,739.7,0,17
+proj_298a351bc2cc,Synthetic Venture 064,office_it,Pailin,en,100.0,17,17,True,True,True,100.0,5,0,True,487.8,0,17
+proj_22afdbd35e97,Synthetic Venture 065,012,Phnom Penh,km,100.0,17,17,True,True,True,100.0,5,0,True,1376.1,0,17
+proj_626087c4d15d,Synthetic Venture 066,beauty,Preah Sihanouk,en,100.0,17,17,True,True,True,100.0,5,0,True,382.4,0,17
+proj_2c58aa6255d5,Synthetic Venture 067,custom,Preah Vihear,km,100.0,17,17,True,True,True,100.0,5,0,True,625.1,0,17
+proj_0294b86be10f,Synthetic Venture 068,car_repair,Prey Veng,en,100.0,17,17,True,True,True,100.0,5,0,True,429.5,0,17
+proj_db11a16bd884,Synthetic Venture 069,fast_food,Pursat,km,100.0,17,17,True,True,True,100.0,5,0,True,439.7,0,17
+proj_adf64bbf9a7d,Synthetic Venture 070,convenience,Ratanak Kiri,en,100.0,17,17,True,True,True,100.0,5,0,True,222.2,0,17
+proj_10920c285310,Synthetic Venture 071,cafe,Siem Reap,km,100.0,17,17,True,True,True,100.0,5,0,True,1416.8,0,17
+proj_0f7bfb4c6b83,Synthetic Venture 072,restaurant,Stung Treng,en,100.0,17,17,True,True,True,100.0,5,0,True,558.5,0,17
+proj_f2ade354ed49,Synthetic Venture 073,clothes,Svay Rieng,km,100.0,17,17,True,True,True,100.0,5,0,True,587.5,0,17
+proj_a678a19973bc,Synthetic Venture 074,office_it,Takeo,en,100.0,17,17,True,True,True,100.0,5,0,True,499.1,0,17
+proj_27869546d1a3,Synthetic Venture 075,012,Tboung Khmum,km,100.0,17,17,True,True,True,100.0,5,0,True,255.5,0,17
+proj_180ab26ab453,Synthetic Venture 076,beauty,Banteay Meanchey,en,100.0,17,17,True,True,True,100.0,5,0,True,264.1,0,17
+proj_ec324ecb50de,Synthetic Venture 077,custom,Battambang,km,100.0,17,17,True,True,True,100.0,5,0,True,261.2,0,17
+proj_a135039b749d,Synthetic Venture 078,car_repair,Kampong Cham,en,100.0,17,17,True,True,True,100.0,5,0,True,415.4,0,17
+proj_82d527f0e70d,Synthetic Venture 079,fast_food,Kampong Chhnang,km,100.0,17,17,True,True,True,100.0,5,0,True,438.6,0,17
+proj_77324749bf5e,Synthetic Venture 080,convenience,Kampong Speu,en,100.0,17,17,True,True,True,100.0,5,0,True,309.7,0,17
+proj_a035b4fc8302,Synthetic Venture 081,cafe,Kampong Thom,km,100.0,17,17,True,True,True,100.0,5,0,True,1336.2,0,17
+proj_e7f375b15c4d,Synthetic Venture 082,restaurant,Kampot,en,100.0,17,17,True,True,True,100.0,5,0,True,608.8,0,17
+proj_d501d21e4a00,Synthetic Venture 083,clothes,Kandal,km,100.0,17,17,True,True,True,100.0,5,0,True,914.1,0,17
+proj_bc35400a9c8b,Synthetic Venture 084,office_it,Kep,en,100.0,17,17,True,True,True,100.0,5,0,True,481.6,0,17
+proj_5be71d66b3fc,Synthetic Venture 085,012,Koh Kong,km,100.0,17,17,True,True,True,100.0,5,0,True,247.9,0,17
+proj_0d60558bb566,Synthetic Venture 086,beauty,Kratie,en,100.0,17,17,True,True,True,100.0,5,0,True,447.0,0,17
+proj_0b611fa8a238,Synthetic Venture 087,custom,Mondul Kiri,km,100.0,17,17,True,True,True,100.0,5,0,True,442.4,0,17
+proj_2ca949f6b77b,Synthetic Venture 088,car_repair,Oddar Meanchey,en,100.0,17,17,True,True,True,100.0,5,0,True,389.4,0,17
+proj_f37be62cbcc0,Synthetic Venture 089,fast_food,Pailin,km,100.0,17,17,True,True,True,100.0,5,0,True,439.4,0,17
+proj_15a88789c576,Synthetic Venture 090,convenience,Phnom Penh,en,100.0,17,17,True,True,True,100.0,5,0,True,1532.1,0,17
+proj_e9473c0d8864,Synthetic Venture 091,cafe,Preah Sihanouk,km,100.0,17,17,True,True,True,100.0,5,0,True,1474.2,0,17
+proj_9756e6fff775,Synthetic Venture 092,restaurant,Preah Vihear,en,100.0,17,17,True,True,True,100.0,5,0,True,560.8,0,17
+proj_e7afafa5b6d2,Synthetic Venture 093,clothes,Prey Veng,km,100.0,17,17,True,True,True,100.0,5,0,True,541.7,0,17
+proj_45641ce43502,Synthetic Venture 094,office_it,Pursat,en,100.0,17,17,True,True,True,100.0,5,0,True,483.5,0,17
+proj_5677cde821de,Synthetic Venture 095,012,Ratanak Kiri,km,100.0,17,17,True,True,True,100.0,5,0,True,282.9,0,17
+proj_410631fe3554,Synthetic Venture 096,beauty,Siem Reap,en,100.0,17,17,True,True,True,100.0,5,0,True,356.0,0,17
+proj_1330df34c362,Synthetic Venture 097,custom,Stung Treng,km,100.0,17,17,True,True,True,100.0,5,0,True,501.0,0,17
+proj_6be22d64287c,Synthetic Venture 098,car_repair,Svay Rieng,en,100.0,17,17,True,True,True,100.0,5,0,True,453.7,0,17
+proj_f5254d569cb5,Synthetic Venture 099,fast_food,Takeo,km,100.0,17,17,True,True,True,100.0,5,0,True,502.8,0,17
+proj_462b767e273e,Synthetic Venture 100,convenience,Tboung Khmum,en,100.0,17,17,True,True,True,100.0,5,0,True,246.0,0,17

@@ -1,0 +1,109 @@
+{
+  "version": "5.1.0",
+  "pytest": {
+    "command": "python -m pytest -q --tb=short",
+    "live": true,
+    "passed": 283,
+    "failed": 0,
+    "warnings": [
+      "Existing pandas Excel reader default engine warning"
+    ],
+    "summary": "283 passed, 1 warning in 17.50s"
+  },
+  "browser": {
+    "engine": "Chrome via Playwright",
+    "widths": [
+      1440,
+      390
+    ],
+    "suites": [
+      "browser_v51",
+      "browser_v5",
+      "browser_v4"
+    ],
+    "passed": true,
+    "flow": [
+      "fresh",
+      "zero-result directory",
+      "same question with existing history",
+      "stop",
+      "HTML escape",
+      "regenerate",
+      "sessions",
+      "report preview and JSON export"
+    ],
+    "empty_tables": {
+      "390": [
+        0,
+        0,
+        0
+      ],
+      "1440": [
+        0,
+        0,
+        0
+      ]
+    }
+  },
+  "live_model": "qwen3:4b",
+  "metrics": {
+    "intent": [
+      36,
+      36
+    ],
+    "budget": [
+      36,
+      36
+    ],
+    "location": [
+      36,
+      36
+    ],
+    "routing": [
+      36,
+      36
+    ],
+    "numerical": [
+      354,
+      354
+    ],
+    "source_checks": [
+      380,
+      380
+    ],
+    "language": [
+      36,
+      36
+    ],
+    "ollama": [
+      36,
+      36
+    ],
+    "count": [
+      30,
+      30
+    ],
+    "median_ms": 1244.305,
+    "p95_ms": 1439.25,
+    "human_review": null
+  },
+  "retrieval_first": {
+    "hybrid": 8,
+    "vector": 7,
+    "keyword": 8
+  },
+  "retrieval_targets": 8,
+  "khmer_direct": {
+    "parsed": 6,
+    "contains_khmer": 6,
+    "verbatim_echo": 2,
+    "human_review": null
+  },
+  "preservation": {
+    "active_notebooks": 65,
+    "registered_kernel": 65,
+    "original_cell_sets_including_backups_matching_archive": 70,
+    "legacy_dataset_model_hashes_verified": 96
+  },
+  "profitability_enabled": false
+}

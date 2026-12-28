@@ -1,0 +1,2044 @@
+{
+  "info": {
+    "name": "SmartRobor AI API Collection (V1–V7.1)",
+    "schema": "https://schema.getpostman.com/json/collection/v2.1.0/collection.json"
+  },
+  "variable": [
+    {
+      "key": "baseUrl",
+      "value": "http://127.0.0.1:8000"
+    },
+    {
+      "key": "v65Url",
+      "value": "http://127.0.0.1:8167"
+    },
+    {
+      "key": "researchToken",
+      "value": ""
+    }
+  ],
+  "item": [
+    {
+      "name": "health",
+      "request": {
+        "method": "GET",
+        "url": "{{baseUrl}}/api/v2/health",
+        "header": [
+          {
+            "key": "Content-Type",
+            "value": "application/json"
+          }
+        ]
+      }
+    },
+    {
+      "name": "model-info",
+      "request": {
+        "method": "GET",
+        "url": "{{baseUrl}}/api/v2/model-info",
+        "header": [
+          {
+            "key": "Content-Type",
+            "value": "application/json"
+          }
+        ]
+      }
+    },
+    {
+      "name": "categories",
+      "request": {
+        "method": "GET",
+        "url": "{{baseUrl}}/api/v2/categories",
+        "header": [
+          {
+            "key": "Content-Type",
+            "value": "application/json"
+          }
+        ]
+      }
+    },
+    {
+      "name": "provinces",
+      "request": {
+        "method": "GET",
+        "url": "{{baseUrl}}/api/v2/provinces",
+        "header": [
+          {
+            "key": "Content-Type",
+            "value": "application/json"
+          }
+        ]
+      }
+    },
+    {
+      "name": "recommend",
+      "request": {
+        "method": "POST",
+        "url": "{{baseUrl}}/api/v2/recommend",
+        "header": [
+          {
+            "key": "Content-Type",
+            "value": "application/json"
+          }
+        ],
+        "body": {
+          "mode": "raw",
+          "raw": "{\n  \"province\": \"Phnom Penh\",\n  \"latitude\": 11.5564,\n  \"longitude\": 104.9282,\n  \"investment_budget\": 5000,\n  \"emergency_reserve\": 1000,\n  \"max_monthly_rent\": 300,\n  \"available_space\": 40,\n  \"preferred_categories\": [\n    \"cafe\"\n  ],\n  \"expected_monthly_income\": 400\n}"
+        }
+      }
+    },
+    {
+      "name": "financial-analysis",
+      "request": {
+        "method": "POST",
+        "url": "{{baseUrl}}/api/v2/financial-analysis",
+        "header": [
+          {
+            "key": "Content-Type",
+            "value": "application/json"
+          }
+        ],
+        "body": {
+          "mode": "raw",
+          "raw": "{\n  \"currency\": \"USD\",\n  \"investment_budget\": 5000,\n  \"emergency_reserve\": 1000,\n  \"equipment_cost\": 1500,\n  \"initial_inventory\": 300,\n  \"setup_cost\": 300,\n  \"monthly_rent\": 250,\n  \"monthly_salary\": 150,\n  \"monthly_utilities\": 60,\n  \"other_monthly_cost\": 100,\n  \"contribution_margin\": 0.55,\n  \"monthly_revenue\": 2000,\n  \"monthly_cogs\": 600,\n  \"unit_price\": 3,\n  \"tax_and_interest\": 40,\n  \"expected_monthly_income\": 400\n}"
+        }
+      }
+    },
+    {
+      "name": "risk-assessment",
+      "request": {
+        "method": "POST",
+        "url": "{{baseUrl}}/api/v2/risk-assessment",
+        "header": [
+          {
+            "key": "Content-Type",
+            "value": "application/json"
+          }
+        ],
+        "body": {
+          "mode": "raw",
+          "raw": "{\n  \"currency\": \"USD\",\n  \"investment_budget\": 5000,\n  \"emergency_reserve\": 1000,\n  \"equipment_cost\": 1500,\n  \"initial_inventory\": 300,\n  \"setup_cost\": 300,\n  \"monthly_rent\": 250,\n  \"monthly_salary\": 150,\n  \"monthly_utilities\": 60,\n  \"other_monthly_cost\": 100,\n  \"contribution_margin\": 0.55,\n  \"monthly_revenue\": 2000,\n  \"monthly_cogs\": 600,\n  \"unit_price\": 3,\n  \"tax_and_interest\": 40,\n  \"expected_monthly_income\": 400\n}"
+        }
+      }
+    },
+    {
+      "name": "competition-analysis",
+      "request": {
+        "method": "POST",
+        "url": "{{baseUrl}}/api/v2/competition-analysis",
+        "header": [
+          {
+            "key": "Content-Type",
+            "value": "application/json"
+          }
+        ],
+        "body": {
+          "mode": "raw",
+          "raw": "{\n  \"province\": \"Phnom Penh\",\n  \"latitude\": 11.5564,\n  \"longitude\": 104.9282,\n  \"category\": \"cafe\"\n}"
+        }
+      }
+    },
+    {
+      "name": "location-analysis",
+      "request": {
+        "method": "POST",
+        "url": "{{baseUrl}}/api/v2/location-analysis",
+        "header": [
+          {
+            "key": "Content-Type",
+            "value": "application/json"
+          }
+        ],
+        "body": {
+          "mode": "raw",
+          "raw": "{\n  \"province\": \"Phnom Penh\",\n  \"latitude\": 11.5564,\n  \"longitude\": 104.9282\n}"
+        }
+      }
+    },
+    {
+      "name": "compare-businesses",
+      "request": {
+        "method": "POST",
+        "url": "{{baseUrl}}/api/v2/compare-businesses",
+        "header": [
+          {
+            "key": "Content-Type",
+            "value": "application/json"
+          }
+        ],
+        "body": {
+          "mode": "raw",
+          "raw": "{\n  \"province\": \"Phnom Penh\",\n  \"latitude\": 11.5564,\n  \"longitude\": 104.9282,\n  \"investment_budget\": 5000,\n  \"emergency_reserve\": 1000,\n  \"max_monthly_rent\": 300,\n  \"available_space\": 40,\n  \"preferred_categories\": [\n    \"cafe\"\n  ],\n  \"expected_monthly_income\": 400,\n  \"categories_to_compare\": [\n    \"cafe\",\n    \"hotel\"\n  ]\n}"
+        }
+      }
+    },
+    {
+      "name": "business-cluster",
+      "request": {
+        "method": "POST",
+        "url": "{{baseUrl}}/api/v2/business-cluster",
+        "header": [
+          {
+            "key": "Content-Type",
+            "value": "application/json"
+          }
+        ],
+        "body": {
+          "mode": "raw",
+          "raw": "{\n  \"province\": \"Phnom Penh\",\n  \"latitude\": 11.5564,\n  \"longitude\": 104.9282\n}"
+        }
+      }
+    },
+    {
+      "name": "profitability-prediction",
+      "request": {
+        "method": "POST",
+        "url": "{{baseUrl}}/api/v2/profitability-prediction",
+        "header": [
+          {
+            "key": "Content-Type",
+            "value": "application/json"
+          }
+        ],
+        "body": {
+          "mode": "raw",
+          "raw": "{}"
+        }
+      }
+    },
+    {
+      "name": "V6 · synthetic examples",
+      "item": [
+        {
+          "name": "GET /api/v6/health",
+          "request": {
+            "method": "GET",
+            "url": "{{baseUrl}}/api/v6/health"
+          }
+        },
+        {
+          "name": "GET /api/v6/models/status",
+          "request": {
+            "method": "GET",
+            "url": "{{baseUrl}}/api/v6/models/status"
+          }
+        },
+        {
+          "name": "GET /api/v6/business-categories",
+          "request": {
+            "method": "GET",
+            "url": "{{baseUrl}}/api/v6/business-categories"
+          }
+        },
+        {
+          "name": "GET /api/v6/profile",
+          "request": {
+            "method": "GET",
+            "url": "{{baseUrl}}/api/v6/profile"
+          }
+        },
+        {
+          "name": "PUT /api/v6/profile",
+          "request": {
+            "method": "PUT",
+            "url": "{{baseUrl}}/api/v6/profile",
+            "header": [
+              {
+                "key": "Content-Type",
+                "value": "application/json"
+              }
+            ],
+            "body": {
+              "mode": "raw",
+              "raw": "{\n  \"investment_budget\": 5000,\n  \"currency\": \"USD\",\n  \"province\": \"Battambang\",\n  \"emergency_reserve\": 800\n}"
+            }
+          }
+        },
+        {
+          "name": "DELETE /api/v6/profile",
+          "request": {
+            "method": "DELETE",
+            "url": "{{baseUrl}}/api/v6/profile"
+          }
+        },
+        {
+          "name": "PUT /api/v6/memory",
+          "request": {
+            "method": "PUT",
+            "url": "{{baseUrl}}/api/v6/memory",
+            "header": [
+              {
+                "key": "Content-Type",
+                "value": "application/json"
+              }
+            ],
+            "body": {
+              "mode": "raw",
+              "raw": "{\n  \"remember\": false\n}"
+            }
+          }
+        },
+        {
+          "name": "POST /api/v6/profile/completeness",
+          "request": {
+            "method": "POST",
+            "url": "{{baseUrl}}/api/v6/profile/completeness",
+            "header": [
+              {
+                "key": "Content-Type",
+                "value": "application/json"
+              }
+            ],
+            "body": {
+              "mode": "raw",
+              "raw": "{\n  \"investment_budget\": 5000,\n  \"currency\": \"USD\",\n  \"province\": \"Battambang\",\n  \"emergency_reserve\": 800\n}"
+            }
+          }
+        },
+        {
+          "name": "POST /api/v6/profile/analyze",
+          "request": {
+            "method": "POST",
+            "url": "{{baseUrl}}/api/v6/profile/analyze",
+            "header": [
+              {
+                "key": "Content-Type",
+                "value": "application/json"
+              }
+            ],
+            "body": {
+              "mode": "raw",
+              "raw": "{\n  \"investment_budget\": 5000,\n  \"currency\": \"USD\",\n  \"province\": \"Battambang\",\n  \"emergency_reserve\": 800\n}"
+            }
+          }
+        },
+        {
+          "name": "POST /api/v6/chat",
+          "request": {
+            "method": "POST",
+            "url": "{{baseUrl}}/api/v6/chat",
+            "header": [
+              {
+                "key": "Content-Type",
+                "value": "application/json"
+              }
+            ],
+            "body": {
+              "mode": "raw",
+              "raw": "{\n  \"message\": \"I have $5000 in Battambang\"\n}"
+            }
+          }
+        },
+        {
+          "name": "POST /api/v6/chat/stream",
+          "request": {
+            "method": "POST",
+            "url": "{{baseUrl}}/api/v6/chat/stream",
+            "header": [
+              {
+                "key": "Content-Type",
+                "value": "application/json"
+              }
+            ],
+            "body": {
+              "mode": "raw",
+              "raw": "{\n  \"message\": \"I have $5000 in Battambang\"\n}"
+            }
+          }
+        },
+        {
+          "name": "POST /api/v6/recommend",
+          "request": {
+            "method": "POST",
+            "url": "{{baseUrl}}/api/v6/recommend",
+            "header": [
+              {
+                "key": "Content-Type",
+                "value": "application/json"
+              }
+            ],
+            "body": {
+              "mode": "raw",
+              "raw": "{\n  \"profile\": {\n    \"investment_budget\": 5000,\n    \"currency\": \"USD\",\n    \"province\": \"Battambang\",\n    \"emergency_reserve\": 800\n  }\n}"
+            }
+          }
+        },
+        {
+          "name": "POST /api/v6/recommend/explain",
+          "request": {
+            "method": "POST",
+            "url": "{{baseUrl}}/api/v6/recommend/explain",
+            "header": [
+              {
+                "key": "Content-Type",
+                "value": "application/json"
+              }
+            ],
+            "body": {
+              "mode": "raw",
+              "raw": "{\n  \"profile\": {\n    \"investment_budget\": 5000,\n    \"currency\": \"USD\",\n    \"province\": \"Battambang\",\n    \"emergency_reserve\": 800\n  }\n}"
+            }
+          }
+        },
+        {
+          "name": "POST /api/v6/compare",
+          "request": {
+            "method": "POST",
+            "url": "{{baseUrl}}/api/v6/compare",
+            "header": [
+              {
+                "key": "Content-Type",
+                "value": "application/json"
+              }
+            ],
+            "body": {
+              "mode": "raw",
+              "raw": "{\n  \"profile\": {\n    \"investment_budget\": 5000,\n    \"currency\": \"USD\",\n    \"province\": \"Battambang\",\n    \"emergency_reserve\": 800\n  }\n}"
+            }
+          }
+        },
+        {
+          "name": "POST /api/v6/recommend/alternatives",
+          "request": {
+            "method": "POST",
+            "url": "{{baseUrl}}/api/v6/recommend/alternatives",
+            "header": [
+              {
+                "key": "Content-Type",
+                "value": "application/json"
+              }
+            ],
+            "body": {
+              "mode": "raw",
+              "raw": "{\n  \"profile\": {\n    \"investment_budget\": 5000,\n    \"currency\": \"USD\",\n    \"province\": \"Battambang\",\n    \"emergency_reserve\": 800\n  }\n}"
+            }
+          }
+        },
+        {
+          "name": "POST /api/v6/financial/stress-test",
+          "request": {
+            "method": "POST",
+            "url": "{{baseUrl}}/api/v6/financial/stress-test",
+            "header": [
+              {
+                "key": "Content-Type",
+                "value": "application/json"
+              }
+            ],
+            "body": {
+              "mode": "raw",
+              "raw": "{\n  \"profile\": {\n    \"investment_budget\": 5000,\n    \"currency\": \"USD\",\n    \"province\": \"Battambang\",\n    \"emergency_reserve\": 800\n  },\n  \"setup\": 100,\n  \"equipment\": 200,\n  \"inventory\": 100,\n  \"rent\": 150,\n  \"salary\": 100,\n  \"electricity\": 50,\n  \"transportation\": 0,\n  \"marketing\": 0,\n  \"other\": 0,\n  \"price\": 5,\n  \"product_cost\": 2,\n  \"customers\": 10,\n  \"days\": 20,\n  \"tax_interest\": 0\n}"
+            }
+          }
+        },
+        {
+          "name": "POST /api/v6/financial/simulate",
+          "request": {
+            "method": "POST",
+            "url": "{{baseUrl}}/api/v6/financial/simulate",
+            "header": [
+              {
+                "key": "Content-Type",
+                "value": "application/json"
+              }
+            ],
+            "body": {
+              "mode": "raw",
+              "raw": "{\n  \"profile\": {\n    \"investment_budget\": 5000,\n    \"currency\": \"USD\",\n    \"province\": \"Battambang\",\n    \"emergency_reserve\": 800\n  },\n  \"setup\": 100,\n  \"equipment\": 200,\n  \"inventory\": 100,\n  \"rent\": 150,\n  \"salary\": 100,\n  \"electricity\": 50,\n  \"transportation\": 0,\n  \"marketing\": 0,\n  \"other\": 0,\n  \"price\": 5,\n  \"product_cost\": 2,\n  \"customers\": 10,\n  \"days\": 20,\n  \"tax_interest\": 0\n}"
+            }
+          }
+        },
+        {
+          "name": "POST /api/v6/financial/analyze",
+          "request": {
+            "method": "POST",
+            "url": "{{baseUrl}}/api/v6/financial/analyze",
+            "header": [
+              {
+                "key": "Content-Type",
+                "value": "application/json"
+              }
+            ],
+            "body": {
+              "mode": "raw",
+              "raw": "{\n  \"profile\": {\n    \"investment_budget\": 5000,\n    \"currency\": \"USD\",\n    \"province\": \"Battambang\",\n    \"emergency_reserve\": 800\n  },\n  \"setup\": 100,\n  \"equipment\": 200,\n  \"inventory\": 100,\n  \"rent\": 150,\n  \"salary\": 100,\n  \"electricity\": 50,\n  \"transportation\": 0,\n  \"marketing\": 0,\n  \"other\": 0,\n  \"price\": 5,\n  \"product_cost\": 2,\n  \"customers\": 10,\n  \"days\": 20,\n  \"tax_interest\": 0\n}"
+            }
+          }
+        },
+        {
+          "name": "POST /api/v6/risk/analyze",
+          "request": {
+            "method": "POST",
+            "url": "{{baseUrl}}/api/v6/risk/analyze",
+            "header": [
+              {
+                "key": "Content-Type",
+                "value": "application/json"
+              }
+            ],
+            "body": {
+              "mode": "raw",
+              "raw": "{\n  \"scenario\": {\n    \"profile\": {\n      \"investment_budget\": 5000,\n      \"currency\": \"USD\",\n      \"province\": \"Battambang\",\n      \"emergency_reserve\": 800\n    },\n    \"setup\": 100,\n    \"equipment\": 200,\n    \"inventory\": 100,\n    \"rent\": 150,\n    \"salary\": 100,\n    \"electricity\": 50,\n    \"transportation\": 0,\n    \"marketing\": 0,\n    \"other\": 0,\n    \"price\": 5,\n    \"product_cost\": 2,\n    \"customers\": 10,\n    \"days\": 20,\n    \"tax_interest\": 0\n  }\n}"
+            }
+          }
+        },
+        {
+          "name": "POST /api/v6/suppliers",
+          "request": {
+            "method": "POST",
+            "url": "{{baseUrl}}/api/v6/suppliers",
+            "header": [
+              {
+                "key": "Content-Type",
+                "value": "application/json"
+              }
+            ],
+            "body": {
+              "mode": "raw",
+              "raw": "{\n  \"business_id\": \"cafe\"\n}"
+            }
+          }
+        },
+        {
+          "name": "POST /api/v6/feedback",
+          "request": {
+            "method": "POST",
+            "url": "{{baseUrl}}/api/v6/feedback",
+            "header": [
+              {
+                "key": "Content-Type",
+                "value": "application/json"
+              }
+            ],
+            "body": {
+              "mode": "raw",
+              "raw": "{\n  \"business_id\": \"cafe\",\n  \"action\": \"like\"\n}"
+            }
+          }
+        },
+        {
+          "name": "GET /api/v6/feedback/export",
+          "request": {
+            "method": "GET",
+            "url": "{{baseUrl}}/api/v6/feedback/export"
+          }
+        },
+        {
+          "name": "GET /api/v6/conversations",
+          "request": {
+            "method": "GET",
+            "url": "{{baseUrl}}/api/v6/conversations"
+          }
+        },
+        {
+          "name": "GET /api/v6/conversations/{id}",
+          "request": {
+            "method": "GET",
+            "url": "{{baseUrl}}/api/v6/conversations/active"
+          }
+        },
+        {
+          "name": "DELETE /api/v6/conversations/{id}",
+          "request": {
+            "method": "DELETE",
+            "url": "{{baseUrl}}/api/v6/conversations/active"
+          }
+        }
+      ]
+    },
+    {
+      "name": "V6.5",
+      "item": [
+        {
+          "name": "health",
+          "request": {
+            "method": "GET",
+            "url": "{{v65Url}}/api/v6_5/health",
+            "header": []
+          }
+        },
+        {
+          "name": "datasets",
+          "request": {
+            "method": "GET",
+            "url": "{{v65Url}}/api/v6_5/datasets",
+            "header": []
+          }
+        },
+        {
+          "name": "datasets/sources",
+          "request": {
+            "method": "GET",
+            "url": "{{v65Url}}/api/v6_5/datasets/sources",
+            "header": []
+          }
+        },
+        {
+          "name": "datasets/quality",
+          "request": {
+            "method": "GET",
+            "url": "{{v65Url}}/api/v6_5/datasets/quality",
+            "header": []
+          }
+        },
+        {
+          "name": "system/status",
+          "request": {
+            "method": "GET",
+            "url": "{{v65Url}}/api/v6_5/system/status",
+            "header": []
+          }
+        },
+        {
+          "name": "datasets/coverage",
+          "request": {
+            "method": "GET",
+            "url": "{{v65Url}}/api/v6_5/datasets/coverage",
+            "header": []
+          }
+        },
+        {
+          "name": "categories",
+          "request": {
+            "method": "GET",
+            "url": "{{v65Url}}/api/v6_5/categories",
+            "header": []
+          }
+        },
+        {
+          "name": "categories/financial-coverage",
+          "request": {
+            "method": "GET",
+            "url": "{{v65Url}}/api/v6_5/categories/financial-coverage",
+            "header": []
+          }
+        },
+        {
+          "name": "survey/schema",
+          "request": {
+            "method": "GET",
+            "url": "{{v65Url}}/api/v6_5/survey/schema",
+            "header": []
+          }
+        },
+        {
+          "name": "survey",
+          "request": {
+            "method": "POST",
+            "url": "{{v65Url}}/api/v6_5/survey",
+            "header": [
+              {
+                "key": "Content-Type",
+                "value": "application/json"
+              }
+            ],
+            "body": {
+              "mode": "raw",
+              "raw": "{\n  \"consent\": false\n}"
+            },
+            "description": "Supply authorized inputs from the OpenAPI schema before sending. Empty samples prevent unintended changes."
+          }
+        },
+        {
+          "name": "survey/change",
+          "request": {
+            "method": "POST",
+            "url": "{{v65Url}}/api/v6_5/survey/change",
+            "header": [
+              {
+                "key": "Content-Type",
+                "value": "application/json"
+              }
+            ],
+            "body": {
+              "mode": "raw",
+              "raw": "{}"
+            },
+            "description": "Supply authorized inputs from the OpenAPI schema before sending. Empty samples prevent unintended changes."
+          }
+        },
+        {
+          "name": "admin/survey/responses",
+          "request": {
+            "method": "GET",
+            "url": "{{v65Url}}/api/v6_5/admin/survey/responses",
+            "header": [
+              {
+                "key": "X-Research-Token",
+                "value": "{{researchToken}}"
+              }
+            ]
+          }
+        },
+        {
+          "name": "admin/survey/review",
+          "request": {
+            "method": "POST",
+            "url": "{{v65Url}}/api/v6_5/admin/survey/review",
+            "header": [
+              {
+                "key": "X-Research-Token",
+                "value": "{{researchToken}}"
+              },
+              {
+                "key": "Content-Type",
+                "value": "application/json"
+              }
+            ],
+            "body": {
+              "mode": "raw",
+              "raw": "{}"
+            },
+            "description": "Supply authorized inputs from the OpenAPI schema before sending. Empty samples prevent unintended changes."
+          }
+        },
+        {
+          "name": "admin/survey/export",
+          "request": {
+            "method": "GET",
+            "url": "{{v65Url}}/api/v6_5/admin/survey/export",
+            "header": [
+              {
+                "key": "X-Research-Token",
+                "value": "{{researchToken}}"
+              }
+            ]
+          }
+        },
+        {
+          "name": "datasets/import/preview",
+          "request": {
+            "method": "POST",
+            "url": "{{v65Url}}/api/v6_5/datasets/import/preview",
+            "header": [
+              {
+                "key": "X-Research-Token",
+                "value": "{{researchToken}}"
+              },
+              {
+                "key": "Content-Type",
+                "value": "application/json"
+              }
+            ],
+            "body": {
+              "mode": "raw",
+              "raw": "{}"
+            },
+            "description": "Supply authorized inputs from the OpenAPI schema before sending. Empty samples prevent unintended changes."
+          }
+        },
+        {
+          "name": "datasets/import/confirm",
+          "request": {
+            "method": "POST",
+            "url": "{{v65Url}}/api/v6_5/datasets/import/confirm",
+            "header": [
+              {
+                "key": "X-Research-Token",
+                "value": "{{researchToken}}"
+              },
+              {
+                "key": "Content-Type",
+                "value": "application/json"
+              }
+            ],
+            "body": {
+              "mode": "raw",
+              "raw": "{}"
+            },
+            "description": "Supply authorized inputs from the OpenAPI schema before sending. Empty samples prevent unintended changes."
+          }
+        },
+        {
+          "name": "admin/history",
+          "request": {
+            "method": "GET",
+            "url": "{{v65Url}}/api/v6_5/admin/history",
+            "header": [
+              {
+                "key": "X-Research-Token",
+                "value": "{{researchToken}}"
+              }
+            ]
+          }
+        },
+        {
+          "name": "admin/categories",
+          "request": {
+            "method": "GET",
+            "url": "{{v65Url}}/api/v6_5/admin/categories",
+            "header": [
+              {
+                "key": "X-Research-Token",
+                "value": "{{researchToken}}"
+              }
+            ]
+          }
+        },
+        {
+          "name": "admin/categories/review",
+          "request": {
+            "method": "POST",
+            "url": "{{v65Url}}/api/v6_5/admin/categories/review",
+            "header": [
+              {
+                "key": "X-Research-Token",
+                "value": "{{researchToken}}"
+              },
+              {
+                "key": "Content-Type",
+                "value": "application/json"
+              }
+            ],
+            "body": {
+              "mode": "raw",
+              "raw": "{}"
+            },
+            "description": "Supply authorized inputs from the OpenAPI schema before sending. Empty samples prevent unintended changes."
+          }
+        },
+        {
+          "name": "recommend/explain",
+          "request": {
+            "method": "POST",
+            "url": "{{v65Url}}/api/v6_5/recommend/explain",
+            "header": [
+              {
+                "key": "Content-Type",
+                "value": "application/json"
+              }
+            ],
+            "body": {
+              "mode": "raw",
+              "raw": "{\n  \"profile\": {\n    \"investment_budget\": 6000,\n    \"emergency_reserve\": 800,\n    \"currency\": \"USD\",\n    \"province\": \"Kampot\",\n    \"preferred_categories\": [\n      \"coffee shop\"\n    ]\n  }\n}"
+            }
+          }
+        },
+        {
+          "name": "recommend",
+          "request": {
+            "method": "POST",
+            "url": "{{v65Url}}/api/v6_5/recommend",
+            "header": [
+              {
+                "key": "Content-Type",
+                "value": "application/json"
+              }
+            ],
+            "body": {
+              "mode": "raw",
+              "raw": "{\n  \"profile\": {\n    \"investment_budget\": 6000,\n    \"emergency_reserve\": 800,\n    \"currency\": \"USD\",\n    \"province\": \"Kampot\",\n    \"preferred_categories\": [\n      \"coffee shop\"\n    ]\n  }\n}"
+            }
+          }
+        },
+        {
+          "name": "financial/simulate",
+          "request": {
+            "method": "POST",
+            "url": "{{v65Url}}/api/v6_5/financial/simulate",
+            "header": [
+              {
+                "key": "Content-Type",
+                "value": "application/json"
+              }
+            ],
+            "body": {
+              "mode": "raw",
+              "raw": "{\n  \"business_type\": \"custom\",\n  \"profile\": {\n    \"investment_budget\": 6000,\n    \"emergency_reserve\": 800,\n    \"currency\": \"USD\",\n    \"province\": \"Kampot\",\n    \"preferred_categories\": [\n      \"coffee shop\"\n    ]\n  },\n  \"setup\": 250,\n  \"equipment\": 100,\n  \"inventory\": 100,\n  \"rent\": 150,\n  \"salary\": 100,\n  \"electricity\": 50,\n  \"transportation\": 0,\n  \"marketing\": 0,\n  \"other\": 0,\n  \"price\": 5,\n  \"product_cost\": 2,\n  \"customers\": 10,\n  \"days\": 20,\n  \"tax_interest\": 0\n}"
+            }
+          }
+        },
+        {
+          "name": "financial/estimate",
+          "request": {
+            "method": "POST",
+            "url": "{{v65Url}}/api/v6_5/financial/estimate",
+            "header": [
+              {
+                "key": "Content-Type",
+                "value": "application/json"
+              }
+            ],
+            "body": {
+              "mode": "raw",
+              "raw": "{\n  \"business_type\": \"custom\",\n  \"profile\": {\n    \"investment_budget\": 6000,\n    \"emergency_reserve\": 800,\n    \"currency\": \"USD\",\n    \"province\": \"Kampot\",\n    \"preferred_categories\": [\n      \"coffee shop\"\n    ]\n  },\n  \"setup\": 250,\n  \"equipment\": 100,\n  \"inventory\": 100,\n  \"rent\": 150,\n  \"salary\": 100,\n  \"electricity\": 50,\n  \"transportation\": 0,\n  \"marketing\": 0,\n  \"other\": 0,\n  \"price\": 5,\n  \"product_cost\": 2,\n  \"customers\": 10,\n  \"days\": 20,\n  \"tax_interest\": 0\n}"
+            }
+          }
+        },
+        {
+          "name": "knowledge/search",
+          "request": {
+            "method": "POST",
+            "url": "{{v65Url}}/api/v6_5/knowledge/search",
+            "header": [
+              {
+                "key": "Content-Type",
+                "value": "application/json"
+              }
+            ],
+            "body": {
+              "mode": "raw",
+              "raw": "{\n  \"query\": \"working capital\",\n  \"mode\": \"bm25\"\n}"
+            }
+          }
+        },
+        {
+          "name": "knowledge/feedback",
+          "request": {
+            "method": "POST",
+            "url": "{{v65Url}}/api/v6_5/knowledge/feedback",
+            "header": [
+              {
+                "key": "X-Research-Token",
+                "value": "{{researchToken}}"
+              },
+              {
+                "key": "Content-Type",
+                "value": "application/json"
+              }
+            ],
+            "body": {
+              "mode": "raw",
+              "raw": "{}"
+            },
+            "description": "Supply authorized inputs from the OpenAPI schema before sending. Empty samples prevent unintended changes."
+          }
+        },
+        {
+          "name": "models/availability",
+          "request": {
+            "method": "GET",
+            "url": "{{v65Url}}/api/v6_5/models/availability",
+            "header": []
+          }
+        },
+        {
+          "name": "models",
+          "request": {
+            "method": "GET",
+            "url": "{{v65Url}}/api/v6_5/models",
+            "header": []
+          }
+        },
+        {
+          "name": "models/evaluation",
+          "request": {
+            "method": "GET",
+            "url": "{{v65Url}}/api/v6_5/models/evaluation",
+            "header": []
+          }
+        },
+        {
+          "name": "admin/models/benchmark",
+          "request": {
+            "method": "POST",
+            "url": "{{v65Url}}/api/v6_5/admin/models/benchmark",
+            "header": [
+              {
+                "key": "X-Research-Token",
+                "value": "{{researchToken}}"
+              },
+              {
+                "key": "Content-Type",
+                "value": "application/json"
+              }
+            ],
+            "body": {
+              "mode": "raw",
+              "raw": "{\n  \"question_id\": \"0-en\",\n  \"model\": \"qwen3:4b\"\n}"
+            }
+          }
+        },
+        {
+          "name": "chat",
+          "request": {
+            "method": "POST",
+            "url": "{{v65Url}}/api/v6_5/chat",
+            "header": [
+              {
+                "key": "Content-Type",
+                "value": "application/json"
+              }
+            ],
+            "body": {
+              "mode": "raw",
+              "raw": "{\n  \"message\": \"I have $5000 in Kampot\"\n}"
+            }
+          }
+        },
+        {
+          "name": "chat/stream",
+          "request": {
+            "method": "POST",
+            "url": "{{v65Url}}/api/v6_5/chat/stream",
+            "header": [
+              {
+                "key": "Content-Type",
+                "value": "application/json"
+              }
+            ],
+            "body": {
+              "mode": "raw",
+              "raw": "{\n  \"message\": \"I have $5000 in Kampot\"\n}"
+            }
+          }
+        },
+        {
+          "name": "personalized",
+          "request": {
+            "method": "POST",
+            "url": "{{v65Url}}/api/v6_5/personalized",
+            "header": [
+              {
+                "key": "Content-Type",
+                "value": "application/json"
+              }
+            ],
+            "body": {
+              "mode": "raw",
+              "raw": "{\n  \"profile\": {\n    \"investment_budget\": 6000,\n    \"emergency_reserve\": 800,\n    \"currency\": \"USD\",\n    \"province\": \"Kampot\",\n    \"preferred_categories\": [\n      \"coffee shop\"\n    ]\n  }\n}"
+            }
+          }
+        }
+      ]
+    },
+    {
+      "name": "SmartRobor V6.6",
+      "item": [
+        {
+          "name": "V6.6 Health",
+          "request": {
+            "method": "GET",
+            "header": [
+              {
+                "key": "Content-Type",
+                "value": "application/json"
+              }
+            ],
+            "url": {
+              "raw": "http://127.0.0.1:8168/api/v6_6/health",
+              "protocol": "http",
+              "host": [
+                "127",
+                "0",
+                "0",
+                "1"
+              ],
+              "port": "8168",
+              "path": [
+                "api",
+                "v6_6",
+                "health"
+              ]
+            }
+          }
+        },
+        {
+          "name": "V6.6 Chat (Khmer Top 3)",
+          "request": {
+            "method": "POST",
+            "header": [
+              {
+                "key": "Content-Type",
+                "value": "application/json"
+              }
+            ],
+            "url": {
+              "raw": "http://127.0.0.1:8168/api/v6_6/chat",
+              "protocol": "http",
+              "host": [
+                "127",
+                "0",
+                "0",
+                "1"
+              ],
+              "port": "8168",
+              "path": [
+                "api",
+                "v6_6",
+                "chat"
+              ]
+            },
+            "body": {
+              "mode": "raw",
+              "raw": "{\n  \"message\": \"សូមណែនាំអាជីវកម្មចំនួន ៣ នៅបាត់ដំបង មានលុយ ៥០០០ ដុល្លារ ទុកបម្រុង ១០០០ ដុល្លារ\",\n  \"use_llm\": false\n}"
+            }
+          }
+        },
+        {
+          "name": "V6.6 Intent Extract",
+          "request": {
+            "method": "POST",
+            "header": [
+              {
+                "key": "Content-Type",
+                "value": "application/json"
+              }
+            ],
+            "url": {
+              "raw": "http://127.0.0.1:8168/api/v6_6/intent/extract",
+              "protocol": "http",
+              "host": [
+                "127",
+                "0",
+                "0",
+                "1"
+              ],
+              "port": "8168",
+              "path": [
+                "api",
+                "v6_6",
+                "intent",
+                "extract"
+              ]
+            },
+            "body": {
+              "mode": "raw",
+              "raw": "{\n  \"message\": \"ខ្ញុំចេះជួសជុលកុំព្យូទ័រ ហើយទំនេរតែពេលល្ងាច មានលុយ ៣០០០ ដុល្លារ\"\n}"
+            }
+          }
+        },
+        {
+          "name": "V6.6 Recommend (Multi-Factor)",
+          "request": {
+            "method": "POST",
+            "header": [
+              {
+                "key": "Content-Type",
+                "value": "application/json"
+              }
+            ],
+            "url": {
+              "raw": "http://127.0.0.1:8168/api/v6_6/recommend",
+              "protocol": "http",
+              "host": [
+                "127",
+                "0",
+                "0",
+                "1"
+              ],
+              "port": "8168",
+              "path": [
+                "api",
+                "v6_6",
+                "recommend"
+              ]
+            },
+            "body": {
+              "mode": "raw",
+              "raw": "{\n  \"profile\": {\n    \"investment_budget\": 5000,\n    \"emergency_reserve\": 1000,\n    \"currency\": \"USD\",\n    \"province\": \"Battambang\"\n  },\n  \"top_n\": 3\n}"
+            }
+          }
+        },
+        {
+          "name": "V6.6 Recommend Explain",
+          "request": {
+            "method": "POST",
+            "header": [
+              {
+                "key": "Content-Type",
+                "value": "application/json"
+              }
+            ],
+            "url": {
+              "raw": "http://127.0.0.1:8168/api/v6_6/recommend/explain",
+              "protocol": "http",
+              "host": [
+                "127",
+                "0",
+                "0",
+                "1"
+              ],
+              "port": "8168",
+              "path": [
+                "api",
+                "v6_6",
+                "recommend",
+                "explain"
+              ]
+            },
+            "body": {
+              "mode": "raw",
+              "raw": "{\n  \"profile\": {\n    \"investment_budget\": 5000,\n    \"emergency_reserve\": 1000,\n    \"currency\": \"USD\",\n    \"province\": \"Battambang\"\n  },\n  \"top_n\": 3\n}"
+            }
+          }
+        },
+        {
+          "name": "V6.6 Financial Validate",
+          "request": {
+            "method": "POST",
+            "header": [
+              {
+                "key": "Content-Type",
+                "value": "application/json"
+              }
+            ],
+            "url": {
+              "raw": "http://127.0.0.1:8168/api/v6_6/financial/validate",
+              "protocol": "http",
+              "host": [
+                "127",
+                "0",
+                "0",
+                "1"
+              ],
+              "port": "8168",
+              "path": [
+                "api",
+                "v6_6",
+                "financial",
+                "validate"
+              ]
+            },
+            "body": {
+              "mode": "raw",
+              "raw": "{\n  \"currency\": \"USD\",\n  \"investment_budget\": 5000,\n  \"emergency_reserve\": 1000\n}"
+            }
+          }
+        },
+        {
+          "name": "V6.6 Universal Simulator (115 Categories)",
+          "request": {
+            "method": "POST",
+            "header": [
+              {
+                "key": "Content-Type",
+                "value": "application/json"
+              }
+            ],
+            "url": {
+              "raw": "http://127.0.0.1:8168/api/v6_6/financial/simulate",
+              "protocol": "http",
+              "host": [
+                "127",
+                "0",
+                "0",
+                "1"
+              ],
+              "port": "8168",
+              "path": [
+                "api",
+                "v6_6",
+                "financial",
+                "simulate"
+              ]
+            },
+            "body": {
+              "mode": "raw",
+              "raw": "{\n  \"business_name\": \"Computer Repair Shop\",\n  \"currency\": \"USD\",\n  \"investment_budget\": 3000,\n  \"emergency_reserve\": 500,\n  \"premises\": \"rent\",\n  \"equipment\": 700,\n  \"inventory\": 300,\n  \"setup\": 200,\n  \"rent\": 150,\n  \"electricity\": 40,\n  \"marketing\": 30,\n  \"selling_price\": 20,\n  \"variable_cost_per_sale\": 5,\n  \"daily_customers\": 4,\n  \"operating_days\": 24,\n  \"working_capital_months\": 3\n}"
+            }
+          }
+        },
+        {
+          "name": "V6.6 Financial Coverage",
+          "request": {
+            "method": "GET",
+            "header": [
+              {
+                "key": "Content-Type",
+                "value": "application/json"
+              }
+            ],
+            "url": {
+              "raw": "http://127.0.0.1:8168/api/v6_6/financial/coverage",
+              "protocol": "http",
+              "host": [
+                "127",
+                "0",
+                "0",
+                "1"
+              ],
+              "port": "8168",
+              "path": [
+                "api",
+                "v6_6",
+                "financial",
+                "coverage"
+              ]
+            }
+          }
+        },
+        {
+          "name": "V6.6 Classification Coverage",
+          "request": {
+            "method": "GET",
+            "header": [
+              {
+                "key": "Content-Type",
+                "value": "application/json"
+              }
+            ],
+            "url": {
+              "raw": "http://127.0.0.1:8168/api/v6_6/categories/classification/coverage",
+              "protocol": "http",
+              "host": [
+                "127",
+                "0",
+                "0",
+                "1"
+              ],
+              "port": "8168",
+              "path": [
+                "api",
+                "v6_6",
+                "categories",
+                "classification",
+                "coverage"
+              ]
+            }
+          }
+        },
+        {
+          "name": "V6.6 Evidence Search (RAG)",
+          "request": {
+            "method": "POST",
+            "header": [
+              {
+                "key": "Content-Type",
+                "value": "application/json"
+              }
+            ],
+            "url": {
+              "raw": "http://127.0.0.1:8168/api/v6_6/evidence/search",
+              "protocol": "http",
+              "host": [
+                "127",
+                "0",
+                "0",
+                "1"
+              ],
+              "port": "8168",
+              "path": [
+                "api",
+                "v6_6",
+                "evidence",
+                "search"
+              ]
+            },
+            "body": {
+              "mode": "raw",
+              "raw": "{\n  \"query\": \"ប្រាក់បម្រុង emergency reserve\",\n  \"mode\": \"reranked\",\n  \"k\": 5\n}"
+            }
+          }
+        },
+        {
+          "name": "V6.6 Models Audit",
+          "request": {
+            "method": "GET",
+            "header": [
+              {
+                "key": "Content-Type",
+                "value": "application/json"
+              }
+            ],
+            "url": {
+              "raw": "http://127.0.0.1:8168/api/v6_6/models",
+              "protocol": "http",
+              "host": [
+                "127",
+                "0",
+                "0",
+                "1"
+              ],
+              "port": "8168",
+              "path": [
+                "api",
+                "v6_6",
+                "models"
+              ]
+            }
+          }
+        },
+        {
+          "name": "V6.6 System Status",
+          "request": {
+            "method": "GET",
+            "header": [
+              {
+                "key": "Content-Type",
+                "value": "application/json"
+              }
+            ],
+            "url": {
+              "raw": "http://127.0.0.1:8168/api/v6_6/system/status",
+              "protocol": "http",
+              "host": [
+                "127",
+                "0",
+                "0",
+                "1"
+              ],
+              "port": "8168",
+              "path": [
+                "api",
+                "v6_6",
+                "system",
+                "status"
+              ]
+            }
+          }
+        }
+      ]
+    },
+    {
+      "name": "SmartRobor V7",
+      "item": [
+        {
+          "name": "V7 Health",
+          "request": {
+            "method": "GET",
+            "header": [
+              {
+                "key": "Content-Type",
+                "value": "application/json"
+              }
+            ],
+            "url": {
+              "raw": "http://127.0.0.1:8169/api/v7/health",
+              "protocol": "http",
+              "host": [
+                "127",
+                "0",
+                "0",
+                "1"
+              ],
+              "port": "8169",
+              "path": [
+                "api",
+                "v7",
+                "health"
+              ]
+            }
+          }
+        },
+        {
+          "name": "V7 System Status",
+          "request": {
+            "method": "GET",
+            "header": [
+              {
+                "key": "Content-Type",
+                "value": "application/json"
+              }
+            ],
+            "url": {
+              "raw": "http://127.0.0.1:8169/api/v7/system/status",
+              "protocol": "http",
+              "host": [
+                "127",
+                "0",
+                "0",
+                "1"
+              ],
+              "port": "8169",
+              "path": [
+                "api",
+                "v7",
+                "system",
+                "status"
+              ]
+            }
+          }
+        },
+        {
+          "name": "V7 Issue Signed Session Token",
+          "request": {
+            "method": "POST",
+            "header": [
+              {
+                "key": "Content-Type",
+                "value": "application/json"
+              }
+            ],
+            "url": {
+              "raw": "http://127.0.0.1:8169/api/v7/auth/session",
+              "protocol": "http",
+              "host": [
+                "127",
+                "0",
+                "0",
+                "1"
+              ],
+              "port": "8169",
+              "path": [
+                "api",
+                "v7",
+                "auth",
+                "session"
+              ]
+            }
+          }
+        },
+        {
+          "name": "V7 List Projects",
+          "request": {
+            "method": "GET",
+            "header": [
+              {
+                "key": "Content-Type",
+                "value": "application/json"
+              }
+            ],
+            "url": {
+              "raw": "http://127.0.0.1:8169/api/v7/projects",
+              "protocol": "http",
+              "host": [
+                "127",
+                "0",
+                "0",
+                "1"
+              ],
+              "port": "8169",
+              "path": [
+                "api",
+                "v7",
+                "projects"
+              ]
+            }
+          }
+        },
+        {
+          "name": "V7 Create Coffee Shop Project",
+          "request": {
+            "method": "POST",
+            "header": [
+              {
+                "key": "Content-Type",
+                "value": "application/json"
+              }
+            ],
+            "url": {
+              "raw": "http://127.0.0.1:8169/api/v7/projects",
+              "protocol": "http",
+              "host": [
+                "127",
+                "0",
+                "0",
+                "1"
+              ],
+              "port": "8169",
+              "path": [
+                "api",
+                "v7",
+                "projects"
+              ]
+            },
+            "body": {
+              "mode": "raw",
+              "raw": "{\n  \"project_name\": \"Battambang Coffee Plan\",\n  \"business_name\": \"Sangker Specialty Coffee\",\n  \"business_category\": \"cafe\",\n  \"province\": \"Battambang\",\n  \"investment_budget\": 5000,\n  \"emergency_reserve\": 1000,\n  \"currency\": \"USD\",\n  \"available_premises\": \"rent\",\n  \"apply_simulated_template\": true\n}"
+            }
+          }
+        },
+        {
+          "name": "V7 Generate 17-Section Plan",
+          "request": {
+            "method": "POST",
+            "header": [
+              {
+                "key": "Content-Type",
+                "value": "application/json"
+              }
+            ],
+            "url": {
+              "raw": "http://127.0.0.1:8169/api/v7/projects/{{project_id}}/generate",
+              "protocol": "http",
+              "host": [
+                "127",
+                "0",
+                "0",
+                "1"
+              ],
+              "port": "8169",
+              "path": [
+                "api",
+                "v7",
+                "projects",
+                "{{project_id}}",
+                "generate"
+              ]
+            },
+            "body": {
+              "mode": "raw",
+              "raw": "{\n  \"language\": \"en\",\n  \"use_llm\": false\n}"
+            }
+          }
+        },
+        {
+          "name": "V7 AI Editor Command",
+          "request": {
+            "method": "POST",
+            "header": [
+              {
+                "key": "Content-Type",
+                "value": "application/json"
+              }
+            ],
+            "url": {
+              "raw": "http://127.0.0.1:8169/api/v7/projects/{{project_id}}/edit-with-ai",
+              "protocol": "http",
+              "host": [
+                "127",
+                "0",
+                "0",
+                "1"
+              ],
+              "port": "8169",
+              "path": [
+                "api",
+                "v7",
+                "projects",
+                "{{project_id}}",
+                "edit-with-ai"
+              ]
+            },
+            "body": {
+              "mode": "raw",
+              "raw": "{\n  \"instruction\": \"Change my investment budget to $8,000\"\n}"
+            }
+          }
+        },
+        {
+          "name": "V7 Get Canvas",
+          "request": {
+            "method": "GET",
+            "header": [
+              {
+                "key": "Content-Type",
+                "value": "application/json"
+              }
+            ],
+            "url": {
+              "raw": "http://127.0.0.1:8169/api/v7/projects/{{project_id}}/canvas",
+              "protocol": "http",
+              "host": [
+                "127",
+                "0",
+                "0",
+                "1"
+              ],
+              "port": "8169",
+              "path": [
+                "api",
+                "v7",
+                "projects",
+                "{{project_id}}",
+                "canvas"
+              ]
+            }
+          }
+        },
+        {
+          "name": "V7 Get SWOT",
+          "request": {
+            "method": "GET",
+            "header": [
+              {
+                "key": "Content-Type",
+                "value": "application/json"
+              }
+            ],
+            "url": {
+              "raw": "http://127.0.0.1:8169/api/v7/projects/{{project_id}}/swot",
+              "protocol": "http",
+              "host": [
+                "127",
+                "0",
+                "0",
+                "1"
+              ],
+              "port": "8169",
+              "path": [
+                "api",
+                "v7",
+                "projects",
+                "{{project_id}}",
+                "swot"
+              ]
+            }
+          }
+        },
+        {
+          "name": "V7 Financial Projection",
+          "request": {
+            "method": "POST",
+            "header": [
+              {
+                "key": "Content-Type",
+                "value": "application/json"
+              }
+            ],
+            "url": {
+              "raw": "http://127.0.0.1:8169/api/v7/projects/{{project_id}}/financial-projection",
+              "protocol": "http",
+              "host": [
+                "127",
+                "0",
+                "0",
+                "1"
+              ],
+              "port": "8169",
+              "path": [
+                "api",
+                "v7",
+                "projects",
+                "{{project_id}}",
+                "financial-projection"
+              ]
+            }
+          }
+        },
+        {
+          "name": "V7 Stress Test",
+          "request": {
+            "method": "POST",
+            "header": [
+              {
+                "key": "Content-Type",
+                "value": "application/json"
+              }
+            ],
+            "url": {
+              "raw": "http://127.0.0.1:8169/api/v7/projects/{{project_id}}/stress-test",
+              "protocol": "http",
+              "host": [
+                "127",
+                "0",
+                "0",
+                "1"
+              ],
+              "port": "8169",
+              "path": [
+                "api",
+                "v7",
+                "projects",
+                "{{project_id}}",
+                "stress-test"
+              ]
+            }
+          }
+        },
+        {
+          "name": "V7 Roadmap",
+          "request": {
+            "method": "GET",
+            "header": [
+              {
+                "key": "Content-Type",
+                "value": "application/json"
+              }
+            ],
+            "url": {
+              "raw": "http://127.0.0.1:8169/api/v7/projects/{{project_id}}/roadmap",
+              "protocol": "http",
+              "host": [
+                "127",
+                "0",
+                "0",
+                "1"
+              ],
+              "port": "8169",
+              "path": [
+                "api",
+                "v7",
+                "projects",
+                "{{project_id}}",
+                "roadmap"
+              ]
+            }
+          }
+        },
+        {
+          "name": "V7 Export PDF (Khmer)",
+          "request": {
+            "method": "POST",
+            "header": [
+              {
+                "key": "Content-Type",
+                "value": "application/json"
+              }
+            ],
+            "url": {
+              "raw": "http://127.0.0.1:8169/api/v7/projects/{{project_id}}/export/pdf",
+              "protocol": "http",
+              "host": [
+                "127",
+                "0",
+                "0",
+                "1"
+              ],
+              "port": "8169",
+              "path": [
+                "api",
+                "v7",
+                "projects",
+                "{{project_id}}",
+                "export",
+                "pdf"
+              ]
+            },
+            "body": {
+              "mode": "raw",
+              "raw": "{\n  \"language\": \"km\"\n}"
+            }
+          }
+        },
+        {
+          "name": "V7 Export DOCX (Khmer)",
+          "request": {
+            "method": "POST",
+            "header": [
+              {
+                "key": "Content-Type",
+                "value": "application/json"
+              }
+            ],
+            "url": {
+              "raw": "http://127.0.0.1:8169/api/v7/projects/{{project_id}}/export/docx",
+              "protocol": "http",
+              "host": [
+                "127",
+                "0",
+                "0",
+                "1"
+              ],
+              "port": "8169",
+              "path": [
+                "api",
+                "v7",
+                "projects",
+                "{{project_id}}",
+                "export",
+                "docx"
+              ]
+            },
+            "body": {
+              "mode": "raw",
+              "raw": "{\n  \"language\": \"km\"\n}"
+            }
+          }
+        },
+        {
+          "name": "V7 Export 13-Sheet Excel",
+          "request": {
+            "method": "POST",
+            "header": [
+              {
+                "key": "Content-Type",
+                "value": "application/json"
+              }
+            ],
+            "url": {
+              "raw": "http://127.0.0.1:8169/api/v7/projects/{{project_id}}/export/xlsx",
+              "protocol": "http",
+              "host": [
+                "127",
+                "0",
+                "0",
+                "1"
+              ],
+              "port": "8169",
+              "path": [
+                "api",
+                "v7",
+                "projects",
+                "{{project_id}}",
+                "export",
+                "xlsx"
+              ]
+            }
+          }
+        },
+        {
+          "name": "V7 Export BMC PNG",
+          "request": {
+            "method": "POST",
+            "header": [
+              {
+                "key": "Content-Type",
+                "value": "application/json"
+              }
+            ],
+            "url": {
+              "raw": "http://127.0.0.1:8169/api/v7/projects/{{project_id}}/export/canvas",
+              "protocol": "http",
+              "host": [
+                "127",
+                "0",
+                "0",
+                "1"
+              ],
+              "port": "8169",
+              "path": [
+                "api",
+                "v7",
+                "projects",
+                "{{project_id}}",
+                "export",
+                "canvas"
+              ]
+            },
+            "body": {
+              "mode": "raw",
+              "raw": "{\n  \"canvas_format\": \"png\",\n  \"language\": \"km\"\n}"
+            }
+          }
+        },
+        {
+          "name": "V7 Export JSON",
+          "request": {
+            "method": "POST",
+            "header": [
+              {
+                "key": "Content-Type",
+                "value": "application/json"
+              }
+            ],
+            "url": {
+              "raw": "http://127.0.0.1:8169/api/v7/projects/{{project_id}}/export/json",
+              "protocol": "http",
+              "host": [
+                "127",
+                "0",
+                "0",
+                "1"
+              ],
+              "port": "8169",
+              "path": [
+                "api",
+                "v7",
+                "projects",
+                "{{project_id}}",
+                "export",
+                "json"
+              ]
+            }
+          }
+        }
+      ]
+    },
+    {
+      "name": "V7.1 — AI Quality, Background Jobs, Quality Score & Alternatives",
+      "item": [
+        {
+          "name": "GET V7.1 Health",
+          "request": {
+            "method": "GET",
+            "url": "{{baseUrl}}/api/v7_1/health"
+          }
+        },
+        {
+          "name": "GET V7.1 Hardware & Ollama Telemetry",
+          "request": {
+            "method": "GET",
+            "url": "{{baseUrl}}/api/v7_1/system/telemetry"
+          }
+        },
+        {
+          "name": "GET V7.1 Khmer Business Glossary",
+          "request": {
+            "method": "GET",
+            "url": "{{baseUrl}}/api/v7_1/khmer/glossary"
+          }
+        },
+        {
+          "name": "POST V7.1 Recommend With Structured Alternatives",
+          "request": {
+            "method": "POST",
+            "header": [
+              {
+                "key": "Content-Type",
+                "value": "application/json"
+              }
+            ],
+            "body": {
+              "mode": "raw",
+              "raw": "{\n  \"profile\": {\n    \"investment_budget\": 1000,\n    \"emergency_reserve\": 1000,\n    \"currency\": \"USD\",\n    \"province\": \"Battambang\"\n  },\n  \"top_n\": 3\n}"
+            },
+            "url": "{{baseUrl}}/api/v7_1/recommend"
+          }
+        },
+        {
+          "name": "POST V7.1 Start Background Generation Job",
+          "request": {
+            "method": "POST",
+            "header": [
+              {
+                "key": "Content-Type",
+                "value": "application/json"
+              },
+              {
+                "key": "X-V7-Token",
+                "value": "{{v7Token}}"
+              }
+            ],
+            "body": {
+              "mode": "raw",
+              "raw": "{\n  \"language\": \"km\",\n  \"use_llm\": true\n}"
+            },
+            "url": "{{baseUrl}}/api/v7_1/projects/{{projectId}}/jobs/generate"
+          }
+        },
+        {
+          "name": "GET V7.1 Poll Job Status",
+          "request": {
+            "method": "GET",
+            "header": [
+              {
+                "key": "X-V7-Token",
+                "value": "{{v7Token}}"
+              }
+            ],
+            "url": "{{baseUrl}}/api/v7_1/jobs/{{jobId}}"
+          }
+        },
+        {
+          "name": "POST V7.1 Cancel Job",
+          "request": {
+            "method": "POST",
+            "header": [
+              {
+                "key": "X-V7-Token",
+                "value": "{{v7Token}}"
+              }
+            ],
+            "url": "{{baseUrl}}/api/v7_1/jobs/{{jobId}}/cancel"
+          }
+        },
+        {
+          "name": "GET V7.1 Business Plan Quality Score",
+          "request": {
+            "method": "GET",
+            "header": [
+              {
+                "key": "X-V7-Token",
+                "value": "{{v7Token}}"
+              }
+            ],
+            "url": "{{baseUrl}}/api/v7_1/projects/{{projectId}}/quality-score"
+          }
+        },
+        {
+          "name": "POST V7.1 Export SWOT PNG",
+          "request": {
+            "method": "POST",
+            "header": [
+              {
+                "key": "Content-Type",
+                "value": "application/json"
+              },
+              {
+                "key": "X-V7-Token",
+                "value": "{{v7Token}}"
+              }
+            ],
+            "body": {
+              "mode": "raw",
+              "raw": "{\n  \"language\": \"en\"\n}"
+            },
+            "url": "{{baseUrl}}/api/v7_1/projects/{{projectId}}/export/swot"
+          }
+        }
+      ]
+    }
+  ]
+}

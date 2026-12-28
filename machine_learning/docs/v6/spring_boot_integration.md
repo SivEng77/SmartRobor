@@ -1,0 +1,5 @@
+# Spring Boot Integration
+
+Authenticate the principal in Spring Boot. Strip any inbound X-V6-Identity and browser cookies at the proxy. Supply an opaque stable account subject without dots, a Unix expiry no more than 300 seconds ahead, and a lowercase hexadecimal HMAC-SHA256 of subject.expiry using a private V6_GATEWAY_SECRET of at least 32 characters. Send X-V6-Identity as subject.expiry.signature. Use TLS, short expiries and the existing service bearer. Never embed either secret in Flutter. A plain user_id is never an identity.
+
+Implement src.v6.memory.Repository with parameterized PostgreSQL queries against a table such as CREATE TABLE memory(owner text PRIMARY KEY, payload jsonb NOT NULL). Use the derived owner key for every read, upsert and delete. Replace the local store binding and coordinate concurrent writes with database transactions and version checks. The current process locks and session cache are local to one worker. Gateway signatures were tested with synthetic identities. A deployed Spring application and PostgreSQL instance were outside this checkout.

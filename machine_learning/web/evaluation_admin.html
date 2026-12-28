@@ -1,0 +1,336 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>SmartRobor AI V7.7.2 — Researcher Administration</title>
+  <link rel="icon" href="/ui-static/assets/logo.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="/ui-static/css/eval_v77.css">
+</head>
+<body>
+  <header class="eval-header">
+    <div class="eval-header-inner">
+      <div class="brand-group">
+        <img src="/ui-static/assets/logo.svg" alt="SmartRobor AI Logo">
+        <div>
+          <h1 class="brand-title">SmartRobor AI V7.7.2 — Researcher Administration</h1>
+          <p class="brand-sub">Study Governance, Participant Monitoring, Statistical Analysis &amp; Academic Exports</p>
+        </div>
+      </div>
+      <div class="header-controls">
+        <span class="mode-badge mode-TEST" id="adm-active-mode-badge">ACTIVE: -</span>
+        <a class="nav-link-btn" href="/evaluation">Participant Portal</a>
+        <a class="nav-link-btn" href="/ui">Main UI</a>
+      </div>
+    </div>
+  </header>
+
+  <main class="eval-container">
+    <!-- Auth Card (in-memory token only; zero localStorage secrets) -->
+    <section class="card" id="adm-login-card">
+      <h2>Researcher Authentication</h2>
+      <p style="color:var(--muted);font-size:0.9rem;">
+        Sign in using the token configured in <code>SMARTROBOR_EVAL_ADMIN_TOKEN</code>. Administrative credentials are kept only in volatile page memory and never saved to <code>localStorage</code>.
+      </p>
+      <div class="grid-2">
+        <div class="field">
+          <label for="adm-token-input">Researcher Admin Token</label>
+          <input type="password" id="adm-token-input" placeholder="Enter SMARTROBOR_EVAL_ADMIN_TOKEN...">
+        </div>
+        <div class="field" style="display:flex;align-items:flex-end;">
+          <button type="button" class="btn btn-primary" id="btn-adm-login">Sign In &amp; Load Dashboard</button>
+        </div>
+      </div>
+      <div id="adm-auth-msg" class="alert hidden"></div>
+    </section>
+
+    <!-- Protected 7-Section Researcher Workspace -->
+    <section id="adm-dashboard" class="hidden">
+      <div class="card" style="padding:14px 18px;">
+        <div style="display:flex;flex-wrap:wrap;justify-content:space-between;align-items:center;gap:10px;">
+          <div style="display:flex;flex-wrap:wrap;gap:8px;align-items:center;">
+            <label for="adm-view-mode" style="font-weight:700;font-size:0.88rem;">Analyze Mode:</label>
+            <select id="adm-view-mode" style="width:auto;">
+              <option value="REAL">REAL (Thesis Study)</option>
+              <option value="PILOT">PILOT</option>
+              <option value="TEST">TEST (Verification)</option>
+            </select>
+            <button type="button" class="btn btn-primary btn-sm" id="btn-adm-apply-filters">Apply Filters</button>
+            <button type="button" class="btn btn-secondary btn-sm" id="btn-adm-clear-filters">Reset Filters</button>
+            <button type="button" class="btn btn-secondary btn-sm" id="btn-adm-refresh">Refresh</button>
+            <button type="button" class="btn btn-secondary btn-sm" id="btn-adm-logout">Lock Session</button>
+          </div>
+          <span class="code-pill" id="adm-meta-pill">Version: 7.7.2</span>
+        </div>
+        <div class="filter-grid">
+          <div class="field" style="margin-bottom:0;">
+            <label for="adm-filter-qver" style="font-size:0.78rem;">Questionnaire Version</label>
+            <select id="adm-filter-qver">
+              <option value="">All Versions</option>
+              <option value="V7.7.2-Q3">V7.7.2-Q3</option>
+              <option value="V7.7.1-Q2">V7.7.1-Q2</option>
+              <option value="V7.7.0-Q1">V7.7.0-Q1</option>
+            </select>
+          </div>
+          <div class="field" style="margin-bottom:0;">
+            <label for="adm-filter-group" style="font-size:0.78rem;">Participant Group</label>
+            <select id="adm-filter-group">
+              <option value="">All Groups</option>
+              <option value="university_student">University Student</option>
+              <option value="potential_entrepreneur">Potential Entrepreneur</option>
+              <option value="existing_business_owner">Existing Business Owner</option>
+              <option value="business_financial_expert">Business &amp; Financial Expert</option>
+              <option value="it_ai_specialist">IT / AI Specialist</option>
+              <option value="khmer_language_reviewer">Khmer Language Reviewer</option>
+              <option value="other">Other</option>
+              <option value="prefer_not_to_say">Prefer not to say</option>
+            </select>
+          </div>
+          <div class="field" style="margin-bottom:0;">
+            <label for="adm-filter-scenario" style="font-size:0.78rem;">Scenario Code</label>
+            <select id="adm-filter-scenario">
+              <option value="">All Scenarios</option>
+              <option value="SCENARIO_01">SCENARIO_01</option>
+              <option value="SCENARIO_02">SCENARIO_02</option>
+              <option value="SCENARIO_03">SCENARIO_03</option>
+              <option value="SCENARIO_04">SCENARIO_04</option>
+              <option value="SCENARIO_05">SCENARIO_05</option>
+              <option value="SCENARIO_06">SCENARIO_06</option>
+              <option value="SCENARIO_07">SCENARIO_07</option>
+              <option value="SCENARIO_08">SCENARIO_08</option>
+              <option value="SCENARIO_09">SCENARIO_09</option>
+              <option value="SCENARIO_10">SCENARIO_10</option>
+              <option value="SCENARIO_11">SCENARIO_11</option>
+              <option value="SCENARIO_12">SCENARIO_12</option>
+            </select>
+          </div>
+          <div class="field" style="margin-bottom:0;">
+            <label for="adm-filter-status" style="font-size:0.78rem;">Completion Status (Participants)</label>
+            <select id="adm-filter-status">
+              <option value="">All Statuses</option>
+              <option value="SUBMITTED">SUBMITTED</option>
+              <option value="ACTIVE">ACTIVE (In Progress)</option>
+              <option value="WITHDRAWN">WITHDRAWN</option>
+              <option value="DECLINED">DECLINED</option>
+            </select>
+          </div>
+          <div class="field" style="margin-bottom:0;">
+            <label for="adm-filter-from" style="font-size:0.78rem;">Date From (YYYY-MM-DD)</label>
+            <input type="text" id="adm-filter-from" placeholder="YYYY-MM-DD">
+          </div>
+          <div class="field" style="margin-bottom:0;">
+            <label for="adm-filter-to" style="font-size:0.78rem;">Date To (YYYY-MM-DD)</label>
+            <input type="text" id="adm-filter-to" placeholder="YYYY-MM-DD">
+          </div>
+        </div>
+      </div>
+
+      <nav class="top-tabs" aria-label="Researcher admin sections">
+        <button type="button" class="tab-btn active" data-adm-tab="overview">1. Overview</button>
+        <button type="button" class="tab-btn" data-adm-tab="participants">2. Participants</button>
+        <button type="button" class="tab-btn" data-adm-tab="questionnaire">3. Questionnaire Analysis</button>
+        <button type="button" class="tab-btn" data-adm-tab="ai-quality">4. AI Quality Analysis</button>
+        <button type="button" class="tab-btn" data-adm-tab="feedback">5. Open Feedback</button>
+        <button type="button" class="tab-btn" data-adm-tab="exports">6. Export Center</button>
+        <button type="button" class="tab-btn" data-adm-tab="settings">7. Study Settings</button>
+      </nav>
+
+      <!-- TAB 1: OVERVIEW -->
+      <div class="admin-panel active" id="adm-tab-overview">
+        <div class="card">
+          <h2>Study Overview &amp; Participation Metrics</h2>
+          <div class="grid-4">
+            <div class="kpi-box"><div class="kpi-label">Active Mode</div><div class="kpi-value" id="ov-active-mode">-</div></div>
+            <div class="kpi-box"><div class="kpi-label">Approval Status</div><div class="kpi-value" id="ov-approval" style="font-size:0.9rem;">-</div></div>
+            <div class="kpi-box"><div class="kpi-label">Questionnaire Ver.</div><div class="kpi-value" id="ov-qver" style="font-size:1rem;">-</div></div>
+            <div class="kpi-box"><div class="kpi-label">Statistical State</div><div class="kpi-value" id="ov-state" style="font-size:1rem;">-</div></div>
+            <div class="kpi-box"><div class="kpi-label">Total Participants</div><div class="kpi-value" id="ov-total">0</div></div>
+            <div class="kpi-box"><div class="kpi-label">Consented</div><div class="kpi-value" id="ov-consented">0</div></div>
+            <div class="kpi-box"><div class="kpi-label">Completed</div><div class="kpi-value" id="ov-completed">0</div></div>
+            <div class="kpi-box"><div class="kpi-label">Incomplete / Withdrawn</div><div class="kpi-value" id="ov-inc-wdr">0 / 0</div></div>
+          </div>
+          <div class="grid-4" style="margin-top:12px;">
+            <div class="kpi-box"><div class="kpi-label">REAL Submitted</div><div class="kpi-value" id="kpi-real-sub">0</div></div>
+            <div class="kpi-box"><div class="kpi-label">PILOT Submitted</div><div class="kpi-value" id="kpi-pilot-sub">0</div></div>
+            <div class="kpi-box"><div class="kpi-label">TEST Submitted</div><div class="kpi-value" id="kpi-test-sub">0</div></div>
+            <div class="kpi-box"><div class="kpi-label">Completion % · Avg Dur</div><div class="kpi-value" id="ov-pct-dur" style="font-size:1rem;">0% · N/A</div></div>
+          </div>
+          <div class="grid-4" style="margin-top:12px;">
+            <div class="kpi-box"><div class="kpi-label">Valid Numerical Ratings</div><div class="kpi-value" id="ov-valid-num">0</div></div>
+            <div class="kpi-box"><div class="kpi-label">Explicit NA Count</div><div class="kpi-value" id="ov-na-num">0</div></div>
+            <div class="kpi-box"><div class="kpi-label">Missing / Unanswered</div><div class="kpi-value" id="ov-unans-num">0</div></div>
+            <div class="kpi-box"><div class="kpi-label">Valid Response Rate</div><div class="kpi-value" id="ov-valid-pct">N/A</div></div>
+          </div>
+          <div id="adm-status-banner" class="alert alert-info" style="margin-top:12px;"></div>
+          <h3>Participant Groups (Small-Cell Suppressed k &lt; 5)</h3>
+          <div id="adm-demo-box" style="font-size:0.9rem;"></div>
+        </div>
+      </div>
+
+      <!-- TAB 2: PARTICIPANT MANAGEMENT -->
+      <div class="admin-panel" id="adm-tab-participants">
+        <div class="card">
+          <h2>Pseudonymous Participant Management</h2>
+          <p style="color:var(--muted);font-size:0.86rem;">
+            Private withdrawal codes and resume credentials are never stored in plaintext and never exposed here.
+          </p>
+          <div class="table-wrap">
+            <table class="data-table">
+              <thead>
+                <tr>
+                  <th>Participant ID</th><th>Category</th><th>Mode</th><th>Status</th><th>Consent</th>
+                  <th>Assigned Scenarios</th><th>Started</th><th>Completed</th><th>Withdrawn</th>
+                </tr>
+              </thead>
+              <tbody id="adm-participants-tbody"></tbody>
+            </table>
+          </div>
+        </div>
+      </div>
+
+      <!-- TAB 3: QUESTIONNAIRE ANALYSIS -->
+      <div class="admin-panel" id="adm-tab-questionnaire">
+        <div class="card">
+          <h2>Construct Summary &amp; Per-Construct Cronbach's Alpha</h2>
+          <div class="table-wrap">
+            <table class="data-table">
+              <thead>
+                <tr><th>Construct</th><th>Title</th><th>State</th><th>Valid N</th><th>Missing/NA</th><th>Mean</th><th>Median</th><th>SD</th><th>IQR</th><th>95% CI</th><th>Cronbach's α</th></tr>
+              </thead>
+              <tbody id="adm-construct-tbody"></tbody>
+            </table>
+          </div>
+        </div>
+      </div>
+
+      <!-- TAB 4: AI QUALITY ANALYSIS -->
+      <div class="admin-panel" id="adm-tab-ai-quality">
+        <div class="card">
+          <h2>AI Quality, Task Usability, Blinded Expert IR &amp; Khmer Review</h2>
+          <div id="adm-ai-quality-box" style="font-size:0.92rem;"></div>
+          <hr style="border:none;border-top:1px solid var(--border);margin:14px 0;">
+          <div id="adm-expert-box" style="font-size:0.92rem;"></div>
+          <hr style="border:none;border-top:1px solid var(--border);margin:14px 0;">
+          <div id="adm-khmer-box" style="font-size:0.92rem;"></div>
+        </div>
+      </div>
+
+      <!-- TAB 5: OPEN FEEDBACK -->
+      <div class="admin-panel" id="adm-tab-feedback">
+        <div class="card">
+          <h2>PII-Scrubbed Qualitative Feedback &amp; Optional Coding</h2>
+          <div class="grid-3">
+            <div class="field">
+              <label for="fb-search">Search Feedback</label>
+              <input type="text" id="fb-search" placeholder="Keyword or code tag...">
+            </div>
+            <div class="field">
+              <label for="fb-filter-q">Question Filter</label>
+              <select id="fb-filter-q">
+                <option value="">All Questions</option>
+                <option value="FB1">FB1 - Most Helpful</option>
+                <option value="FB2">FB2 - Unclear / Difficult</option>
+                <option value="FB3">FB3 - Unrealistic Recs</option>
+                <option value="FB4">FB4 - Khmer / Currency Issues</option>
+                <option value="FB5">FB5 - Improvements / Tech Issues</option>
+                <option value="FB6">FB6 - Additional Comments</option>
+              </select>
+            </div>
+            <div class="field" style="display:flex;align-items:flex-end;">
+              <button type="button" class="btn btn-primary btn-sm" id="btn-fb-filter">Apply Filter</button>
+            </div>
+          </div>
+          <div class="table-wrap">
+            <table class="data-table">
+              <thead>
+                <tr><th>Participant</th><th>Group</th><th>Q</th><th>Feedback (PII Scrubbed)</th><th>Researcher Code Tag</th><th>Recorded</th></tr>
+              </thead>
+              <tbody id="adm-feedback-tbody"></tbody>
+            </table>
+          </div>
+        </div>
+      </div>
+
+      <!-- TAB 6: EXPORT CENTER -->
+      <div class="admin-panel" id="adm-tab-exports">
+        <div class="card">
+          <h2>Academic Export Center</h2>
+          <p style="color:var(--muted);font-size:0.88rem;">
+            Exports strictly filter the selected <strong>Analyze Mode</strong> above and stamp every file with evaluation mode, questionnaire version, and study metadata. Zero withdrawal secrets or resume tokens are ever exported.
+          </p>
+          <div class="btn-row">
+            <button type="button" class="btn btn-primary" data-export="xlsx">14-Sheet Excel (.xlsx)</button>
+            <button type="button" class="btn btn-primary" data-export="csv">CSV Dataset (.csv)</button>
+            <button type="button" class="btn btn-secondary" data-export="spss">SPSS Bundle (.zip)</button>
+            <button type="button" class="btn btn-secondary" data-export="json">JSON Archive (.json)</button>
+            <button type="button" class="btn btn-secondary" data-export="pdf">A4 PDF Report (.pdf)</button>
+            <button type="button" class="btn btn-secondary" id="btn-adm-charts">Generate 300-DPI PNG + SVG Figures</button>
+          </div>
+          <div id="adm-export-msg" class="alert hidden" style="margin-top:12px;"></div>
+        </div>
+      </div>
+
+      <!-- TAB 7: STUDY SETTINGS & RESEARCHER CONFIGURATION -->
+      <div class="admin-panel" id="adm-tab-settings">
+        <div class="card">
+          <h2>Researcher Configuration &amp; REAL-Mode Readiness Gate</h2>
+          <div id="cfg-readiness-banner" class="alert alert-warn"></div>
+          <div class="grid-2">
+            <div class="field"><label for="cfg-title-en">Research Title (English)</label><input type="text" id="cfg-title-en"></div>
+            <div class="field"><label for="cfg-title-km">Research Title (Khmer)</label><input type="text" id="cfg-title-km"></div>
+            <div class="field"><label for="cfg-researcher">Researcher Name(s)</label><input type="text" id="cfg-researcher"></div>
+            <div class="field"><label for="cfg-team">Research Team Members (Optional)</label><input type="text" id="cfg-team"></div>
+            <div class="field"><label for="cfg-university">University Name</label><input type="text" id="cfg-university"></div>
+            <div class="field"><label for="cfg-faculty">Faculty Name</label><input type="text" id="cfg-faculty"></div>
+            <div class="field"><label for="cfg-dept">Department</label><input type="text" id="cfg-dept"></div>
+            <div class="field"><label for="cfg-program">Academic Program</label><input type="text" id="cfg-program"></div>
+            <div class="field"><label for="cfg-supervisor">Thesis Supervisor</label><input type="text" id="cfg-supervisor"></div>
+            <div class="field"><label for="cfg-contact">Academic Contact Email</label><input type="text" id="cfg-contact"></div>
+            <div class="field"><label for="cfg-year">Academic Year</label><input type="text" id="cfg-year"></div>
+            <div class="field"><label for="cfg-ttl">Session Expiry (Hours)</label><input type="number" id="cfg-ttl" min="1" max="720" value="72"></div>
+            <div class="field">
+              <label for="cfg-approval">Study Approval Status</label>
+              <select id="cfg-approval">
+                <option value="PENDING_SUPERVISOR_REVIEW">PENDING_SUPERVISOR_REVIEW</option>
+                <option value="IN_REVIEW">IN_REVIEW</option>
+                <option value="APPROVED_BY_SUPERVISOR">APPROVED_BY_SUPERVISOR</option>
+                <option value="APPROVED_BY_ETHICS_AND_SUPERVISOR">APPROVED_BY_ETHICS_AND_SUPERVISOR</option>
+                <option value="APPROVED">APPROVED</option>
+              </select>
+            </div>
+            <div class="field"><label for="cfg-approval-ref">Approval Reference (When Applicable)</label><input type="text" id="cfg-approval-ref"></div>
+          </div>
+          <div class="field"><label for="cfg-retention">Data Retention Period</label><input type="text" id="cfg-retention"></div>
+          <div id="cfg-save-msg" class="alert hidden"></div>
+          <div class="btn-row"><button type="button" class="btn btn-primary" id="btn-save-config">Save Researcher Configuration</button></div>
+        </div>
+
+        <div class="card">
+          <h2>Evaluation Mode Governance (TEST / PILOT / REAL)</h2>
+          <p style="color:var(--muted);font-size:0.86rem;">
+            Switching modes never migrates or alters existing records. Activating <code>REAL</code> requires both exact confirmation phrase <code>ACTIVATE REAL</code> and 100% complete mandatory researcher configuration + approval above.
+          </p>
+          <div class="grid-3">
+            <div class="field">
+              <label for="adm-target-mode">Target Mode</label>
+              <select id="adm-target-mode"><option value="TEST">TEST</option><option value="PILOT">PILOT</option><option value="REAL">REAL</option></select>
+            </div>
+            <div class="field">
+              <label for="adm-confirm-phrase">Confirmation Phrase</label>
+              <input type="text" id="adm-confirm-phrase" placeholder="ACTIVATE PILOT">
+            </div>
+            <div class="field">
+              <label for="adm-mode-reason">Audit Reason</label>
+              <input type="text" id="adm-mode-reason" placeholder="Reason for mode change...">
+            </div>
+          </div>
+          <div id="adm-mode-msg" class="alert hidden"></div>
+          <button type="button" class="btn btn-primary" id="btn-adm-switch-mode">Apply Mode Change</button>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <script src="/ui-static/js/eval_admin.js"></script>
+</body>
+</html>

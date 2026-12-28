@@ -1,0 +1,13 @@
+case_id,budget_usd,skills,existing_equipment,premises,status,eligible_count,conditional_count,returned_count,top_3_ids,min_additional_capital_usd
+LB-01_Zero,0,,,home,NO_AFFORDABLE_BUSINESS,0,0,0,,75.0
+LB-02_50_Sales,50,sales,smartphone,home,NO_AFFORDABLE_BUSINESS,0,5,0,,25.0
+LB-03_100_NoEquip,100,,,home,RECOMMENDATIONS_AVAILABLE,5,0,5,commission_based_selling|printing_brokerage_service|cleaning_service_local,135.0
+LB-04_100_PhoneSales,100,sales,smartphone|internet,home,RECOMMENDATIONS_AVAILABLE,5,2,5,commission_based_selling|printing_brokerage_service|preorder_product_resale,5.0
+LB-05_300_VideoLaptop,300,video editing,laptop|internet,home,RECOMMENDATIONS_AVAILABLE,15,11,5,video_editing_service|online_tutoring_service|preorder_product_resale,20.0
+LB-06_300_NoEquip,300,sales,,rent,RECOMMENDATIONS_AVAILABLE,9,15,5,preorder_product_resale|personal_shopping_errands|homemade_snacks_drinks,20.0
+LB-07_300_CookKitchen,300,cooking,kitchen,home,RECOMMENDATIONS_AVAILABLE,12,12,5,homemade_snacks_drinks|preorder_food_service|printing_brokerage_service,19.0
+LB-08_300_AgriLand,300,agricultural,land,own,RECOMMENDATIONS_AVAILABLE,12,12,5,seedling_herb_cultivation|home_gardening_supplies|mushroom_cultivation,19.0
+LB-09_500_CafeReq,500,barista,,rent,RECOMMENDATIONS_AVAILABLE,16,12,5,homemade_snacks_drinks|translation_document_service|handmade_customized_gifts,605.0
+LB-10_500_ITLaptop,500,it,laptop|internet,home,RECOMMENDATIONS_AVAILABLE,19,11,5,computer_maintenance_cleaning|website_development_service|home_wifi_device_setup,570.0
+LB-11_1000_ITLaptop,1000,it,laptop|internet,home,RECOMMENDATIONS_AVAILABLE,23,12,5,computer_maintenance_cleaning|home_wifi_device_setup|website_development_service,1445.0
+LB-12_1000_AgriLand,1000,agricultural,land,own,RECOMMENDATIONS_AVAILABLE,18,17,5,home_gardening_supplies|mushroom_cultivation|seedling_herb_cultivation,1340.0

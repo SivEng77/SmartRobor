@@ -1,0 +1,7 @@
+﻿entity_group,tp,fp,fn,precision_pct,recall_pct,f1_pct
+investment_budget_numeric,298,4,0,98.68,100.0,99.33
+currency_recognition,263,0,0,100.0,100.0,100.0
+province_resolution,313,0,0,100.0,100.0,100.0
+emergency_reserve,2,0,0,100.0,100.0,100.0
+negation_exclusion,15,0,0,100.0,100.0,100.0
+missing_currency_clarification,45,0,0,100.0,100.0,100.0

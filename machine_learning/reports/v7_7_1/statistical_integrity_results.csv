@@ -1,0 +1,7 @@
+﻿check,expected,actual,status
+cronbach_alpha_independent_oracle,0.972549,0.9725,PASS
+cronbach_alpha_zero_variance_guard,INSUFFICIENT_DATA,INSUFFICIENT_DATA,PASS
+ndcg_at_5_independent_oracle,0.698534,0.698534,PASS
+weighted_kappa_perfect,1.0,1.0,PASS
+krippendorff_alpha_perfect,1.0,1.0,PASS
+descriptive_single_observation_sd_none,INSUFFICIENT_DATA,INSUFFICIENT_DATA,PASS

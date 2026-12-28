@@ -1,0 +1,7 @@
+# Research design
+
+This is a retrospective cross-sectional prediction study and a separate engineering evaluation. The hybrid design combines geographic indexing, deterministic screening and an evidence gate for model use. Only the offline experiments currently use ML. The estimand is ranking of reported last-month profit among interviewed informal enterprises with known status. See the [World Bank catalogue](https://microdata.worldbank.org/catalog/6414) for the city survey design.
+
+Reproduce legacy scores on their original training subset before inspecting the broader known-outcome cohort. Estimate fold means with equal fold weight. Compare models on identical splits within each cohort. Keep feature sets fixed before inspecting held-out-city results. All comparisons remain exploratory because the sample has been examined repeatedly. Do not reserve a newly shuffled fraction and call it independent.
+
+Run a second experiment on synthetic cost profiles with fixed coordinates, a reserve of USD 1,000 and a café preference. Vary usable capital and active weights. Profile constraints and sorting can be verified without knowing relevance. A future blinded study should freeze candidate lists and collect independent judgments across all categories. Split at entrepreneur level, adjudicate disagreements and evaluate once on a reserved cohort.

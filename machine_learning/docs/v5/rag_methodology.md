@@ -1,0 +1,4 @@
+# Retrieval protocol
+Normalize Unicode, split source text into short passages and deduplicate exact cleaned text by SHA-256. Long sentences use 700-character windows with 50 characters of overlap. BM25 uses lexical and character features for Khmer. E5 uses query and passage prefixes, normalized 384-dimensional embeddings and cosine search in local Qdrant. Both branches respect supplied metadata filters. Reciprocal rank fusion adds 1/(60 + rank) over up to 24 hits per branch. The cosine cutoff is 0.81. The chat knowledge path applies a second evidence check. Thresholds are heuristic.
+
+Keyword retrieval remains possible when hybrid vector retrieval fails. Inspect scores for the branch actually used. A named company query uses directory filters instead of embedding contact details. Returned IDs identify candidate context. Inspect the cited text and provenance before accepting any conclusion. See [the probe records](../../reports/v5/retrieval.json).

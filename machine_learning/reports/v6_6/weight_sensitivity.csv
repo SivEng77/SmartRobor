@@ -1,0 +1,5 @@
+variant,held_out_profiles,non_empty_results,top1_changes_vs_baseline,top1_stability_pct,mean_top1_score
+baseline_v66,150,62,0,100.0,74.55
+finance_heavy,150,62,6,96.0,77.71
+skills_hours_heavy,150,62,6,96.0,74.14
+location_context_heavy,150,62,3,98.0,74.38

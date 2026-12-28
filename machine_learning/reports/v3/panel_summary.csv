@@ -1,0 +1,4 @@
+,employees,employees,finance,finance,sales,sales,employees_next,employees_next,sales_next,sales_next,change,change,nominal_sales_change,nominal_sales_change
+,count,median,count,median,count,median,count,median,count,median,count,median,count,median
+2013-16,131,20.0,130,1.0,0,,131,17.0,131,1224000000.0,131,-3.0,0,
+2016-23,106,20.0,101,1.0,106,882000000.0,106,10.5,106,473058000.0,106,-1.0,106,-245700000.0

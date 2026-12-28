@@ -1,0 +1,3895 @@
+{
+  "openapi": "3.1.0",
+  "info": {
+    "title": "SmartRobor AI",
+    "description": "Cambodia Business Recommendation System",
+    "version": "5.1.0"
+  },
+  "paths": {
+    "/api/v5/health": {
+      "get": {
+        "tags": [
+          "SmartRobor V5"
+        ],
+        "summary": "Health",
+        "operationId": "health_api_v5_health_get",
+        "responses": {
+          "200": {
+            "description": "Successful Response",
+            "content": {
+              "application/json": {
+                "schema": {}
+              }
+            }
+          }
+        }
+      }
+    },
+    "/api/v5/models/status": {
+      "get": {
+        "tags": [
+          "SmartRobor V5"
+        ],
+        "summary": "Providers",
+        "operationId": "providers_api_v5_models_status_get",
+        "responses": {
+          "200": {
+            "description": "Successful Response",
+            "content": {
+              "application/json": {
+                "schema": {}
+              }
+            }
+          }
+        }
+      }
+    },
+    "/api/v5/providers": {
+      "get": {
+        "tags": [
+          "SmartRobor V5"
+        ],
+        "summary": "Providers",
+        "operationId": "providers_api_v5_providers_get",
+        "responses": {
+          "200": {
+            "description": "Successful Response",
+            "content": {
+              "application/json": {
+                "schema": {}
+              }
+            }
+          }
+        }
+      }
+    },
+    "/api/v5/knowledge/status": {
+      "get": {
+        "tags": [
+          "SmartRobor V5"
+        ],
+        "summary": "Status",
+        "operationId": "status_api_v5_knowledge_status_get",
+        "responses": {
+          "200": {
+            "description": "Successful Response",
+            "content": {
+              "application/json": {
+                "schema": {}
+              }
+            }
+          }
+        }
+      }
+    },
+    "/api/v5/system/info": {
+      "get": {
+        "tags": [
+          "SmartRobor V5"
+        ],
+        "summary": "System",
+        "operationId": "system_api_v5_system_info_get",
+        "responses": {
+          "200": {
+            "description": "Successful Response",
+            "content": {
+              "application/json": {
+                "schema": {}
+              }
+            }
+          }
+        }
+      }
+    },
+    "/api/v5/evaluation": {
+      "get": {
+        "tags": [
+          "SmartRobor V5"
+        ],
+        "summary": "Evaluation",
+        "operationId": "evaluation_api_v5_evaluation_get",
+        "responses": {
+          "200": {
+            "description": "Successful Response",
+            "content": {
+              "application/json": {
+                "schema": {}
+              }
+            }
+          }
+        }
+      }
+    },
+    "/api/v5/intent/extract": {
+      "post": {
+        "tags": [
+          "SmartRobor V5"
+        ],
+        "summary": "Intent",
+        "operationId": "intent_api_v5_intent_extract_post",
+        "requestBody": {
+          "content": {
+            "application/json": {
+              "schema": {
+                "$ref": "#/components/schemas/Chat"
+              }
+            }
+          },
+          "required": true
+        },
+        "responses": {
+          "200": {
+            "description": "Successful Response",
+            "content": {
+              "application/json": {
+                "schema": {}
+              }
+            }
+          },
+          "422": {
+            "description": "Validation Error",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/HTTPValidationError"
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "/api/v5/chat": {
+      "post": {
+        "tags": [
+          "SmartRobor V5"
+        ],
+        "summary": "Chat",
+        "operationId": "chat_api_v5_chat_post",
+        "requestBody": {
+          "content": {
+            "application/json": {
+              "schema": {
+                "$ref": "#/components/schemas/Chat"
+              }
+            }
+          },
+          "required": true
+        },
+        "responses": {
+          "200": {
+            "description": "Successful Response",
+            "content": {
+              "application/json": {
+                "schema": {}
+              }
+            }
+          },
+          "422": {
+            "description": "Validation Error",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/HTTPValidationError"
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "/api/v5/chat/stream": {
+      "post": {
+        "tags": [
+          "SmartRobor V5"
+        ],
+        "summary": "Stream",
+        "operationId": "stream_api_v5_chat_stream_post",
+        "requestBody": {
+          "content": {
+            "application/json": {
+              "schema": {
+                "$ref": "#/components/schemas/Chat"
+              }
+            }
+          },
+          "required": true
+        },
+        "responses": {
+          "200": {
+            "description": "Successful Response",
+            "content": {
+              "application/json": {
+                "schema": {}
+              }
+            }
+          },
+          "422": {
+            "description": "Validation Error",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/HTTPValidationError"
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "/api/v5/explain": {
+      "post": {
+        "tags": [
+          "SmartRobor V5"
+        ],
+        "summary": "Recommend",
+        "operationId": "recommend_api_v5_explain_post",
+        "requestBody": {
+          "content": {
+            "application/json": {
+              "schema": {
+                "$ref": "#/components/schemas/Ranking-Input"
+              }
+            }
+          },
+          "required": true
+        },
+        "responses": {
+          "200": {
+            "description": "Successful Response",
+            "content": {
+              "application/json": {
+                "schema": {}
+              }
+            }
+          },
+          "422": {
+            "description": "Validation Error",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/HTTPValidationError"
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "/api/v5/recommend": {
+      "post": {
+        "tags": [
+          "SmartRobor V5"
+        ],
+        "summary": "Recommend",
+        "operationId": "recommend_api_v5_recommend_post",
+        "requestBody": {
+          "content": {
+            "application/json": {
+              "schema": {
+                "$ref": "#/components/schemas/Ranking-Input"
+              }
+            }
+          },
+          "required": true
+        },
+        "responses": {
+          "200": {
+            "description": "Successful Response",
+            "content": {
+              "application/json": {
+                "schema": {}
+              }
+            }
+          },
+          "422": {
+            "description": "Validation Error",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/HTTPValidationError"
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "/api/v5/business/compare": {
+      "post": {
+        "tags": [
+          "SmartRobor V5"
+        ],
+        "summary": "Compare",
+        "operationId": "compare_api_v5_business_compare_post",
+        "requestBody": {
+          "content": {
+            "application/json": {
+              "schema": {
+                "$ref": "#/components/schemas/Comparison"
+              }
+            }
+          },
+          "required": true
+        },
+        "responses": {
+          "200": {
+            "description": "Successful Response",
+            "content": {
+              "application/json": {
+                "schema": {}
+              }
+            }
+          },
+          "422": {
+            "description": "Validation Error",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/HTTPValidationError"
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "/api/v5/business/search": {
+      "post": {
+        "tags": [
+          "SmartRobor V5"
+        ],
+        "summary": "Businesses",
+        "operationId": "businesses_api_v5_business_search_post",
+        "requestBody": {
+          "content": {
+            "application/json": {
+              "schema": {
+                "$ref": "#/components/schemas/Filters"
+              }
+            }
+          },
+          "required": true
+        },
+        "responses": {
+          "200": {
+            "description": "Successful Response",
+            "content": {
+              "application/json": {
+                "schema": {}
+              }
+            }
+          },
+          "422": {
+            "description": "Validation Error",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/HTTPValidationError"
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "/api/v5/suppliers/search": {
+      "post": {
+        "tags": [
+          "SmartRobor V5"
+        ],
+        "summary": "Suppliers",
+        "operationId": "suppliers_api_v5_suppliers_search_post",
+        "requestBody": {
+          "content": {
+            "application/json": {
+              "schema": {
+                "$ref": "#/components/schemas/Filters"
+              }
+            }
+          },
+          "required": true
+        },
+        "responses": {
+          "200": {
+            "description": "Successful Response",
+            "content": {
+              "application/json": {
+                "schema": {}
+              }
+            }
+          },
+          "422": {
+            "description": "Validation Error",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/HTTPValidationError"
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "/api/v5/knowledge/search": {
+      "post": {
+        "tags": [
+          "SmartRobor V5"
+        ],
+        "summary": "Knowledge",
+        "operationId": "knowledge_api_v5_knowledge_search_post",
+        "requestBody": {
+          "content": {
+            "application/json": {
+              "schema": {
+                "$ref": "#/components/schemas/Query"
+              }
+            }
+          },
+          "required": true
+        },
+        "responses": {
+          "200": {
+            "description": "Successful Response",
+            "content": {
+              "application/json": {
+                "schema": {}
+              }
+            }
+          },
+          "422": {
+            "description": "Validation Error",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/HTTPValidationError"
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "/api/v5/business-report": {
+      "post": {
+        "tags": [
+          "SmartRobor V5"
+        ],
+        "summary": "Report",
+        "operationId": "report_api_v5_business_report_post",
+        "requestBody": {
+          "content": {
+            "application/json": {
+              "schema": {
+                "$ref": "#/components/schemas/Report"
+              }
+            }
+          },
+          "required": true
+        },
+        "responses": {
+          "200": {
+            "description": "Successful Response",
+            "content": {
+              "application/json": {
+                "schema": {}
+              }
+            }
+          },
+          "422": {
+            "description": "Validation Error",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/HTTPValidationError"
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "/api/v5/admin/knowledge/reindex": {
+      "post": {
+        "tags": [
+          "SmartRobor V5"
+        ],
+        "summary": "Reindex",
+        "operationId": "reindex_api_v5_admin_knowledge_reindex_post",
+        "parameters": [
+          {
+            "name": "x-review-token",
+            "in": "header",
+            "required": false,
+            "schema": {
+              "type": "string",
+              "default": "",
+              "title": "X-Review-Token"
+            }
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "Successful Response",
+            "content": {
+              "application/json": {
+                "schema": {}
+              }
+            }
+          },
+          "422": {
+            "description": "Validation Error",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/HTTPValidationError"
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "/api/v5/admin/knowledge/refresh": {
+      "post": {
+        "tags": [
+          "SmartRobor V5"
+        ],
+        "summary": "Refresh",
+        "operationId": "refresh_api_v5_admin_knowledge_refresh_post",
+        "parameters": [
+          {
+            "name": "x-review-token",
+            "in": "header",
+            "required": false,
+            "schema": {
+              "type": "string",
+              "default": "",
+              "title": "X-Review-Token"
+            }
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "Successful Response",
+            "content": {
+              "application/json": {
+                "schema": {}
+              }
+            }
+          },
+          "422": {
+            "description": "Validation Error",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/HTTPValidationError"
+                }
+              }
+            }
+          }
+        }
+      }
+    }
+  },
+  "components": {
+    "schemas": {
+      "Analysis": {
+        "properties": {
+          "status": {
+            "type": "string",
+            "title": "Status",
+            "default": "success"
+          },
+          "engine_version": {
+            "type": "string",
+            "title": "Engine Version",
+            "default": "2.0.0"
+          },
+          "dataset_version": {
+            "type": "string",
+            "title": "Dataset Version",
+            "default": "v2-20261222"
+          },
+          "scenarios": {
+            "additionalProperties": {
+              "$ref": "#/components/schemas/FinancialResult"
+            },
+            "type": "object",
+            "title": "Scenarios"
+          },
+          "financial_source": {
+            "type": "string",
+            "title": "Financial Source"
+          }
+        },
+        "additionalProperties": true,
+        "type": "object",
+        "required": [
+          "scenarios",
+          "financial_source"
+        ],
+        "title": "Analysis"
+      },
+      "Categories": {
+        "properties": {
+          "status": {
+            "type": "string",
+            "title": "Status",
+            "default": "success"
+          },
+          "engine_version": {
+            "type": "string",
+            "title": "Engine Version",
+            "default": "2.0.0"
+          },
+          "dataset_version": {
+            "type": "string",
+            "title": "Dataset Version",
+            "default": "v2-20261222"
+          },
+          "categories": {
+            "items": {
+              "additionalProperties": {
+                "type": "string"
+              },
+              "type": "object"
+            },
+            "type": "array",
+            "title": "Categories"
+          }
+        },
+        "additionalProperties": true,
+        "type": "object",
+        "required": [
+          "categories"
+        ],
+        "title": "Categories"
+      },
+      "Category": {
+        "properties": {
+          "province": {
+            "type": "string",
+            "minLength": 1,
+            "title": "Province"
+          },
+          "latitude": {
+            "type": "number",
+            "maximum": 90.0,
+            "minimum": -90.0,
+            "title": "Latitude"
+          },
+          "longitude": {
+            "type": "number",
+            "maximum": 180.0,
+            "minimum": -180.0,
+            "title": "Longitude"
+          },
+          "district": {
+            "anyOf": [
+              {
+                "type": "string"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "title": "District"
+          },
+          "commune": {
+            "anyOf": [
+              {
+                "type": "string"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "title": "Commune"
+          },
+          "radius_m": {
+            "type": "integer",
+            "maximum": 50000.0,
+            "minimum": 1.0,
+            "title": "Radius M",
+            "default": 1000
+          },
+          "category": {
+            "type": "string",
+            "title": "Category"
+          }
+        },
+        "additionalProperties": false,
+        "type": "object",
+        "required": [
+          "province",
+          "latitude",
+          "longitude",
+          "category"
+        ],
+        "title": "Category"
+      },
+      "Chat": {
+        "properties": {
+          "message": {
+            "type": "string",
+            "maxLength": 600,
+            "minLength": 1,
+            "title": "Message"
+          },
+          "context": {
+            "additionalProperties": true,
+            "type": "object",
+            "maxProperties": 40,
+            "title": "Context"
+          },
+          "language": {
+            "anyOf": [
+              {
+                "type": "string",
+                "enum": [
+                  "km",
+                  "en",
+                  "auto"
+                ]
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "title": "Language"
+          },
+          "allow_external": {
+            "type": "boolean",
+            "title": "Allow External",
+            "default": false
+          },
+          "use_llm": {
+            "type": "boolean",
+            "title": "Use Llm",
+            "default": true
+          },
+          "use_rag": {
+            "type": "boolean",
+            "title": "Use Rag",
+            "default": true
+          },
+          "finance": {
+            "anyOf": [
+              {
+                "$ref": "#/components/schemas/Finance"
+              },
+              {
+                "type": "null"
+              }
+            ]
+          }
+        },
+        "additionalProperties": false,
+        "type": "object",
+        "required": [
+          "message"
+        ],
+        "title": "Chat"
+      },
+      "Cluster": {
+        "properties": {
+          "status": {
+            "type": "string",
+            "title": "Status",
+            "default": "success"
+          },
+          "engine_version": {
+            "type": "string",
+            "title": "Engine Version",
+            "default": "2.0.0"
+          },
+          "dataset_version": {
+            "type": "string",
+            "title": "Dataset Version",
+            "default": "v2-20261222"
+          },
+          "cluster": {
+            "anyOf": [
+              {
+                "type": "integer"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "title": "Cluster"
+          },
+          "reason": {
+            "anyOf": [
+              {
+                "type": "string"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "title": "Reason"
+          },
+          "cell_counts": {
+            "anyOf": [
+              {
+                "additionalProperties": {
+                  "type": "integer"
+                },
+                "type": "object"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "title": "Cell Counts"
+          }
+        },
+        "additionalProperties": true,
+        "type": "object",
+        "title": "Cluster"
+      },
+      "Compare": {
+        "properties": {
+          "currency": {
+            "type": "string",
+            "enum": [
+              "USD",
+              "KHR"
+            ],
+            "title": "Currency",
+            "default": "USD"
+          },
+          "investment_budget": {
+            "anyOf": [
+              {
+                "type": "number",
+                "maximum": 10000000000000.0,
+                "minimum": 0.0
+              },
+              {
+                "type": "string"
+              }
+            ],
+            "title": "Investment Budget"
+          },
+          "emergency_reserve": {
+            "anyOf": [
+              {
+                "type": "number",
+                "maximum": 10000000000000.0,
+                "minimum": 0.0
+              },
+              {
+                "type": "string"
+              }
+            ],
+            "title": "Emergency Reserve",
+            "default": "0"
+          },
+          "working_capital_months": {
+            "type": "integer",
+            "maximum": 60.0,
+            "minimum": 0.0,
+            "title": "Working Capital Months",
+            "default": 3
+          },
+          "expected_monthly_income": {
+            "anyOf": [
+              {
+                "type": "number",
+                "maximum": 10000000000000.0,
+                "minimum": 0.0
+              },
+              {
+                "type": "string"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "title": "Expected Monthly Income"
+          },
+          "province": {
+            "type": "string",
+            "minLength": 1,
+            "title": "Province"
+          },
+          "latitude": {
+            "type": "number",
+            "maximum": 90.0,
+            "minimum": -90.0,
+            "title": "Latitude"
+          },
+          "longitude": {
+            "type": "number",
+            "maximum": 180.0,
+            "minimum": -180.0,
+            "title": "Longitude"
+          },
+          "district": {
+            "anyOf": [
+              {
+                "type": "string"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "title": "District"
+          },
+          "commune": {
+            "anyOf": [
+              {
+                "type": "string"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "title": "Commune"
+          },
+          "radius_m": {
+            "type": "integer",
+            "maximum": 50000.0,
+            "minimum": 1.0,
+            "title": "Radius M",
+            "default": 1000
+          },
+          "max_monthly_rent": {
+            "anyOf": [
+              {
+                "type": "number",
+                "maximum": 10000000000000.0,
+                "minimum": 0.0
+              },
+              {
+                "type": "string"
+              }
+            ],
+            "title": "Max Monthly Rent"
+          },
+          "available_space": {
+            "type": "number",
+            "maximum": 100000000.0,
+            "exclusiveMinimum": 0.0,
+            "title": "Available Space"
+          },
+          "experience_years": {
+            "anyOf": [
+              {
+                "type": "number",
+                "maximum": 100.0,
+                "minimum": 0.0
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "title": "Experience Years"
+          },
+          "experience_level": {
+            "anyOf": [
+              {
+                "type": "string",
+                "enum": [
+                  "BEGINNER",
+                  "INTERMEDIATE",
+                  "ADVANCED",
+                  "EXPERT"
+                ]
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "title": "Experience Level"
+          },
+          "business_type": {
+            "type": "string",
+            "enum": [
+              "PHYSICAL",
+              "ONLINE",
+              "HYBRID"
+            ],
+            "title": "Business Type",
+            "default": "PHYSICAL"
+          },
+          "business_goal": {
+            "anyOf": [
+              {
+                "type": "string"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "title": "Business Goal"
+          },
+          "risk_tolerance": {
+            "type": "string",
+            "enum": [
+              "LOW",
+              "MEDIUM",
+              "HIGH"
+            ],
+            "title": "Risk Tolerance",
+            "default": "MEDIUM"
+          },
+          "preferred_categories": {
+            "items": {
+              "type": "string"
+            },
+            "type": "array",
+            "title": "Preferred Categories",
+            "default": []
+          },
+          "excluded_categories": {
+            "items": {
+              "type": "string"
+            },
+            "type": "array",
+            "title": "Excluded Categories",
+            "default": []
+          },
+          "top_n": {
+            "type": "integer",
+            "maximum": 12.0,
+            "minimum": 1.0,
+            "title": "Top N",
+            "default": 5
+          },
+          "language": {
+            "type": "string",
+            "enum": [
+              "km",
+              "en"
+            ],
+            "title": "Language",
+            "default": "en"
+          },
+          "categories_to_compare": {
+            "items": {
+              "type": "string"
+            },
+            "type": "array",
+            "maxItems": 12,
+            "minItems": 2,
+            "title": "Categories To Compare"
+          }
+        },
+        "additionalProperties": false,
+        "type": "object",
+        "required": [
+          "investment_budget",
+          "province",
+          "latitude",
+          "longitude",
+          "max_monthly_rent",
+          "available_space",
+          "categories_to_compare"
+        ],
+        "title": "Compare"
+      },
+      "Comparison": {
+        "properties": {
+          "currency": {
+            "type": "string",
+            "enum": [
+              "USD",
+              "KHR"
+            ],
+            "title": "Currency",
+            "default": "USD"
+          },
+          "investment_budget": {
+            "anyOf": [
+              {
+                "type": "number",
+                "maximum": 10000000000000.0,
+                "minimum": 0.0
+              },
+              {
+                "type": "string"
+              }
+            ],
+            "title": "Investment Budget"
+          },
+          "emergency_reserve": {
+            "anyOf": [
+              {
+                "type": "number",
+                "maximum": 10000000000000.0,
+                "minimum": 0.0
+              },
+              {
+                "type": "string"
+              }
+            ],
+            "title": "Emergency Reserve",
+            "default": "0"
+          },
+          "working_capital_months": {
+            "type": "integer",
+            "maximum": 60.0,
+            "minimum": 0.0,
+            "title": "Working Capital Months",
+            "default": 3
+          },
+          "expected_monthly_income": {
+            "anyOf": [
+              {
+                "type": "number",
+                "maximum": 10000000000000.0,
+                "minimum": 0.0
+              },
+              {
+                "type": "string"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "title": "Expected Monthly Income"
+          },
+          "province": {
+            "type": "string",
+            "minLength": 1,
+            "title": "Province"
+          },
+          "latitude": {
+            "type": "number",
+            "maximum": 90.0,
+            "minimum": -90.0,
+            "title": "Latitude"
+          },
+          "longitude": {
+            "type": "number",
+            "maximum": 180.0,
+            "minimum": -180.0,
+            "title": "Longitude"
+          },
+          "district": {
+            "anyOf": [
+              {
+                "type": "string"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "title": "District"
+          },
+          "commune": {
+            "anyOf": [
+              {
+                "type": "string"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "title": "Commune"
+          },
+          "radius_m": {
+            "type": "integer",
+            "maximum": 50000.0,
+            "minimum": 1.0,
+            "title": "Radius M",
+            "default": 1000
+          },
+          "max_monthly_rent": {
+            "anyOf": [
+              {
+                "type": "number",
+                "maximum": 10000000000000.0,
+                "minimum": 0.0
+              },
+              {
+                "type": "string"
+              }
+            ],
+            "title": "Max Monthly Rent"
+          },
+          "available_space": {
+            "type": "number",
+            "maximum": 100000000.0,
+            "exclusiveMinimum": 0.0,
+            "title": "Available Space"
+          },
+          "experience_years": {
+            "anyOf": [
+              {
+                "type": "number",
+                "maximum": 100.0,
+                "minimum": 0.0
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "title": "Experience Years"
+          },
+          "experience_level": {
+            "anyOf": [
+              {
+                "type": "string",
+                "enum": [
+                  "BEGINNER",
+                  "INTERMEDIATE",
+                  "ADVANCED",
+                  "EXPERT"
+                ]
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "title": "Experience Level"
+          },
+          "business_type": {
+            "type": "string",
+            "enum": [
+              "PHYSICAL",
+              "ONLINE",
+              "HYBRID"
+            ],
+            "title": "Business Type",
+            "default": "PHYSICAL"
+          },
+          "business_goal": {
+            "anyOf": [
+              {
+                "type": "string"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "title": "Business Goal"
+          },
+          "risk_tolerance": {
+            "type": "string",
+            "enum": [
+              "LOW",
+              "MEDIUM",
+              "HIGH"
+            ],
+            "title": "Risk Tolerance",
+            "default": "MEDIUM"
+          },
+          "preferred_categories": {
+            "items": {
+              "type": "string"
+            },
+            "type": "array",
+            "title": "Preferred Categories",
+            "default": []
+          },
+          "excluded_categories": {
+            "items": {
+              "type": "string"
+            },
+            "type": "array",
+            "title": "Excluded Categories",
+            "default": []
+          },
+          "top_n": {
+            "type": "integer",
+            "maximum": 12.0,
+            "minimum": 1.0,
+            "title": "Top N",
+            "default": 5
+          },
+          "language": {
+            "type": "string",
+            "enum": [
+              "km",
+              "en"
+            ],
+            "title": "Language",
+            "default": "en"
+          },
+          "categories_to_compare": {
+            "items": {
+              "type": "string"
+            },
+            "type": "array",
+            "maxItems": 12,
+            "minItems": 2,
+            "title": "Categories To Compare"
+          },
+          "use_llm": {
+            "type": "boolean",
+            "title": "Use Llm",
+            "default": true
+          },
+          "use_rag": {
+            "type": "boolean",
+            "title": "Use Rag",
+            "default": true
+          },
+          "allow_external": {
+            "type": "boolean",
+            "title": "Allow External",
+            "default": false
+          }
+        },
+        "additionalProperties": false,
+        "type": "object",
+        "required": [
+          "investment_budget",
+          "province",
+          "latitude",
+          "longitude",
+          "max_monthly_rent",
+          "available_space",
+          "categories_to_compare"
+        ],
+        "title": "Comparison"
+      },
+      "Competition": {
+        "properties": {
+          "status": {
+            "type": "string",
+            "title": "Status",
+            "default": "success"
+          },
+          "engine_version": {
+            "type": "string",
+            "title": "Engine Version",
+            "default": "2.0.0"
+          },
+          "dataset_version": {
+            "type": "string",
+            "title": "Dataset Version",
+            "default": "v2-20261222"
+          },
+          "market": {
+            "$ref": "#/components/schemas/Market"
+          },
+          "province": {
+            "type": "string",
+            "title": "Province"
+          },
+          "attribution": {
+            "type": "string",
+            "title": "Attribution"
+          }
+        },
+        "additionalProperties": true,
+        "type": "object",
+        "required": [
+          "market",
+          "province",
+          "attribution"
+        ],
+        "title": "Competition"
+      },
+      "Coordinates": {
+        "properties": {
+          "latitude": {
+            "type": "number",
+            "maximum": 90.0,
+            "minimum": -90.0,
+            "title": "Latitude"
+          },
+          "longitude": {
+            "type": "number",
+            "maximum": 180.0,
+            "minimum": -180.0,
+            "title": "Longitude"
+          },
+          "radius_m": {
+            "type": "integer",
+            "maximum": 50000.0,
+            "minimum": 1.0,
+            "title": "Radius M",
+            "default": 1000
+          }
+        },
+        "additionalProperties": false,
+        "type": "object",
+        "required": [
+          "latitude",
+          "longitude"
+        ],
+        "title": "Coordinates"
+      },
+      "Coverage": {
+        "properties": {
+          "radius_m": {
+            "type": "integer",
+            "title": "Radius M"
+          },
+          "nearby_pois": {
+            "type": "integer",
+            "title": "Nearby Pois"
+          },
+          "coverage": {
+            "type": "string",
+            "title": "Coverage"
+          },
+          "completeness_verified": {
+            "type": "boolean",
+            "title": "Completeness Verified",
+            "default": false
+          }
+        },
+        "type": "object",
+        "required": [
+          "radius_m",
+          "nearby_pois",
+          "coverage"
+        ],
+        "title": "Coverage"
+      },
+      "Filters": {
+        "properties": {
+          "q": {
+            "type": "string",
+            "maxLength": 140,
+            "title": "Q",
+            "default": ""
+          },
+          "registration_id": {
+            "anyOf": [
+              {
+                "type": "string"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "title": "Registration Id"
+          },
+          "province": {
+            "anyOf": [
+              {
+                "type": "string"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "title": "Province"
+          },
+          "district": {
+            "anyOf": [
+              {
+                "type": "string"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "title": "District"
+          },
+          "commune": {
+            "anyOf": [
+              {
+                "type": "string"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "title": "Commune"
+          },
+          "category": {
+            "anyOf": [
+              {
+                "type": "string"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "title": "Category"
+          },
+          "subcategory": {
+            "anyOf": [
+              {
+                "type": "string"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "title": "Subcategory"
+          },
+          "source": {
+            "anyOf": [
+              {
+                "type": "string"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "title": "Source"
+          },
+          "registration_status": {
+            "anyOf": [
+              {
+                "type": "string"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "title": "Registration Status"
+          },
+          "location_precision": {
+            "anyOf": [
+              {
+                "type": "string"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "title": "Location Precision"
+          },
+          "verification_status": {
+            "anyOf": [
+              {
+                "type": "string"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "title": "Verification Status"
+          },
+          "match_status": {
+            "anyOf": [
+              {
+                "type": "string"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "title": "Match Status"
+          },
+          "registered_from": {
+            "anyOf": [
+              {
+                "type": "string",
+                "format": "date"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "title": "Registered From"
+          },
+          "registered_to": {
+            "anyOf": [
+              {
+                "type": "string",
+                "format": "date"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "title": "Registered To"
+          },
+          "has_coordinates": {
+            "anyOf": [
+              {
+                "type": "boolean"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "title": "Has Coordinates"
+          },
+          "latitude": {
+            "anyOf": [
+              {
+                "type": "number",
+                "maximum": 90.0,
+                "minimum": -90.0
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "title": "Latitude"
+          },
+          "longitude": {
+            "anyOf": [
+              {
+                "type": "number",
+                "maximum": 180.0,
+                "minimum": -180.0
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "title": "Longitude"
+          },
+          "radius_m": {
+            "type": "integer",
+            "maximum": 50000.0,
+            "minimum": 1.0,
+            "title": "Radius M",
+            "default": 1000
+          },
+          "page": {
+            "type": "integer",
+            "maximum": 1000000.0,
+            "minimum": 1.0,
+            "title": "Page",
+            "default": 1
+          },
+          "page_size": {
+            "type": "integer",
+            "maximum": 100.0,
+            "minimum": 1.0,
+            "title": "Page Size",
+            "default": 20
+          },
+          "sort_by": {
+            "type": "string",
+            "enum": [
+              "id",
+              "name",
+              "registered_date",
+              "distance_m",
+              "province"
+            ],
+            "title": "Sort By",
+            "default": "id"
+          },
+          "sort_order": {
+            "type": "string",
+            "enum": [
+              "asc",
+              "desc"
+            ],
+            "title": "Sort Order",
+            "default": "asc"
+          },
+          "fuzzy": {
+            "type": "boolean",
+            "title": "Fuzzy",
+            "default": false
+          }
+        },
+        "type": "object",
+        "title": "Filters"
+      },
+      "Finance": {
+        "properties": {
+          "currency": {
+            "type": "string",
+            "enum": [
+              "USD",
+              "KHR"
+            ],
+            "title": "Currency",
+            "default": "USD"
+          },
+          "investment_budget": {
+            "anyOf": [
+              {
+                "type": "number",
+                "maximum": 10000000000000.0,
+                "minimum": 0.0
+              },
+              {
+                "type": "string"
+              }
+            ],
+            "title": "Investment Budget"
+          },
+          "emergency_reserve": {
+            "anyOf": [
+              {
+                "type": "number",
+                "maximum": 10000000000000.0,
+                "minimum": 0.0
+              },
+              {
+                "type": "string"
+              }
+            ],
+            "title": "Emergency Reserve",
+            "default": "0"
+          },
+          "working_capital_months": {
+            "type": "integer",
+            "maximum": 60.0,
+            "minimum": 0.0,
+            "title": "Working Capital Months",
+            "default": 3
+          },
+          "expected_monthly_income": {
+            "anyOf": [
+              {
+                "type": "number",
+                "maximum": 10000000000000.0,
+                "minimum": 0.0
+              },
+              {
+                "type": "string"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "title": "Expected Monthly Income"
+          },
+          "equipment_cost": {
+            "anyOf": [
+              {
+                "type": "number",
+                "maximum": 10000000000000.0,
+                "minimum": 0.0
+              },
+              {
+                "type": "string"
+              }
+            ],
+            "title": "Equipment Cost"
+          },
+          "initial_inventory": {
+            "anyOf": [
+              {
+                "type": "number",
+                "maximum": 10000000000000.0,
+                "minimum": 0.0
+              },
+              {
+                "type": "string"
+              }
+            ],
+            "title": "Initial Inventory"
+          },
+          "setup_cost": {
+            "anyOf": [
+              {
+                "type": "number",
+                "maximum": 10000000000000.0,
+                "minimum": 0.0
+              },
+              {
+                "type": "string"
+              }
+            ],
+            "title": "Setup Cost"
+          },
+          "rental_deposit": {
+            "anyOf": [
+              {
+                "type": "number",
+                "maximum": 10000000000000.0,
+                "minimum": 0.0
+              },
+              {
+                "type": "string"
+              }
+            ],
+            "title": "Rental Deposit",
+            "default": "0"
+          },
+          "monthly_rent": {
+            "anyOf": [
+              {
+                "type": "number",
+                "maximum": 10000000000000.0,
+                "minimum": 0.0
+              },
+              {
+                "type": "string"
+              }
+            ],
+            "title": "Monthly Rent"
+          },
+          "monthly_salary": {
+            "anyOf": [
+              {
+                "type": "number",
+                "maximum": 10000000000000.0,
+                "minimum": 0.0
+              },
+              {
+                "type": "string"
+              }
+            ],
+            "title": "Monthly Salary"
+          },
+          "monthly_utilities": {
+            "anyOf": [
+              {
+                "type": "number",
+                "maximum": 10000000000000.0,
+                "minimum": 0.0
+              },
+              {
+                "type": "string"
+              }
+            ],
+            "title": "Monthly Utilities"
+          },
+          "other_monthly_cost": {
+            "anyOf": [
+              {
+                "type": "number",
+                "maximum": 10000000000000.0,
+                "minimum": 0.0
+              },
+              {
+                "type": "string"
+              }
+            ],
+            "title": "Other Monthly Cost"
+          },
+          "contribution_margin": {
+            "anyOf": [
+              {
+                "type": "number",
+                "maximum": 1.0,
+                "minimum": 0.0
+              },
+              {
+                "type": "string"
+              }
+            ],
+            "title": "Contribution Margin"
+          },
+          "monthly_revenue": {
+            "anyOf": [
+              {
+                "type": "number",
+                "maximum": 10000000000000.0,
+                "minimum": 0.0
+              },
+              {
+                "type": "string"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "title": "Monthly Revenue"
+          },
+          "unit_price": {
+            "anyOf": [
+              {
+                "type": "number",
+                "maximum": 10000000000000.0,
+                "minimum": 0.0,
+                "exclusiveMinimum": 0.0
+              },
+              {
+                "type": "string"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "title": "Unit Price"
+          },
+          "monthly_cogs": {
+            "anyOf": [
+              {
+                "type": "number",
+                "maximum": 10000000000000.0,
+                "minimum": 0.0
+              },
+              {
+                "type": "string"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "title": "Monthly Cogs"
+          },
+          "tax_and_interest": {
+            "anyOf": [
+              {
+                "type": "number",
+                "maximum": 10000000000000.0,
+                "minimum": 0.0
+              },
+              {
+                "type": "string"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "title": "Tax And Interest"
+          },
+          "conservative_factor": {
+            "anyOf": [
+              {
+                "type": "number",
+                "maximum": 1.0,
+                "minimum": 0.0
+              },
+              {
+                "type": "string"
+              }
+            ],
+            "title": "Conservative Factor",
+            "default": "0.8"
+          },
+          "optimistic_factor": {
+            "anyOf": [
+              {
+                "type": "number",
+                "maximum": 5.0,
+                "minimum": 1.0
+              },
+              {
+                "type": "string"
+              }
+            ],
+            "title": "Optimistic Factor",
+            "default": "1.2"
+          }
+        },
+        "additionalProperties": false,
+        "type": "object",
+        "required": [
+          "investment_budget",
+          "equipment_cost",
+          "initial_inventory",
+          "setup_cost",
+          "monthly_rent",
+          "monthly_salary",
+          "monthly_utilities",
+          "other_monthly_cost",
+          "contribution_margin"
+        ],
+        "title": "Finance"
+      },
+      "FinancialResult": {
+        "properties": {
+          "currency": {
+            "type": "string",
+            "title": "Currency"
+          },
+          "startup_cost": {
+            "type": "number",
+            "title": "Startup Cost"
+          },
+          "monthly_fixed_cost": {
+            "type": "number",
+            "title": "Monthly Fixed Cost"
+          },
+          "working_capital": {
+            "type": "number",
+            "title": "Working Capital"
+          },
+          "total_required": {
+            "type": "number",
+            "title": "Total Required"
+          },
+          "funding_gap": {
+            "type": "number",
+            "title": "Funding Gap"
+          },
+          "break_even_revenue": {
+            "anyOf": [
+              {
+                "type": "number"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "title": "Break Even Revenue"
+          },
+          "remaining_available_budget": {
+            "type": "number",
+            "title": "Remaining Available Budget"
+          },
+          "net_profit": {
+            "anyOf": [
+              {
+                "type": "number"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "title": "Net Profit"
+          },
+          "operating_profit": {
+            "anyOf": [
+              {
+                "type": "number"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "title": "Operating Profit"
+          },
+          "closing_cash_12m": {
+            "anyOf": [
+              {
+                "items": {
+                  "type": "number"
+                },
+                "type": "array"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "title": "Closing Cash 12M"
+          }
+        },
+        "additionalProperties": true,
+        "type": "object",
+        "required": [
+          "currency",
+          "startup_cost",
+          "monthly_fixed_cost",
+          "working_capital",
+          "total_required",
+          "funding_gap",
+          "break_even_revenue",
+          "remaining_available_budget",
+          "net_profit",
+          "operating_profit",
+          "closing_cash_12m"
+        ],
+        "title": "FinancialResult"
+      },
+      "HTTPValidationError": {
+        "properties": {
+          "detail": {
+            "items": {
+              "$ref": "#/components/schemas/ValidationError"
+            },
+            "type": "array",
+            "title": "Detail"
+          }
+        },
+        "type": "object",
+        "title": "HTTPValidationError"
+      },
+      "Health": {
+        "properties": {
+          "status": {
+            "type": "string",
+            "title": "Status",
+            "default": "success"
+          },
+          "engine_version": {
+            "type": "string",
+            "title": "Engine Version",
+            "default": "2.0.0"
+          },
+          "dataset_version": {
+            "type": "string",
+            "title": "Dataset Version",
+            "default": "v2-20261222"
+          },
+          "provinces": {
+            "type": "integer",
+            "title": "Provinces"
+          },
+          "profiles": {
+            "type": "integer",
+            "title": "Profiles"
+          },
+          "cells": {
+            "type": "integer",
+            "title": "Cells"
+          }
+        },
+        "additionalProperties": true,
+        "type": "object",
+        "required": [
+          "provinces",
+          "profiles",
+          "cells"
+        ],
+        "title": "Health"
+      },
+      "Item": {
+        "properties": {
+          "rank": {
+            "type": "integer",
+            "title": "Rank"
+          },
+          "category": {
+            "type": "string",
+            "title": "Category"
+          },
+          "business_name": {
+            "type": "string",
+            "title": "Business Name"
+          },
+          "business_name_km": {
+            "type": "string",
+            "title": "Business Name Km"
+          },
+          "suitability_score": {
+            "type": "number",
+            "maximum": 100.0,
+            "minimum": 0.0,
+            "title": "Suitability Score"
+          },
+          "evidence_coverage_pct": {
+            "type": "number",
+            "title": "Evidence Coverage Pct"
+          },
+          "effective_weights": {
+            "additionalProperties": {
+              "type": "number"
+            },
+            "type": "object",
+            "title": "Effective Weights"
+          },
+          "score_breakdown": {
+            "additionalProperties": {
+              "anyOf": [
+                {
+                  "type": "number"
+                },
+                {
+                  "type": "null"
+                }
+              ]
+            },
+            "type": "object",
+            "title": "Score Breakdown"
+          },
+          "financial": {
+            "$ref": "#/components/schemas/FinancialResult"
+          },
+          "risk": {
+            "$ref": "#/components/schemas/Risk"
+          },
+          "prediction": {
+            "additionalProperties": true,
+            "type": "object",
+            "title": "Prediction"
+          },
+          "market": {
+            "$ref": "#/components/schemas/Market"
+          },
+          "data_quality": {
+            "additionalProperties": true,
+            "type": "object",
+            "title": "Data Quality"
+          },
+          "reasons": {
+            "items": {
+              "type": "string"
+            },
+            "type": "array",
+            "title": "Reasons"
+          },
+          "limitations": {
+            "items": {
+              "type": "string"
+            },
+            "type": "array",
+            "title": "Limitations"
+          },
+          "recommended_actions": {
+            "items": {
+              "type": "string"
+            },
+            "type": "array",
+            "title": "Recommended Actions"
+          }
+        },
+        "type": "object",
+        "required": [
+          "rank",
+          "category",
+          "business_name",
+          "business_name_km",
+          "suitability_score",
+          "evidence_coverage_pct",
+          "effective_weights",
+          "score_breakdown",
+          "financial",
+          "risk",
+          "prediction",
+          "market",
+          "data_quality",
+          "reasons",
+          "limitations",
+          "recommended_actions"
+        ],
+        "title": "Item"
+      },
+      "Location": {
+        "properties": {
+          "province": {
+            "type": "string",
+            "minLength": 1,
+            "title": "Province"
+          },
+          "latitude": {
+            "type": "number",
+            "maximum": 90.0,
+            "minimum": -90.0,
+            "title": "Latitude"
+          },
+          "longitude": {
+            "type": "number",
+            "maximum": 180.0,
+            "minimum": -180.0,
+            "title": "Longitude"
+          },
+          "district": {
+            "anyOf": [
+              {
+                "type": "string"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "title": "District"
+          },
+          "commune": {
+            "anyOf": [
+              {
+                "type": "string"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "title": "Commune"
+          },
+          "radius_m": {
+            "type": "integer",
+            "maximum": 50000.0,
+            "minimum": 1.0,
+            "title": "Radius M",
+            "default": 1000
+          }
+        },
+        "additionalProperties": false,
+        "type": "object",
+        "required": [
+          "province",
+          "latitude",
+          "longitude"
+        ],
+        "title": "Location"
+      },
+      "LocationReport": {
+        "properties": {
+          "status": {
+            "type": "string",
+            "title": "Status",
+            "default": "success"
+          },
+          "engine_version": {
+            "type": "string",
+            "title": "Engine Version",
+            "default": "2.0.0"
+          },
+          "dataset_version": {
+            "type": "string",
+            "title": "Dataset Version",
+            "default": "v2-20261222"
+          },
+          "province": {
+            "type": "string",
+            "title": "Province"
+          },
+          "validated_level": {
+            "type": "string",
+            "title": "Validated Level"
+          },
+          "nearby_pois": {
+            "type": "integer",
+            "title": "Nearby Pois"
+          },
+          "category_counts": {
+            "additionalProperties": {
+              "type": "integer"
+            },
+            "type": "object",
+            "title": "Category Counts"
+          },
+          "coverage": {
+            "type": "string",
+            "title": "Coverage"
+          },
+          "establishments": {
+            "type": "integer",
+            "title": "Establishments"
+          },
+          "people_engaged": {
+            "type": "integer",
+            "title": "People Engaged"
+          },
+          "census_year": {
+            "type": "integer",
+            "title": "Census Year"
+          }
+        },
+        "additionalProperties": true,
+        "type": "object",
+        "required": [
+          "province",
+          "validated_level",
+          "nearby_pois",
+          "category_counts",
+          "coverage",
+          "establishments",
+          "people_engaged",
+          "census_year"
+        ],
+        "title": "LocationReport"
+      },
+      "Marker": {
+        "properties": {
+          "latitude": {
+            "type": "number",
+            "title": "Latitude"
+          },
+          "longitude": {
+            "type": "number",
+            "title": "Longitude"
+          },
+          "category": {
+            "type": "string",
+            "title": "Category"
+          },
+          "name": {
+            "anyOf": [
+              {
+                "type": "string"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "title": "Name"
+          }
+        },
+        "type": "object",
+        "required": [
+          "latitude",
+          "longitude",
+          "category",
+          "name"
+        ],
+        "title": "Marker"
+      },
+      "Market": {
+        "properties": {
+          "nearby_competitors": {
+            "type": "integer",
+            "title": "Nearby Competitors"
+          },
+          "radius_m": {
+            "type": "integer",
+            "title": "Radius M"
+          },
+          "counts_by_radius": {
+            "additionalProperties": {
+              "type": "integer"
+            },
+            "type": "object",
+            "title": "Counts By Radius"
+          },
+          "coverage": {
+            "type": "string",
+            "title": "Coverage"
+          }
+        },
+        "additionalProperties": true,
+        "type": "object",
+        "required": [
+          "nearby_competitors",
+          "radius_m",
+          "counts_by_radius",
+          "coverage"
+        ],
+        "title": "Market"
+      },
+      "ModelInfo": {
+        "properties": {
+          "status": {
+            "type": "string",
+            "title": "Status",
+            "default": "success"
+          },
+          "engine_version": {
+            "type": "string",
+            "title": "Engine Version",
+            "default": "2.0.0"
+          },
+          "dataset_version": {
+            "type": "string",
+            "title": "Dataset Version",
+            "default": "v2-20261222"
+          },
+          "prediction": {
+            "additionalProperties": true,
+            "type": "object",
+            "title": "Prediction"
+          },
+          "mode": {
+            "type": "string",
+            "title": "Mode"
+          }
+        },
+        "additionalProperties": true,
+        "type": "object",
+        "required": [
+          "prediction",
+          "mode"
+        ],
+        "title": "ModelInfo"
+      },
+      "PredictionReport": {
+        "properties": {
+          "status": {
+            "type": "string",
+            "title": "Status",
+            "default": "success"
+          },
+          "engine_version": {
+            "type": "string",
+            "title": "Engine Version",
+            "default": "2.0.0"
+          },
+          "dataset_version": {
+            "type": "string",
+            "title": "Dataset Version",
+            "default": "v2-20261222"
+          },
+          "prediction": {
+            "additionalProperties": true,
+            "type": "object",
+            "title": "Prediction"
+          }
+        },
+        "additionalProperties": true,
+        "type": "object",
+        "required": [
+          "prediction"
+        ],
+        "title": "PredictionReport"
+      },
+      "Profile": {
+        "properties": {
+          "currency": {
+            "type": "string",
+            "enum": [
+              "USD",
+              "KHR"
+            ],
+            "title": "Currency",
+            "default": "USD"
+          },
+          "investment_budget": {
+            "anyOf": [
+              {
+                "type": "number",
+                "maximum": 10000000000000.0,
+                "minimum": 0.0
+              },
+              {
+                "type": "string"
+              }
+            ],
+            "title": "Investment Budget"
+          },
+          "emergency_reserve": {
+            "anyOf": [
+              {
+                "type": "number",
+                "maximum": 10000000000000.0,
+                "minimum": 0.0
+              },
+              {
+                "type": "string"
+              }
+            ],
+            "title": "Emergency Reserve",
+            "default": "0"
+          },
+          "working_capital_months": {
+            "type": "integer",
+            "maximum": 60.0,
+            "minimum": 0.0,
+            "title": "Working Capital Months",
+            "default": 3
+          },
+          "expected_monthly_income": {
+            "anyOf": [
+              {
+                "type": "number",
+                "maximum": 10000000000000.0,
+                "minimum": 0.0
+              },
+              {
+                "type": "string"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "title": "Expected Monthly Income"
+          },
+          "province": {
+            "type": "string",
+            "minLength": 1,
+            "title": "Province"
+          },
+          "latitude": {
+            "type": "number",
+            "maximum": 90.0,
+            "minimum": -90.0,
+            "title": "Latitude"
+          },
+          "longitude": {
+            "type": "number",
+            "maximum": 180.0,
+            "minimum": -180.0,
+            "title": "Longitude"
+          },
+          "district": {
+            "anyOf": [
+              {
+                "type": "string"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "title": "District"
+          },
+          "commune": {
+            "anyOf": [
+              {
+                "type": "string"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "title": "Commune"
+          },
+          "radius_m": {
+            "type": "integer",
+            "maximum": 50000.0,
+            "minimum": 1.0,
+            "title": "Radius M",
+            "default": 1000
+          },
+          "max_monthly_rent": {
+            "anyOf": [
+              {
+                "type": "number",
+                "maximum": 10000000000000.0,
+                "minimum": 0.0
+              },
+              {
+                "type": "string"
+              }
+            ],
+            "title": "Max Monthly Rent"
+          },
+          "available_space": {
+            "type": "number",
+            "maximum": 100000000.0,
+            "exclusiveMinimum": 0.0,
+            "title": "Available Space"
+          },
+          "experience_years": {
+            "anyOf": [
+              {
+                "type": "number",
+                "maximum": 100.0,
+                "minimum": 0.0
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "title": "Experience Years"
+          },
+          "experience_level": {
+            "anyOf": [
+              {
+                "type": "string",
+                "enum": [
+                  "BEGINNER",
+                  "INTERMEDIATE",
+                  "ADVANCED",
+                  "EXPERT"
+                ]
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "title": "Experience Level"
+          },
+          "business_type": {
+            "type": "string",
+            "enum": [
+              "PHYSICAL",
+              "ONLINE",
+              "HYBRID"
+            ],
+            "title": "Business Type",
+            "default": "PHYSICAL"
+          },
+          "business_goal": {
+            "anyOf": [
+              {
+                "type": "string"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "title": "Business Goal"
+          },
+          "risk_tolerance": {
+            "type": "string",
+            "enum": [
+              "LOW",
+              "MEDIUM",
+              "HIGH"
+            ],
+            "title": "Risk Tolerance",
+            "default": "MEDIUM"
+          },
+          "preferred_categories": {
+            "items": {
+              "type": "string"
+            },
+            "type": "array",
+            "title": "Preferred Categories",
+            "default": []
+          },
+          "excluded_categories": {
+            "items": {
+              "type": "string"
+            },
+            "type": "array",
+            "title": "Excluded Categories",
+            "default": []
+          },
+          "top_n": {
+            "type": "integer",
+            "maximum": 12.0,
+            "minimum": 1.0,
+            "title": "Top N",
+            "default": 5
+          },
+          "language": {
+            "type": "string",
+            "enum": [
+              "km",
+              "en"
+            ],
+            "title": "Language",
+            "default": "en"
+          }
+        },
+        "additionalProperties": false,
+        "type": "object",
+        "required": [
+          "investment_budget",
+          "province",
+          "latitude",
+          "longitude",
+          "max_monthly_rent",
+          "available_space"
+        ],
+        "title": "Profile"
+      },
+      "Provinces": {
+        "properties": {
+          "status": {
+            "type": "string",
+            "title": "Status",
+            "default": "success"
+          },
+          "engine_version": {
+            "type": "string",
+            "title": "Engine Version",
+            "default": "2.0.0"
+          },
+          "dataset_version": {
+            "type": "string",
+            "title": "Dataset Version",
+            "default": "v2-20261222"
+          },
+          "provinces": {
+            "items": {
+              "type": "string"
+            },
+            "type": "array",
+            "title": "Provinces"
+          }
+        },
+        "additionalProperties": true,
+        "type": "object",
+        "required": [
+          "provinces"
+        ],
+        "title": "Provinces"
+      },
+      "Query": {
+        "properties": {
+          "q": {
+            "type": "string",
+            "maxLength": 600,
+            "minLength": 1,
+            "title": "Q"
+          },
+          "k": {
+            "type": "integer",
+            "maximum": 20.0,
+            "minimum": 1.0,
+            "title": "K",
+            "default": 5
+          },
+          "category": {
+            "anyOf": [
+              {
+                "type": "string"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "title": "Category"
+          },
+          "province": {
+            "anyOf": [
+              {
+                "type": "string"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "title": "Province"
+          },
+          "district": {
+            "anyOf": [
+              {
+                "type": "string"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "title": "District"
+          },
+          "activity": {
+            "anyOf": [
+              {
+                "type": "string"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "title": "Activity"
+          },
+          "company_name": {
+            "anyOf": [
+              {
+                "type": "string"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "title": "Company Name"
+          },
+          "language": {
+            "anyOf": [
+              {
+                "type": "string",
+                "enum": [
+                  "km",
+                  "en"
+                ]
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "title": "Language"
+          },
+          "source_type": {
+            "anyOf": [
+              {
+                "type": "string"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "title": "Source Type"
+          },
+          "mode": {
+            "type": "string",
+            "enum": [
+              "keyword",
+              "vector",
+              "hybrid"
+            ],
+            "title": "Mode",
+            "default": "hybrid"
+          }
+        },
+        "additionalProperties": false,
+        "type": "object",
+        "required": [
+          "q"
+        ],
+        "title": "Query"
+      },
+      "Ranking-Input": {
+        "properties": {
+          "currency": {
+            "type": "string",
+            "enum": [
+              "USD",
+              "KHR"
+            ],
+            "title": "Currency",
+            "default": "USD"
+          },
+          "investment_budget": {
+            "anyOf": [
+              {
+                "type": "number",
+                "maximum": 10000000000000.0,
+                "minimum": 0.0
+              },
+              {
+                "type": "string"
+              }
+            ],
+            "title": "Investment Budget"
+          },
+          "emergency_reserve": {
+            "anyOf": [
+              {
+                "type": "number",
+                "maximum": 10000000000000.0,
+                "minimum": 0.0
+              },
+              {
+                "type": "string"
+              }
+            ],
+            "title": "Emergency Reserve",
+            "default": "0"
+          },
+          "working_capital_months": {
+            "type": "integer",
+            "maximum": 60.0,
+            "minimum": 0.0,
+            "title": "Working Capital Months",
+            "default": 3
+          },
+          "expected_monthly_income": {
+            "anyOf": [
+              {
+                "type": "number",
+                "maximum": 10000000000000.0,
+                "minimum": 0.0
+              },
+              {
+                "type": "string"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "title": "Expected Monthly Income"
+          },
+          "province": {
+            "type": "string",
+            "minLength": 1,
+            "title": "Province"
+          },
+          "latitude": {
+            "type": "number",
+            "maximum": 90.0,
+            "minimum": -90.0,
+            "title": "Latitude"
+          },
+          "longitude": {
+            "type": "number",
+            "maximum": 180.0,
+            "minimum": -180.0,
+            "title": "Longitude"
+          },
+          "district": {
+            "anyOf": [
+              {
+                "type": "string"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "title": "District"
+          },
+          "commune": {
+            "anyOf": [
+              {
+                "type": "string"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "title": "Commune"
+          },
+          "radius_m": {
+            "type": "integer",
+            "maximum": 50000.0,
+            "minimum": 1.0,
+            "title": "Radius M",
+            "default": 1000
+          },
+          "max_monthly_rent": {
+            "anyOf": [
+              {
+                "type": "number",
+                "maximum": 10000000000000.0,
+                "minimum": 0.0
+              },
+              {
+                "type": "string"
+              }
+            ],
+            "title": "Max Monthly Rent"
+          },
+          "available_space": {
+            "type": "number",
+            "maximum": 100000000.0,
+            "exclusiveMinimum": 0.0,
+            "title": "Available Space"
+          },
+          "experience_years": {
+            "anyOf": [
+              {
+                "type": "number",
+                "maximum": 100.0,
+                "minimum": 0.0
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "title": "Experience Years"
+          },
+          "experience_level": {
+            "anyOf": [
+              {
+                "type": "string",
+                "enum": [
+                  "BEGINNER",
+                  "INTERMEDIATE",
+                  "ADVANCED",
+                  "EXPERT"
+                ]
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "title": "Experience Level"
+          },
+          "business_type": {
+            "type": "string",
+            "enum": [
+              "PHYSICAL",
+              "ONLINE",
+              "HYBRID"
+            ],
+            "title": "Business Type",
+            "default": "PHYSICAL"
+          },
+          "business_goal": {
+            "anyOf": [
+              {
+                "type": "string"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "title": "Business Goal"
+          },
+          "risk_tolerance": {
+            "type": "string",
+            "enum": [
+              "LOW",
+              "MEDIUM",
+              "HIGH"
+            ],
+            "title": "Risk Tolerance",
+            "default": "MEDIUM"
+          },
+          "preferred_categories": {
+            "items": {
+              "type": "string"
+            },
+            "type": "array",
+            "title": "Preferred Categories",
+            "default": []
+          },
+          "excluded_categories": {
+            "items": {
+              "type": "string"
+            },
+            "type": "array",
+            "title": "Excluded Categories",
+            "default": []
+          },
+          "top_n": {
+            "type": "integer",
+            "maximum": 10.0,
+            "minimum": 1.0,
+            "title": "Top N",
+            "default": 5
+          },
+          "language": {
+            "type": "string",
+            "enum": [
+              "km",
+              "en"
+            ],
+            "title": "Language",
+            "default": "en"
+          },
+          "use_llm": {
+            "type": "boolean",
+            "title": "Use Llm",
+            "default": true
+          },
+          "use_rag": {
+            "type": "boolean",
+            "title": "Use Rag",
+            "default": true
+          },
+          "allow_external": {
+            "type": "boolean",
+            "title": "Allow External",
+            "default": false
+          }
+        },
+        "additionalProperties": false,
+        "type": "object",
+        "required": [
+          "investment_budget",
+          "province",
+          "latitude",
+          "longitude",
+          "max_monthly_rent",
+          "available_space"
+        ],
+        "title": "Ranking"
+      },
+      "Ranking-Output": {
+        "properties": {
+          "status": {
+            "type": "string",
+            "title": "Status",
+            "default": "success"
+          },
+          "engine_version": {
+            "type": "string",
+            "title": "Engine Version",
+            "default": "2.0.0"
+          },
+          "dataset_version": {
+            "type": "string",
+            "title": "Dataset Version",
+            "default": "v2-20261222"
+          },
+          "excluded": {
+            "additionalProperties": {
+              "items": {
+                "type": "string"
+              },
+              "type": "array"
+            },
+            "type": "object",
+            "title": "Excluded"
+          },
+          "province": {
+            "type": "string",
+            "title": "Province"
+          },
+          "prediction": {
+            "additionalProperties": true,
+            "type": "object",
+            "title": "Prediction"
+          },
+          "reason": {
+            "anyOf": [
+              {
+                "type": "string"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "title": "Reason"
+          },
+          "attribution": {
+            "type": "string",
+            "title": "Attribution",
+            "default": "? OpenStreetMap contributors"
+          },
+          "recommendations": {
+            "items": {
+              "$ref": "#/components/schemas/Item"
+            },
+            "type": "array",
+            "title": "Recommendations"
+          },
+          "total_recommendations": {
+            "type": "integer",
+            "title": "Total Recommendations"
+          },
+          "currency": {
+            "type": "string",
+            "title": "Currency"
+          },
+          "available_budget": {
+            "type": "number",
+            "title": "Available Budget"
+          },
+          "mode": {
+            "type": "string",
+            "title": "Mode"
+          }
+        },
+        "additionalProperties": true,
+        "type": "object",
+        "required": [
+          "excluded",
+          "province",
+          "prediction",
+          "recommendations",
+          "total_recommendations",
+          "currency",
+          "available_budget",
+          "mode"
+        ],
+        "title": "Ranking"
+      },
+      "RecommendationRequest": {
+        "properties": {
+          "province": {
+            "type": "string",
+            "minLength": 1,
+            "title": "Province",
+            "default": "Phnom Penh"
+          },
+          "latitude": {
+            "type": "number",
+            "maximum": 90.0,
+            "minimum": -90.0,
+            "title": "Latitude",
+            "default": 11.5564
+          },
+          "longitude": {
+            "type": "number",
+            "maximum": 180.0,
+            "minimum": -180.0,
+            "title": "Longitude",
+            "default": 104.9282
+          },
+          "investment_budget": {
+            "type": "number",
+            "exclusiveMinimum": 0.0,
+            "title": "Investment Budget",
+            "default": 5000
+          },
+          "emergency_reserve": {
+            "type": "number",
+            "minimum": 0.0,
+            "title": "Emergency Reserve",
+            "default": 1000
+          },
+          "max_rent": {
+            "type": "number",
+            "minimum": 0.0,
+            "title": "Max Rent",
+            "default": 300
+          },
+          "available_space": {
+            "type": "number",
+            "exclusiveMinimum": 0.0,
+            "title": "Available Space",
+            "default": 40
+          },
+          "working_capital_months": {
+            "type": "integer",
+            "maximum": 60.0,
+            "minimum": 0.0,
+            "title": "Working Capital Months",
+            "default": 3
+          },
+          "preferred_categories": {
+            "items": {
+              "type": "string"
+            },
+            "type": "array",
+            "title": "Preferred Categories"
+          },
+          "radius_m": {
+            "type": "integer",
+            "maximum": 50000.0,
+            "exclusiveMinimum": 0.0,
+            "title": "Radius M",
+            "default": 1000
+          },
+          "top_n": {
+            "type": "integer",
+            "maximum": 12.0,
+            "minimum": 1.0,
+            "title": "Top N",
+            "default": 5
+          }
+        },
+        "additionalProperties": false,
+        "type": "object",
+        "title": "RecommendationRequest"
+      },
+      "Reference": {
+        "properties": {
+          "province_code": {
+            "type": "integer",
+            "title": "Province Code"
+          },
+          "name_en": {
+            "type": "string",
+            "title": "Name En"
+          },
+          "name_km": {
+            "type": "string",
+            "title": "Name Km"
+          },
+          "reference_latitude": {
+            "type": "number",
+            "title": "Reference Latitude"
+          },
+          "reference_longitude": {
+            "type": "number",
+            "title": "Reference Longitude"
+          },
+          "coordinate_source": {
+            "type": "string",
+            "title": "Coordinate Source"
+          },
+          "reference_name": {
+            "anyOf": [
+              {
+                "type": "string"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "title": "Reference Name"
+          },
+          "osm_key": {
+            "anyOf": [
+              {
+                "type": "string"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "title": "Osm Key"
+          },
+          "boundary_available": {
+            "type": "boolean",
+            "title": "Boundary Available",
+            "default": true
+          },
+          "boundary_source": {
+            "type": "string",
+            "title": "Boundary Source",
+            "default": "Economic Census 2022"
+          },
+          "districts_available": {
+            "type": "boolean",
+            "title": "Districts Available",
+            "default": false
+          },
+          "communes_available": {
+            "type": "boolean",
+            "title": "Communes Available",
+            "default": false
+          },
+          "reference_coverage": {
+            "$ref": "#/components/schemas/Coverage"
+          }
+        },
+        "type": "object",
+        "required": [
+          "province_code",
+          "name_en",
+          "name_km",
+          "reference_latitude",
+          "reference_longitude",
+          "coordinate_source",
+          "reference_coverage"
+        ],
+        "title": "Reference"
+      },
+      "Report": {
+        "properties": {
+          "currency": {
+            "type": "string",
+            "enum": [
+              "USD",
+              "KHR"
+            ],
+            "title": "Currency",
+            "default": "USD"
+          },
+          "investment_budget": {
+            "anyOf": [
+              {
+                "type": "number",
+                "maximum": 10000000000000.0,
+                "minimum": 0.0
+              },
+              {
+                "type": "string"
+              }
+            ],
+            "title": "Investment Budget"
+          },
+          "emergency_reserve": {
+            "anyOf": [
+              {
+                "type": "number",
+                "maximum": 10000000000000.0,
+                "minimum": 0.0
+              },
+              {
+                "type": "string"
+              }
+            ],
+            "title": "Emergency Reserve",
+            "default": "0"
+          },
+          "working_capital_months": {
+            "type": "integer",
+            "maximum": 60.0,
+            "minimum": 0.0,
+            "title": "Working Capital Months",
+            "default": 3
+          },
+          "expected_monthly_income": {
+            "anyOf": [
+              {
+                "type": "number",
+                "maximum": 10000000000000.0,
+                "minimum": 0.0
+              },
+              {
+                "type": "string"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "title": "Expected Monthly Income"
+          },
+          "province": {
+            "type": "string",
+            "minLength": 1,
+            "title": "Province"
+          },
+          "latitude": {
+            "type": "number",
+            "maximum": 90.0,
+            "minimum": -90.0,
+            "title": "Latitude"
+          },
+          "longitude": {
+            "type": "number",
+            "maximum": 180.0,
+            "minimum": -180.0,
+            "title": "Longitude"
+          },
+          "district": {
+            "anyOf": [
+              {
+                "type": "string"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "title": "District"
+          },
+          "commune": {
+            "anyOf": [
+              {
+                "type": "string"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "title": "Commune"
+          },
+          "radius_m": {
+            "type": "integer",
+            "maximum": 50000.0,
+            "minimum": 1.0,
+            "title": "Radius M",
+            "default": 1000
+          },
+          "max_monthly_rent": {
+            "anyOf": [
+              {
+                "type": "number",
+                "maximum": 10000000000000.0,
+                "minimum": 0.0
+              },
+              {
+                "type": "string"
+              }
+            ],
+            "title": "Max Monthly Rent"
+          },
+          "available_space": {
+            "type": "number",
+            "maximum": 100000000.0,
+            "exclusiveMinimum": 0.0,
+            "title": "Available Space"
+          },
+          "experience_years": {
+            "anyOf": [
+              {
+                "type": "number",
+                "maximum": 100.0,
+                "minimum": 0.0
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "title": "Experience Years"
+          },
+          "experience_level": {
+            "anyOf": [
+              {
+                "type": "string",
+                "enum": [
+                  "BEGINNER",
+                  "INTERMEDIATE",
+                  "ADVANCED",
+                  "EXPERT"
+                ]
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "title": "Experience Level"
+          },
+          "business_type": {
+            "type": "string",
+            "enum": [
+              "PHYSICAL",
+              "ONLINE",
+              "HYBRID"
+            ],
+            "title": "Business Type",
+            "default": "PHYSICAL"
+          },
+          "business_goal": {
+            "anyOf": [
+              {
+                "type": "string"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "title": "Business Goal"
+          },
+          "risk_tolerance": {
+            "type": "string",
+            "enum": [
+              "LOW",
+              "MEDIUM",
+              "HIGH"
+            ],
+            "title": "Risk Tolerance",
+            "default": "MEDIUM"
+          },
+          "preferred_categories": {
+            "items": {
+              "type": "string"
+            },
+            "type": "array",
+            "title": "Preferred Categories",
+            "default": []
+          },
+          "excluded_categories": {
+            "items": {
+              "type": "string"
+            },
+            "type": "array",
+            "title": "Excluded Categories",
+            "default": []
+          },
+          "top_n": {
+            "type": "integer",
+            "maximum": 10.0,
+            "minimum": 1.0,
+            "title": "Top N",
+            "default": 5
+          },
+          "language": {
+            "type": "string",
+            "enum": [
+              "km",
+              "en"
+            ],
+            "title": "Language",
+            "default": "en"
+          },
+          "use_llm": {
+            "type": "boolean",
+            "title": "Use Llm",
+            "default": true
+          },
+          "use_rag": {
+            "type": "boolean",
+            "title": "Use Rag",
+            "default": true
+          },
+          "allow_external": {
+            "type": "boolean",
+            "title": "Allow External",
+            "default": false
+          },
+          "format": {
+            "type": "string",
+            "enum": [
+              "json",
+              "html",
+              "pdf"
+            ],
+            "title": "Format",
+            "default": "json"
+          },
+          "finance": {
+            "anyOf": [
+              {
+                "$ref": "#/components/schemas/Finance"
+              },
+              {
+                "type": "null"
+              }
+            ]
+          }
+        },
+        "additionalProperties": false,
+        "type": "object",
+        "required": [
+          "investment_budget",
+          "province",
+          "latitude",
+          "longitude",
+          "max_monthly_rent",
+          "available_space"
+        ],
+        "title": "Report"
+      },
+      "Resolved": {
+        "properties": {
+          "province_code": {
+            "type": "integer",
+            "title": "Province Code"
+          },
+          "name_en": {
+            "type": "string",
+            "title": "Name En"
+          },
+          "name_km": {
+            "type": "string",
+            "title": "Name Km"
+          },
+          "reference_latitude": {
+            "type": "number",
+            "title": "Reference Latitude"
+          },
+          "reference_longitude": {
+            "type": "number",
+            "title": "Reference Longitude"
+          },
+          "coordinate_source": {
+            "type": "string",
+            "title": "Coordinate Source"
+          },
+          "reference_name": {
+            "anyOf": [
+              {
+                "type": "string"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "title": "Reference Name"
+          },
+          "osm_key": {
+            "anyOf": [
+              {
+                "type": "string"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "title": "Osm Key"
+          },
+          "boundary_available": {
+            "type": "boolean",
+            "title": "Boundary Available",
+            "default": true
+          },
+          "boundary_source": {
+            "type": "string",
+            "title": "Boundary Source",
+            "default": "Economic Census 2022"
+          },
+          "districts_available": {
+            "type": "boolean",
+            "title": "Districts Available",
+            "default": false
+          },
+          "communes_available": {
+            "type": "boolean",
+            "title": "Communes Available",
+            "default": false
+          },
+          "reference_coverage": {
+            "$ref": "#/components/schemas/Coverage"
+          },
+          "latitude": {
+            "type": "number",
+            "title": "Latitude"
+          },
+          "longitude": {
+            "type": "number",
+            "title": "Longitude"
+          },
+          "selected_coverage": {
+            "$ref": "#/components/schemas/Coverage"
+          },
+          "businesses": {
+            "items": {
+              "$ref": "#/components/schemas/Marker"
+            },
+            "type": "array",
+            "title": "Businesses"
+          },
+          "markers_truncated": {
+            "type": "boolean",
+            "title": "Markers Truncated"
+          },
+          "attribution": {
+            "type": "string",
+            "title": "Attribution",
+            "default": "© OpenStreetMap contributors"
+          }
+        },
+        "type": "object",
+        "required": [
+          "province_code",
+          "name_en",
+          "name_km",
+          "reference_latitude",
+          "reference_longitude",
+          "coordinate_source",
+          "reference_coverage",
+          "latitude",
+          "longitude",
+          "selected_coverage",
+          "businesses",
+          "markers_truncated"
+        ],
+        "title": "Resolved"
+      },
+      "Review": {
+        "properties": {
+          "moc": {
+            "type": "string",
+            "title": "Moc"
+          },
+          "osm": {
+            "type": "string",
+            "title": "Osm"
+          },
+          "decision": {
+            "type": "string",
+            "enum": [
+              "VERIFIED_MATCH",
+              "REJECTED",
+              "MANUAL_REVIEW"
+            ],
+            "title": "Decision"
+          }
+        },
+        "type": "object",
+        "required": [
+          "moc",
+          "osm",
+          "decision"
+        ],
+        "title": "Review"
+      },
+      "Risk": {
+        "properties": {
+          "level": {
+            "type": "string",
+            "title": "Level"
+          },
+          "factors": {
+            "items": {
+              "additionalProperties": {
+                "type": "string"
+              },
+              "type": "object"
+            },
+            "type": "array",
+            "title": "Factors"
+          },
+          "uncertainty": {
+            "items": {
+              "type": "string"
+            },
+            "type": "array",
+            "title": "Uncertainty"
+          }
+        },
+        "type": "object",
+        "required": [
+          "level",
+          "factors",
+          "uncertainty"
+        ],
+        "title": "Risk"
+      },
+      "RiskReport": {
+        "properties": {
+          "status": {
+            "type": "string",
+            "title": "Status",
+            "default": "success"
+          },
+          "engine_version": {
+            "type": "string",
+            "title": "Engine Version",
+            "default": "2.0.0"
+          },
+          "dataset_version": {
+            "type": "string",
+            "title": "Dataset Version",
+            "default": "v2-20261222"
+          },
+          "risk": {
+            "$ref": "#/components/schemas/Risk"
+          },
+          "financial_source": {
+            "type": "string",
+            "title": "Financial Source"
+          }
+        },
+        "additionalProperties": true,
+        "type": "object",
+        "required": [
+          "risk",
+          "financial_source"
+        ],
+        "title": "RiskReport"
+      },
+      "Strict": {
+        "properties": {},
+        "additionalProperties": false,
+        "type": "object",
+        "title": "Strict"
+      },
+      "ValidationError": {
+        "properties": {
+          "loc": {
+            "items": {
+              "anyOf": [
+                {
+                  "type": "string"
+                },
+                {
+                  "type": "integer"
+                }
+              ]
+            },
+            "type": "array",
+            "title": "Location"
+          },
+          "msg": {
+            "type": "string",
+            "title": "Message"
+          },
+          "type": {
+            "type": "string",
+            "title": "Error Type"
+          },
+          "input": {
+            "title": "Input"
+          },
+          "ctx": {
+            "type": "object",
+            "title": "Context"
+          }
+        },
+        "type": "object",
+        "required": [
+          "loc",
+          "msg",
+          "type"
+        ],
+        "title": "ValidationError"
+      }
+    }
+  }
+}

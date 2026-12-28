@@ -1,0 +1,58 @@
+[
+  {
+    "id": "break-even",
+    "en": "Break-even revenue equals monthly fixed costs divided by contribution margin. A zero margin leaves the threshold undefined.",
+    "km": "ចំណូលនៅចំណុចរួចថ្លៃស្មើនឹងចំណាយថេរប្រចាំខែចែកនឹងអត្រាប្រាក់ចំណេញរួមចំណែក។ បើអត្រាស្មើសូន្យ មិនអាចគណនាបានទេ។",
+    "basis": "src/financial_engine.py",
+    "status": "DERIVED"
+  },
+  {
+    "id": "reserve",
+    "en": "Emergency reserves reduce the budget available for startup costs and working capital.",
+    "km": "ប្រាក់បម្រុងសង្គ្រោះបន្ទាន់ត្រូវដកចេញពីដើមទុន មុនគណនាទុនដែលអាចប្រើសម្រាប់បើកអាជីវកម្ម និងទុនបង្វិល។",
+    "basis": "src/financial_engine.py",
+    "status": "DERIVED"
+  },
+  {
+    "id": "registration",
+    "en": "Company registration does not confirm current operation. A company without GPS has no radius distance.",
+    "km": "ការចុះបញ្ជីក្រុមហ៊ុនមិនបញ្ជាក់ថាកំពុងដំណើរការទេ។ បើគ្មាន GPS មិនអាចគណនាចម្ងាយបានទេ។",
+    "basis": "docs/business_directory.md",
+    "status": "DERIVED"
+  },
+  {
+    "id": "suppliers",
+    "en": "Wholesale activities identify potential supplier candidates. Verify products, delivery and prices directly.",
+    "km": "សកម្មភាពលក់ដុំជួយស្វែងរកបេក្ខជនអ្នកផ្គត់ផ្គង់។ សូមផ្ទៀងផ្ទាត់ផលិតផល ការដឹកជញ្ជូន និងតម្លៃដោយផ្ទាល់។",
+    "basis": "docs/business_category_mapping.md",
+    "status": "DERIVED"
+  },
+  {
+    "id": "competitors",
+    "en": "Nearby competitor counts are mapped locations within a radius. They are separate from registered company counts.",
+    "km": "ចំនួនគូប្រកួតប្រជែងនៅក្បែរគិតតែទីតាំងលើផែនទីក្នុងរង្វង់កំណត់។ ចំនួនក្រុមហ៊ុនចុះបញ្ជីត្រូវគិតដោយឡែក។",
+    "basis": "docs/competitor_analysis_v4.md",
+    "status": "DERIVED"
+  },
+  {
+    "id": "profit",
+    "en": "Business suitability is a screening score. Forecasting profit before launch is disabled because geographic transfer was poor.",
+    "km": "ពិន្ទុភាពសមស្របសម្រាប់តែការជ្រើសរើសដំបូង។ ការព្យាករណ៍ប្រាក់ចំណេញមុនបើកអាជីវកម្មត្រូវបានបិទ ព្រោះលទ្ធផលខ្សោយនៅទីក្រុងផ្សេង។",
+    "basis": "reports/v4/city_shift.csv",
+    "status": "DERIVED"
+  },
+  {
+    "id": "cash",
+    "en": "Operating cash flow uses revenue times contribution margin less fixed costs. Net cash flow also deducts supplied tax and interest.",
+    "km": "លំហូរសាច់ប្រាក់ប្រតិបត្តិការគិតពីចំណូលគុណនឹងអត្រាចំណេញរួមចំណែក រួចដកចំណាយថេរ។",
+    "basis": "src/financial_engine.py",
+    "status": "DERIVED"
+  },
+  {
+    "id": "funding",
+    "en": "The funding gap is the positive shortfall between total required capital and available budget.",
+    "km": "កង្វះទុនគឺចំនួនទុនដែលត្រូវការលើសពីថវិកាអាចប្រើបាន។",
+    "basis": "src/financial_engine.py",
+    "status": "DERIVED"
+  }
+]

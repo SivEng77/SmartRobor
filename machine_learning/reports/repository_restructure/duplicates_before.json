@@ -1,0 +1,31 @@
+{
+  "duplicate_groups": 6,
+  "groups": {
+    "624cb75770115501608bec84861c53e8cfeb270c97d5453de35973d0b5014e73": [
+      "datasets/processed/poi_clean.csv",
+      "datasets/raw/Cambodia_POI.csv",
+      "datasets/v3/source/Cambodia_POI.csv"
+    ],
+    "8283e83cad7c111b66f98ec908cf6b380568923393e6c191ffcf1ace54c9bec8": [
+      "datasets/raw/Cambodia-2024-ISBS-full-data.dta",
+      "datasets/v3/source/Cambodia-2024-ISBS-full-data.dta"
+    ],
+    "a9e5a1030dd629c99895f16f14fdad7de7720640f97ac9f1a02b9787360bf8d1": [
+      "datasets/raw/companies.sqlite",
+      "datasets/v3/source/companies.sqlite"
+    ],
+    "b4309b415907d230254d8332327158153a3c09c614c9f9b6db39bf4e61dc3758": [
+      "datasets/raw/economic-census-2022-attribute.csv",
+      "datasets/v3/source/economic-census-2022-attribute.csv"
+    ],
+    "8c2c84573d322bb4914397d279c42a14c89c792878686f5dce0ce26861c72014": [
+      "datasets/raw/economic_census_2022.sqlite",
+      "datasets/v3/source/economic_census_2022 (1).sqlite"
+    ],
+    "d71ec1e23c706d37edac8634de20017cc14143c1543e993a9c60634dee761693": [
+      "datasets/v3/source/Cambodia Implementation Report v3.pdf",
+      "datasets/v3/source/Cambodia Implementation Report.pdf",
+      "datasets/v3/source/Cambodia Informal Implementation Report.pdf"
+    ]
+  }
+}
