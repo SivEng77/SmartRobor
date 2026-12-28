@@ -1,0 +1,21 @@
+{
+  "total_checked": 284,
+  "total_matched": 284,
+  "by_scope": {
+    "datasets": {
+      "checked": 85,
+      "matched": 85
+    },
+    "models": {
+      "checked": 44,
+      "matched": 44
+    },
+    "notebooks": {
+      "checked": 155,
+      "matched": 155
+    }
+  },
+  "missing_files": [],
+  "mismatches": [],
+  "all_identical": true
+}

@@ -1,0 +1,27 @@
+{
+  "version": "6.6.0",
+  "pytest": {
+    "total": 375,
+    "passed": 375,
+    "failures": 0,
+    "errors": 0,
+    "skipped": 0,
+    "warnings": 0,
+    "time_seconds": 31.689,
+    "v5_live_enabled": true
+  },
+  "browser": {
+    "base_url": "http://127.0.0.1:8168/ui",
+    "total_checks": 24,
+    "passed_checks": 24,
+    "failed_checks": 0,
+    "page_errors": [],
+    "console_errors": []
+  },
+  "notebooks_96_105": {
+    "total": 10,
+    "executed_ok": 10,
+    "kernel": "smartrobor-ai-research"
+  },
+  "v66_api_routes_count": 19
+}

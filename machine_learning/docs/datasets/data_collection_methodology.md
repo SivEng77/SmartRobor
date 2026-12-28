@@ -1,0 +1,7 @@
+# Collection and review protocol
+
+Obtain university ethics review before field recruitment. Pilot both translations. Define a launch cohort by district, activity, calendar month and formal status. Recruit through multiple frames including former operators. Record aggregate contact and refusal counts by stratum. Plan sample size from pilot prevalence and desired precision with cluster inflation. Track repeated anonymous IDs at 3, 6 and 12 months and record closures separately from nonresponse. Freeze baseline information before observing outcomes.
+
+Use one row per operating month and business. Dates use ISO format. YES and NO are uppercase. Use INTERVIEW or LEDGER and a single currency. Record nonnegative component expenses, total expenses inclusive of components and signed profit. A blank is unknown. No simulated rows. The importer checks fields, chronology, consent, number ranges and within-batch duplicate keys. Run `python -m scripts.shared.import_survey path/to/batch.xlsx` from the activated environment. Output is exclusive-create in datasets/v2/observed_pending_review. Use unique batch names.
+
+Restrict access locally. Check complete months, cross-batch duplicates, consistent expense definitions, ledger evidence, geography and unusual margins manually before separate approval into datasets/v2/verified. Keep review logs with batch digest and reviewer role. Suppress small cells before release. Apply the retention period agreed with participants. A ledger label alone cannot certify a record.

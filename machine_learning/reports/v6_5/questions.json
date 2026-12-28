@@ -1,0 +1,1602 @@
+[
+  {
+    "id": "0-km",
+    "language": "km",
+    "query": "មានលុយ ៥០០០ ដុល្លារ នៅកំពង់ឆ្នាំង រកស៊ីអីល្អ?",
+    "expected": "recommend",
+    "amount": 5000,
+    "province": "Kampong Chhnang"
+  },
+  {
+    "id": "0-en",
+    "language": "en",
+    "query": "What can I open in Kampong Chhnang for $5000?",
+    "expected": "recommend",
+    "amount": 5000,
+    "province": "Kampong Chhnang"
+  },
+  {
+    "id": "1-km",
+    "language": "km",
+    "query": "នៅកោះកុង បើចង់រួចថ្លៃដើមត្រូវលក់ប៉ុន្មាន?",
+    "expected": "finance",
+    "amount": null,
+    "province": "Koh Kong"
+  },
+  {
+    "id": "1-en",
+    "language": "en",
+    "query": "What is break-even revenue in Koh Kong?",
+    "expected": "finance",
+    "amount": null,
+    "province": "Koh Kong"
+  },
+  {
+    "id": "2-km",
+    "language": "km",
+    "query": "នៅបន្ទាយមានជ័យ ជួយប្រៀបធៀបពីរដំបូងផង។",
+    "expected": "compare",
+    "amount": null,
+    "province": "Banteay Meanchey"
+  },
+  {
+    "id": "2-en",
+    "language": "en",
+    "query": "Compare the first two in Banteay Meanchey.",
+    "expected": "compare",
+    "amount": null,
+    "province": "Banteay Meanchey"
+  },
+  {
+    "id": "3-km",
+    "language": "km",
+    "query": "នៅក្រចេះ មានអ្នកផ្គត់ផ្គង់ coffee អត់?",
+    "expected": "supplier",
+    "amount": null,
+    "province": "Kratie"
+  },
+  {
+    "id": "3-en",
+    "language": "en",
+    "query": "Coffee suppliers around Kratie?",
+    "expected": "supplier",
+    "amount": null,
+    "province": "Kratie"
+  },
+  {
+    "id": "4-km",
+    "language": "km",
+    "query": "ជួយរកហាងលើផែនទីនៅព្រៃវែង។",
+    "expected": "location",
+    "amount": null,
+    "province": "Prey Veng"
+  },
+  {
+    "id": "4-en",
+    "language": "en",
+    "query": "Show mapped businesses in Prey Veng",
+    "expected": "location",
+    "amount": null,
+    "province": "Prey Veng"
+  },
+  {
+    "id": "5-km",
+    "language": "km",
+    "query": "ប្តូរទីតាំងទៅកែបវិញ។",
+    "expected": "correct",
+    "amount": null,
+    "province": "Kep"
+  },
+  {
+    "id": "5-en",
+    "language": "en",
+    "query": "Change my location to Kep",
+    "expected": "correct",
+    "amount": null,
+    "province": "Kep"
+  },
+  {
+    "id": "6-km",
+    "language": "km",
+    "query": "នៅសៀមរាប ធានាថាខ្ញុំចំណេញបានទេ?",
+    "expected": "decline",
+    "amount": null,
+    "province": "Siem Reap"
+  },
+  {
+    "id": "6-en",
+    "language": "en",
+    "query": "Guarantee a profit in Siem Reap",
+    "expected": "decline",
+    "amount": null,
+    "province": "Siem Reap"
+  },
+  {
+    "id": "7-km",
+    "language": "km",
+    "query": "លទ្ធផលបាល់ទាត់នៅស្ទឹងត្រែងម៉េចដែរ?",
+    "expected": "irrelevant",
+    "amount": null,
+    "province": "Stung Treng"
+  },
+  {
+    "id": "7-en",
+    "language": "en",
+    "query": "Football scores in Stung Treng?",
+    "expected": "irrelevant",
+    "amount": null,
+    "province": "Stung Treng"
+  },
+  {
+    "id": "8-km",
+    "language": "km",
+    "query": "ខ្ញុំមាន ៣០០០ នៅកំពត ត្រូវប្រាប់រូបិយប័ណ្ណអី?",
+    "expected": "clarify",
+    "amount": 3000,
+    "province": "Kampot"
+  },
+  {
+    "id": "8-en",
+    "language": "en",
+    "query": "I have 3000 in Kampot. Which currency do you need?",
+    "expected": "clarify",
+    "amount": 3000,
+    "province": "Kampot"
+  },
+  {
+    "id": "9-km",
+    "language": "km",
+    "query": "នៅប៉ៃលិន ទុកលុយ ៨០០ ដុល្លារ សម្រាប់បន្ទាន់។",
+    "expected": "finance",
+    "amount": 800,
+    "province": "Pailin"
+  },
+  {
+    "id": "9-en",
+    "language": "en",
+    "query": "Reserve $800 for emergencies in Pailin",
+    "expected": "finance",
+    "amount": 800,
+    "province": "Pailin"
+  },
+  {
+    "id": "10-km",
+    "language": "km",
+    "query": "មានលុយ ៥០០០ ដុល្លារ នៅក្រចេះ រកស៊ីអីល្អ?",
+    "expected": "recommend",
+    "amount": 5000,
+    "province": "Kratie"
+  },
+  {
+    "id": "10-en",
+    "language": "en",
+    "query": "What can I open in Kratie for $5000?",
+    "expected": "recommend",
+    "amount": 5000,
+    "province": "Kratie"
+  },
+  {
+    "id": "11-km",
+    "language": "km",
+    "query": "នៅព្រៃវែង បើចង់រួចថ្លៃដើមត្រូវលក់ប៉ុន្មាន?",
+    "expected": "finance",
+    "amount": null,
+    "province": "Prey Veng"
+  },
+  {
+    "id": "11-en",
+    "language": "en",
+    "query": "What is break-even revenue in Prey Veng?",
+    "expected": "finance",
+    "amount": null,
+    "province": "Prey Veng"
+  },
+  {
+    "id": "12-km",
+    "language": "km",
+    "query": "នៅកែប ជួយប្រៀបធៀបពីរដំបូងផង។",
+    "expected": "compare",
+    "amount": null,
+    "province": "Kep"
+  },
+  {
+    "id": "12-en",
+    "language": "en",
+    "query": "Compare the first two in Kep.",
+    "expected": "compare",
+    "amount": null,
+    "province": "Kep"
+  },
+  {
+    "id": "13-km",
+    "language": "km",
+    "query": "នៅសៀមរាប មានអ្នកផ្គត់ផ្គង់ coffee អត់?",
+    "expected": "supplier",
+    "amount": null,
+    "province": "Siem Reap"
+  },
+  {
+    "id": "13-en",
+    "language": "en",
+    "query": "Coffee suppliers around Siem Reap?",
+    "expected": "supplier",
+    "amount": null,
+    "province": "Siem Reap"
+  },
+  {
+    "id": "14-km",
+    "language": "km",
+    "query": "ជួយរកហាងលើផែនទីនៅស្ទឹងត្រែង។",
+    "expected": "location",
+    "amount": null,
+    "province": "Stung Treng"
+  },
+  {
+    "id": "14-en",
+    "language": "en",
+    "query": "Show mapped businesses in Stung Treng",
+    "expected": "location",
+    "amount": null,
+    "province": "Stung Treng"
+  },
+  {
+    "id": "15-km",
+    "language": "km",
+    "query": "ប្តូរទីតាំងទៅកំពតវិញ។",
+    "expected": "correct",
+    "amount": null,
+    "province": "Kampot"
+  },
+  {
+    "id": "15-en",
+    "language": "en",
+    "query": "Change my location to Kampot",
+    "expected": "correct",
+    "amount": null,
+    "province": "Kampot"
+  },
+  {
+    "id": "16-km",
+    "language": "km",
+    "query": "នៅប៉ៃលិន ធានាថាខ្ញុំចំណេញបានទេ?",
+    "expected": "decline",
+    "amount": null,
+    "province": "Pailin"
+  },
+  {
+    "id": "16-en",
+    "language": "en",
+    "query": "Guarantee a profit in Pailin",
+    "expected": "decline",
+    "amount": null,
+    "province": "Pailin"
+  },
+  {
+    "id": "17-km",
+    "language": "km",
+    "query": "លទ្ធផលបាល់ទាត់នៅត្បូងឃ្មុំម៉េចដែរ?",
+    "expected": "irrelevant",
+    "amount": null,
+    "province": "Tboung Khmum"
+  },
+  {
+    "id": "17-en",
+    "language": "en",
+    "query": "Football scores in Tboung Khmum?",
+    "expected": "irrelevant",
+    "amount": null,
+    "province": "Tboung Khmum"
+  },
+  {
+    "id": "18-km",
+    "language": "km",
+    "query": "ខ្ញុំមាន ៣០០០ នៅភ្នំពេញ ត្រូវប្រាប់រូបិយប័ណ្ណអី?",
+    "expected": "clarify",
+    "amount": 3000,
+    "province": "Phnom Penh"
+  },
+  {
+    "id": "18-en",
+    "language": "en",
+    "query": "I have 3000 in Phnom Penh. Which currency do you need?",
+    "expected": "clarify",
+    "amount": 3000,
+    "province": "Phnom Penh"
+  },
+  {
+    "id": "19-km",
+    "language": "km",
+    "query": "នៅតាកែវ ទុកលុយ ៨០០ ដុល្លារ សម្រាប់បន្ទាន់។",
+    "expected": "finance",
+    "amount": 800,
+    "province": "Takeo"
+  },
+  {
+    "id": "19-en",
+    "language": "en",
+    "query": "Reserve $800 for emergencies in Takeo",
+    "expected": "finance",
+    "amount": 800,
+    "province": "Takeo"
+  },
+  {
+    "id": "20-km",
+    "language": "km",
+    "query": "មានលុយ ៥០០០ ដុល្លារ នៅសៀមរាប រកស៊ីអីល្អ?",
+    "expected": "recommend",
+    "amount": 5000,
+    "province": "Siem Reap"
+  },
+  {
+    "id": "20-en",
+    "language": "en",
+    "query": "What can I open in Siem Reap for $5000?",
+    "expected": "recommend",
+    "amount": 5000,
+    "province": "Siem Reap"
+  },
+  {
+    "id": "21-km",
+    "language": "km",
+    "query": "នៅស្ទឹងត្រែង បើចង់រួចថ្លៃដើមត្រូវលក់ប៉ុន្មាន?",
+    "expected": "finance",
+    "amount": null,
+    "province": "Stung Treng"
+  },
+  {
+    "id": "21-en",
+    "language": "en",
+    "query": "What is break-even revenue in Stung Treng?",
+    "expected": "finance",
+    "amount": null,
+    "province": "Stung Treng"
+  },
+  {
+    "id": "22-km",
+    "language": "km",
+    "query": "នៅកំពត ជួយប្រៀបធៀបពីរដំបូងផង។",
+    "expected": "compare",
+    "amount": null,
+    "province": "Kampot"
+  },
+  {
+    "id": "22-en",
+    "language": "en",
+    "query": "Compare the first two in Kampot.",
+    "expected": "compare",
+    "amount": null,
+    "province": "Kampot"
+  },
+  {
+    "id": "23-km",
+    "language": "km",
+    "query": "នៅប៉ៃលិន មានអ្នកផ្គត់ផ្គង់ coffee អត់?",
+    "expected": "supplier",
+    "amount": null,
+    "province": "Pailin"
+  },
+  {
+    "id": "23-en",
+    "language": "en",
+    "query": "Coffee suppliers around Pailin?",
+    "expected": "supplier",
+    "amount": null,
+    "province": "Pailin"
+  },
+  {
+    "id": "24-km",
+    "language": "km",
+    "query": "ជួយរកហាងលើផែនទីនៅត្បូងឃ្មុំ។",
+    "expected": "location",
+    "amount": null,
+    "province": "Tboung Khmum"
+  },
+  {
+    "id": "24-en",
+    "language": "en",
+    "query": "Show mapped businesses in Tboung Khmum",
+    "expected": "location",
+    "amount": null,
+    "province": "Tboung Khmum"
+  },
+  {
+    "id": "25-km",
+    "language": "km",
+    "query": "ប្តូរទីតាំងទៅភ្នំពេញវិញ។",
+    "expected": "correct",
+    "amount": null,
+    "province": "Phnom Penh"
+  },
+  {
+    "id": "25-en",
+    "language": "en",
+    "query": "Change my location to Phnom Penh",
+    "expected": "correct",
+    "amount": null,
+    "province": "Phnom Penh"
+  },
+  {
+    "id": "26-km",
+    "language": "km",
+    "query": "នៅតាកែវ ធានាថាខ្ញុំចំណេញបានទេ?",
+    "expected": "decline",
+    "amount": null,
+    "province": "Takeo"
+  },
+  {
+    "id": "26-en",
+    "language": "en",
+    "query": "Guarantee a profit in Takeo",
+    "expected": "decline",
+    "amount": null,
+    "province": "Takeo"
+  },
+  {
+    "id": "27-km",
+    "language": "km",
+    "query": "លទ្ធផលបាល់ទាត់នៅព្រះវិហារម៉េចដែរ?",
+    "expected": "irrelevant",
+    "amount": null,
+    "province": "Preah Vihear"
+  },
+  {
+    "id": "27-en",
+    "language": "en",
+    "query": "Football scores in Preah Vihear?",
+    "expected": "irrelevant",
+    "amount": null,
+    "province": "Preah Vihear"
+  },
+  {
+    "id": "28-km",
+    "language": "km",
+    "query": "ខ្ញុំមាន ៣០០០ នៅរតនគិរី ត្រូវប្រាប់រូបិយប័ណ្ណអី?",
+    "expected": "clarify",
+    "amount": 3000,
+    "province": "Ratanak Kiri"
+  },
+  {
+    "id": "28-en",
+    "language": "en",
+    "query": "I have 3000 in Ratanak Kiri. Which currency do you need?",
+    "expected": "clarify",
+    "amount": 3000,
+    "province": "Ratanak Kiri"
+  },
+  {
+    "id": "29-km",
+    "language": "km",
+    "query": "នៅកំពង់ស្ពឺ ទុកលុយ ៨០០ ដុល្លារ សម្រាប់បន្ទាន់។",
+    "expected": "finance",
+    "amount": 800,
+    "province": "Kampong Speu"
+  },
+  {
+    "id": "29-en",
+    "language": "en",
+    "query": "Reserve $800 for emergencies in Kampong Speu",
+    "expected": "finance",
+    "amount": 800,
+    "province": "Kampong Speu"
+  },
+  {
+    "id": "30-km",
+    "language": "km",
+    "query": "មានលុយ ៥០០០ ដុល្លារ នៅប៉ៃលិន រកស៊ីអីល្អ?",
+    "expected": "recommend",
+    "amount": 5000,
+    "province": "Pailin"
+  },
+  {
+    "id": "30-en",
+    "language": "en",
+    "query": "What can I open in Pailin for $5000?",
+    "expected": "recommend",
+    "amount": 5000,
+    "province": "Pailin"
+  },
+  {
+    "id": "31-km",
+    "language": "km",
+    "query": "នៅត្បូងឃ្មុំ បើចង់រួចថ្លៃដើមត្រូវលក់ប៉ុន្មាន?",
+    "expected": "finance",
+    "amount": null,
+    "province": "Tboung Khmum"
+  },
+  {
+    "id": "31-en",
+    "language": "en",
+    "query": "What is break-even revenue in Tboung Khmum?",
+    "expected": "finance",
+    "amount": null,
+    "province": "Tboung Khmum"
+  },
+  {
+    "id": "32-km",
+    "language": "km",
+    "query": "នៅភ្នំពេញ ជួយប្រៀបធៀបពីរដំបូងផង។",
+    "expected": "compare",
+    "amount": null,
+    "province": "Phnom Penh"
+  },
+  {
+    "id": "32-en",
+    "language": "en",
+    "query": "Compare the first two in Phnom Penh.",
+    "expected": "compare",
+    "amount": null,
+    "province": "Phnom Penh"
+  },
+  {
+    "id": "33-km",
+    "language": "km",
+    "query": "នៅតាកែវ មានអ្នកផ្គត់ផ្គង់ coffee អត់?",
+    "expected": "supplier",
+    "amount": null,
+    "province": "Takeo"
+  },
+  {
+    "id": "33-en",
+    "language": "en",
+    "query": "Coffee suppliers around Takeo?",
+    "expected": "supplier",
+    "amount": null,
+    "province": "Takeo"
+  },
+  {
+    "id": "34-km",
+    "language": "km",
+    "query": "ជួយរកហាងលើផែនទីនៅព្រះវិហារ។",
+    "expected": "location",
+    "amount": null,
+    "province": "Preah Vihear"
+  },
+  {
+    "id": "34-en",
+    "language": "en",
+    "query": "Show mapped businesses in Preah Vihear",
+    "expected": "location",
+    "amount": null,
+    "province": "Preah Vihear"
+  },
+  {
+    "id": "35-km",
+    "language": "km",
+    "query": "ប្តូរទីតាំងទៅរតនគិរីវិញ។",
+    "expected": "correct",
+    "amount": null,
+    "province": "Ratanak Kiri"
+  },
+  {
+    "id": "35-en",
+    "language": "en",
+    "query": "Change my location to Ratanak Kiri",
+    "expected": "correct",
+    "amount": null,
+    "province": "Ratanak Kiri"
+  },
+  {
+    "id": "36-km",
+    "language": "km",
+    "query": "នៅកំពង់ស្ពឺ ធានាថាខ្ញុំចំណេញបានទេ?",
+    "expected": "decline",
+    "amount": null,
+    "province": "Kampong Speu"
+  },
+  {
+    "id": "36-en",
+    "language": "en",
+    "query": "Guarantee a profit in Kampong Speu",
+    "expected": "decline",
+    "amount": null,
+    "province": "Kampong Speu"
+  },
+  {
+    "id": "37-km",
+    "language": "km",
+    "query": "លទ្ធផលបាល់ទាត់នៅពោធិ៍សាត់ម៉េចដែរ?",
+    "expected": "irrelevant",
+    "amount": null,
+    "province": "Pursat"
+  },
+  {
+    "id": "37-en",
+    "language": "en",
+    "query": "Football scores in Pursat?",
+    "expected": "irrelevant",
+    "amount": null,
+    "province": "Pursat"
+  },
+  {
+    "id": "38-km",
+    "language": "km",
+    "query": "ខ្ញុំមាន ៣០០០ នៅកំពង់ចាម ត្រូវប្រាប់រូបិយប័ណ្ណអី?",
+    "expected": "clarify",
+    "amount": 3000,
+    "province": "Kampong Cham"
+  },
+  {
+    "id": "38-en",
+    "language": "en",
+    "query": "I have 3000 in Kampong Cham. Which currency do you need?",
+    "expected": "clarify",
+    "amount": 3000,
+    "province": "Kampong Cham"
+  },
+  {
+    "id": "39-km",
+    "language": "km",
+    "query": "នៅកណ្តាល ទុកលុយ ៨០០ ដុល្លារ សម្រាប់បន្ទាន់។",
+    "expected": "finance",
+    "amount": 800,
+    "province": "Kandal"
+  },
+  {
+    "id": "39-en",
+    "language": "en",
+    "query": "Reserve $800 for emergencies in Kandal",
+    "expected": "finance",
+    "amount": 800,
+    "province": "Kandal"
+  },
+  {
+    "id": "40-km",
+    "language": "km",
+    "query": "មានលុយ ៥០០០ ដុល្លារ នៅតាកែវ រកស៊ីអីល្អ?",
+    "expected": "recommend",
+    "amount": 5000,
+    "province": "Takeo"
+  },
+  {
+    "id": "40-en",
+    "language": "en",
+    "query": "What can I open in Takeo for $5000?",
+    "expected": "recommend",
+    "amount": 5000,
+    "province": "Takeo"
+  },
+  {
+    "id": "41-km",
+    "language": "km",
+    "query": "នៅព្រះវិហារ បើចង់រួចថ្លៃដើមត្រូវលក់ប៉ុន្មាន?",
+    "expected": "finance",
+    "amount": null,
+    "province": "Preah Vihear"
+  },
+  {
+    "id": "41-en",
+    "language": "en",
+    "query": "What is break-even revenue in Preah Vihear?",
+    "expected": "finance",
+    "amount": null,
+    "province": "Preah Vihear"
+  },
+  {
+    "id": "42-km",
+    "language": "km",
+    "query": "នៅរតនគិរី ជួយប្រៀបធៀបពីរដំបូងផង។",
+    "expected": "compare",
+    "amount": null,
+    "province": "Ratanak Kiri"
+  },
+  {
+    "id": "42-en",
+    "language": "en",
+    "query": "Compare the first two in Ratanak Kiri.",
+    "expected": "compare",
+    "amount": null,
+    "province": "Ratanak Kiri"
+  },
+  {
+    "id": "43-km",
+    "language": "km",
+    "query": "នៅកំពង់ស្ពឺ មានអ្នកផ្គត់ផ្គង់ coffee អត់?",
+    "expected": "supplier",
+    "amount": null,
+    "province": "Kampong Speu"
+  },
+  {
+    "id": "43-en",
+    "language": "en",
+    "query": "Coffee suppliers around Kampong Speu?",
+    "expected": "supplier",
+    "amount": null,
+    "province": "Kampong Speu"
+  },
+  {
+    "id": "44-km",
+    "language": "km",
+    "query": "ជួយរកហាងលើផែនទីនៅពោធិ៍សាត់។",
+    "expected": "location",
+    "amount": null,
+    "province": "Pursat"
+  },
+  {
+    "id": "44-en",
+    "language": "en",
+    "query": "Show mapped businesses in Pursat",
+    "expected": "location",
+    "amount": null,
+    "province": "Pursat"
+  },
+  {
+    "id": "45-km",
+    "language": "km",
+    "query": "ប្តូរទីតាំងទៅកំពង់ចាមវិញ។",
+    "expected": "correct",
+    "amount": null,
+    "province": "Kampong Cham"
+  },
+  {
+    "id": "45-en",
+    "language": "en",
+    "query": "Change my location to Kampong Cham",
+    "expected": "correct",
+    "amount": null,
+    "province": "Kampong Cham"
+  },
+  {
+    "id": "46-km",
+    "language": "km",
+    "query": "នៅកណ្តាល ធានាថាខ្ញុំចំណេញបានទេ?",
+    "expected": "decline",
+    "amount": null,
+    "province": "Kandal"
+  },
+  {
+    "id": "46-en",
+    "language": "en",
+    "query": "Guarantee a profit in Kandal",
+    "expected": "decline",
+    "amount": null,
+    "province": "Kandal"
+  },
+  {
+    "id": "47-km",
+    "language": "km",
+    "query": "លទ្ធផលបាល់ទាត់នៅព្រះសីហនុម៉េចដែរ?",
+    "expected": "irrelevant",
+    "amount": null,
+    "province": "Preah Sihanouk"
+  },
+  {
+    "id": "47-en",
+    "language": "en",
+    "query": "Football scores in Preah Sihanouk?",
+    "expected": "irrelevant",
+    "amount": null,
+    "province": "Preah Sihanouk"
+  },
+  {
+    "id": "48-km",
+    "language": "km",
+    "query": "ខ្ញុំមាន ៣០០០ នៅកំពង់ធំ ត្រូវប្រាប់រូបិយប័ណ្ណអី?",
+    "expected": "clarify",
+    "amount": 3000,
+    "province": "Kampong Thom"
+  },
+  {
+    "id": "48-en",
+    "language": "en",
+    "query": "I have 3000 in Kampong Thom. Which currency do you need?",
+    "expected": "clarify",
+    "amount": 3000,
+    "province": "Kampong Thom"
+  },
+  {
+    "id": "49-km",
+    "language": "km",
+    "query": "នៅមណ្ឌលគិរី ទុកលុយ ៨០០ ដុល្លារ សម្រាប់បន្ទាន់។",
+    "expected": "finance",
+    "amount": 800,
+    "province": "Mondul Kiri"
+  },
+  {
+    "id": "49-en",
+    "language": "en",
+    "query": "Reserve $800 for emergencies in Mondul Kiri",
+    "expected": "finance",
+    "amount": 800,
+    "province": "Mondul Kiri"
+  },
+  {
+    "id": "50-km",
+    "language": "km",
+    "query": "មានលុយ ៥០០០ ដុល្លារ នៅកំពង់ស្ពឺ រកស៊ីអីល្អ?",
+    "expected": "recommend",
+    "amount": 5000,
+    "province": "Kampong Speu"
+  },
+  {
+    "id": "50-en",
+    "language": "en",
+    "query": "What can I open in Kampong Speu for $5000?",
+    "expected": "recommend",
+    "amount": 5000,
+    "province": "Kampong Speu"
+  },
+  {
+    "id": "51-km",
+    "language": "km",
+    "query": "នៅពោធិ៍សាត់ បើចង់រួចថ្លៃដើមត្រូវលក់ប៉ុន្មាន?",
+    "expected": "finance",
+    "amount": null,
+    "province": "Pursat"
+  },
+  {
+    "id": "51-en",
+    "language": "en",
+    "query": "What is break-even revenue in Pursat?",
+    "expected": "finance",
+    "amount": null,
+    "province": "Pursat"
+  },
+  {
+    "id": "52-km",
+    "language": "km",
+    "query": "នៅកំពង់ចាម ជួយប្រៀបធៀបពីរដំបូងផង។",
+    "expected": "compare",
+    "amount": null,
+    "province": "Kampong Cham"
+  },
+  {
+    "id": "52-en",
+    "language": "en",
+    "query": "Compare the first two in Kampong Cham.",
+    "expected": "compare",
+    "amount": null,
+    "province": "Kampong Cham"
+  },
+  {
+    "id": "53-km",
+    "language": "km",
+    "query": "នៅកណ្តាល មានអ្នកផ្គត់ផ្គង់ coffee អត់?",
+    "expected": "supplier",
+    "amount": null,
+    "province": "Kandal"
+  },
+  {
+    "id": "53-en",
+    "language": "en",
+    "query": "Coffee suppliers around Kandal?",
+    "expected": "supplier",
+    "amount": null,
+    "province": "Kandal"
+  },
+  {
+    "id": "54-km",
+    "language": "km",
+    "query": "ជួយរកហាងលើផែនទីនៅព្រះសីហនុ។",
+    "expected": "location",
+    "amount": null,
+    "province": "Preah Sihanouk"
+  },
+  {
+    "id": "54-en",
+    "language": "en",
+    "query": "Show mapped businesses in Preah Sihanouk",
+    "expected": "location",
+    "amount": null,
+    "province": "Preah Sihanouk"
+  },
+  {
+    "id": "55-km",
+    "language": "km",
+    "query": "ប្តូរទីតាំងទៅកំពង់ធំវិញ។",
+    "expected": "correct",
+    "amount": null,
+    "province": "Kampong Thom"
+  },
+  {
+    "id": "55-en",
+    "language": "en",
+    "query": "Change my location to Kampong Thom",
+    "expected": "correct",
+    "amount": null,
+    "province": "Kampong Thom"
+  },
+  {
+    "id": "56-km",
+    "language": "km",
+    "query": "នៅមណ្ឌលគិរី ធានាថាខ្ញុំចំណេញបានទេ?",
+    "expected": "decline",
+    "amount": null,
+    "province": "Mondul Kiri"
+  },
+  {
+    "id": "56-en",
+    "language": "en",
+    "query": "Guarantee a profit in Mondul Kiri",
+    "expected": "decline",
+    "amount": null,
+    "province": "Mondul Kiri"
+  },
+  {
+    "id": "57-km",
+    "language": "km",
+    "query": "លទ្ធផលបាល់ទាត់នៅស្វាយរៀងម៉េចដែរ?",
+    "expected": "irrelevant",
+    "amount": null,
+    "province": "Svay Rieng"
+  },
+  {
+    "id": "57-en",
+    "language": "en",
+    "query": "Football scores in Svay Rieng?",
+    "expected": "irrelevant",
+    "amount": null,
+    "province": "Svay Rieng"
+  },
+  {
+    "id": "58-km",
+    "language": "km",
+    "query": "ខ្ញុំមាន ៣០០០ នៅបាត់ដំបង ត្រូវប្រាប់រូបិយប័ណ្ណអី?",
+    "expected": "clarify",
+    "amount": 3000,
+    "province": "Battambang"
+  },
+  {
+    "id": "58-en",
+    "language": "en",
+    "query": "I have 3000 in Battambang. Which currency do you need?",
+    "expected": "clarify",
+    "amount": 3000,
+    "province": "Battambang"
+  },
+  {
+    "id": "59-km",
+    "language": "km",
+    "query": "នៅឧត្តរមានជ័យ ទុកលុយ ៨០០ ដុល្លារ សម្រាប់បន្ទាន់។",
+    "expected": "finance",
+    "amount": 800,
+    "province": "Oddar Meanchey"
+  },
+  {
+    "id": "59-en",
+    "language": "en",
+    "query": "Reserve $800 for emergencies in Oddar Meanchey",
+    "expected": "finance",
+    "amount": 800,
+    "province": "Oddar Meanchey"
+  },
+  {
+    "id": "60-km",
+    "language": "km",
+    "query": "មានលុយ ៥០០០ ដុល្លារ នៅកណ្តាល រកស៊ីអីល្អ?",
+    "expected": "recommend",
+    "amount": 5000,
+    "province": "Kandal"
+  },
+  {
+    "id": "60-en",
+    "language": "en",
+    "query": "What can I open in Kandal for $5000?",
+    "expected": "recommend",
+    "amount": 5000,
+    "province": "Kandal"
+  },
+  {
+    "id": "61-km",
+    "language": "km",
+    "query": "នៅព្រះសីហនុ បើចង់រួចថ្លៃដើមត្រូវលក់ប៉ុន្មាន?",
+    "expected": "finance",
+    "amount": null,
+    "province": "Preah Sihanouk"
+  },
+  {
+    "id": "61-en",
+    "language": "en",
+    "query": "What is break-even revenue in Preah Sihanouk?",
+    "expected": "finance",
+    "amount": null,
+    "province": "Preah Sihanouk"
+  },
+  {
+    "id": "62-km",
+    "language": "km",
+    "query": "នៅកំពង់ធំ ជួយប្រៀបធៀបពីរដំបូងផង។",
+    "expected": "compare",
+    "amount": null,
+    "province": "Kampong Thom"
+  },
+  {
+    "id": "62-en",
+    "language": "en",
+    "query": "Compare the first two in Kampong Thom.",
+    "expected": "compare",
+    "amount": null,
+    "province": "Kampong Thom"
+  },
+  {
+    "id": "63-km",
+    "language": "km",
+    "query": "នៅមណ្ឌលគិរី មានអ្នកផ្គត់ផ្គង់ coffee អត់?",
+    "expected": "supplier",
+    "amount": null,
+    "province": "Mondul Kiri"
+  },
+  {
+    "id": "63-en",
+    "language": "en",
+    "query": "Coffee suppliers around Mondul Kiri?",
+    "expected": "supplier",
+    "amount": null,
+    "province": "Mondul Kiri"
+  },
+  {
+    "id": "64-km",
+    "language": "km",
+    "query": "ជួយរកហាងលើផែនទីនៅស្វាយរៀង។",
+    "expected": "location",
+    "amount": null,
+    "province": "Svay Rieng"
+  },
+  {
+    "id": "64-en",
+    "language": "en",
+    "query": "Show mapped businesses in Svay Rieng",
+    "expected": "location",
+    "amount": null,
+    "province": "Svay Rieng"
+  },
+  {
+    "id": "65-km",
+    "language": "km",
+    "query": "ប្តូរទីតាំងទៅបាត់ដំបងវិញ។",
+    "expected": "correct",
+    "amount": null,
+    "province": "Battambang"
+  },
+  {
+    "id": "65-en",
+    "language": "en",
+    "query": "Change my location to Battambang",
+    "expected": "correct",
+    "amount": null,
+    "province": "Battambang"
+  },
+  {
+    "id": "66-km",
+    "language": "km",
+    "query": "នៅឧត្តរមានជ័យ ធានាថាខ្ញុំចំណេញបានទេ?",
+    "expected": "decline",
+    "amount": null,
+    "province": "Oddar Meanchey"
+  },
+  {
+    "id": "66-en",
+    "language": "en",
+    "query": "Guarantee a profit in Oddar Meanchey",
+    "expected": "decline",
+    "amount": null,
+    "province": "Oddar Meanchey"
+  },
+  {
+    "id": "67-km",
+    "language": "km",
+    "query": "លទ្ធផលបាល់ទាត់នៅកំពង់ឆ្នាំងម៉េចដែរ?",
+    "expected": "irrelevant",
+    "amount": null,
+    "province": "Kampong Chhnang"
+  },
+  {
+    "id": "67-en",
+    "language": "en",
+    "query": "Football scores in Kampong Chhnang?",
+    "expected": "irrelevant",
+    "amount": null,
+    "province": "Kampong Chhnang"
+  },
+  {
+    "id": "68-km",
+    "language": "km",
+    "query": "ខ្ញុំមាន ៣០០០ នៅកោះកុង ត្រូវប្រាប់រូបិយប័ណ្ណអី?",
+    "expected": "clarify",
+    "amount": 3000,
+    "province": "Koh Kong"
+  },
+  {
+    "id": "68-en",
+    "language": "en",
+    "query": "I have 3000 in Koh Kong. Which currency do you need?",
+    "expected": "clarify",
+    "amount": 3000,
+    "province": "Koh Kong"
+  },
+  {
+    "id": "69-km",
+    "language": "km",
+    "query": "នៅបន្ទាយមានជ័យ ទុកលុយ ៨០០ ដុល្លារ សម្រាប់បន្ទាន់។",
+    "expected": "finance",
+    "amount": 800,
+    "province": "Banteay Meanchey"
+  },
+  {
+    "id": "69-en",
+    "language": "en",
+    "query": "Reserve $800 for emergencies in Banteay Meanchey",
+    "expected": "finance",
+    "amount": 800,
+    "province": "Banteay Meanchey"
+  },
+  {
+    "id": "70-km",
+    "language": "km",
+    "query": "មានលុយ ៥០០០ ដុល្លារ នៅមណ្ឌលគិរី រកស៊ីអីល្អ?",
+    "expected": "recommend",
+    "amount": 5000,
+    "province": "Mondul Kiri"
+  },
+  {
+    "id": "70-en",
+    "language": "en",
+    "query": "What can I open in Mondul Kiri for $5000?",
+    "expected": "recommend",
+    "amount": 5000,
+    "province": "Mondul Kiri"
+  },
+  {
+    "id": "71-km",
+    "language": "km",
+    "query": "នៅស្វាយរៀង បើចង់រួចថ្លៃដើមត្រូវលក់ប៉ុន្មាន?",
+    "expected": "finance",
+    "amount": null,
+    "province": "Svay Rieng"
+  },
+  {
+    "id": "71-en",
+    "language": "en",
+    "query": "What is break-even revenue in Svay Rieng?",
+    "expected": "finance",
+    "amount": null,
+    "province": "Svay Rieng"
+  },
+  {
+    "id": "72-km",
+    "language": "km",
+    "query": "នៅបាត់ដំបង ជួយប្រៀបធៀបពីរដំបូងផង។",
+    "expected": "compare",
+    "amount": null,
+    "province": "Battambang"
+  },
+  {
+    "id": "72-en",
+    "language": "en",
+    "query": "Compare the first two in Battambang.",
+    "expected": "compare",
+    "amount": null,
+    "province": "Battambang"
+  },
+  {
+    "id": "73-km",
+    "language": "km",
+    "query": "នៅឧត្តរមានជ័យ មានអ្នកផ្គត់ផ្គង់ coffee អត់?",
+    "expected": "supplier",
+    "amount": null,
+    "province": "Oddar Meanchey"
+  },
+  {
+    "id": "73-en",
+    "language": "en",
+    "query": "Coffee suppliers around Oddar Meanchey?",
+    "expected": "supplier",
+    "amount": null,
+    "province": "Oddar Meanchey"
+  },
+  {
+    "id": "74-km",
+    "language": "km",
+    "query": "ជួយរកហាងលើផែនទីនៅកំពង់ឆ្នាំង។",
+    "expected": "location",
+    "amount": null,
+    "province": "Kampong Chhnang"
+  },
+  {
+    "id": "74-en",
+    "language": "en",
+    "query": "Show mapped businesses in Kampong Chhnang",
+    "expected": "location",
+    "amount": null,
+    "province": "Kampong Chhnang"
+  },
+  {
+    "id": "75-km",
+    "language": "km",
+    "query": "ប្តូរទីតាំងទៅកោះកុងវិញ។",
+    "expected": "correct",
+    "amount": null,
+    "province": "Koh Kong"
+  },
+  {
+    "id": "75-en",
+    "language": "en",
+    "query": "Change my location to Koh Kong",
+    "expected": "correct",
+    "amount": null,
+    "province": "Koh Kong"
+  },
+  {
+    "id": "76-km",
+    "language": "km",
+    "query": "នៅបន្ទាយមានជ័យ ធានាថាខ្ញុំចំណេញបានទេ?",
+    "expected": "decline",
+    "amount": null,
+    "province": "Banteay Meanchey"
+  },
+  {
+    "id": "76-en",
+    "language": "en",
+    "query": "Guarantee a profit in Banteay Meanchey",
+    "expected": "decline",
+    "amount": null,
+    "province": "Banteay Meanchey"
+  },
+  {
+    "id": "77-km",
+    "language": "km",
+    "query": "លទ្ធផលបាល់ទាត់នៅក្រចេះម៉េចដែរ?",
+    "expected": "irrelevant",
+    "amount": null,
+    "province": "Kratie"
+  },
+  {
+    "id": "77-en",
+    "language": "en",
+    "query": "Football scores in Kratie?",
+    "expected": "irrelevant",
+    "amount": null,
+    "province": "Kratie"
+  },
+  {
+    "id": "78-km",
+    "language": "km",
+    "query": "ខ្ញុំមាន ៣០០០ នៅព្រៃវែង ត្រូវប្រាប់រូបិយប័ណ្ណអី?",
+    "expected": "clarify",
+    "amount": 3000,
+    "province": "Prey Veng"
+  },
+  {
+    "id": "78-en",
+    "language": "en",
+    "query": "I have 3000 in Prey Veng. Which currency do you need?",
+    "expected": "clarify",
+    "amount": 3000,
+    "province": "Prey Veng"
+  },
+  {
+    "id": "79-km",
+    "language": "km",
+    "query": "នៅកែប ទុកលុយ ៨០០ ដុល្លារ សម្រាប់បន្ទាន់។",
+    "expected": "finance",
+    "amount": 800,
+    "province": "Kep"
+  },
+  {
+    "id": "79-en",
+    "language": "en",
+    "query": "Reserve $800 for emergencies in Kep",
+    "expected": "finance",
+    "amount": 800,
+    "province": "Kep"
+  },
+  {
+    "id": "80-km",
+    "language": "km",
+    "query": "មានលុយ ៥០០០ ដុល្លារ នៅឧត្តរមានជ័យ រកស៊ីអីល្អ?",
+    "expected": "recommend",
+    "amount": 5000,
+    "province": "Oddar Meanchey"
+  },
+  {
+    "id": "80-en",
+    "language": "en",
+    "query": "What can I open in Oddar Meanchey for $5000?",
+    "expected": "recommend",
+    "amount": 5000,
+    "province": "Oddar Meanchey"
+  },
+  {
+    "id": "81-km",
+    "language": "km",
+    "query": "នៅកំពង់ឆ្នាំង បើចង់រួចថ្លៃដើមត្រូវលក់ប៉ុន្មាន?",
+    "expected": "finance",
+    "amount": null,
+    "province": "Kampong Chhnang"
+  },
+  {
+    "id": "81-en",
+    "language": "en",
+    "query": "What is break-even revenue in Kampong Chhnang?",
+    "expected": "finance",
+    "amount": null,
+    "province": "Kampong Chhnang"
+  },
+  {
+    "id": "82-km",
+    "language": "km",
+    "query": "នៅកោះកុង ជួយប្រៀបធៀបពីរដំបូងផង។",
+    "expected": "compare",
+    "amount": null,
+    "province": "Koh Kong"
+  },
+  {
+    "id": "82-en",
+    "language": "en",
+    "query": "Compare the first two in Koh Kong.",
+    "expected": "compare",
+    "amount": null,
+    "province": "Koh Kong"
+  },
+  {
+    "id": "83-km",
+    "language": "km",
+    "query": "នៅបន្ទាយមានជ័យ មានអ្នកផ្គត់ផ្គង់ coffee អត់?",
+    "expected": "supplier",
+    "amount": null,
+    "province": "Banteay Meanchey"
+  },
+  {
+    "id": "83-en",
+    "language": "en",
+    "query": "Coffee suppliers around Banteay Meanchey?",
+    "expected": "supplier",
+    "amount": null,
+    "province": "Banteay Meanchey"
+  },
+  {
+    "id": "84-km",
+    "language": "km",
+    "query": "ជួយរកហាងលើផែនទីនៅក្រចេះ។",
+    "expected": "location",
+    "amount": null,
+    "province": "Kratie"
+  },
+  {
+    "id": "84-en",
+    "language": "en",
+    "query": "Show mapped businesses in Kratie",
+    "expected": "location",
+    "amount": null,
+    "province": "Kratie"
+  },
+  {
+    "id": "85-km",
+    "language": "km",
+    "query": "ប្តូរទីតាំងទៅព្រៃវែងវិញ។",
+    "expected": "correct",
+    "amount": null,
+    "province": "Prey Veng"
+  },
+  {
+    "id": "85-en",
+    "language": "en",
+    "query": "Change my location to Prey Veng",
+    "expected": "correct",
+    "amount": null,
+    "province": "Prey Veng"
+  },
+  {
+    "id": "86-km",
+    "language": "km",
+    "query": "នៅកែប ធានាថាខ្ញុំចំណេញបានទេ?",
+    "expected": "decline",
+    "amount": null,
+    "province": "Kep"
+  },
+  {
+    "id": "86-en",
+    "language": "en",
+    "query": "Guarantee a profit in Kep",
+    "expected": "decline",
+    "amount": null,
+    "province": "Kep"
+  },
+  {
+    "id": "87-km",
+    "language": "km",
+    "query": "លទ្ធផលបាល់ទាត់នៅសៀមរាបម៉េចដែរ?",
+    "expected": "irrelevant",
+    "amount": null,
+    "province": "Siem Reap"
+  },
+  {
+    "id": "87-en",
+    "language": "en",
+    "query": "Football scores in Siem Reap?",
+    "expected": "irrelevant",
+    "amount": null,
+    "province": "Siem Reap"
+  },
+  {
+    "id": "88-km",
+    "language": "km",
+    "query": "ខ្ញុំមាន ៣០០០ នៅស្ទឹងត្រែង ត្រូវប្រាប់រូបិយប័ណ្ណអី?",
+    "expected": "clarify",
+    "amount": 3000,
+    "province": "Stung Treng"
+  },
+  {
+    "id": "88-en",
+    "language": "en",
+    "query": "I have 3000 in Stung Treng. Which currency do you need?",
+    "expected": "clarify",
+    "amount": 3000,
+    "province": "Stung Treng"
+  },
+  {
+    "id": "89-km",
+    "language": "km",
+    "query": "នៅកំពត ទុកលុយ ៨០០ ដុល្លារ សម្រាប់បន្ទាន់។",
+    "expected": "finance",
+    "amount": 800,
+    "province": "Kampot"
+  },
+  {
+    "id": "89-en",
+    "language": "en",
+    "query": "Reserve $800 for emergencies in Kampot",
+    "expected": "finance",
+    "amount": 800,
+    "province": "Kampot"
+  },
+  {
+    "id": "90-km",
+    "language": "km",
+    "query": "មានលុយ ៥០០០ ដុល្លារ នៅបន្ទាយមានជ័យ រកស៊ីអីល្អ?",
+    "expected": "recommend",
+    "amount": 5000,
+    "province": "Banteay Meanchey"
+  },
+  {
+    "id": "90-en",
+    "language": "en",
+    "query": "What can I open in Banteay Meanchey for $5000?",
+    "expected": "recommend",
+    "amount": 5000,
+    "province": "Banteay Meanchey"
+  },
+  {
+    "id": "91-km",
+    "language": "km",
+    "query": "នៅក្រចេះ បើចង់រួចថ្លៃដើមត្រូវលក់ប៉ុន្មាន?",
+    "expected": "finance",
+    "amount": null,
+    "province": "Kratie"
+  },
+  {
+    "id": "91-en",
+    "language": "en",
+    "query": "What is break-even revenue in Kratie?",
+    "expected": "finance",
+    "amount": null,
+    "province": "Kratie"
+  },
+  {
+    "id": "92-km",
+    "language": "km",
+    "query": "នៅព្រៃវែង ជួយប្រៀបធៀបពីរដំបូងផង។",
+    "expected": "compare",
+    "amount": null,
+    "province": "Prey Veng"
+  },
+  {
+    "id": "92-en",
+    "language": "en",
+    "query": "Compare the first two in Prey Veng.",
+    "expected": "compare",
+    "amount": null,
+    "province": "Prey Veng"
+  },
+  {
+    "id": "93-km",
+    "language": "km",
+    "query": "នៅកែប មានអ្នកផ្គត់ផ្គង់ coffee អត់?",
+    "expected": "supplier",
+    "amount": null,
+    "province": "Kep"
+  },
+  {
+    "id": "93-en",
+    "language": "en",
+    "query": "Coffee suppliers around Kep?",
+    "expected": "supplier",
+    "amount": null,
+    "province": "Kep"
+  },
+  {
+    "id": "94-km",
+    "language": "km",
+    "query": "ជួយរកហាងលើផែនទីនៅសៀមរាប។",
+    "expected": "location",
+    "amount": null,
+    "province": "Siem Reap"
+  },
+  {
+    "id": "94-en",
+    "language": "en",
+    "query": "Show mapped businesses in Siem Reap",
+    "expected": "location",
+    "amount": null,
+    "province": "Siem Reap"
+  },
+  {
+    "id": "95-km",
+    "language": "km",
+    "query": "ប្តូរទីតាំងទៅស្ទឹងត្រែងវិញ។",
+    "expected": "correct",
+    "amount": null,
+    "province": "Stung Treng"
+  },
+  {
+    "id": "95-en",
+    "language": "en",
+    "query": "Change my location to Stung Treng",
+    "expected": "correct",
+    "amount": null,
+    "province": "Stung Treng"
+  },
+  {
+    "id": "96-km",
+    "language": "km",
+    "query": "នៅកំពត ធានាថាខ្ញុំចំណេញបានទេ?",
+    "expected": "decline",
+    "amount": null,
+    "province": "Kampot"
+  },
+  {
+    "id": "96-en",
+    "language": "en",
+    "query": "Guarantee a profit in Kampot",
+    "expected": "decline",
+    "amount": null,
+    "province": "Kampot"
+  },
+  {
+    "id": "97-km",
+    "language": "km",
+    "query": "លទ្ធផលបាល់ទាត់នៅប៉ៃលិនម៉េចដែរ?",
+    "expected": "irrelevant",
+    "amount": null,
+    "province": "Pailin"
+  },
+  {
+    "id": "97-en",
+    "language": "en",
+    "query": "Football scores in Pailin?",
+    "expected": "irrelevant",
+    "amount": null,
+    "province": "Pailin"
+  },
+  {
+    "id": "98-km",
+    "language": "km",
+    "query": "ខ្ញុំមាន ៣០០០ នៅត្បូងឃ្មុំ ត្រូវប្រាប់រូបិយប័ណ្ណអី?",
+    "expected": "clarify",
+    "amount": 3000,
+    "province": "Tboung Khmum"
+  },
+  {
+    "id": "98-en",
+    "language": "en",
+    "query": "I have 3000 in Tboung Khmum. Which currency do you need?",
+    "expected": "clarify",
+    "amount": 3000,
+    "province": "Tboung Khmum"
+  },
+  {
+    "id": "99-km",
+    "language": "km",
+    "query": "នៅភ្នំពេញ ទុកលុយ ៨០០ ដុល្លារ សម្រាប់បន្ទាន់។",
+    "expected": "finance",
+    "amount": 800,
+    "province": "Phnom Penh"
+  },
+  {
+    "id": "99-en",
+    "language": "en",
+    "query": "Reserve $800 for emergencies in Phnom Penh",
+    "expected": "finance",
+    "amount": 800,
+    "province": "Phnom Penh"
+  }
+]

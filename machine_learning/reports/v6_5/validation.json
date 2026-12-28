@@ -1,0 +1,14 @@
+{
+  "negative_sentinels": 2762,
+  "multiple_activity_answers": 21,
+  "unique_interviews": 1759,
+  "duplicate_firm_ids": 0,
+  "missing_province": 4,
+  "unmapped_province": 0,
+  "invalid_latitude": 0,
+  "invalid_longitude": 0,
+  "missing_coordinates": 30874,
+  "codes_with_multiple_descriptions": 126,
+  "descriptions_with_multiple_codes": 149,
+  "byte_changes": 0
+}

@@ -1,0 +1,169 @@
+{
+  "version": "6.6.0",
+  "scoring": {
+    "weights": {
+      "financial_feasibility": 18,
+      "preferences": 14,
+      "skills": 12,
+      "experience": 8,
+      "working_hours": 8,
+      "business_complexity": 6,
+      "equipment_premises": 8,
+      "location_compatibility": 8,
+      "market_evidence": 6,
+      "competition_evidence": 6,
+      "financial_sustainability": 6
+    },
+    "allowed_top_n": [1, 2, 3, 5, 10],
+    "default_top_n": 5,
+    "category_profiles": {
+      "cafe": {
+        "complexity": "LOW",
+        "recommended_experience_years": 0.5,
+        "min_hours_week": 35,
+        "part_time_feasible": true,
+        "evening_compatible": true,
+        "skills": ["barista", "coffee", "hospitality", "customer service", "sales", "food"],
+        "equipment": ["espresso machine", "coffee grinder", "blender", "refrigerator", "pos"],
+        "urban_affinity": 0.75
+      },
+      "fast_food": {
+        "complexity": "LOW",
+        "recommended_experience_years": 0.5,
+        "min_hours_week": 30,
+        "part_time_feasible": true,
+        "evening_compatible": true,
+        "skills": ["cooking", "food", "customer service", "sales", "fast food"],
+        "equipment": ["fryer", "grill", "stove", "refrigerator", "freezer"],
+        "urban_affinity": 0.70
+      },
+      "clothes": {
+        "complexity": "LOW",
+        "recommended_experience_years": 0.5,
+        "min_hours_week": 25,
+        "part_time_feasible": true,
+        "evening_compatible": true,
+        "skills": ["retail", "sales", "fashion", "marketing", "customer service", "social media"],
+        "equipment": ["racks", "mannequins", "mirror", "pos", "steamer"],
+        "urban_affinity": 0.65
+      },
+      "convenience": {
+        "complexity": "LOW",
+        "recommended_experience_years": 1.0,
+        "min_hours_week": 45,
+        "part_time_feasible": false,
+        "evening_compatible": true,
+        "skills": ["retail", "inventory", "sales", "accounting", "customer service"],
+        "equipment": ["shelves", "refrigerator", "pos", "barcode scanner", "cctv"],
+        "urban_affinity": 0.60
+      },
+      "restaurant": {
+        "complexity": "MEDIUM",
+        "recommended_experience_years": 2.0,
+        "min_hours_week": 50,
+        "part_time_feasible": false,
+        "evening_compatible": true,
+        "skills": ["cooking", "chef", "hospitality", "management", "food", "inventory"],
+        "equipment": ["kitchen", "stove", "refrigerator", "tables", "chairs"],
+        "urban_affinity": 0.70
+      },
+      "car_repair": {
+        "complexity": "MEDIUM",
+        "recommended_experience_years": 2.5,
+        "min_hours_week": 45,
+        "part_time_feasible": false,
+        "evening_compatible": false,
+        "skills": ["mechanic", "repair", "automotive", "engineering", "technical", "diagnostics"],
+        "equipment": ["tools", "hydraulic lift", "air compressor", "diagnostic scanner"],
+        "urban_affinity": 0.60
+      },
+      "bar": {
+        "complexity": "MEDIUM",
+        "recommended_experience_years": 1.5,
+        "min_hours_week": 30,
+        "part_time_feasible": true,
+        "evening_compatible": true,
+        "skills": ["bartending", "hospitality", "customer service", "marketing", "music"],
+        "equipment": ["refrigerator", "sound system", "bar counter", "glassware"],
+        "urban_affinity": 0.85
+      },
+      "pharmacy": {
+        "complexity": "HIGH",
+        "recommended_experience_years": 3.0,
+        "min_hours_week": 50,
+        "part_time_feasible": false,
+        "evening_compatible": true,
+        "skills": ["pharmacy", "pharmacist", "medicine", "healthcare", "inventory"],
+        "equipment": ["shelving", "refrigerator", "pos", "air conditioner"],
+        "urban_affinity": 0.65
+      },
+      "guest_house": {
+        "complexity": "MEDIUM",
+        "recommended_experience_years": 2.0,
+        "min_hours_week": 56,
+        "part_time_feasible": false,
+        "evening_compatible": true,
+        "skills": ["hospitality", "tourism", "management", "customer service", "languages"],
+        "equipment": ["beds", "furniture", "air conditioner", "wifi"],
+        "urban_affinity": 0.75
+      },
+      "clinic": {
+        "complexity": "HIGH",
+        "recommended_experience_years": 4.0,
+        "min_hours_week": 48,
+        "part_time_feasible": false,
+        "evening_compatible": false,
+        "skills": ["medicine", "doctor", "nurse", "healthcare", "clinical"],
+        "equipment": ["medical equipment", "sterilizer", "examination bed", "computer"],
+        "urban_affinity": 0.75
+      },
+      "supermarket": {
+        "complexity": "HIGH",
+        "recommended_experience_years": 4.0,
+        "min_hours_week": 60,
+        "part_time_feasible": false,
+        "evening_compatible": true,
+        "skills": ["retail", "supply chain", "management", "accounting", "inventory"],
+        "equipment": ["shelving", "cold storage", "pos", "cctv", "forklift"],
+        "urban_affinity": 0.85
+      },
+      "hotel": {
+        "complexity": "HIGH",
+        "recommended_experience_years": 5.0,
+        "min_hours_week": 70,
+        "part_time_feasible": false,
+        "evening_compatible": true,
+        "skills": ["hospitality", "tourism", "hotel management", "finance", "languages"],
+        "equipment": ["beds", "furniture", "laundry", "kitchen", "pos"],
+        "urban_affinity": 0.85
+      }
+    }
+  },
+  "rag": {
+    "min_vector_similarity": 0.80,
+    "min_hybrid_score": 0.35,
+    "min_keyword_overlap": 0.15,
+    "default_k": 5,
+    "max_k": 15
+  },
+  "llm": {
+    "baseline_model": "qwen3:4b",
+    "host": "http://127.0.0.1:11434/api/",
+    "timeout_seconds": 35,
+    "temperature": 0.1,
+    "num_predict": 220,
+    "optional_comparisons": ["gemma3:4b", "qwen3:8b"]
+  },
+  "classification": {
+    "semantic_threshold": 0.80,
+    "fuzzy_threshold": 0.72,
+    "statuses": [
+      "VERIFIED",
+      "EXACT_CODE",
+      "RULE_BASED",
+      "SEMANTIC_CANDIDATE",
+      "MANUAL_REVIEW",
+      "UNCLASSIFIED"
+    ]
+  }
+}

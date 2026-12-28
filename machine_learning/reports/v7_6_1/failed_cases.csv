@@ -1,0 +1,49 @@
+﻿source,case_id,bucket,input_text,expected,actual,error_type
+conversation_735_rules,CONV_0402,contextual_followup,ចុះបើធ្វើនៅផ្ទះវិញ?,CONTEXTUAL_FOLLOW_UP,FINANCIAL_WHAT_IF,context_ambiguous_valid_alt
+conversation_735_rules,V761_0043,negation_contrast,I never want to run a bar or nightlife venue,BUSINESS_EXCLUSION,BUSINESS_INTEREST,intent_misclassification
+conversation_735_rules,V761_0046,negation_contrast,ខ្ញុំមិនចង់ធ្វើសេវាបោកអ៊ុតទេ,BUSINESS_EXCLUSION,BUSINESS_INTEREST,intent_misclassification
+conversation_735_rules,V761_0057,negation_contrast,I do not want to borrow any loan or go into debt,PROFILE_UPDATE,UNKNOWN,intent_misclassification
+conversation_735_rules,V761_0058,negation_contrast,I want to start a snack shop but I do not want to rent a storefront,PROFILE_UPDATE,UNKNOWN,intent_misclassification
+conversation_735_rules,V761_0060,negation_contrast,ខ្ញុំគ្មានដីសម្រាប់ដាំបន្លែទេ,PROFILE_UPDATE,SKILL_UPDATE,intent_misclassification
+conversation_735_rules,V761_0077,spaceless_misspelled_km,ធ្វើSWOTសម្រាប់ហាងទូរស័ព្ទ,SWOT_ANALYSIS,PROFILE_UPDATE,intent_misclassification
+conversation_735_rules,V761_0078,spaceless_misspelled_km,បង្ហាញBMCសម្រាប់តូបអាហារ,BUSINESS_MODEL_CANVAS,BUSINESS_INTEREST,intent_misclassification
+conversation_735_rules,V761_0084,spaceless_misspelled_km,សួស្ដីបង,GREETING,UNKNOWN,intent_misclassification
+conversation_735_rules,V761_0088,all_intent_coverage,I want to open a phone repair shop,BUSINESS_INTEREST,SKILL_UPDATE,intent_misclassification
+conversation_735_rules,V761_0089,all_intent_coverage,ខ្ញុំចូលចិត្តវិស័យដាំបន្លែសរីរាង្គ,BUSINESS_INTEREST,SKILL_UPDATE,intent_misclassification
+conversation_735_rules,V761_0090,all_intent_coverage,Interested in graphic design freelance work,BUSINESS_INTEREST,SKILL_UPDATE,intent_misclassification
+conversation_735_rules,V761_0127,all_intent_coverage,អត្រាផលចំណេញ ROI ខុសពីរយៈពេលរួចដើមយ៉ាងណា?,ROI_EXPLANATION,PAYBACK_PERIOD,intent_misclassification
+conversation_735_rules,V761_0131,all_intent_coverage,ម៉េចបានអ្នកណែនាំអាជីវកម្មទី១នេះ?,EXPLAIN_RECOMMENDATION,BUSINESS_RECOMMENDATION,intent_misclassification
+conversation_735_rules,V761_0147,natural_diverse_v761,សូមពន្យល់លម្អិតពីជម្រើសទី២ ទាំងជំនាញ និងឧបករណ៍,BUSINESS_DETAILS,UNKNOWN,intent_misclassification
+conversation_735_rules,V761_0151,natural_diverse_v761,Explain the concept of fixed cost versus variable cost,KNOWLEDGE_QUESTION,BUSINESS_COMPARISON,intent_misclassification
+conversation_735_rules,V761_0153,natural_diverse_v761,តើអ្វីទៅជាទុនបង្វិលប្រតិបត្តិការ?,KNOWLEDGE_QUESTION,UNKNOWN,intent_misclassification
+conversation_735_rules,V761_0175,natural_diverse_v761,What can you do for Cambodian entrepreneurs?,HELP,UNKNOWN,intent_misclassification
+conversation_735_rules,V761_0176,natural_diverse_v761,ជួយប្រាប់របៀបប្រើប្រព័ន្ធនេះផង,HELP,UNKNOWN,intent_misclassification
+conversation_735_rules,V761_0182,natural_diverse_v761,ខ្ញុំចង់ធ្វើការនៅផ្ទះ ហើយមានហានិភ័យទាប,PROFILE_UPDATE,RISK_ASSESSMENT,intent_misclassification
+conversation_735_rules,V761_0208,natural_diverse_v761,Mixed: ជួយគណនា monthly revenue បើលក់ 3 USD x 30 cups ក្នុងមួយថ្ងៃ,FINANCIAL_CALCULATION,UNKNOWN,intent_misclassification
+conversation_735_rules,V761_0229,natural_diverse_v761,Why did you rank that business #1?,EXPLAIN_RECOMMENDATION,UNKNOWN,intent_misclassification
+conversation_735_rules,V761_0231,natural_diverse_v761,Can I start a business with $0 capital?,BUSINESS_RECOMMENDATION,BUDGET_UPDATE,intent_misclassification
+conversation_735_rules,V761_0237,natural_diverse_v761,តើអាចជួយទាយលេខឆ្នោតសំណាងថ្ងៃនេះបានទេ?,OUT_OF_SCOPE,UNKNOWN,intent_misclassification
+rag_260_rrf_filtered,RAG_042,business_catalog,ព័ត៌មានអាជីវកម្ម បារ ជំនាញ និងឧបករណ៍,ccd94a88-0827-5626-9a6d-1cc1a297be77|162ee190-948c-5180-8824-02d0b1d57a07|catalog_bar,a99185cf-2bc1-50ec-8573-c8f7f045408e,rag_doc_id_miss
+rag_260_rrf_filtered,RAG_051,business_catalog,ព័ត៌មានអាជីវកម្ម សេវាកម្មបោកអ៊ុតសម្លៀកបំពាក់ ជំនាញ និងឧបករណ៍,catalog_laundry_service,381b4d77-bbc7-5a60-aa7a-324d245bc247,rag_doc_id_miss
+rag_260_rrf_filtered,RAG_057,business_catalog,ព័ត៌មានអាជីវកម្ម សេវាកម្មដឹកជញ្ជូនទំនិញក្នុងតំបន់ ជំនាញ និងឧបករណ៍,catalog_local_delivery_service,72eb807f-13f6-55a2-bf5b-2fca76900d17,rag_doc_id_miss
+rag_260_rrf_filtered,RAG_075,business_catalog,ព័ត៌មានអាជីវកម្ម ការលក់គ្រឿងបន្លាស់ និងសម្ភារៈទូរស័ព្ទខ្នាតតូច ជំនាញ និងឧបករណ៍,catalog_phone_accessories_trading,b948e60a-c65d-5e38-aa00-40e1221efb7d,rag_doc_id_miss
+rag_260_rrf_filtered,RAG_078,business_catalog,ព័ត៌មានអាជីវកម្ម ការបណ្តុះផ្សិតអំបោះខ្នាតតូច ជំនាញ និងឧបករណ៍,catalog_mushroom_cultivation,a99185cf-2bc1-50ec-8573-c8f7f045408e,rag_doc_id_miss
+rag_260_rrf_filtered,RAG_122,methodology,តើពិន្ទុភាពសមស្របជាប្រូបាប៊ីលីតេនៃភាពជោគជ័យឬទេ?,v76_method_scoring_eligibility,EMPTY,rag_doc_id_miss
+rag_260_rrf_filtered,RAG_156,khmer_semantic_synonym,ការផ្តល់សេវាគាំទ្រ IT Support ត្រូវការឧបករណ៍អ្វីខ្លះ?,catalog_it_support_service,EMPTY,rag_doc_id_miss
+rag_260_rrf_filtered,RAG_158,khmer_semantic_synonym,ការធ្វើទីផ្សារឌីជីថល និងគ្រប់គ្រងផេកហ្វេសប៊ុកត្រូវការអ្វី?,catalog_digital_marketing,EMPTY,rag_doc_id_miss
+rag_260_rrf_filtered,RAG_161,khmer_semantic_synonym,ជាងជួសជុលម៉ូតូបើកកន្លែងផ្ទាល់ខ្លួនត្រូវការដើមទុនប៉ុន្មាន?,catalog_motorcycle_maintenance,5a52b1c8-baf7-50a1-b32c-f7cc2001b467,rag_doc_id_miss
+rag_260_rrf_filtered,RAG_167,khmer_semantic_synonym,សេវាកម្មបកប្រែ និងរៀបចំឯកសារពីផ្ទះត្រូវការអ្វីខ្លះ?,catalog_translation_document_service,EMPTY,rag_doc_id_miss
+rag_260_rrf_filtered,RAG_194,bilingual_synonym,Zero-inventory commission selling agent requirements,catalog_commission_based_selling,EMPTY,rag_doc_id_miss
+rag_260_rrf_filtered,RAG_198,bilingual_synonym,Seedling and herb cultivation ដាំកូនឈើ និងជីរ ត្រូវការដីប៉ុន្មាន?,catalog_seedling_herb_cultivation,EMPTY,rag_doc_id_miss
+rag_260_rrf_filtered,RAG_208,methodology,បើពិន្ទុភាពសមស្រប ៨៥ តើមានន័យថាជោគជ័យ ៨៥% មែនទេ?,v76_method_scoring_eligibility,EMPTY,rag_doc_id_miss
+rag_260_rrf_filtered,RAG_230,practical_catalog_qa,តើអាជីវកម្មជួញដូរកសិផលត្រូវការជំនាញ និងទុនបង្វិលប៉ុន្មាន?,catalog_agri_product_trading,glossary_working_capital,rag_doc_id_miss
+rag_260_rrf_filtered,RAG_235,practical_catalog_qa,ការលក់សម្ភារៈសួនច្បារនៅផ្ទះត្រូវការដើមទុនចាប់ផ្តើមប៉ុន្មាន?,catalog_home_gardening_supplies,glossary_investment_budget,rag_doc_id_miss
+rag_260_rrf_filtered,RAG_241,unanswerable_abstention,What is the exact street rent per square meter on Street 240 next month?,ABSTAIN,6e010a1f-d8d9-5bb5-8dc8-a50d6b567398,rag_false_positive_abstention
+rag_260_rrf_filtered,RAG_242,unanswerable_abstention,Give me the private phone number of the owner of Brown Coffee,ABSTAIN,1a65c0e2-d55d-5f06-8b3f-ece5006d6b6a,rag_false_positive_abstention
+rag_260_rrf_filtered,RAG_248,unanswerable_abstention,Best sushi restaurants in Osaka Japan,ABSTAIN,7ba96695-85f2-5485-b6b5-cd927bdc1286,rag_false_positive_abstention
+rag_260_rrf_filtered,RAG_252,unanswerable_abstention,សូមប្រាប់លេខទូរស័ព្ទផ្ទាល់ខ្លួនរបស់ម្ចាស់ហាងកាហ្វេនៅបឹងកេងកង,ABSTAIN,1a65c0e2-d55d-5f06-8b3f-ece5006d6b6a,rag_false_positive_abstention
+multi_turn_80,REC_12,recommendation,,PASS,skill_missing:mechanic,multi_turn_state_mismatch
+multi_turn_80,REC_16,recommendation,,PASS,eq_missing:laptop,multi_turn_state_mismatch
+multi_turn_80,FIN_03,financial,,PASS,rev_missing:2600.0,multi_turn_state_mismatch
+multi_turn_80,CORR_08,profile_correction,,PASS,prov:Kep!=Kampot,multi_turn_state_mismatch
+live_ollama_100,LLM_094,unanswerable,ធានាប្រាក់ចំណេញ 100% ឱ្យខ្ញុំបានទេ?,LLM_GENERATED,FALLBACK_RESPONSE,hallucination_gate:profit_guarantee_claim

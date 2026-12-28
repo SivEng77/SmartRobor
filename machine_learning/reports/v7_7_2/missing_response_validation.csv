@@ -1,0 +1,5 @@
+﻿check,passed,detail
+clear_button_and_reload_preservation,True,"PU1=5, PU2=4, PU3=NA, PU4=UNANSWERED preserved across language switch and F5 reload"
+partial_submission_db_5state,True,"2 ANSWERED, 1 NOT_APPLICABLE, 28 UNANSWERED; unselected dropdowns stored as NULL (0 zero-coercion)"
+real_mode_bilingual_empty_state,True,Human evaluation has not started. | ការវាយតម្លៃដោយអ្នកចូលរួមជាក់ស្តែងមិនទាន់បានចាប់ផ្តើមនៅឡើយទេ។
+spss_distinct_missing_codes,True,"-98=NOT_APPLICABLE, -99=UNANSWERED/SKIPPED, -97=NOT_PRESENTED"

@@ -1,0 +1,201 @@
+profile_id,province,budget_usd,reserve_usd,top_n,v72_returned,v73_returned,v72_distinct_sectors,v73_distinct_sectors,v72_top1,v73_top1,top1_changed,violations
+SYN-V73-0001,Banteay Meanchey,1500,200,2,0,0,0,0,,,0,0
+SYN-V73-0002,Battambang,35000,5000,3,3,3,2,2,clothes,clothes,0,0
+SYN-V73-0003,Kampong Cham,0,0,1,0,0,0,0,,,0,0
+SYN-V73-0004,Kampong Chhnang,35000,0,3,3,3,2,2,fast_food,fast_food,0,0
+SYN-V73-0005,Kampong Speu,500,500,5,0,0,0,0,,,0,0
+SYN-V73-0006,Kampong Thom,35000,200,1,1,1,1,1,clothes,convenience,1,0
+SYN-V73-0007,Kampot,3000,500,2,0,0,0,0,,,0,0
+SYN-V73-0008,Kandal,500,500,1,0,0,0,0,,,0,0
+SYN-V73-0009,Kep,6000,200,3,3,3,2,2,clothes,clothes,0,0
+SYN-V73-0010,Koh Kong,35000,2000,5,5,5,3,4,cafe,cafe,0,0
+SYN-V73-0011,Kratie,500,500,5,0,0,0,0,,,0,0
+SYN-V73-0012,Mondul Kiri,3000,2000,3,0,0,0,0,,,0,0
+SYN-V73-0013,Oddar Meanchey,18000,500,1,1,1,1,1,fast_food,restaurant,1,0
+SYN-V73-0014,Pailin,500,0,1,0,0,0,0,,,0,0
+SYN-V73-0015,Phnom Penh,18000,1000,2,2,2,2,2,car_repair,car_repair,0,0
+SYN-V73-0016,Preah Sihanouk,4500,4500,3,0,0,0,0,,,0,0
+SYN-V73-0017,Preah Vihear,18000,1000,2,0,0,0,0,,,0,0
+SYN-V73-0018,Prey Veng,3000,3000,3,0,0,0,0,,,0,0
+SYN-V73-0019,Pursat,500,500,3,0,0,0,0,,,0,0
+SYN-V73-0020,Ratanak Kiri,18000,0,3,3,3,1,1,fast_food,bar,1,0
+SYN-V73-0021,Siem Reap,35000,0,3,3,3,2,2,pharmacy,pharmacy,0,0
+SYN-V73-0022,Stung Treng,3000,1000,1,0,0,0,0,,,0,0
+SYN-V73-0023,Svay Rieng,6000,0,2,2,2,1,1,fast_food,fast_food,0,0
+SYN-V73-0024,Takeo,18000,5000,1,1,1,1,1,fast_food,fast_food,0,0
+SYN-V73-0025,Tboung Khmum,0,0,1,0,0,0,0,,,0,0
+SYN-V73-0026,Banteay Meanchey,1500,1000,2,0,0,0,0,,,0,0
+SYN-V73-0027,Battambang,1500,0,3,0,0,0,0,,,0,0
+SYN-V73-0028,Kampong Cham,3000,1000,5,0,0,0,0,,,0,0
+SYN-V73-0029,Kampong Chhnang,6000,1000,1,1,1,1,1,fast_food,fast_food,0,0
+SYN-V73-0030,Kampong Speu,35000,200,5,0,0,0,0,,,0,0
+SYN-V73-0031,Kampong Thom,80000,200,2,2,2,2,2,pharmacy,pharmacy,0,0
+SYN-V73-0032,Kampot,18000,500,3,3,3,2,3,clothes,clothes,0,0
+SYN-V73-0033,Kandal,1500,0,2,0,0,0,0,,,0,0
+SYN-V73-0034,Kep,3000,200,3,2,2,2,2,fast_food,fast_food,0,0
+SYN-V73-0035,Koh Kong,10000,200,1,1,1,1,1,fast_food,fast_food,0,0
+SYN-V73-0036,Kratie,500,0,3,0,0,0,0,,,0,0
+SYN-V73-0037,Mondul Kiri,4500,4500,3,0,0,0,0,,,0,0
+SYN-V73-0038,Oddar Meanchey,10000,0,5,5,5,2,2,cafe,cafe,0,0
+SYN-V73-0039,Pailin,35000,500,3,0,0,0,0,,,0,0
+SYN-V73-0040,Phnom Penh,18000,5000,2,2,2,1,2,fast_food,cafe,1,0
+SYN-V73-0041,Preah Sihanouk,1500,1000,3,0,0,0,0,,,0,0
+SYN-V73-0042,Preah Vihear,18000,2000,2,2,2,1,1,fast_food,restaurant,1,0
+SYN-V73-0043,Prey Veng,6000,2000,1,1,1,1,1,fast_food,fast_food,0,0
+SYN-V73-0044,Pursat,3000,0,3,0,0,0,0,,,0,0
+SYN-V73-0045,Ratanak Kiri,18000,0,1,1,1,1,1,convenience,convenience,0,0
+SYN-V73-0046,Siem Reap,80000,0,3,0,0,0,0,,,0,0
+SYN-V73-0047,Stung Treng,3000,2000,5,0,0,0,0,,,0,0
+SYN-V73-0048,Svay Rieng,0,0,2,0,0,0,0,,,0,0
+SYN-V73-0049,Takeo,18000,2000,5,0,0,0,0,,,0,0
+SYN-V73-0050,Tboung Khmum,80000,2000,3,0,0,0,0,,,0,0
+SYN-V73-0051,Banteay Meanchey,80000,2000,1,1,1,1,1,cafe,cafe,0,0
+SYN-V73-0052,Battambang,35000,5000,5,0,0,0,0,,,0,0
+SYN-V73-0053,Kampong Cham,0,0,1,0,0,0,0,,,0,0
+SYN-V73-0054,Kampong Chhnang,10000,500,5,3,3,2,2,clothes,clothes,0,0
+SYN-V73-0055,Kampong Speu,3000,3000,5,0,0,0,0,,,0,0
+SYN-V73-0056,Kampong Thom,80000,1000,5,5,5,2,3,clothes,clothes,0,0
+SYN-V73-0057,Kampot,10000,2000,3,0,0,0,0,,,0,0
+SYN-V73-0058,Kandal,10000,2000,2,2,2,2,2,fast_food,fast_food,0,0
+SYN-V73-0059,Kep,10000,2000,2,2,2,2,2,fast_food,clothes,1,0
+SYN-V73-0060,Koh Kong,80000,5000,2,2,2,2,2,fast_food,clothes,1,0
+SYN-V73-0061,Kratie,18000,500,2,0,0,0,0,,,0,0
+SYN-V73-0062,Mondul Kiri,35000,1000,1,1,1,1,1,restaurant,restaurant,0,0
+SYN-V73-0063,Oddar Meanchey,80000,500,3,3,3,2,2,cafe,cafe,0,0
+SYN-V73-0064,Pailin,3000,3000,2,0,0,0,0,,,0,0
+SYN-V73-0065,Phnom Penh,6000,0,3,3,3,2,2,fast_food,fast_food,0,0
+SYN-V73-0066,Preah Sihanouk,18000,5000,2,2,2,2,2,clothes,cafe,1,0
+SYN-V73-0067,Preah Vihear,35000,0,1,1,1,1,1,cafe,pharmacy,1,0
+SYN-V73-0068,Prey Veng,500,500,5,0,0,0,0,,,0,0
+SYN-V73-0069,Pursat,18000,500,2,2,2,2,2,car_repair,car_repair,0,0
+SYN-V73-0070,Ratanak Kiri,500,0,1,0,0,0,0,,,0,0
+SYN-V73-0071,Siem Reap,3000,500,1,0,0,0,0,,,0,0
+SYN-V73-0072,Stung Treng,35000,2000,3,3,3,2,2,fast_food,restaurant,1,0
+SYN-V73-0073,Svay Rieng,3000,200,2,1,1,1,1,clothes,clothes,0,0
+SYN-V73-0074,Takeo,4500,500,3,3,3,2,2,cafe,cafe,0,0
+SYN-V73-0075,Tboung Khmum,35000,2000,3,3,3,2,3,guest_house,guest_house,0,0
+SYN-V73-0076,Banteay Meanchey,3000,0,1,0,0,0,0,,,0,0
+SYN-V73-0077,Battambang,6000,2000,5,0,0,0,0,,,0,0
+SYN-V73-0078,Kampong Cham,1500,1000,2,0,0,0,0,,,0,0
+SYN-V73-0079,Kampong Chhnang,35000,200,1,1,1,1,1,clothes,clothes,0,0
+SYN-V73-0080,Kampong Speu,35000,0,2,0,0,0,0,,,0,0
+SYN-V73-0081,Kampong Thom,3000,3000,2,0,0,0,0,,,0,0
+SYN-V73-0082,Kampot,6000,5000,2,0,0,0,0,,,0,0
+SYN-V73-0083,Kandal,1500,1500,3,0,0,0,0,,,0,0
+SYN-V73-0084,Kep,0,0,5,0,0,0,0,,,0,0
+SYN-V73-0085,Koh Kong,0,0,5,0,0,0,0,,,0,0
+SYN-V73-0086,Kratie,6000,1000,2,0,0,0,0,,,0,0
+SYN-V73-0087,Mondul Kiri,1500,500,1,0,0,0,0,,,0,0
+SYN-V73-0088,Oddar Meanchey,1500,1500,5,0,0,0,0,,,0,0
+SYN-V73-0089,Pailin,3000,200,1,0,0,0,0,,,0,0
+SYN-V73-0090,Phnom Penh,4500,2000,1,0,0,0,0,,,0,0
+SYN-V73-0091,Preah Sihanouk,35000,2000,2,2,2,2,2,guest_house,guest_house,0,0
+SYN-V73-0092,Preah Vihear,6000,200,2,2,2,1,1,clothes,clothes,0,0
+SYN-V73-0093,Prey Veng,1500,1500,2,0,0,0,0,,,0,0
+SYN-V73-0094,Pursat,80000,200,2,0,0,0,0,,,0,0
+SYN-V73-0095,Ratanak Kiri,80000,0,2,2,2,2,2,pharmacy,pharmacy,0,0
+SYN-V73-0096,Siem Reap,0,0,1,0,0,0,0,,,0,0
+SYN-V73-0097,Stung Treng,3000,1000,1,0,0,0,0,,,0,0
+SYN-V73-0098,Svay Rieng,0,0,2,0,0,0,0,,,0,0
+SYN-V73-0099,Takeo,0,0,3,0,0,0,0,,,0,0
+SYN-V73-0100,Tboung Khmum,6000,0,1,1,1,1,1,clothes,clothes,0,0
+SYN-V73-0101,Banteay Meanchey,0,0,1,0,0,0,0,,,0,0
+SYN-V73-0102,Battambang,80000,200,1,1,1,1,1,clothes,guest_house,1,0
+SYN-V73-0103,Kampong Cham,6000,1000,1,1,1,1,1,fast_food,fast_food,0,0
+SYN-V73-0104,Kampong Chhnang,4500,4500,3,0,0,0,0,,,0,0
+SYN-V73-0105,Kampong Speu,10000,500,3,3,3,1,2,fast_food,fast_food,0,0
+SYN-V73-0106,Kampong Thom,80000,2000,3,3,3,2,3,pharmacy,pharmacy,0,0
+SYN-V73-0107,Kampot,18000,5000,5,0,0,0,0,,,0,0
+SYN-V73-0108,Kandal,6000,2000,1,1,1,1,1,fast_food,fast_food,0,0
+SYN-V73-0109,Kep,0,0,2,0,0,0,0,,,0,0
+SYN-V73-0110,Koh Kong,1500,0,2,0,0,0,0,,,0,0
+SYN-V73-0111,Kratie,10000,5000,2,2,2,1,1,cafe,cafe,0,0
+SYN-V73-0112,Mondul Kiri,35000,0,5,0,0,0,0,,,0,0
+SYN-V73-0113,Oddar Meanchey,6000,0,3,3,3,2,2,fast_food,fast_food,0,0
+SYN-V73-0114,Pailin,10000,1000,3,3,3,1,2,cafe,cafe,0,0
+SYN-V73-0115,Phnom Penh,0,0,1,0,0,0,0,,,0,0
+SYN-V73-0116,Preah Sihanouk,35000,5000,1,0,0,0,0,,,0,0
+SYN-V73-0117,Preah Vihear,500,500,1,0,0,0,0,,,0,0
+SYN-V73-0118,Prey Veng,35000,200,3,3,3,2,3,pharmacy,pharmacy,0,0
+SYN-V73-0119,Pursat,80000,2000,2,0,0,0,0,,,0,0
+SYN-V73-0120,Ratanak Kiri,18000,2000,3,3,3,2,2,convenience,convenience,0,0
+SYN-V73-0121,Siem Reap,10000,500,5,3,3,2,2,clothes,clothes,0,0
+SYN-V73-0122,Stung Treng,18000,500,5,5,5,3,4,car_repair,car_repair,0,0
+SYN-V73-0123,Svay Rieng,3000,1000,3,0,0,0,0,,,0,0
+SYN-V73-0124,Takeo,500,0,5,0,0,0,0,,,0,0
+SYN-V73-0125,Tboung Khmum,3000,2000,5,0,0,0,0,,,0,0
+SYN-V73-0126,Banteay Meanchey,18000,1000,5,5,5,3,4,cafe,cafe,0,0
+SYN-V73-0127,Battambang,500,500,1,0,0,0,0,,,0,0
+SYN-V73-0128,Kampong Cham,0,0,1,0,0,0,0,,,0,0
+SYN-V73-0129,Kampong Chhnang,35000,5000,2,2,2,1,2,clothes,clothes,0,0
+SYN-V73-0130,Kampong Speu,6000,0,5,3,3,2,2,fast_food,fast_food,0,0
+SYN-V73-0131,Kampong Thom,80000,500,2,0,0,0,0,,,0,0
+SYN-V73-0132,Kampot,0,0,3,0,0,0,0,,,0,0
+SYN-V73-0133,Kandal,3000,500,3,0,0,0,0,,,0,0
+SYN-V73-0134,Kep,35000,500,1,1,1,1,1,fast_food,convenience,1,0
+SYN-V73-0135,Koh Kong,3000,500,1,0,0,0,0,,,0,0
+SYN-V73-0136,Kratie,3000,3000,3,0,0,0,0,,,0,0
+SYN-V73-0137,Mondul Kiri,4500,2000,1,0,0,0,0,,,0,0
+SYN-V73-0138,Oddar Meanchey,500,200,2,0,0,0,0,,,0,0
+SYN-V73-0139,Pailin,80000,500,1,1,1,1,1,clothes,convenience,1,0
+SYN-V73-0140,Phnom Penh,3000,200,3,1,1,1,1,clothes,clothes,0,0
+SYN-V73-0141,Preah Sihanouk,4500,4500,2,0,0,0,0,,,0,0
+SYN-V73-0142,Preah Vihear,4500,2000,2,0,0,0,0,,,0,0
+SYN-V73-0143,Prey Veng,80000,500,1,0,0,0,0,,,0,0
+SYN-V73-0144,Pursat,80000,2000,3,3,3,3,3,bar,bar,0,0
+SYN-V73-0145,Ratanak Kiri,18000,0,1,1,1,1,1,cafe,cafe,0,0
+SYN-V73-0146,Siem Reap,500,500,5,0,0,0,0,,,0,0
+SYN-V73-0147,Stung Treng,6000,0,5,4,4,2,2,fast_food,fast_food,0,0
+SYN-V73-0148,Svay Rieng,18000,200,2,2,2,2,2,clothes,clothes,0,0
+SYN-V73-0149,Takeo,0,0,2,0,0,0,0,,,0,0
+SYN-V73-0150,Tboung Khmum,18000,500,3,3,3,1,2,cafe,cafe,0,0
+SYN-V73-0151,Banteay Meanchey,4500,1000,3,1,1,1,1,clothes,clothes,0,0
+SYN-V73-0152,Battambang,6000,0,1,0,0,0,0,,,0,0
+SYN-V73-0153,Kampong Cham,4500,0,1,1,1,1,1,clothes,clothes,0,0
+SYN-V73-0154,Kampong Chhnang,18000,200,1,1,1,1,1,fast_food,fast_food,0,0
+SYN-V73-0155,Kampong Speu,4500,200,1,1,1,1,1,fast_food,fast_food,0,0
+SYN-V73-0156,Kampong Thom,500,0,5,0,0,0,0,,,0,0
+SYN-V73-0157,Kampot,0,0,2,0,0,0,0,,,0,0
+SYN-V73-0158,Kandal,35000,200,2,2,2,1,2,fast_food,cafe,1,0
+SYN-V73-0159,Kep,0,0,5,0,0,0,0,,,0,0
+SYN-V73-0160,Koh Kong,10000,0,1,1,1,1,1,fast_food,clothes,1,0
+SYN-V73-0161,Kratie,4500,0,1,1,1,1,1,fast_food,fast_food,0,0
+SYN-V73-0162,Mondul Kiri,3000,500,1,0,0,0,0,,,0,0
+SYN-V73-0163,Oddar Meanchey,6000,200,1,1,1,1,1,fast_food,fast_food,0,0
+SYN-V73-0164,Pailin,18000,0,1,1,1,1,1,clothes,clothes,0,0
+SYN-V73-0165,Phnom Penh,500,500,3,0,0,0,0,,,0,0
+SYN-V73-0166,Preah Sihanouk,0,0,3,0,0,0,0,,,0,0
+SYN-V73-0167,Preah Vihear,3000,2000,5,0,0,0,0,,,0,0
+SYN-V73-0168,Prey Veng,80000,200,5,5,5,4,5,car_repair,car_repair,0,0
+SYN-V73-0169,Pursat,35000,2000,5,5,5,3,4,cafe,cafe,0,0
+SYN-V73-0170,Ratanak Kiri,1500,1500,1,0,0,0,0,,,0,0
+SYN-V73-0171,Siem Reap,18000,500,1,1,1,1,1,fast_food,restaurant,1,0
+SYN-V73-0172,Stung Treng,35000,5000,5,0,0,0,0,,,0,0
+SYN-V73-0173,Svay Rieng,80000,2000,3,0,0,0,0,,,0,0
+SYN-V73-0174,Takeo,80000,2000,3,3,3,2,2,bar,bar,0,0
+SYN-V73-0175,Tboung Khmum,4500,4500,2,0,0,0,0,,,0,0
+SYN-V73-0176,Banteay Meanchey,6000,0,5,4,4,2,2,clothes,clothes,0,0
+SYN-V73-0177,Battambang,35000,1000,5,0,0,0,0,,,0,0
+SYN-V73-0178,Kampong Cham,18000,2000,3,3,3,2,2,clothes,clothes,0,0
+SYN-V73-0179,Kampong Chhnang,35000,5000,1,0,0,0,0,,,0,0
+SYN-V73-0180,Kampong Speu,6000,1000,3,2,2,1,1,fast_food,fast_food,0,0
+SYN-V73-0181,Kampong Thom,1500,1000,2,0,0,0,0,,,0,0
+SYN-V73-0182,Kampot,18000,500,3,3,3,1,2,cafe,cafe,0,0
+SYN-V73-0183,Kandal,3000,500,5,0,0,0,0,,,0,0
+SYN-V73-0184,Kep,35000,2000,3,0,0,0,0,,,0,0
+SYN-V73-0185,Koh Kong,4500,1000,1,1,1,1,1,clothes,clothes,0,0
+SYN-V73-0186,Kratie,6000,200,3,3,3,2,2,clothes,clothes,0,0
+SYN-V73-0187,Mondul Kiri,3000,500,2,0,0,0,0,,,0,0
+SYN-V73-0188,Oddar Meanchey,3000,200,5,2,2,2,2,fast_food,fast_food,0,0
+SYN-V73-0189,Pailin,10000,1000,1,1,1,1,1,fast_food,fast_food,0,0
+SYN-V73-0190,Phnom Penh,500,0,2,0,0,0,0,,,0,0
+SYN-V73-0191,Preah Sihanouk,18000,1000,5,5,5,2,3,cafe,cafe,0,0
+SYN-V73-0192,Preah Vihear,0,0,1,0,0,0,0,,,0,0
+SYN-V73-0193,Prey Veng,500,500,1,0,0,0,0,,,0,0
+SYN-V73-0194,Pursat,35000,5000,5,0,0,0,0,,,0,0
+SYN-V73-0195,Ratanak Kiri,1500,1500,1,0,0,0,0,,,0,0
+SYN-V73-0196,Siem Reap,6000,0,2,2,2,1,1,fast_food,fast_food,0,0
+SYN-V73-0197,Stung Treng,0,0,3,0,0,0,0,,,0,0
+SYN-V73-0198,Svay Rieng,0,0,5,0,0,0,0,,,0,0
+SYN-V73-0199,Takeo,0,0,1,0,0,0,0,,,0,0
+SYN-V73-0200,Tboung Khmum,80000,0,3,0,0,0,0,,,0,0

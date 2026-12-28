@@ -1,0 +1,10 @@
+{
+  "total_synthetic_profiles": 2000,
+  "provinces_covered": 25,
+  "eligible_profiles_both": 895,
+  "v72_mean_distinct_sectors": 1.6715,
+  "v73_mean_distinct_sectors": 1.9475,
+  "top1_personalization_reordered_count": 122,
+  "top1_personalization_reordered_pct": 13.63,
+  "invariant_violations": 0
+}

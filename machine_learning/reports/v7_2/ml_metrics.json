@@ -1,0 +1,210 @@
+{
+  "loco_diagnosis": {
+    "dataset": "datasets/v2/analytic.csv",
+    "raw_rows": 1515,
+    "exact_duplicate_rows": 278,
+    "deduplicated_rows": 1237,
+    "city_positive_rates_raw": [
+      {
+        "city": 1,
+        "count": 263,
+        "mean": 0.8593155893536122
+      },
+      {
+        "city": 2,
+        "count": 679,
+        "mean": 0.7245949926362297
+      },
+      {
+        "city": 3,
+        "count": 331,
+        "mean": 0.08761329305135952
+      },
+      {
+        "city": 4,
+        "count": 242,
+        "mean": 0.9545454545454546
+      }
+    ],
+    "city_positive_rates_dedup": [
+      {
+        "city": 1,
+        "count": 241,
+        "mean": 0.8464730290456431
+      },
+      {
+        "city": 2,
+        "count": 526,
+        "mean": 0.7300380228136882
+      },
+      {
+        "city": 3,
+        "count": 313,
+        "mean": 0.0926517571884984
+      },
+      {
+        "city": 4,
+        "count": 157,
+        "mean": 0.9363057324840764
+      }
+    ],
+    "root_causes": [
+      "Severe geographic label-rate shift (Simpson's paradox): City 3 has 8.8% positive rate vs City 4 at 95.5%.",
+      "278 exact duplicate rows (18.35%) inflate random-split CV scores via train/test leakage.",
+      "Retrospective post-launch features (d10 revenue, l2 headcount, age, ir4) are unavailable before startup launch.",
+      "Only 4 cities exist in ISBS; zero longitudinal startup survival labels exist across Cambodia's 25 jurisdictions."
+    ],
+    "decision": "KEEP_PROFITABILITY_PREDICTION_DISABLED",
+    "models": [
+      {
+        "model": "LogisticRegression",
+        "stratified_cv_with_city_auc": 0.8717,
+        "stratified_cv_f1": 0.8702,
+        "stratified_cv_brier": 0.1299,
+        "loco_pooled_auc": 0.4411,
+        "loco_mean_per_city_auc": 0.5886,
+        "loco_accuracy": 0.4745,
+        "loco_precision": 0.5674,
+        "loco_recall": 0.6283,
+        "loco_f1": 0.5963,
+        "loco_pr_auc": 0.6424,
+        "loco_brier": 0.3003,
+        "loco_mae": 0.4901,
+        "loco_rmse": 0.548
+      },
+      {
+        "model": "DecisionTree",
+        "stratified_cv_with_city_auc": 0.8724,
+        "stratified_cv_f1": 0.8568,
+        "stratified_cv_brier": 0.1282,
+        "loco_pooled_auc": 0.4193,
+        "loco_mean_per_city_auc": 0.5448,
+        "loco_accuracy": 0.4382,
+        "loco_precision": 0.5475,
+        "loco_recall": 0.5209,
+        "loco_f1": 0.5339,
+        "loco_pr_auc": 0.6081,
+        "loco_brier": 0.3362,
+        "loco_mae": 0.5039,
+        "loco_rmse": 0.5798
+      },
+      {
+        "model": "RandomForest",
+        "stratified_cv_with_city_auc": 0.8959,
+        "stratified_cv_f1": 0.8707,
+        "stratified_cv_brier": 0.127,
+        "loco_pooled_auc": 0.3072,
+        "loco_mean_per_city_auc": 0.559,
+        "loco_accuracy": 0.5028,
+        "loco_precision": 0.5802,
+        "loco_recall": 0.7055,
+        "loco_f1": 0.6367,
+        "loco_pr_auc": 0.4857,
+        "loco_brier": 0.3012,
+        "loco_mae": 0.5136,
+        "loco_rmse": 0.5489
+      },
+      {
+        "model": "XGBoost",
+        "stratified_cv_with_city_auc": 0.9004,
+        "stratified_cv_f1": 0.8732,
+        "stratified_cv_brier": 0.1176,
+        "loco_pooled_auc": 0.4048,
+        "loco_mean_per_city_auc": 0.5543,
+        "loco_accuracy": 0.4648,
+        "loco_precision": 0.5609,
+        "loco_recall": 0.6152,
+        "loco_f1": 0.5868,
+        "loco_pr_auc": 0.591,
+        "loco_brier": 0.3363,
+        "loco_mae": 0.5048,
+        "loco_rmse": 0.5799
+      },
+      {
+        "model": "LightGBM",
+        "stratified_cv_with_city_auc": 0.8972,
+        "stratified_cv_f1": 0.8753,
+        "stratified_cv_brier": 0.1197,
+        "loco_pooled_auc": 0.3792,
+        "loco_mean_per_city_auc": 0.5436,
+        "loco_accuracy": 0.4762,
+        "loco_precision": 0.5673,
+        "loco_recall": 0.6401,
+        "loco_f1": 0.6015,
+        "loco_pr_auc": 0.5367,
+        "loco_brier": 0.3385,
+        "loco_mae": 0.5096,
+        "loco_rmse": 0.5818
+      },
+      {
+        "model": "CatBoost",
+        "stratified_cv_with_city_auc": 0.8985,
+        "stratified_cv_f1": 0.8739,
+        "stratified_cv_brier": 0.1189,
+        "loco_pooled_auc": 0.3816,
+        "loco_mean_per_city_auc": 0.5537,
+        "loco_accuracy": 0.4624,
+        "loco_precision": 0.5574,
+        "loco_recall": 0.6296,
+        "loco_f1": 0.5913,
+        "loco_pr_auc": 0.5514,
+        "loco_brier": 0.3248,
+        "loco_mae": 0.5077,
+        "loco_rmse": 0.5699
+      }
+    ]
+  },
+  "valid_ml_tasks": {
+    "task_a_moc_activity_classification": {
+      "unique_labeled_descriptions": 987,
+      "distinct_activity_codes": 731,
+      "sector_classes": 16,
+      "models": [
+        {
+          "model": "LogisticRegression",
+          "accuracy": 0.9078,
+          "macro_f1": 0.8634,
+          "weighted_f1": 0.9044,
+          "validation": "5-Fold GroupKFold by activity_code (zero code leakage)"
+        },
+        {
+          "model": "DecisionTree",
+          "accuracy": 0.8713,
+          "macro_f1": 0.7159,
+          "weighted_f1": 0.8757,
+          "validation": "5-Fold GroupKFold by activity_code (zero code leakage)"
+        },
+        {
+          "model": "RandomForest",
+          "accuracy": 0.922,
+          "macro_f1": 0.8707,
+          "weighted_f1": 0.9189,
+          "validation": "5-Fold GroupKFold by activity_code (zero code leakage)"
+        },
+        {
+          "model": "LightGBM",
+          "accuracy": 0.9108,
+          "macro_f1": 0.842,
+          "weighted_f1": 0.9092,
+          "validation": "5-Fold GroupKFold by activity_code (zero code leakage)"
+        }
+      ]
+    },
+    "task_b_bilingual_intent_classification": {
+      "samples_total": 36,
+      "holdout_size": 12,
+      "accuracy": 0.5833,
+      "macro_f1": 0.6111,
+      "note": "Auxiliary benchmark; production routing stays hybrid deterministic NLU + structured LLM."
+    },
+    "task_c_moc_osm_entity_matching": {
+      "total_candidate_pairs": 166,
+      "status_breakdown": {
+        "HIGH_CONFIDENCE_CANDIDATE": 29,
+        "MANUAL_REVIEW": 137
+      },
+      "median_similarity_score": 90.0,
+      "policy": "All unverified MoC<->OSM matches remain pending human review; never auto-merged."
+    }
+  }
+}

@@ -1,0 +1,7 @@
+# Competition and coverage
+
+POST a V3-compatible location and catalog category to /api/v4/market-intelligence. Competition and location analysis share this response. The mapped section preserves the V3 point index, rings, nearby services and census context. The registry section adds a V4 business-only radius count and density per square kilometre. It excludes flagged duplicates, filters mapped coordinates, and measures direct distance. V3 may include building-only tags. The two radius results overlap and must never be summed.
+
+The registered_in_province, registered_in_district and registered_in_commune fields count distinct active registrations for the broad group at each supplied scope. Missing scope is null. registered uses the narrowest provided scope. concentration divides that count by all registered entities there. A zero scope total gives null concentration. Use exact registry spellings and check coverage before interpreting a zero. Registration years reflect only the observed sample.
+
+with_gps and without_gps refer to the company's own record. verified_companies and pending_companies are company counts, not pair counts. A company may have different branches at different review stages. The service never adds mapped observations to registry counts or treats either as demand.

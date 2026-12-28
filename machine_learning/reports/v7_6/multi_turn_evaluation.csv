@@ -1,0 +1,51 @@
+﻿scenario_id,language,turns_count,initial_budget_usd,reserve_usd,initial_province,hypothetical_province,corrected_budget_usd,context_retained,hypothetical_preserved_profile,followup_resolved,correction_applied,hallucination_gate_passed,task_completed,total_latency_ms
+MT_001,km,5,500,100,Phnom Penh,Siem Reap,1500,True,True,True,True,True,True,10951.59
+MT_002,km,5,500,100,Battambang,Kampot,1500,True,True,True,True,True,True,540.48
+MT_003,km,5,500,100,Siem Reap,Phnom Penh,1500,True,True,True,True,True,True,143.5
+MT_004,km,5,500,100,Kampot,Kandal,1500,True,True,True,True,True,True,1103.63
+MT_005,en,5,500,100,Kandal,Preah Sihanouk,1500,True,True,True,True,True,True,1298.42
+MT_006,km,5,1000,200,Phnom Penh,Siem Reap,2000,True,True,True,True,True,True,839.24
+MT_007,km,5,1000,200,Battambang,Kampot,2000,True,True,True,True,True,True,103.68
+MT_008,km,5,1000,200,Siem Reap,Phnom Penh,2000,True,True,True,True,True,True,127.77
+MT_009,km,5,1000,200,Kampot,Kandal,2000,True,True,True,True,True,True,95.74
+MT_010,en,5,1000,200,Kandal,Preah Sihanouk,2000,True,True,True,True,True,True,156.72
+MT_011,km,5,2000,400,Phnom Penh,Siem Reap,3000,True,True,True,True,True,True,1230.49
+MT_012,km,5,2000,400,Battambang,Kampot,3000,True,True,True,True,True,True,113.25
+MT_013,km,5,2000,400,Siem Reap,Phnom Penh,3000,True,True,True,True,True,True,140.53
+MT_014,km,5,2000,400,Kampot,Kandal,3000,True,True,True,True,True,True,100.77
+MT_015,en,5,2000,400,Kandal,Preah Sihanouk,3000,True,True,True,True,True,True,182.87
+MT_016,km,5,3000,600,Phnom Penh,Siem Reap,4000,True,True,True,True,True,True,632.58
+MT_017,km,5,3000,600,Battambang,Kampot,4000,True,True,True,True,True,True,109.48
+MT_018,km,5,3000,600,Siem Reap,Phnom Penh,4000,True,True,True,True,True,True,133.86
+MT_019,km,5,3000,600,Kampot,Kandal,4000,True,True,True,True,True,True,81.76
+MT_020,en,5,3000,600,Kandal,Preah Sihanouk,4000,True,True,True,True,True,True,81.32
+MT_021,km,5,5000,1000,Phnom Penh,Siem Reap,6000,True,True,True,True,True,True,672.23
+MT_022,km,5,5000,1000,Battambang,Kampot,6000,True,True,True,True,True,True,97.23
+MT_023,km,5,5000,1000,Siem Reap,Phnom Penh,6000,True,True,True,True,True,True,110.6
+MT_024,km,5,5000,1000,Kampot,Kandal,6000,True,True,True,True,True,True,102.67
+MT_025,en,5,5000,1000,Kandal,Preah Sihanouk,6000,True,True,True,True,True,True,210.85
+MT_026,km,5,500,100,Phnom Penh,Siem Reap,1500,True,True,True,True,True,True,82.92
+MT_027,km,5,500,100,Battambang,Kampot,1500,True,True,True,True,True,True,81.08
+MT_028,km,5,500,100,Siem Reap,Phnom Penh,1500,True,True,True,True,True,True,82.16
+MT_029,km,5,500,100,Kampot,Kandal,1500,True,True,True,True,True,True,82.01
+MT_030,en,5,500,100,Kandal,Preah Sihanouk,1500,True,True,True,True,True,True,82.64
+MT_031,km,5,1000,200,Phnom Penh,Siem Reap,2000,True,True,True,True,True,True,81.64
+MT_032,km,5,1000,200,Battambang,Kampot,2000,True,True,True,True,True,True,79.9
+MT_033,km,5,1000,200,Siem Reap,Phnom Penh,2000,True,True,True,True,True,True,80.69
+MT_034,km,5,1000,200,Kampot,Kandal,2000,True,True,True,True,True,True,79.47
+MT_035,en,5,1000,200,Kandal,Preah Sihanouk,2000,True,True,True,True,True,True,79.04
+MT_036,km,5,2000,400,Phnom Penh,Siem Reap,3000,True,True,True,True,True,True,80.21
+MT_037,km,5,2000,400,Battambang,Kampot,3000,True,True,True,True,True,True,79.59
+MT_038,km,5,2000,400,Siem Reap,Phnom Penh,3000,True,True,True,True,True,True,81.03
+MT_039,km,5,2000,400,Kampot,Kandal,3000,True,True,True,True,True,True,78.93
+MT_040,en,5,2000,400,Kandal,Preah Sihanouk,3000,True,True,True,True,True,True,78.78
+MT_041,km,5,3000,600,Phnom Penh,Siem Reap,4000,True,True,True,True,True,True,79.54
+MT_042,km,5,3000,600,Battambang,Kampot,4000,True,True,True,True,True,True,80.08
+MT_043,km,5,3000,600,Siem Reap,Phnom Penh,4000,True,True,True,True,True,True,79.69
+MT_044,km,5,3000,600,Kampot,Kandal,4000,True,True,True,True,True,True,79.71
+MT_045,en,5,3000,600,Kandal,Preah Sihanouk,4000,True,True,True,True,True,True,79.01
+MT_046,km,5,5000,1000,Phnom Penh,Siem Reap,6000,True,True,True,True,True,True,80.7
+MT_047,km,5,5000,1000,Battambang,Kampot,6000,True,True,True,True,True,True,79.78
+MT_048,km,5,5000,1000,Siem Reap,Phnom Penh,6000,True,True,True,True,True,True,80.63
+MT_049,km,5,5000,1000,Kampot,Kandal,6000,True,True,True,True,True,True,85.07
+MT_050,en,5,5000,1000,Kandal,Preah Sihanouk,6000,True,True,True,True,True,True,80.15

@@ -1,0 +1,4 @@
+﻿test_id,mode,sessions,leaks_detected,cookie_isolated,status
+ISO_SEQ_01,sequential_2_users,2,0,True,PASS
+ISO_RESET_02,reset_isolation,2,0,True,PASS
+ISO_CONC_03,concurrent_6_threads,6,0,True,PASS

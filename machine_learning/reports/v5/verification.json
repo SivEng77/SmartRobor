@@ -1,0 +1,17 @@
+{
+  "executable": "D:\\AI-Research\\.venv\\Scripts\\python.exe",
+  "python": "3.12.10",
+  "ipykernel": "7.4.0",
+  "active": 65,
+  "archive": 22,
+  "original_cells_matched": 70,
+  "prior_kernel_runs": {
+    "PASS": 70
+  },
+  "new_executed": 17,
+  "protected": 277,
+  "changed": [
+    "api\\dashboard.py",
+    "api\\main.py"
+  ]
+}

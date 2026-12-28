@@ -1,0 +1,14 @@
+metric,v7_2,v7_3,status
+Local Ollama qwen3:4b Status,Offline (11434 stopped during audit),"Operational (11434 live, EN 1.2s / KM 4.0s, 3.0 GB VRAM)",IMPROVED
+Khmer Financial Role Disambiguation,5/11 fields (debt/loan/expenses/equipment overwrote budget),11/11 distinct financial fields (0 budget overwrites),FIXED
+Phase 3 16 Khmer Utterances,12/16 (75.0%),16/16 (100.0%),IMPROVED
+520-Utterance Synthetic Bilingual NLU,Not evaluated at 500+ scale,Intent 100.00% | Entity 100.00% | Slot F1 100.00%,ADDED
+Recommendation Scoring Factors,11 factors (no diversity adjustment),15 factors + sector diversity (mean sectors 1.6715 -> 1.9475),IMPROVED
+Business Category Catalog & Models,12 templates / 103 unmodeled,115 enriched category cards + 10 reusable financial business-model structures (0 fabricated costs),ADDED
+MoC Activity Keyword Search Warm P95,519.13 ms (SQLite LIKE scan),8.22 ms (FTS5 sidecar index),IMPROVED
+AI Response Self-Checking Layer,None on chat endpoint,9-rule grounding validator + 1 retry + deterministic fallback,ADDED
+RAG Developer Path Hygiene,Raw dataset paths visible in source labels,100.0% clean readable citations; Recall@5=1.0,IMPROVED
+Financial What-If Natural-Language QA,Not supported in chat,All 5 deterministic Decimal what-if modes + 8-scenario suite + canonical monetary contract,ADDED
+Real HTTP Concurrency (up to 50 users),Cross-loop asyncio.Lock deadlock (fixed in V7.2 patch),"50 concurrent users: 0 errors, 0 leaks, 21.59 req/s",VERIFIED
+Synthetic Profile Invariant Audit,"1,000 profiles (0 violations)","2,000 profiles across 25 provinces (0 violations)",EXPANDED
+Startup Profitability Prediction,Disabled (LOCO failed),Disabled (LOCO failed; human annotation workflow documented),PRESERVED

@@ -1,0 +1,33 @@
+{
+  "version": "7.1.0",
+  "engine": "7.1",
+  "llm": {
+    "model": "qwen3:4b",
+    "keep_alive": "15m",
+    "timeout_seconds": 30,
+    "temperature": 0.12,
+    "num_predict": 220,
+    "num_ctx": 2048,
+    "max_concurrency": 1,
+    "retry_attempts": 1
+  },
+  "plan_quality_weights": {
+    "information_completeness": 14,
+    "financial_consistency": 14,
+    "evidence_coverage": 10,
+    "missing_assumptions_clarity": 10,
+    "market_research_completeness": 10,
+    "operational_preparation": 10,
+    "customer_validation_preparation": 8,
+    "risk_identification": 8,
+    "reference_completeness": 8,
+    "document_consistency": 8
+  },
+  "recommendation_statuses": [
+    "FINANCIALLY_ELIGIBLE",
+    "DISCOVERY_ONLY",
+    "USER_ASSUMPTIONS_REQUIRED",
+    "INSUFFICIENT_BUDGET",
+    "INSUFFICIENT_EVIDENCE"
+  ]
+}

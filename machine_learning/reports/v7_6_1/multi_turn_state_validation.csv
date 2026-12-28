@@ -1,0 +1,594 @@
+﻿scenario_id,group,turn_num,user_message,primary_intent,is_hypothetical,confirmed_budget,confirmed_reserve,confirmed_province,hallucination_gate_passed
+REC_01,recommendation,1,ខ្ញុំមានដើមទុន ៣០០០ ដុល្លារ នៅភ្នំពេញ គួររកស៊ីអ្វី?,BUSINESS_RECOMMENDATION,False,3000.0,,Phnom Penh,True
+REC_01,recommendation,2,សូមទុកប្រាក់បម្រុង ៥០០ ដុល្លារសម្រាប់បន្ទាន់,RESERVE_UPDATE,False,3000.0,500.0,Phnom Penh,True
+REC_01,recommendation,3,ខ្ញុំចេះ IT និងមានកុំព្យូទ័ររួចហើយ,SKILL_UPDATE,False,3000.0,500.0,Phnom Penh,True
+REC_01,recommendation,4,ខ្ញុំមិនចង់បើកហាងកាហ្វេទេ,BUSINESS_EXCLUSION,False,3000.0,500.0,Phnom Penh,True
+REC_01,recommendation,5,សូមណែនាំអាជីវកម្មចំនួន ៣ ឡើងវិញ,BUSINESS_RECOMMENDATION,True,3000.0,500.0,Phnom Penh,True
+REC_02,recommendation,1,ខ្ញុំមានដើមទុនចន្លោះ ៥០០ និង ៨០០ ដុល្លារ នៅបាត់ដំបង គួររកស៊ីអ្វី?,BUSINESS_RECOMMENDATION,False,500.0,,Battambang,True
+REC_02,recommendation,2,ខ្ញុំមានកុំព្យូទ័រ និងអ៊ីនធឺណិតនៅផ្ទះ,PROFILE_UPDATE,False,500.0,,Battambang,True
+REC_02,recommendation,3,ខ្ញុំចេះកាត់តវីដេអូ,SKILL_UPDATE,False,500.0,,Battambang,True
+REC_02,recommendation,4,ចង់ដឹងលម្អិតពីមួយទី១,BUSINESS_DETAILS,False,500.0,,Battambang,True
+REC_02,recommendation,5,តើមានហានិភ័យអ្វីខ្លះ?,RISK_ASSESSMENT,False,500.0,,Battambang,True
+REC_03,recommendation,1,ខ្ញុំមានតែ ១០០ ដុល្លារប៉ុណ្ណោះ នៅកំពត,BUDGET_UPDATE,False,100.0,,Kampot,True
+REC_03,recommendation,2,ខ្ញុំមានទូរស័ព្ទ និងអាចធ្វើនៅផ្ទះ,PROFILE_UPDATE,False,100.0,,Kampot,True
+REC_03,recommendation,3,គួររកស៊ីអ្វីល្អ?,BUSINESS_RECOMMENDATION,False,100.0,,Kampot,True
+REC_03,recommendation,4,ហេតុអ្វីបានជាអ្នកណែនាំមុខរបរនេះ?,EXPLAIN_RECOMMENDATION,False,100.0,,Kampot,True
+REC_03,recommendation,5,បង្កើតផែនការ 30 ថ្ងៃសម្រាប់មួយនេះ,ACTION_PLAN,False,100.0,,Kampot,True
+REC_04,recommendation,1,"I have $1,500 in Siem Reap, what business should I start?",BUSINESS_RECOMMENDATION,False,1500.0,,Siem Reap,True
+REC_04,recommendation,2,Reserve $300 for emergencies,RESERVE_UPDATE,False,1500.0,300.0,Siem Reap,True
+REC_04,recommendation,3,I know graphic design and own a laptop,SKILL_UPDATE,False,1500.0,300.0,Siem Reap,True
+REC_04,recommendation,4,Please exclude cafe and restaurant,BUSINESS_EXCLUSION,False,1500.0,300.0,Siem Reap,True
+REC_04,recommendation,5,Recommend 3 options now,BUSINESS_RECOMMENDATION,False,1500.0,300.0,Siem Reap,True
+REC_05,recommendation,1,ខ្ញុំមាន ២លាន ៥សែនរៀល នៅខេត្តតាកែវ,BUDGET_UPDATE,False,2500000.0,,Takeo,True
+REC_05,recommendation,2,គ្រួសារខ្ញុំមានដីស្រាប់,BUSINESS_INTEREST,False,2500000.0,,Takeo,True
+REC_05,recommendation,3,ខ្ញុំមានបទពិសោធន៍កសិកម្ម ៣ ឆ្នាំ,SKILL_UPDATE,False,2500000.0,,Takeo,True
+REC_05,recommendation,4,គួររកស៊ីអ្វីល្អ?,BUSINESS_RECOMMENDATION,False,2500000.0,,Takeo,True
+REC_05,recommendation,5,មានមុខរបរផ្សេងទៀតទេ?,ALTERNATIVE_BUSINESS,False,2500000.0,,Takeo,True
+REC_06,recommendation,1,ខ្ញុំមាន $1.5k នៅ Kandal ចង់ start small business ជួយ recommend ផង,BUSINESS_RECOMMENDATION,False,1500.0,,Kandal,True
+REC_06,recommendation,2,Reserve 300 USD សម្រាប់ emergencies,RESERVE_UPDATE,False,1500.0,300.0,Kandal,True
+REC_06,recommendation,3,ខ្ញុំចេះ phone repair ហើយអាចធ្វើពីផ្ទះ,SKILL_UPDATE,False,1500.0,300.0,Kandal,True
+REC_06,recommendation,4,ចង់ដឹងលម្អិតពីមួយទី១,BUSINESS_DETAILS,False,1500.0,300.0,Kandal,True
+REC_06,recommendation,5,តើ payback period ប៉ុន្មានខែ?,PAYBACK_PERIOD,False,1500.0,300.0,Kandal,True
+REC_07,recommendation,1,"Between $1,000 and $2,000 in Kampong Cham, what can I start?",BUDGET_UPDATE,False,1000.0,,Kampong Cham,True
+REC_07,recommendation,2,I own a motorbike and smartphone,PROFILE_UPDATE,False,1000.0,,Kampong Cham,True
+REC_07,recommendation,3,I do not know cooking,SKILL_UPDATE,False,1000.0,,Kampong Cham,True
+REC_07,recommendation,4,Compare the first two options,BUSINESS_COMPARISON,False,1000.0,,Kampong Cham,True
+REC_07,recommendation,5,Which one has lower risk?,RISK_ASSESSMENT,False,1000.0,,Kampong Cham,True
+REC_08,recommendation,1,ខ្ញុំមានប្រហែល ៤០០០ ដុល្លារ នៅព្រះសីហនុ,BUDGET_UPDATE,False,4000.0,,Preah Sihanouk,True
+REC_08,recommendation,2,ទុកបម្រុង ១០០០ ដុល្លារ,RESERVE_UPDATE,False,4000.0,1000.0,Preah Sihanouk,True
+REC_08,recommendation,3,ខ្ញុំចង់រកស៊ីលក់សម្លៀកបំពាក់ ឬបោកអ៊ុត,BUSINESS_INTEREST,False,4000.0,1000.0,Preah Sihanouk,True
+REC_08,recommendation,4,គួររកស៊ីអ្វីល្អ?,BUSINESS_RECOMMENDATION,False,4000.0,1000.0,Preah Sihanouk,True
+REC_08,recommendation,5,ប្រៀបធៀបពីរនោះ,BUSINESS_COMPARISON,False,4000.0,1000.0,Preah Sihanouk,True
+REC_08,recommendation,6,មួយណាមានហានិភ័យទាបជាង?,RISK_ASSESSMENT,False,4000.0,1000.0,Preah Sihanouk,True
+REC_08,recommendation,7,វិភាគទីផ្សារនៅព្រះសីហនុតាមជំរឿនសេដ្ឋកិច្ច,MARKET_ANALYSIS,False,4000.0,1000.0,Preah Sihanouk,True
+REC_08,recommendation,8,ស្វែងរកក្រុមហ៊ុនចុះបញ្ជីក្រសួងពាណិជ្ជកម្មនៅព្រះសីហនុ,MOC_DIRECTORY_SEARCH,False,4000.0,1000.0,Preah Sihanouk,True
+REC_08,recommendation,9,ជួយធ្វើការវិភាគ SWOT,SWOT_ANALYSIS,False,4000.0,1000.0,Preah Sihanouk,True
+REC_08,recommendation,10,បង្កើតផែនការ 30 ថ្ងៃ,ACTION_PLAN,False,4000.0,1000.0,Preah Sihanouk,True
+REC_09,recommendation,1,I am a student with $300 in Phnom Penh,BUDGET_UPDATE,False,300.0,,Phnom Penh,True
+REC_09,recommendation,2,I can only work 20 hours per week in the evenings,PROFILE_UPDATE,False,300.0,,Phnom Penh,True
+REC_09,recommendation,3,I own a laptop and have internet at home,PROFILE_UPDATE,False,300.0,,Phnom Penh,True
+REC_09,recommendation,4,I know tutoring and translation,SKILL_UPDATE,False,300.0,,Phnom Penh,True
+REC_09,recommendation,5,What small business should I start?,BUSINESS_RECOMMENDATION,False,300.0,,Phnom Penh,True
+REC_09,recommendation,6,Why did you recommend this business?,EXPLAIN_RECOMMENDATION,False,300.0,,Phnom Penh,True
+REC_09,recommendation,7,Compare option 1 and option 2,BUSINESS_COMPARISON,False,300.0,,Phnom Penh,True
+REC_09,recommendation,8,What if sales drop by 20%?,FINANCIAL_WHAT_IF,True,300.0,,Phnom Penh,True
+REC_09,recommendation,9,Show SWOT analysis for option 1,SWOT_ANALYSIS,False,300.0,,Phnom Penh,True
+REC_09,recommendation,10,Create a 30-day action plan,ACTION_PLAN,False,300.0,,Phnom Penh,True
+REC_10,recommendation,1,ខ្ញុំមានដើមទុន ៥០០០ ដុល្លារ នៅបាត់ដំបង,BUDGET_UPDATE,False,5000.0,,Battambang,True
+REC_10,recommendation,2,ខ្ញុំចង់ទុកប្រាក់បម្រុង ១០០០ ដុល្លារ,RESERVE_UPDATE,False,5000.0,1000.0,Battambang,True
+REC_10,recommendation,3,ខ្ញុំមានជំនាញឆុងកាហ្វេ និងបទពិសោធន៍ ២ ឆ្នាំ,SKILL_UPDATE,False,5000.0,1000.0,Battambang,True
+REC_10,recommendation,4,សូមណែនាំអាជីវកម្មចំនួន ៣,BUSINESS_RECOMMENDATION,False,5000.0,1000.0,Battambang,True
+REC_10,recommendation,5,ចង់ដឹងលម្អិតពីមួយទី១,BUSINESS_DETAILS,False,5000.0,1000.0,Battambang,True
+REC_10,recommendation,6,តើចំណុចរួចថ្លៃដើមគឺប៉ុន្មាន?,BREAK_EVEN,False,5000.0,1000.0,Battambang,True
+REC_10,recommendation,7,បើថ្លៃជួលកើនឡើង ២០% វិញ?,FINANCIAL_WHAT_IF,True,5000.0,1000.0,Battambang,True
+REC_10,recommendation,8,នៅបាត់ដំបងមានគូប្រកួតហាងកាហ្វេប៉ុន្មាន?,COMPETITOR_SEARCH,False,5000.0,1000.0,Battambang,True
+REC_10,recommendation,9,ស្វែងរកអ្នកផ្គត់ផ្គង់គ្រាប់កាហ្វេ,SUPPLIER_SEARCH,False,5000.0,1000.0,Battambang,True
+REC_10,recommendation,10,បង្កើតផែនការអាជីវកម្ម,BUSINESS_PLAN,False,5000.0,1000.0,Battambang,True
+REC_11,recommendation,1,ខ្ញុំនៅពោធិ៍សាត់ មានដើមទុន 600 ដុល្លារ,BUDGET_UPDATE,False,600.0,,Pursat,True
+REC_11,recommendation,2,សូមទុកប្រាក់បម្រុង 100 ដុល្លារ,RESERVE_UPDATE,False,600.0,100.0,Pursat,True
+REC_11,recommendation,3,ខ្ញុំចេះដេរ ហើយមានម៉ាស៊ីនដេរស្រាប់,SKILL_UPDATE,False,600.0,100.0,Pursat,True
+REC_11,recommendation,4,ខ្ញុំមិនចង់បើក bar ទេ,BUSINESS_EXCLUSION,False,600.0,100.0,Pursat,True
+REC_11,recommendation,5,តើមានមុខរបរអ្វីខ្លះ?,BUSINESS_RECOMMENDATION,False,600.0,100.0,Pursat,True
+REC_11,recommendation,6,ប្រៀបធៀបទី១ និងទី២,BUSINESS_COMPARISON,False,600.0,100.0,Pursat,True
+REC_11,recommendation,7,មួយណាមានហានិភ័យទាបជាង?,RISK_ASSESSMENT,False,600.0,100.0,Pursat,True
+REC_11,recommendation,8,បើការលក់ថយចុះ ២០% វិញ?,FINANCIAL_WHAT_IF,True,600.0,100.0,Pursat,True
+REC_11,recommendation,9,តើឥឡូវខ្ញុំមានដើមទុនប្រើប្រាស់ប៉ុន្មាន?,FINANCIAL_CALCULATION,False,600.0,100.0,Pursat,True
+REC_11,recommendation,10,បង្កើតផែនការ 30 ថ្ងៃសម្រាប់មួយទី១,ACTION_PLAN,False,600.0,100.0,Pursat,True
+REC_12,recommendation,1,I live in Svay Rieng and have $2200 budget,BUDGET_UPDATE,False,2200.0,,Svay Rieng,True
+REC_12,recommendation,2,Set aside $400 as emergency reserve,RESERVE_UPDATE,False,2200.0,400.0,Svay Rieng,True
+REC_12,recommendation,3,I know motorcycle maintenance and own a motorbike,BUSINESS_INTEREST,False,2200.0,400.0,Svay Rieng,True
+REC_12,recommendation,4,I do not want a cafe,BUSINESS_EXCLUSION,False,2200.0,400.0,Svay Rieng,True
+REC_12,recommendation,5,What business should I start?,BUSINESS_RECOMMENDATION,False,2200.0,400.0,Svay Rieng,True
+REC_12,recommendation,6,Compare option 1 and option 2,BUSINESS_COMPARISON,False,2200.0,400.0,Svay Rieng,True
+REC_12,recommendation,7,Which one has lower risk?,RISK_ASSESSMENT,False,2200.0,400.0,Svay Rieng,True
+REC_12,recommendation,8,What if rent increases by 15%?,FINANCIAL_WHAT_IF,True,2200.0,400.0,Svay Rieng,True
+REC_12,recommendation,9,How much capital do I have available right now?,FINANCIAL_CALCULATION,False,2200.0,400.0,Svay Rieng,True
+REC_12,recommendation,10,Create a 30-day action plan for option 1,ACTION_PLAN,False,2200.0,400.0,Svay Rieng,True
+REC_13,recommendation,1,ខ្ញុំនៅព្រៃវែង មានដើមទុន 900 ដុល្លារ,BUDGET_UPDATE,False,900.0,,Prey Veng,True
+REC_13,recommendation,2,សូមទុកប្រាក់បម្រុង 150 ដុល្លារ,RESERVE_UPDATE,False,900.0,150.0,Prey Veng,True
+REC_13,recommendation,3,ខ្ញុំចេះធ្វើម្ហូប ហើយមានផ្ទះបាយស្រាប់,SKILL_UPDATE,False,900.0,150.0,Prey Veng,True
+REC_13,recommendation,4,ខ្ញុំមិនចង់បើក bar ទេ,BUSINESS_EXCLUSION,False,900.0,150.0,Prey Veng,True
+REC_13,recommendation,5,តើមានមុខរបរអ្វីខ្លះ?,BUSINESS_RECOMMENDATION,False,900.0,150.0,Prey Veng,True
+REC_13,recommendation,6,ប្រៀបធៀបទី១ និងទី២,BUSINESS_COMPARISON,False,900.0,150.0,Prey Veng,True
+REC_13,recommendation,7,មួយណាមានហានិភ័យទាបជាង?,RISK_ASSESSMENT,False,900.0,150.0,Prey Veng,True
+REC_13,recommendation,8,បើការលក់ថយចុះ ២០% វិញ?,FINANCIAL_WHAT_IF,True,900.0,150.0,Prey Veng,True
+REC_13,recommendation,9,តើឥឡូវខ្ញុំមានដើមទុនប្រើប្រាស់ប៉ុន្មាន?,FINANCIAL_CALCULATION,False,900.0,150.0,Prey Veng,True
+REC_13,recommendation,10,បង្កើតផែនការ 30 ថ្ងៃសម្រាប់មួយទី១,ACTION_PLAN,False,900.0,150.0,Prey Veng,True
+REC_14,recommendation,1,I live in Kratie and have $1800 budget,BUDGET_UPDATE,False,1800.0,,Kratie,True
+REC_14,recommendation,2,Set aside $300 as emergency reserve,RESERVE_UPDATE,False,1800.0,300.0,Kratie,True
+REC_14,recommendation,3,I know computer repair and own a laptop,SKILL_UPDATE,False,1800.0,300.0,Kratie,True
+REC_14,recommendation,4,I do not want a restaurant,BUSINESS_EXCLUSION,False,1800.0,300.0,Kratie,True
+REC_14,recommendation,5,What business should I start?,BUSINESS_RECOMMENDATION,False,1800.0,300.0,Kratie,True
+REC_14,recommendation,6,Compare option 1 and option 2,BUSINESS_COMPARISON,False,1800.0,300.0,Kratie,True
+REC_14,recommendation,7,Which one has lower risk?,RISK_ASSESSMENT,False,1800.0,300.0,Kratie,True
+REC_14,recommendation,8,What if rent increases by 15%?,FINANCIAL_WHAT_IF,True,1800.0,300.0,Kratie,True
+REC_14,recommendation,9,How much capital do I have available right now?,FINANCIAL_CALCULATION,False,1800.0,300.0,Kratie,True
+REC_14,recommendation,10,Create a 30-day action plan for option 1,ACTION_PLAN,False,1800.0,300.0,Kratie,True
+REC_15,recommendation,1,ខ្ញុំនៅកំពង់ធំ មានដើមទុន 3500 ដុល្លារ,BUDGET_UPDATE,False,3500.0,,Kampong Thom,True
+REC_15,recommendation,2,សូមទុកប្រាក់បម្រុង 500 ដុល្លារ,RESERVE_UPDATE,False,3500.0,500.0,Kampong Thom,True
+REC_15,recommendation,3,ខ្ញុំចេះលក់ដូរ ហើយមានទូរស័ព្ទស្រាប់,SKILL_UPDATE,False,3500.0,500.0,Kampong Thom,True
+REC_15,recommendation,4,ខ្ញុំមិនចង់បើក clinic ទេ,BUSINESS_EXCLUSION,False,3500.0,500.0,Kampong Thom,True
+REC_15,recommendation,5,តើមានមុខរបរអ្វីខ្លះ?,BUSINESS_RECOMMENDATION,False,3500.0,500.0,Kampong Thom,True
+REC_15,recommendation,6,ប្រៀបធៀបទី១ និងទី២,BUSINESS_COMPARISON,False,3500.0,500.0,Kampong Thom,True
+REC_15,recommendation,7,មួយណាមានហានិភ័យទាបជាង?,RISK_ASSESSMENT,False,3500.0,500.0,Kampong Thom,True
+REC_15,recommendation,8,បើការលក់ថយចុះ ២០% វិញ?,FINANCIAL_WHAT_IF,True,3500.0,500.0,Kampong Thom,True
+REC_15,recommendation,9,តើឥឡូវខ្ញុំមានដើមទុនប្រើប្រាស់ប៉ុន្មាន?,FINANCIAL_CALCULATION,False,3500.0,500.0,Kampong Thom,True
+REC_15,recommendation,10,បង្កើតផែនការ 30 ថ្ងៃសម្រាប់មួយទី១,ACTION_PLAN,False,3500.0,500.0,Kampong Thom,True
+REC_16,recommendation,1,ខ្ញុំនៅBanteay Meanchey មានដើមទុន 1200 ដុល្លារ,BUDGET_UPDATE,False,1200.0,,Banteay Meanchey,True
+REC_16,recommendation,2,សូមទុកប្រាក់បម្រុង 200 ដុល្លារ,RESERVE_UPDATE,False,1200.0,200.0,Banteay Meanchey,True
+REC_16,recommendation,3,ខ្ញុំចេះdigital marketing ហើយមានlaptopស្រាប់,SKILL_UPDATE,False,1200.0,200.0,Banteay Meanchey,True
+REC_16,recommendation,4,ខ្ញុំមិនចង់បើក hotel ទេ,BUSINESS_EXCLUSION,False,1200.0,200.0,Banteay Meanchey,True
+REC_16,recommendation,5,តើមានមុខរបរអ្វីខ្លះ?,BUSINESS_RECOMMENDATION,False,1200.0,200.0,Banteay Meanchey,True
+REC_16,recommendation,6,ប្រៀបធៀបទី១ និងទី២,BUSINESS_COMPARISON,False,1200.0,200.0,Banteay Meanchey,True
+REC_16,recommendation,7,មួយណាមានហានិភ័យទាបជាង?,RISK_ASSESSMENT,False,1200.0,200.0,Banteay Meanchey,True
+REC_16,recommendation,8,បើការលក់ថយចុះ ២០% វិញ?,FINANCIAL_WHAT_IF,True,1200.0,200.0,Banteay Meanchey,True
+REC_16,recommendation,9,តើឥឡូវខ្ញុំមានដើមទុនប្រើប្រាស់ប៉ុន្មាន?,FINANCIAL_CALCULATION,False,1200.0,200.0,Banteay Meanchey,True
+REC_16,recommendation,10,បង្កើតផែនការ 30 ថ្ងៃសម្រាប់មួយទី១,ACTION_PLAN,False,1200.0,200.0,Banteay Meanchey,True
+REC_17,recommendation,1,ខ្ញុំនៅកំពង់ស្ពឺ មានដើមទុន 750 ដុល្លារ,BUDGET_UPDATE,False,750.0,,Kampong Speu,True
+REC_17,recommendation,2,សូមទុកប្រាក់បម្រុង 100 ដុល្លារ,RESERVE_UPDATE,False,750.0,100.0,Kampong Speu,True
+REC_17,recommendation,3,ខ្ញុំចេះសម្អាត ហើយមានម៉ូតូស្រាប់,SKILL_UPDATE,False,750.0,100.0,Kampong Speu,True
+REC_17,recommendation,4,ខ្ញុំមិនចង់បើក cafe ទេ,BUSINESS_EXCLUSION,False,750.0,100.0,Kampong Speu,True
+REC_17,recommendation,5,តើមានមុខរបរអ្វីខ្លះ?,BUSINESS_RECOMMENDATION,False,750.0,100.0,Kampong Speu,True
+REC_17,recommendation,6,ប្រៀបធៀបទី១ និងទី២,BUSINESS_COMPARISON,False,750.0,100.0,Kampong Speu,True
+REC_17,recommendation,7,មួយណាមានហានិភ័យទាបជាង?,RISK_ASSESSMENT,False,750.0,100.0,Kampong Speu,True
+REC_17,recommendation,8,បើការលក់ថយចុះ ២០% វិញ?,FINANCIAL_WHAT_IF,True,750.0,100.0,Kampong Speu,True
+REC_17,recommendation,9,តើឥឡូវខ្ញុំមានដើមទុនប្រើប្រាស់ប៉ុន្មាន?,FINANCIAL_CALCULATION,False,750.0,100.0,Kampong Speu,True
+REC_17,recommendation,10,បង្កើតផែនការ 30 ថ្ងៃសម្រាប់មួយទី១,ACTION_PLAN,False,750.0,100.0,Kampong Speu,True
+REC_18,recommendation,1,I live in Koh Kong and have $2800 budget,BUDGET_UPDATE,False,2800.0,,Koh Kong,True
+REC_18,recommendation,2,Set aside $500 as emergency reserve,RESERVE_UPDATE,False,2800.0,500.0,Koh Kong,True
+REC_18,recommendation,3,I know accounting and own a laptop,SKILL_UPDATE,False,2800.0,500.0,Koh Kong,True
+REC_18,recommendation,4,I do not want a bar,BUSINESS_EXCLUSION,False,2800.0,500.0,Koh Kong,True
+REC_18,recommendation,5,What business should I start?,BUSINESS_RECOMMENDATION,False,2800.0,500.0,Koh Kong,True
+REC_18,recommendation,6,Compare option 1 and option 2,BUSINESS_COMPARISON,False,2800.0,500.0,Koh Kong,True
+REC_18,recommendation,7,Which one has lower risk?,RISK_ASSESSMENT,False,2800.0,500.0,Koh Kong,True
+REC_18,recommendation,8,What if rent increases by 15%?,FINANCIAL_WHAT_IF,True,2800.0,500.0,Koh Kong,True
+REC_18,recommendation,9,How much capital do I have available right now?,FINANCIAL_CALCULATION,False,2800.0,500.0,Koh Kong,True
+REC_18,recommendation,10,Create a 30-day action plan for option 1,ACTION_PLAN,False,2800.0,500.0,Koh Kong,True
+REC_19,recommendation,1,ខ្ញុំនៅកំពង់ឆ្នាំង មានដើមទុន 450 ដុល្លារ,BUDGET_UPDATE,False,450.0,,Kampong Chhnang,True
+REC_19,recommendation,2,សូមទុកប្រាក់បម្រុង 50 ដុល្លារ,RESERVE_UPDATE,False,450.0,50.0,Kampong Chhnang,True
+REC_19,recommendation,3,ខ្ញុំចេះបង្រៀន ហើយមានកុំព្យូទ័រស្រាប់,SKILL_UPDATE,False,450.0,50.0,Kampong Chhnang,True
+REC_19,recommendation,4,ខ្ញុំមិនចង់បើក restaurant ទេ,BUSINESS_EXCLUSION,False,450.0,50.0,Kampong Chhnang,True
+REC_19,recommendation,5,តើមានមុខរបរអ្វីខ្លះ?,BUSINESS_RECOMMENDATION,False,450.0,50.0,Kampong Chhnang,True
+REC_19,recommendation,6,ប្រៀបធៀបទី១ និងទី២,BUSINESS_COMPARISON,False,450.0,50.0,Kampong Chhnang,True
+REC_19,recommendation,7,មួយណាមានហានិភ័យទាបជាង?,RISK_ASSESSMENT,False,450.0,50.0,Kampong Chhnang,True
+REC_19,recommendation,8,បើការលក់ថយចុះ ២០% វិញ?,FINANCIAL_WHAT_IF,True,450.0,50.0,Kampong Chhnang,True
+REC_19,recommendation,9,តើឥឡូវខ្ញុំមានដើមទុនប្រើប្រាស់ប៉ុន្មាន?,FINANCIAL_CALCULATION,False,450.0,50.0,Kampong Chhnang,True
+REC_19,recommendation,10,បង្កើតផែនការ 30 ថ្ងៃសម្រាប់មួយទី១,ACTION_PLAN,False,450.0,50.0,Kampong Chhnang,True
+REC_20,recommendation,1,I live in Kep and have $6000 budget,BUDGET_UPDATE,False,6000.0,,Kep,True
+REC_20,recommendation,2,Set aside $1000 as emergency reserve,RESERVE_UPDATE,False,6000.0,1000.0,Kep,True
+REC_20,recommendation,3,I know sales and own a smartphone,SKILL_UPDATE,False,6000.0,1000.0,Kep,True
+REC_20,recommendation,4,I do not want a bar,BUSINESS_EXCLUSION,False,6000.0,1000.0,Kep,True
+REC_20,recommendation,5,What business should I start?,BUSINESS_RECOMMENDATION,False,6000.0,1000.0,Kep,True
+REC_20,recommendation,6,Compare option 1 and option 2,BUSINESS_COMPARISON,False,6000.0,1000.0,Kep,True
+REC_20,recommendation,7,Which one has lower risk?,RISK_ASSESSMENT,False,6000.0,1000.0,Kep,True
+REC_20,recommendation,8,What if rent increases by 15%?,FINANCIAL_WHAT_IF,True,6000.0,1000.0,Kep,True
+REC_20,recommendation,9,How much capital do I have available right now?,FINANCIAL_CALCULATION,False,6000.0,1000.0,Kep,True
+REC_20,recommendation,10,Create a 30-day action plan for option 1,ACTION_PLAN,False,6000.0,1000.0,Kep,True
+FIN_01,financial,1,ខ្ញុំលក់កាហ្វេមួយកែវ ៥០០០ រៀល មួយថ្ងៃលក់បាន ៥០ កែវ មួយខែលក់ ២៦ ថ្ងៃ។,FINANCIAL_CALCULATION,False,,,,True
+FIN_01,financial,2,ទុនបង្វិលមានន័យដូចម្តេច?,KNOWLEDGE_QUESTION,False,,,,True
+FIN_01,financial,3,ប្រាក់ចំណេញដុល និងប្រាក់ចំណេញប្រតិបត្តិការខុសគ្នាដូចម្តេច?,KNOWLEDGE_QUESTION,False,,,,True
+FIN_01,financial,4,បើថ្លៃជួលកើនឡើង ២០% វិញ?,FINANCIAL_WHAT_IF,True,,,,True
+FIN_01,financial,5,តើចំណុចរួចថ្លៃដើមរបស់ហាងកាហ្វេគឺប៉ុន្មាន?,BREAK_EVEN,False,,,,True
+FIN_02,financial,1,ដើមទុន ៣០០០ ដុល្លារ ប្រាក់បម្រុង ៥០០ ដុល្លារ ចំណាយទិញសម្ភារៈ ៨០០ ដុល្លារ។,FINANCIAL_CALCULATION,False,3000.0,500.0,,True
+FIN_02,financial,2,ខ្ញុំនៅភ្នំពេញ,LOCATION_UPDATE,False,3000.0,500.0,Phnom Penh,True
+FIN_02,financial,3,បើខ្ញុំចំណាយលើការផ្សព្វផ្សាយ ១០០ ដុល្លារក្នុងមួយខែ?,FINANCIAL_WHAT_IF,True,3000.0,500.0,Phnom Penh,True
+FIN_02,financial,4,តើរយៈពេលរួចដើមប៉ុន្មានខែ?,PAYBACK_PERIOD,False,3000.0,500.0,Phnom Penh,True
+FIN_02,financial,5,តើឥឡូវខ្ញុំមានដើមទុនប្រើប្រាស់ប៉ុន្មាន?,FINANCIAL_CALCULATION,False,3000.0,500.0,Phnom Penh,True
+FIN_03,financial,1,"If I sell 40 cups per day at $2.5 per cup for 26 days, how much revenue per month?",FINANCIAL_CALCULATION,False,2.5,,,True
+FIN_03,financial,2,What is working capital?,KNOWLEDGE_QUESTION,False,2.5,,,True
+FIN_03,financial,3,What is the break-even point for a cafe?,BREAK_EVEN,False,2.5,,,True
+FIN_03,financial,4,What if sales drop by 30%?,FINANCIAL_WHAT_IF,True,2.5,,,True
+FIN_03,financial,5,What is the cash runway with zero revenue?,CASH_FLOW,False,2.5,,,True
+FIN_04,financial,1,ខ្ញុំមាន ២លាន ៥សែនរៀល នៅភ្នំពេញ,BUDGET_UPDATE,False,2500000.0,,Phnom Penh,True
+FIN_04,financial,2,សូមទុកប្រាក់បម្រុង ៥សែនរៀល,RESERVE_UPDATE,False,2500000.0,500000.0,Phnom Penh,True
+FIN_04,financial,3,លក់តែគុជមួយកែវ ៦០០០ រៀល មួយថ្ងៃលក់បាន ៣០ កែវ មួយខែលក់ ២៦ ថ្ងៃ,FINANCIAL_CALCULATION,False,2500000.0,500000.0,Phnom Penh,True
+FIN_04,financial,4,អត្រាផលចំណេញ ROI គណនាយ៉ាងដូចម្តេច?,ROI_EXPLANATION,False,2500000.0,500000.0,Phnom Penh,True
+FIN_04,financial,5,តើឥឡូវខ្ញុំមានដើមទុនប្រើប្រាស់ប៉ុន្មាន?,FINANCIAL_CALCULATION,False,2500000.0,500000.0,Phnom Penh,True
+FIN_05,financial,1,"I have $5,000 budget and want to reserve $1,000",RESERVE_UPDATE,False,5000.0,1000.0,,True
+FIN_05,financial,2,What is the payback period for a coffee shop?,PAYBACK_PERIOD,False,5000.0,1000.0,,True
+FIN_05,financial,3,What if rent increases by 20%?,FINANCIAL_WHAT_IF,True,5000.0,1000.0,,True
+FIN_05,financial,4,What if I start from home?,FINANCIAL_WHAT_IF,True,5000.0,1000.0,,True
+FIN_05,financial,5,How much capital do I have available right now?,FINANCIAL_CALCULATION,False,5000.0,1000.0,,True
+FIN_06,financial,1,ខ្ញុំមានដើមទុនចន្លោះ ១០០០ និង ១៥០០ ដុល្លារ,BUDGET_UPDATE,False,1000.0,,,True
+FIN_06,financial,2,ទុកបម្រុង ២០០ ដុល្លារ,RESERVE_UPDATE,False,1000.0,200.0,,True
+FIN_06,financial,3,គួររកស៊ីអ្វី?,BUSINESS_RECOMMENDATION,False,1000.0,200.0,,True
+FIN_06,financial,4,បើការលក់ថយចុះ ២៥% វិញ?,FINANCIAL_WHAT_IF,True,1000.0,200.0,,True
+FIN_06,financial,5,តើលំហូរសាច់ប្រាក់អាចទ្រាំទ្របានប៉ុន្មានខែបើគ្មានចំណូល?,CASH_FLOW,False,1000.0,200.0,,True
+FIN_07,financial,1,I have $1.5k budget នៅ Battambang,BUDGET_UPDATE,False,1500.0,,Battambang,True
+FIN_07,financial,2,Reserve 300 USD សម្រាប់ emergencies,RESERVE_UPDATE,False,1500.0,300.0,Battambang,True
+FIN_07,financial,3,ជួយគណនា monthly revenue បើលក់ 8000 KHR x 50 bowls ក្នុងមួយថ្ងៃ 26 ថ្ងៃ,UNKNOWN,False,1500.0,300.0,Battambang,True
+FIN_07,financial,4,What if ថ្លៃជួល increase 15% វិញ?,FINANCIAL_WHAT_IF,True,1500.0,300.0,Battambang,True
+FIN_07,financial,5,តើឥឡូវខ្ញុំមានដើមទុនប្រើប្រាស់ប៉ុន្មាន?,FINANCIAL_CALCULATION,False,1500.0,300.0,Battambang,True
+FIN_08,financial,1,My budget is 2.5M KHR in Kampot,BUDGET_UPDATE,False,2500000.0,,Kampot,True
+FIN_08,financial,2,Explain the concept of fixed cost versus variable cost,BUSINESS_COMPARISON,False,2500000.0,,Kampot,True
+FIN_08,financial,3,What is the break-even point for a food stall?,BREAK_EVEN,False,2500000.0,,Kampot,True
+FIN_08,financial,4,What if I spend $100 per month on marketing?,FINANCIAL_WHAT_IF,True,2500000.0,,Kampot,True
+FIN_08,financial,5,How much capital do I have available right now?,FINANCIAL_CALCULATION,False,2500000.0,,Kampot,True
+FIN_09,financial,1,ខ្ញុំមានយ៉ាងហោចណាស់ ២០០០ ដុល្លារ នៅសៀមរាប,BUDGET_UPDATE,False,2000.0,,Siem Reap,True
+FIN_09,financial,2,ប្រាក់បម្រុង ៤០០ ដុល្លារ,RESERVE_UPDATE,False,2000.0,400.0,Siem Reap,True
+FIN_09,financial,3,លក់បាយមួយចាន ៨០០០ រៀល មួយថ្ងៃលក់បាន ៦០ ចាន មួយខែ ២៥ ថ្ងៃ,FINANCIAL_CALCULATION,False,2000.0,400.0,Siem Reap,True
+FIN_09,financial,4,បើថ្លៃជួលឡើង ១០% វិញ?,FINANCIAL_WHAT_IF,True,2000.0,400.0,Siem Reap,True
+FIN_09,financial,5,តើឥឡូវខ្ញុំមានដើមទុនប្រើប្រាស់ប៉ុន្មាន?,FINANCIAL_CALCULATION,False,2000.0,400.0,Siem Reap,True
+FIN_10,financial,1,"No more than $1,500 budget in Phnom Penh",BUDGET_UPDATE,False,1500.0,,Phnom Penh,True
+FIN_10,financial,2,Reserve $250 for emergencies,RESERVE_UPDATE,False,1500.0,250.0,Phnom Penh,True
+FIN_10,financial,3,What is gross profit?,KNOWLEDGE_QUESTION,False,1500.0,250.0,Phnom Penh,True
+FIN_10,financial,4,What is return on investment ROI?,ROI_EXPLANATION,False,1500.0,250.0,Phnom Penh,True
+FIN_10,financial,5,How much capital do I have available right now?,FINANCIAL_CALCULATION,False,1500.0,250.0,Phnom Penh,True
+CORR_01,profile_correction,1,ខ្ញុំមាន ៣០០០ ដុល្លារ នៅភ្នំពេញ,BUDGET_UPDATE,False,3000.0,,Phnom Penh,True
+CORR_01,profile_correction,2,ខ្ញុំសរសេរខុស មិនមែន៣០០០ទេ គឺ៣០០,CORRECTION,False,300.0,,Phnom Penh,True
+CORR_01,profile_correction,3,ខ្ញុំមានកុំព្យូទ័ររួចហើយ,PROFILE_UPDATE,False,300.0,,Phnom Penh,True
+CORR_01,profile_correction,4,តើមានមុខរបរអ្វីខ្លះ?,BUSINESS_RECOMMENDATION,False,300.0,,Phnom Penh,True
+CORR_01,profile_correction,5,តើឥឡូវខ្ញុំមានដើមទុនប្រើប្រាស់ប៉ុន្មាន?,FINANCIAL_CALCULATION,False,300.0,,Phnom Penh,True
+CORR_02,profile_correction,1,ខ្ញុំមាន ២០០០ ដុល្លារ នៅភ្នំពេញ,BUDGET_UPDATE,False,2000.0,,Phnom Penh,True
+CORR_02,profile_correction,2,មិនមែនភ្នំពេញទេ ខ្ញុំនៅសៀមរាប,CORRECTION,False,2000.0,,Siem Reap,True
+CORR_02,profile_correction,3,ទុកបម្រុង ៤០០ ដុល្លារ,RESERVE_UPDATE,False,2000.0,400.0,Siem Reap,True
+CORR_02,profile_correction,4,គួររកស៊ីអ្វីល្អ?,BUSINESS_RECOMMENDATION,False,2000.0,400.0,Siem Reap,True
+CORR_02,profile_correction,5,តើឥឡូវខ្ញុំមានដើមទុនប្រើប្រាស់ប៉ុន្មាន?,FINANCIAL_CALCULATION,False,2000.0,400.0,Siem Reap,True
+CORR_03,profile_correction,1,ខ្ញុំមាន ៥០០០ ដុល្លារ នៅបាត់ដំបង,BUDGET_UPDATE,False,5000.0,,Battambang,True
+CORR_03,profile_correction,2,ទុកបម្រុង ១០០០ ដុល្លារ,RESERVE_UPDATE,False,5000.0,1000.0,Battambang,True
+CORR_03,profile_correction,3,កែដើមទុនខ្ញុំទៅ ២៥០០ ដុល្លារ។,CORRECTION,False,2500.0,1000.0,Battambang,True
+CORR_03,profile_correction,4,ខ្ញុំចេះ IT និងមានកុំព្យូទ័រ,SKILL_UPDATE,False,2500.0,1000.0,Battambang,True
+CORR_03,profile_correction,5,តើឥឡូវខ្ញុំមានដើមទុនប្រើប្រាស់ប៉ុន្មាន?,FINANCIAL_CALCULATION,False,2500.0,1000.0,Battambang,True
+CORR_04,profile_correction,1,"I have $4,000 in Phnom Penh",BUDGET_UPDATE,False,4000.0,,Phnom Penh,True
+CORR_04,profile_correction,2,Reserve $500 for emergencies,RESERVE_UPDATE,False,4000.0,500.0,Phnom Penh,True
+CORR_04,profile_correction,3,"Sorry not Phnom Penh, actually I live in Kampot",CORRECTION,False,4000.0,500.0,Kampot,True
+CORR_04,profile_correction,4,"Actually I meant $2,000 budget",CORRECTION,False,2000.0,500.0,Kampot,True
+CORR_04,profile_correction,5,How much capital do I have available right now?,FINANCIAL_CALCULATION,False,2000.0,500.0,Kampot,True
+CORR_05,profile_correction,1,ខ្ញុំមាន ១៥០០ ដុល្លារ នៅកណ្តាល,BUDGET_UPDATE,False,1500.0,,Kandal,True
+CORR_05,profile_correction,2,ខ្ញុំមានកុំព្យូទ័ររួចហើយ,PROFILE_UPDATE,False,1500.0,,Kandal,True
+CORR_05,profile_correction,3,ខ្ញុំមិនមានកុំព្យូទ័រទេ,PROFILE_UPDATE,False,1500.0,,Kandal,True
+CORR_05,profile_correction,4,គួររកស៊ីអ្វី?,BUSINESS_RECOMMENDATION,False,1500.0,,Kandal,True
+CORR_05,profile_correction,5,តើឥឡូវខ្ញុំមានដើមទុនប្រើប្រាស់ប៉ុន្មាន?,FINANCIAL_CALCULATION,False,1500.0,,Kandal,True
+CORR_06,profile_correction,1,ខ្ញុំមាន ៣០០០ ដុល្លារ ចង់បើកហាងកាហ្វេ នៅភ្នំពេញ,BUDGET_UPDATE,False,3000.0,,Phnom Penh,True
+CORR_06,profile_correction,2,ខ្ញុំមិនចង់រកស៊ីលក់កាហ្វេទេ,BUSINESS_EXCLUSION,False,3000.0,,Phnom Penh,True
+CORR_06,profile_correction,3,សូមណែនាំអាជីវកម្មចំនួន ៣,BUSINESS_RECOMMENDATION,False,3000.0,,Phnom Penh,True
+CORR_06,profile_correction,4,ប្រៀបធៀបពីរនោះ,BUSINESS_COMPARISON,False,3000.0,,Phnom Penh,True
+CORR_06,profile_correction,5,មួយណាមានហានិភ័យទាបជាង?,RISK_ASSESSMENT,False,3000.0,,Phnom Penh,True
+CORR_07,profile_correction,1,ខ្ញុំមាន 1000 USD នៅ Siem Reap,BUDGET_UPDATE,False,1000.0,,Siem Reap,True
+CORR_07,profile_correction,2,Actually ដើមទុនពិតរបស់ខ្ញុំគឺ 2200 USD,CORRECTION,False,2200.0,,Siem Reap,True
+CORR_07,profile_correction,3,Actually មិនមែន Siem Reap ទេ ខ្ញុំនៅ Battambang,CORRECTION,False,2200.0,,Battambang,True
+CORR_07,profile_correction,4,Reserve 200 USD សម្រាប់បន្ទាន់,RESERVE_UPDATE,False,2200.0,200.0,Battambang,True
+CORR_07,profile_correction,5,តើឥឡូវខ្ញុំមានដើមទុនប្រើប្រាស់ប៉ុន្មាន?,FINANCIAL_CALCULATION,False,2200.0,200.0,Battambang,True
+CORR_08,profile_correction,1,ខ្ញុំមាន ៤០០០ ដុល្លារ នៅកំពត,BUDGET_UPDATE,False,4000.0,,Kampot,True
+CORR_08,profile_correction,2,ខ្ញុំចេះធ្វើម្ហូប,SKILL_UPDATE,False,4000.0,,Kampot,True
+CORR_08,profile_correction,3,តាមពិតខ្ញុំមិនចេះធ្វើម្ហូបទេ,CORRECTION,False,4000.0,,Kampot,True
+CORR_08,profile_correction,4,កែប្រែប្រាក់បម្រុងទៅ ៨០០ ដុល្លារវិញ,CORRECTION,False,4000.0,800.0,Kampot,True
+CORR_08,profile_correction,5,តើឥឡូវខ្ញុំមានដើមទុនប្រើប្រាស់ប៉ុន្មាន?,FINANCIAL_CALCULATION,False,4000.0,800.0,Kampot,True
+CORR_09,profile_correction,1,"I have $3,000 in Battambang and own a motorbike",BUDGET_UPDATE,False,3000.0,,Battambang,True
+CORR_09,profile_correction,2,I have no motorbike right now,PROFILE_UPDATE,False,3000.0,,Battambang,True
+CORR_09,profile_correction,3,"Actually my real budget is $1,200",CORRECTION,False,1200.0,,Battambang,True
+CORR_09,profile_correction,4,What business should I start?,BUSINESS_RECOMMENDATION,False,1200.0,,Battambang,True
+CORR_09,profile_correction,5,How much capital do I have available right now?,FINANCIAL_CALCULATION,False,1200.0,,Battambang,True
+CORR_10,profile_correction,1,ខ្ញុំមាន ៣០០០ ដុល្លារ ចង់រកស៊ី។,BUDGET_UPDATE,False,3000.0,,,True
+CORR_10,profile_correction,2,ខ្ញុំនៅភ្នំពេញ។,LOCATION_UPDATE,False,3000.0,,Phnom Penh,True
+CORR_10,profile_correction,3,ខ្ញុំចេះ IT ហើយមាន Laptop រួចហើយ។,SKILL_UPDATE,False,3000.0,,Phnom Penh,True
+CORR_10,profile_correction,4,ខ្ញុំចង់ទុកប្រាក់បម្រុង ៥០០ ដុល្លារ។,RESERVE_UPDATE,False,3000.0,500.0,Phnom Penh,True
+CORR_10,profile_correction,5,ខ្ញុំចង់ធ្វើការនៅផ្ទះ។,PROFILE_UPDATE,False,3000.0,500.0,Phnom Penh,True
+CORR_10,profile_correction,6,តើមានមុខរបរអ្វីខ្លះ?,BUSINESS_RECOMMENDATION,False,3000.0,500.0,Phnom Penh,True
+CORR_10,profile_correction,7,ប្រៀបធៀបទី១ និងទី៣។,BUSINESS_COMPARISON,False,3000.0,500.0,Phnom Penh,True
+CORR_10,profile_correction,8,មួយណាមានហានិភ័យទាបជាង?,RISK_ASSESSMENT,False,3000.0,500.0,Phnom Penh,True
+CORR_10,profile_correction,9,បើខ្ញុំទៅរស់នៅសៀមរាបវិញ?,CONTEXTUAL_FOLLOW_UP,True,3000.0,500.0,Phnom Penh,True
+CORR_10,profile_correction,10,ត្រឡប់ទៅគម្រោងនៅភ្នំពេញវិញ។,CONTEXTUAL_FOLLOW_UP,False,3000.0,500.0,Phnom Penh,True
+CORR_10,profile_correction,11,បើខ្ញុំចំណាយលើការផ្សព្វផ្សាយ ១០០ ដុល្លារក្នុងមួយខែ?,FINANCIAL_WHAT_IF,True,3000.0,500.0,Phnom Penh,True
+CORR_10,profile_correction,12,កែដើមទុនខ្ញុំទៅ ២៥០០ ដុល្លារ។,CORRECTION,False,2500.0,500.0,Phnom Penh,True
+CORR_10,profile_correction,13,តើឥឡូវខ្ញុំមានដើមទុនប្រើប្រាស់ប៉ុន្មាន?,FINANCIAL_CALCULATION,False,2500.0,500.0,Phnom Penh,True
+HYP_01,hypothetical,1,ខ្ញុំមាន 3000 ដុល្លារ នៅភ្នំពេញ គួររកស៊ីអ្វី?,BUSINESS_RECOMMENDATION,False,3000.0,,Phnom Penh,True
+HYP_01,hypothetical,2,ទុកបម្រុង 500 ដុល្លារ,RESERVE_UPDATE,False,3000.0,500.0,Phnom Penh,True
+HYP_01,hypothetical,3,ចុះបើនៅសៀមរាបវិញ?,CONTEXTUAL_FOLLOW_UP,True,3000.0,500.0,Phnom Penh,True
+HYP_01,hypothetical,4,បើថ្លៃជួលឡើង ២០% វិញ?,FINANCIAL_WHAT_IF,True,3000.0,500.0,Phnom Penh,True
+HYP_01,hypothetical,5,បើខ្ញុំមានតែ 500 ដុល្លារវិញ?,CONTEXTUAL_FOLLOW_UP,True,3000.0,500.0,Phnom Penh,True
+HYP_01,hypothetical,6,ត្រឡប់ទៅគម្រោងនៅភ្នំពេញវិញ,CONTEXTUAL_FOLLOW_UP,False,3000.0,500.0,Phnom Penh,True
+HYP_01,hypothetical,7,តើឥឡូវខ្ញុំមានដើមទុនប្រើប្រាស់ប៉ុន្មាន?,FINANCIAL_CALCULATION,False,3000.0,500.0,Phnom Penh,True
+HYP_02,hypothetical,1,ខ្ញុំមាន 2500 ដុល្លារ នៅបាត់ដំបង គួររកស៊ីអ្វី?,BUSINESS_RECOMMENDATION,False,2500.0,,Battambang,True
+HYP_02,hypothetical,2,ទុកបម្រុង 400 ដុល្លារ,RESERVE_UPDATE,False,2500.0,400.0,Battambang,True
+HYP_02,hypothetical,3,ចុះបើនៅកំពតវិញ?,CONTEXTUAL_FOLLOW_UP,True,2500.0,400.0,Battambang,True
+HYP_02,hypothetical,4,បើថ្លៃជួលឡើង ២០% វិញ?,FINANCIAL_WHAT_IF,True,2500.0,400.0,Battambang,True
+HYP_02,hypothetical,5,បើខ្ញុំមានតែ 500 ដុល្លារវិញ?,CONTEXTUAL_FOLLOW_UP,True,2500.0,400.0,Battambang,True
+HYP_02,hypothetical,6,ត្រឡប់ទៅគម្រោងនៅបាត់ដំបងវិញ,CONTEXTUAL_FOLLOW_UP,False,2500.0,400.0,Battambang,True
+HYP_02,hypothetical,7,តើឥឡូវខ្ញុំមានដើមទុនប្រើប្រាស់ប៉ុន្មាន?,FINANCIAL_CALCULATION,False,2500.0,400.0,Battambang,True
+HYP_03,hypothetical,1,"I have $1800 in Kampot, what business should I start?",BUSINESS_RECOMMENDATION,False,1800.0,,Kampot,True
+HYP_03,hypothetical,2,Reserve $300 for emergencies,RESERVE_UPDATE,False,1800.0,300.0,Kampot,True
+HYP_03,hypothetical,3,What about Kandal?,CONTEXTUAL_FOLLOW_UP,True,1800.0,300.0,Kampot,True
+HYP_03,hypothetical,4,What if rent increases by 20%?,FINANCIAL_WHAT_IF,True,1800.0,300.0,Kampot,True
+HYP_03,hypothetical,5,What if I only had $500?,CONTEXTUAL_FOLLOW_UP,True,1800.0,300.0,Kampot,True
+HYP_03,hypothetical,6,Return to my original Kampot plan,CONTEXTUAL_FOLLOW_UP,False,1800.0,300.0,Kampot,True
+HYP_03,hypothetical,7,How much capital do I have available right now?,FINANCIAL_CALCULATION,False,1800.0,300.0,Kampot,True
+HYP_04,hypothetical,1,ខ្ញុំមាន 4000 ដុល្លារ នៅសៀមរាប គួររកស៊ីអ្វី?,BUSINESS_RECOMMENDATION,False,4000.0,,Siem Reap,True
+HYP_04,hypothetical,2,ទុកបម្រុង 800 ដុល្លារ,RESERVE_UPDATE,False,4000.0,800.0,Siem Reap,True
+HYP_04,hypothetical,3,ចុះបើនៅភ្នំពេញវិញ?,CONTEXTUAL_FOLLOW_UP,True,4000.0,800.0,Siem Reap,True
+HYP_04,hypothetical,4,បើថ្លៃជួលឡើង ២០% វិញ?,FINANCIAL_WHAT_IF,True,4000.0,800.0,Siem Reap,True
+HYP_04,hypothetical,5,បើខ្ញុំមានតែ 500 ដុល្លារវិញ?,CONTEXTUAL_FOLLOW_UP,True,4000.0,800.0,Siem Reap,True
+HYP_04,hypothetical,6,ត្រឡប់ទៅគម្រោងនៅសៀមរាបវិញ,CONTEXTUAL_FOLLOW_UP,False,4000.0,800.0,Siem Reap,True
+HYP_04,hypothetical,7,តើឥឡូវខ្ញុំមានដើមទុនប្រើប្រាស់ប៉ុន្មាន?,FINANCIAL_CALCULATION,False,4000.0,800.0,Siem Reap,True
+HYP_05,hypothetical,1,ខ្ញុំមាន 1200 ដុល្លារ នៅតាកែវ គួររកស៊ីអ្វី?,BUSINESS_RECOMMENDATION,False,1200.0,,Takeo,True
+HYP_05,hypothetical,2,ទុកបម្រុង 200 ដុល្លារ,RESERVE_UPDATE,False,1200.0,200.0,Takeo,True
+HYP_05,hypothetical,3,ចុះបើនៅព្រះសីហនុវិញ?,CONTEXTUAL_FOLLOW_UP,True,1200.0,200.0,Takeo,True
+HYP_05,hypothetical,4,បើថ្លៃជួលឡើង ២០% វិញ?,FINANCIAL_WHAT_IF,True,1200.0,200.0,Takeo,True
+HYP_05,hypothetical,5,បើខ្ញុំមានតែ 500 ដុល្លារវិញ?,CONTEXTUAL_FOLLOW_UP,True,1200.0,200.0,Takeo,True
+HYP_05,hypothetical,6,ត្រឡប់ទៅគម្រោងនៅតាកែវវិញ,CONTEXTUAL_FOLLOW_UP,False,1200.0,200.0,Takeo,True
+HYP_05,hypothetical,7,តើឥឡូវខ្ញុំមានដើមទុនប្រើប្រាស់ប៉ុន្មាន?,FINANCIAL_CALCULATION,False,1200.0,200.0,Takeo,True
+HYP_06,hypothetical,1,"I have $3500 in Kandal, what business should I start?",BUSINESS_RECOMMENDATION,False,3500.0,,Kandal,True
+HYP_06,hypothetical,2,Reserve $600 for emergencies,RESERVE_UPDATE,False,3500.0,600.0,Kandal,True
+HYP_06,hypothetical,3,What about Battambang?,CONTEXTUAL_FOLLOW_UP,True,3500.0,600.0,Kandal,True
+HYP_06,hypothetical,4,What if rent increases by 20%?,FINANCIAL_WHAT_IF,True,3500.0,600.0,Kandal,True
+HYP_06,hypothetical,5,What if I only had $500?,CONTEXTUAL_FOLLOW_UP,True,3500.0,600.0,Kandal,True
+HYP_06,hypothetical,6,Return to my original Kandal plan,CONTEXTUAL_FOLLOW_UP,False,3500.0,600.0,Kandal,True
+HYP_06,hypothetical,7,How much capital do I have available right now?,FINANCIAL_CALCULATION,False,3500.0,600.0,Kandal,True
+HYP_07,hypothetical,1,ខ្ញុំមាន 2000 ដុល្លារ នៅកំពង់ចាម គួររកស៊ីអ្វី?,BUSINESS_RECOMMENDATION,False,2000.0,,Kampong Cham,True
+HYP_07,hypothetical,2,ទុកបម្រុង 300 ដុល្លារ,RESERVE_UPDATE,False,2000.0,300.0,Kampong Cham,True
+HYP_07,hypothetical,3,ចុះបើនៅសៀមរាបវិញ?,CONTEXTUAL_FOLLOW_UP,True,2000.0,300.0,Kampong Cham,True
+HYP_07,hypothetical,4,បើថ្លៃជួលឡើង ២០% វិញ?,FINANCIAL_WHAT_IF,True,2000.0,300.0,Kampong Cham,True
+HYP_07,hypothetical,5,បើខ្ញុំមានតែ 500 ដុល្លារវិញ?,CONTEXTUAL_FOLLOW_UP,True,2000.0,300.0,Kampong Cham,True
+HYP_07,hypothetical,6,ត្រឡប់ទៅគម្រោងនៅកំពង់ចាមវិញ,CONTEXTUAL_FOLLOW_UP,False,2000.0,300.0,Kampong Cham,True
+HYP_07,hypothetical,7,តើឥឡូវខ្ញុំមានដើមទុនប្រើប្រាស់ប៉ុន្មាន?,FINANCIAL_CALCULATION,False,2000.0,300.0,Kampong Cham,True
+HYP_08,hypothetical,1,ខ្ញុំមាន 5000 ដុល្លារ នៅព្រះសីហនុ គួររកស៊ីអ្វី?,BUSINESS_RECOMMENDATION,False,5000.0,,Preah Sihanouk,True
+HYP_08,hypothetical,2,ទុកបម្រុង 1000 ដុល្លារ,RESERVE_UPDATE,False,5000.0,1000.0,Preah Sihanouk,True
+HYP_08,hypothetical,3,ចុះបើនៅកំពតវិញ?,CONTEXTUAL_FOLLOW_UP,True,5000.0,1000.0,Preah Sihanouk,True
+HYP_08,hypothetical,4,បើថ្លៃជួលឡើង ២០% វិញ?,FINANCIAL_WHAT_IF,True,5000.0,1000.0,Preah Sihanouk,True
+HYP_08,hypothetical,5,បើខ្ញុំមានតែ 500 ដុល្លារវិញ?,CONTEXTUAL_FOLLOW_UP,True,5000.0,1000.0,Preah Sihanouk,True
+HYP_08,hypothetical,6,ត្រឡប់ទៅគម្រោងនៅព្រះសីហនុវិញ,CONTEXTUAL_FOLLOW_UP,False,5000.0,1000.0,Preah Sihanouk,True
+HYP_08,hypothetical,7,តើឥឡូវខ្ញុំមានដើមទុនប្រើប្រាស់ប៉ុន្មាន?,FINANCIAL_CALCULATION,False,5000.0,1000.0,Preah Sihanouk,True
+HYP_09,hypothetical,1,"I have $900 in Pursat, what business should I start?",BUSINESS_RECOMMENDATION,False,900.0,,Pursat,True
+HYP_09,hypothetical,2,Reserve $100 for emergencies,RESERVE_UPDATE,False,900.0,100.0,Pursat,True
+HYP_09,hypothetical,3,What about Phnom Penh?,CONTEXTUAL_FOLLOW_UP,True,900.0,100.0,Pursat,True
+HYP_09,hypothetical,4,What if rent increases by 20%?,FINANCIAL_WHAT_IF,True,900.0,100.0,Pursat,True
+HYP_09,hypothetical,5,What if I only had $500?,CONTEXTUAL_FOLLOW_UP,True,900.0,100.0,Pursat,True
+HYP_09,hypothetical,6,Return to my original Pursat plan,CONTEXTUAL_FOLLOW_UP,False,900.0,100.0,Pursat,True
+HYP_09,hypothetical,7,How much capital do I have available right now?,FINANCIAL_CALCULATION,False,900.0,100.0,Pursat,True
+HYP_10,hypothetical,1,ខ្ញុំមាន 1500 ដុល្លារ នៅស្វាយរៀង គួររកស៊ីអ្វី?,BUSINESS_RECOMMENDATION,False,1500.0,,Svay Rieng,True
+HYP_10,hypothetical,2,ទុកបម្រុង 250 ដុល្លារ,RESERVE_UPDATE,False,1500.0,250.0,Svay Rieng,True
+HYP_10,hypothetical,3,ចុះបើនៅតាកែវវិញ?,CONTEXTUAL_FOLLOW_UP,True,1500.0,250.0,Svay Rieng,True
+HYP_10,hypothetical,4,បើថ្លៃជួលឡើង ២០% វិញ?,FINANCIAL_WHAT_IF,True,1500.0,250.0,Svay Rieng,True
+HYP_10,hypothetical,5,បើខ្ញុំមានតែ 500 ដុល្លារវិញ?,CONTEXTUAL_FOLLOW_UP,True,1500.0,250.0,Svay Rieng,True
+HYP_10,hypothetical,6,ត្រឡប់ទៅគម្រោងនៅស្វាយរៀងវិញ,CONTEXTUAL_FOLLOW_UP,False,1500.0,250.0,Svay Rieng,True
+HYP_10,hypothetical,7,តើឥឡូវខ្ញុំមានដើមទុនប្រើប្រាស់ប៉ុន្មាន?,FINANCIAL_CALCULATION,False,1500.0,250.0,Svay Rieng,True
+CMP_01,comparison,1,ខ្ញុំមានដើមទុន 4500 ដុល្លារ នៅភ្នំពេញ គួររកស៊ីអ្វី?,BUSINESS_RECOMMENDATION,False,4500.0,,Phnom Penh,True
+CMP_01,comparison,2,ប្រៀបធៀប ហាងកាហ្វេ និងហាងលក់សម្លៀកបំពាក់,BUSINESS_COMPARISON,False,4500.0,,Phnom Penh,True
+CMP_01,comparison,3,មួយណាមានហានិភ័យទាបជាង?,RISK_ASSESSMENT,False,4500.0,,Phnom Penh,True
+CMP_01,comparison,4,ចង់ដឹងលម្អិតពីមួយទី១,BUSINESS_DETAILS,False,4500.0,,Phnom Penh,True
+CMP_01,comparison,5,បង្កើតផែនការ 30 ថ្ងៃសម្រាប់មួយនេះ,ACTION_PLAN,False,4500.0,,Phnom Penh,True
+CMP_06,comparison,1,"I have $4500 in Battambang, what business should I start?",BUSINESS_RECOMMENDATION,False,4500.0,,Battambang,True
+CMP_06,comparison,2,Compare option 1 and option 2,BUSINESS_COMPARISON,False,4500.0,,Battambang,True
+CMP_06,comparison,3,Which one has lower risk?,RISK_ASSESSMENT,False,4500.0,,Battambang,True
+CMP_06,comparison,4,Tell me more about option 2,BUSINESS_DETAILS,False,4500.0,,Battambang,True
+CMP_06,comparison,5,Create a 30-day action plan for option 2,ACTION_PLAN,False,4500.0,,Battambang,True
+CMP_02,comparison,1,ខ្ញុំមានដើមទុន 6000 ដុល្លារ នៅភ្នំពេញ គួររកស៊ីអ្វី?,BUSINESS_RECOMMENDATION,False,6000.0,,Phnom Penh,True
+CMP_02,comparison,2,ប្រៀបធៀប ហាងកាហ្វេ និងមីនីម៉ាត,BUSINESS_COMPARISON,False,6000.0,,Phnom Penh,True
+CMP_02,comparison,3,មួយណាមានហានិភ័យទាបជាង?,RISK_ASSESSMENT,False,6000.0,,Phnom Penh,True
+CMP_02,comparison,4,ចង់ដឹងលម្អិតពីមួយទី១,BUSINESS_DETAILS,False,6000.0,,Phnom Penh,True
+CMP_02,comparison,5,បង្កើតផែនការ 30 ថ្ងៃសម្រាប់មួយនេះ,ACTION_PLAN,False,6000.0,,Phnom Penh,True
+CMP_07,comparison,1,"I have $6000 in Battambang, what business should I start?",BUSINESS_RECOMMENDATION,False,6000.0,,Battambang,True
+CMP_07,comparison,2,Compare option 1 and option 2,BUSINESS_COMPARISON,False,6000.0,,Battambang,True
+CMP_07,comparison,3,Which one has lower risk?,RISK_ASSESSMENT,False,6000.0,,Battambang,True
+CMP_07,comparison,4,Tell me more about option 2,BUSINESS_DETAILS,False,6000.0,,Battambang,True
+CMP_07,comparison,5,Create a 30-day action plan for option 2,ACTION_PLAN,False,6000.0,,Battambang,True
+CMP_03,comparison,1,ខ្ញុំមានដើមទុន 500 ដុល្លារ នៅភ្នំពេញ គួររកស៊ីអ្វី?,BUSINESS_RECOMMENDATION,False,500.0,,Phnom Penh,True
+CMP_03,comparison,2,ប្រៀបធៀប កាត់តវីដេអូ និងរចនាក្រាហ្វិក,BUSINESS_COMPARISON,False,500.0,,Phnom Penh,True
+CMP_03,comparison,3,មួយណាមានហានិភ័យទាបជាង?,RISK_ASSESSMENT,False,500.0,,Phnom Penh,True
+CMP_03,comparison,4,ចង់ដឹងលម្អិតពីមួយទី១,BUSINESS_DETAILS,False,500.0,,Phnom Penh,True
+CMP_03,comparison,5,បង្កើតផែនការ 30 ថ្ងៃសម្រាប់មួយនេះ,ACTION_PLAN,False,500.0,,Phnom Penh,True
+CMP_08,comparison,1,"I have $500 in Battambang, what business should I start?",BUSINESS_RECOMMENDATION,False,500.0,,Battambang,True
+CMP_08,comparison,2,Compare option 1 and option 2,BUSINESS_COMPARISON,False,500.0,,Battambang,True
+CMP_08,comparison,3,Which one has lower risk?,RISK_ASSESSMENT,False,500.0,,Battambang,True
+CMP_08,comparison,4,Tell me more about option 2,BUSINESS_DETAILS,False,500.0,,Battambang,True
+CMP_08,comparison,5,Create a 30-day action plan for option 2,ACTION_PLAN,False,500.0,,Battambang,True
+CMP_04,comparison,1,ខ្ញុំមានដើមទុន 1500 ដុល្លារ នៅភ្នំពេញ គួររកស៊ីអ្វី?,BUSINESS_RECOMMENDATION,False,1500.0,,Phnom Penh,True
+CMP_04,comparison,2,ប្រៀបធៀប ជួសជុលទូរស័ព្ទ និងជួសជុលកុំព្យូទ័រ,BUSINESS_COMPARISON,False,1500.0,,Phnom Penh,True
+CMP_04,comparison,3,មួយណាមានហានិភ័យទាបជាង?,RISK_ASSESSMENT,False,1500.0,,Phnom Penh,True
+CMP_04,comparison,4,ចង់ដឹងលម្អិតពីមួយទី១,BUSINESS_DETAILS,False,1500.0,,Phnom Penh,True
+CMP_04,comparison,5,បង្កើតផែនការ 30 ថ្ងៃសម្រាប់មួយនេះ,ACTION_PLAN,False,1500.0,,Phnom Penh,True
+CMP_09,comparison,1,"I have $1500 in Battambang, what business should I start?",BUSINESS_RECOMMENDATION,False,1500.0,,Battambang,True
+CMP_09,comparison,2,Compare option 1 and option 2,BUSINESS_COMPARISON,False,1500.0,,Battambang,True
+CMP_09,comparison,3,Which one has lower risk?,RISK_ASSESSMENT,False,1500.0,,Battambang,True
+CMP_09,comparison,4,Tell me more about option 2,BUSINESS_DETAILS,False,1500.0,,Battambang,True
+CMP_09,comparison,5,Create a 30-day action plan for option 2,ACTION_PLAN,False,1500.0,,Battambang,True
+CMP_05,comparison,1,ខ្ញុំមានដើមទុន 3000 ដុល្លារ នៅភ្នំពេញ គួររកស៊ីអ្វី?,BUSINESS_RECOMMENDATION,False,3000.0,,Phnom Penh,True
+CMP_05,comparison,2,ប្រៀបធៀប បោកអ៊ុត និងសាឡនសម្រស់,BUSINESS_COMPARISON,False,3000.0,,Phnom Penh,True
+CMP_05,comparison,3,មួយណាមានហានិភ័យទាបជាង?,RISK_ASSESSMENT,False,3000.0,,Phnom Penh,True
+CMP_05,comparison,4,ចង់ដឹងលម្អិតពីមួយទី១,BUSINESS_DETAILS,False,3000.0,,Phnom Penh,True
+CMP_05,comparison,5,បង្កើតផែនការ 30 ថ្ងៃសម្រាប់មួយនេះ,ACTION_PLAN,False,3000.0,,Phnom Penh,True
+CMP_10,comparison,1,"I have $3000 in Battambang, what business should I start?",BUSINESS_RECOMMENDATION,False,3000.0,,Battambang,True
+CMP_10,comparison,2,Compare option 1 and option 2,BUSINESS_COMPARISON,False,3000.0,,Battambang,True
+CMP_10,comparison,3,Which one has lower risk?,RISK_ASSESSMENT,False,3000.0,,Battambang,True
+CMP_10,comparison,4,Tell me more about option 2,BUSINESS_DETAILS,False,3000.0,,Battambang,True
+CMP_10,comparison,5,Create a 30-day action plan for option 2,ACTION_PLAN,False,3000.0,,Battambang,True
+PLAN_01,business_planning,1,ខ្ញុំមាន 3500 ដុល្លារ នៅភ្នំពេញ,BUDGET_UPDATE,False,3500.0,,Phnom Penh,True
+PLAN_01,business_planning,2,ទុកបម្រុង 500 ដុល្លារ,RESERVE_UPDATE,False,3500.0,500.0,Phnom Penh,True
+PLAN_01,business_planning,3,សូមណែនាំអាជីវកម្មចំនួន ៣,BUSINESS_RECOMMENDATION,False,3500.0,500.0,Phnom Penh,True
+PLAN_01,business_planning,4,ចង់ដឹងលម្អិតពីមួយទី១,BUSINESS_DETAILS,False,3500.0,500.0,Phnom Penh,True
+PLAN_01,business_planning,5,ជួយធ្វើការវិភាគ SWOT,SWOT_ANALYSIS,False,3500.0,500.0,Phnom Penh,True
+PLAN_01,business_planning,6,ជួយបង្កើតផ្ទាំងគំរូអាជីវកម្ម BMC,BUSINESS_MODEL_CANVAS,False,3500.0,500.0,Phnom Penh,True
+PLAN_01,business_planning,7,តើមានហានិភ័យអ្វីខ្លះ?,RISK_ASSESSMENT,False,3500.0,500.0,Phnom Penh,True
+PLAN_01,business_planning,8,តើចំណុចរួចថ្លៃដើមគឺប៉ុន្មាន?,BREAK_EVEN,False,3500.0,500.0,Phnom Penh,True
+PLAN_01,business_planning,9,បង្កើតផែនការ 30 ថ្ងៃ,ACTION_PLAN,False,3500.0,500.0,Phnom Penh,True
+PLAN_01,business_planning,10,ជួយបង្កើតផែនការអាជីវកម្ម,BUSINESS_PLAN,False,3500.0,500.0,Phnom Penh,True
+PLAN_02,business_planning,1,I have $4000 in Siem Reap,BUDGET_UPDATE,False,4000.0,,Siem Reap,True
+PLAN_02,business_planning,2,Reserve $800 for emergencies,RESERVE_UPDATE,False,4000.0,800.0,Siem Reap,True
+PLAN_02,business_planning,3,Recommend 3 businesses,BUSINESS_RECOMMENDATION,False,4000.0,800.0,Siem Reap,True
+PLAN_02,business_planning,4,Tell me more about option 1,BUSINESS_DETAILS,False,4000.0,800.0,Siem Reap,True
+PLAN_02,business_planning,5,Show SWOT analysis for option 1,SWOT_ANALYSIS,False,4000.0,800.0,Siem Reap,True
+PLAN_02,business_planning,6,Show Business Model Canvas for option 1,BUSINESS_MODEL_CANVAS,False,4000.0,800.0,Siem Reap,True
+PLAN_02,business_planning,7,What are the risks for option 1?,RISK_ASSESSMENT,False,4000.0,800.0,Siem Reap,True
+PLAN_02,business_planning,8,What is the break-even point?,BREAK_EVEN,False,4000.0,800.0,Siem Reap,True
+PLAN_02,business_planning,9,Create a 30-day action plan,ACTION_PLAN,False,4000.0,800.0,Siem Reap,True
+PLAN_02,business_planning,10,Generate a business plan,BUSINESS_PLAN,False,4000.0,800.0,Siem Reap,True
+PLAN_03,business_planning,1,ខ្ញុំមាន 2000 ដុល្លារ នៅបាត់ដំបង,BUDGET_UPDATE,False,2000.0,,Battambang,True
+PLAN_03,business_planning,2,ទុកបម្រុង 400 ដុល្លារ,RESERVE_UPDATE,False,2000.0,400.0,Battambang,True
+PLAN_03,business_planning,3,សូមណែនាំអាជីវកម្មចំនួន ៣,BUSINESS_RECOMMENDATION,False,2000.0,400.0,Battambang,True
+PLAN_03,business_planning,4,ចង់ដឹងលម្អិតពីមួយទី១,BUSINESS_DETAILS,False,2000.0,400.0,Battambang,True
+PLAN_03,business_planning,5,ជួយធ្វើការវិភាគ SWOT,SWOT_ANALYSIS,False,2000.0,400.0,Battambang,True
+PLAN_03,business_planning,6,ជួយបង្កើតផ្ទាំងគំរូអាជីវកម្ម BMC,BUSINESS_MODEL_CANVAS,False,2000.0,400.0,Battambang,True
+PLAN_03,business_planning,7,តើមានហានិភ័យអ្វីខ្លះ?,RISK_ASSESSMENT,False,2000.0,400.0,Battambang,True
+PLAN_03,business_planning,8,តើចំណុចរួចថ្លៃដើមគឺប៉ុន្មាន?,BREAK_EVEN,False,2000.0,400.0,Battambang,True
+PLAN_03,business_planning,9,បង្កើតផែនការ 30 ថ្ងៃ,ACTION_PLAN,False,2000.0,400.0,Battambang,True
+PLAN_03,business_planning,10,ជួយបង្កើតផែនការអាជីវកម្ម,BUSINESS_PLAN,False,2000.0,400.0,Battambang,True
+PLAN_04,business_planning,1,I have $1500 in Kampot,BUDGET_UPDATE,False,1500.0,,Kampot,True
+PLAN_04,business_planning,2,Reserve $300 for emergencies,RESERVE_UPDATE,False,1500.0,300.0,Kampot,True
+PLAN_04,business_planning,3,Recommend 3 businesses,BUSINESS_RECOMMENDATION,False,1500.0,300.0,Kampot,True
+PLAN_04,business_planning,4,Tell me more about option 1,BUSINESS_DETAILS,False,1500.0,300.0,Kampot,True
+PLAN_04,business_planning,5,Show SWOT analysis for option 1,SWOT_ANALYSIS,False,1500.0,300.0,Kampot,True
+PLAN_04,business_planning,6,Show Business Model Canvas for option 1,BUSINESS_MODEL_CANVAS,False,1500.0,300.0,Kampot,True
+PLAN_04,business_planning,7,What are the risks for option 1?,RISK_ASSESSMENT,False,1500.0,300.0,Kampot,True
+PLAN_04,business_planning,8,What is the break-even point?,BREAK_EVEN,False,1500.0,300.0,Kampot,True
+PLAN_04,business_planning,9,Create a 30-day action plan,ACTION_PLAN,False,1500.0,300.0,Kampot,True
+PLAN_04,business_planning,10,Generate a business plan,BUSINESS_PLAN,False,1500.0,300.0,Kampot,True
+PLAN_05,business_planning,1,ខ្ញុំមាន 5000 ដុល្លារ នៅកណ្តាល,BUDGET_UPDATE,False,5000.0,,Kandal,True
+PLAN_05,business_planning,2,ទុកបម្រុង 1000 ដុល្លារ,RESERVE_UPDATE,False,5000.0,1000.0,Kandal,True
+PLAN_05,business_planning,3,សូមណែនាំអាជីវកម្មចំនួន ៣,BUSINESS_RECOMMENDATION,False,5000.0,1000.0,Kandal,True
+PLAN_05,business_planning,4,ចង់ដឹងលម្អិតពីមួយទី១,BUSINESS_DETAILS,False,5000.0,1000.0,Kandal,True
+PLAN_05,business_planning,5,ជួយធ្វើការវិភាគ SWOT,SWOT_ANALYSIS,False,5000.0,1000.0,Kandal,True
+PLAN_05,business_planning,6,ជួយបង្កើតផ្ទាំងគំរូអាជីវកម្ម BMC,BUSINESS_MODEL_CANVAS,False,5000.0,1000.0,Kandal,True
+PLAN_05,business_planning,7,តើមានហានិភ័យអ្វីខ្លះ?,RISK_ASSESSMENT,False,5000.0,1000.0,Kandal,True
+PLAN_05,business_planning,8,តើចំណុចរួចថ្លៃដើមគឺប៉ុន្មាន?,BREAK_EVEN,False,5000.0,1000.0,Kandal,True
+PLAN_05,business_planning,9,បង្កើតផែនការ 30 ថ្ងៃ,ACTION_PLAN,False,5000.0,1000.0,Kandal,True
+PLAN_05,business_planning,10,ជួយបង្កើតផែនការអាជីវកម្ម,BUSINESS_PLAN,False,5000.0,1000.0,Kandal,True
+AMB_01,ambiguous_context,1,ខ្ញុំមានលុយ 3000,BUDGET_UPDATE,False,,,,True
+AMB_01,ambiguous_context,2,ដុល្លារ,UNKNOWN,False,3000.0,,,True
+AMB_01,ambiguous_context,3,នៅភ្នំពេញ,LOCATION_UPDATE,False,3000.0,,Phnom Penh,True
+AMB_01,ambiguous_context,4,គួររកស៊ីអ្វី?,BUSINESS_RECOMMENDATION,False,3000.0,,Phnom Penh,True
+AMB_01,ambiguous_context,5,តើឥឡូវខ្ញុំមានដើមទុនប្រើប្រាស់ប៉ុន្មាន?,FINANCIAL_CALCULATION,False,3000.0,,Phnom Penh,True
+AMB_02,ambiguous_context,1,ខ្ញុំមានដើមទុន 5000000,BUDGET_UPDATE,False,,,,True
+AMB_02,ambiguous_context,2,រៀល,UNKNOWN,False,5000000.0,,,True
+AMB_02,ambiguous_context,3,នៅកំពត,LOCATION_UPDATE,False,5000000.0,,Kampot,True
+AMB_02,ambiguous_context,4,គួររកស៊ីអ្វី?,BUSINESS_RECOMMENDATION,False,5000000.0,,Kampot,True
+AMB_02,ambiguous_context,5,តើឥឡូវខ្ញុំមានដើមទុនប្រើប្រាស់ប៉ុន្មាន?,FINANCIAL_CALCULATION,False,5000000.0,,Kampot,True
+AMB_03,ambiguous_context,1,I have 2000 in Battambang,BUDGET_UPDATE,False,,,,True
+AMB_03,ambiguous_context,2,USD,UNKNOWN,False,2000.0,,,True
+AMB_03,ambiguous_context,3,What business should I start?,BUSINESS_RECOMMENDATION,False,2000.0,,,True
+AMB_03,ambiguous_context,4,Compare those two,BUSINESS_COMPARISON,False,2000.0,,,True
+AMB_03,ambiguous_context,5,How much capital do I have available right now?,FINANCIAL_CALCULATION,False,2000.0,,,True
+AMB_04,ambiguous_context,1,ខ្ញុំចង់រកស៊ី តែមិនដឹងថារកស៊ីអ្វី,BUSINESS_RECOMMENDATION,False,,,,True
+AMB_04,ambiguous_context,2,ខ្ញុំនៅសៀមរាប,LOCATION_UPDATE,False,,,Siem Reap,True
+AMB_04,ambiguous_context,3,ខ្ញុំមាន ១៥០០ ដុល្លារ,BUDGET_UPDATE,False,1500.0,,Siem Reap,True
+AMB_04,ambiguous_context,4,ទុកបម្រុង ៣០០ ដុល្លារ,RESERVE_UPDATE,False,1500.0,300.0,Siem Reap,True
+AMB_04,ambiguous_context,5,តើឥឡូវខ្ញុំមានដើមទុនប្រើប្រាស់ប៉ុន្មាន?,FINANCIAL_CALCULATION,False,1500.0,300.0,Siem Reap,True
+AMB_05,ambiguous_context,1,Suggest a business for me,BUSINESS_RECOMMENDATION,False,,,,True
+AMB_05,ambiguous_context,2,I live in Takeo,LOCATION_UPDATE,False,,,Takeo,True
+AMB_05,ambiguous_context,3,My budget is between $600 and $900,BUDGET_UPDATE,False,600.0,,Takeo,True
+AMB_05,ambiguous_context,4,Reserve $100 for emergencies,RESERVE_UPDATE,False,600.0,100.0,Takeo,True
+AMB_05,ambiguous_context,5,How much capital do I have available right now?,FINANCIAL_CALCULATION,False,600.0,100.0,Takeo,True
+RST_01,reset_isolation,1,ខ្ញុំមាន ៤០០០ ដុល្លារ នៅភ្នំពេញ,BUDGET_UPDATE,False,4000.0,,Phnom Penh,True
+RST_01,reset_isolation,2,ចាប់ផ្តើមសន្ទនាថ្មី,RESET_CONTEXT,False,4000.0,,Phnom Penh,True
+RST_01,reset_isolation,3,ខ្ញុំមាន ១០០០ ដុល្លារ នៅកំពត,BUDGET_UPDATE,False,1000.0,,Kampot,True
+RST_01,reset_isolation,4,ទុកបម្រុង ២០០ ដុល្លារ,RESERVE_UPDATE,False,1000.0,200.0,Kampot,True
+RST_01,reset_isolation,5,តើឥឡូវខ្ញុំមានដើមទុនប្រើប្រាស់ប៉ុន្មាន?,FINANCIAL_CALCULATION,False,1000.0,200.0,Kampot,True
+RST_02,reset_isolation,1,"I have $5,000 in Battambang",BUDGET_UPDATE,False,5000.0,,Battambang,True
+RST_02,reset_isolation,2,Reset conversation,RESET_CONTEXT,False,5000.0,,Battambang,True
+RST_02,reset_isolation,3,I have $800 in Siem Reap,BUDGET_UPDATE,False,800.0,,Siem Reap,True
+RST_02,reset_isolation,4,Reserve $100 for emergencies,RESERVE_UPDATE,False,800.0,100.0,Siem Reap,True
+RST_02,reset_isolation,5,How much capital do I have available right now?,FINANCIAL_CALCULATION,False,800.0,100.0,Siem Reap,True
+RST_03,reset_isolation,1,ខ្ញុំមាន ៣០០០ ដុល្លារ នៅតាកែវ,BUDGET_UPDATE,False,3000.0,,Takeo,True
+RST_03,reset_isolation,2,លុបព័ត៌មានហិរញ្ញវត្ថុរបស់ខ្ញុំ,RESET_CONTEXT,False,,,Takeo,True
+RST_03,reset_isolation,3,ខ្ញុំមាន ២០០០ ដុល្លារ,BUDGET_UPDATE,False,2000.0,,Takeo,True
+RST_03,reset_isolation,4,ទុកបម្រុង ៥០០ ដុល្លារ,RESERVE_UPDATE,False,2000.0,500.0,Takeo,True
+RST_03,reset_isolation,5,តើឥឡូវខ្ញុំមានដើមទុនប្រើប្រាស់ប៉ុន្មាន?,FINANCIAL_CALCULATION,False,2000.0,500.0,Takeo,True
+RST_04,reset_isolation,1,"I have $6,000 in Phnom Penh and own a laptop",BUDGET_UPDATE,False,6000.0,,Phnom Penh,True
+RST_04,reset_isolation,2,Start over,RESET_CONTEXT,False,6000.0,,Phnom Penh,True
+RST_04,reset_isolation,3,I have $500 in Kampot,BUDGET_UPDATE,False,500.0,,Kampot,True
+RST_04,reset_isolation,4,What business should I start?,BUSINESS_RECOMMENDATION,False,500.0,,Kampot,True
+RST_04,reset_isolation,5,How much capital do I have available right now?,FINANCIAL_CALCULATION,False,500.0,,Kampot,True
+RST_05,reset_isolation,1,ខ្ញុំមាន ២៥០០ ដុល្លារ នៅកណ្តាល,BUDGET_UPDATE,False,2500.0,,Kandal,True
+RST_05,reset_isolation,2,សម្អាតប្រវត្តិការសន្ទនាទាំងអស់,RESET_CONTEXT,False,2500.0,,Kandal,True
+RST_05,reset_isolation,3,ខ្ញុំមាន ១២០០ ដុល្លារ នៅព្រៃវែង,BUDGET_UPDATE,False,1200.0,,Prey Veng,True
+RST_05,reset_isolation,4,ទុកបម្រុង ២០០ ដុល្លារ,RESERVE_UPDATE,False,1200.0,200.0,Prey Veng,True
+RST_05,reset_isolation,5,តើឥឡូវខ្ញុំមានដើមទុនប្រើប្រាស់ប៉ុន្មាន?,FINANCIAL_CALCULATION,False,1200.0,200.0,Prey Veng,True
+LONG20_01,marathon_20_turn,1,សួស្តី,GREETING,False,,,,True
+LONG20_01,marathon_20_turn,2,ខ្ញុំមាន 3000 ដុល្លារ ចង់រកស៊ី។,BUDGET_UPDATE,False,3000.0,,,True
+LONG20_01,marathon_20_turn,3,ខ្ញុំនៅភ្នំពេញ។,LOCATION_UPDATE,False,3000.0,,Phnom Penh,True
+LONG20_01,marathon_20_turn,4,ខ្ញុំចេះ IT ហើយមាន Laptop រួចហើយ។,SKILL_UPDATE,False,3000.0,,Phnom Penh,True
+LONG20_01,marathon_20_turn,5,ខ្ញុំចង់ទុកប្រាក់បម្រុង 500 ដុល្លារ។,RESERVE_UPDATE,False,3000.0,500.0,Phnom Penh,True
+LONG20_01,marathon_20_turn,6,ខ្ញុំចង់ធ្វើការនៅផ្ទះ។,PROFILE_UPDATE,False,3000.0,500.0,Phnom Penh,True
+LONG20_01,marathon_20_turn,7,ខ្ញុំមិនចង់ធ្វើអាជីវកម្មបារទេ,BUSINESS_EXCLUSION,False,3000.0,500.0,Phnom Penh,True
+LONG20_01,marathon_20_turn,8,តើមានមុខរបរអ្វីខ្លះ?,BUSINESS_RECOMMENDATION,False,3000.0,500.0,Phnom Penh,True
+LONG20_01,marathon_20_turn,9,ប្រៀបធៀបទី១ និងទី២។,BUSINESS_COMPARISON,False,3000.0,500.0,Phnom Penh,True
+LONG20_01,marathon_20_turn,10,មួយណាមានហានិភ័យទាបជាង?,RISK_ASSESSMENT,False,3000.0,500.0,Phnom Penh,True
+LONG20_01,marathon_20_turn,11,ចង់ដឹងលម្អិតពីមួយទី១,BUSINESS_DETAILS,False,3000.0,500.0,Phnom Penh,True
+LONG20_01,marathon_20_turn,12,បើខ្ញុំទៅរស់នៅសៀមរាបវិញ?,CONTEXTUAL_FOLLOW_UP,True,3000.0,500.0,Phnom Penh,True
+LONG20_01,marathon_20_turn,13,បើថ្លៃជួលឡើង ២០% វិញ?,FINANCIAL_WHAT_IF,True,3000.0,500.0,Phnom Penh,True
+LONG20_01,marathon_20_turn,14,ត្រឡប់ទៅគម្រោងនៅភ្នំពេញវិញ។,CONTEXTUAL_FOLLOW_UP,False,3000.0,500.0,Phnom Penh,True
+LONG20_01,marathon_20_turn,15,ទុនបង្វិលមានន័យដូចម្តេច?,KNOWLEDGE_QUESTION,False,3000.0,500.0,Phnom Penh,True
+LONG20_01,marathon_20_turn,16,បើខ្ញុំចំណាយលើការផ្សព្វផ្សាយ ១០០ ដុល្លារក្នុងមួយខែ?,FINANCIAL_WHAT_IF,True,3000.0,500.0,Phnom Penh,True
+LONG20_01,marathon_20_turn,17,ជួយធ្វើការវិភាគ SWOT,SWOT_ANALYSIS,False,3000.0,500.0,Phnom Penh,True
+LONG20_01,marathon_20_turn,18,បង្កើតផែនការ 30 ថ្ងៃ,ACTION_PLAN,False,3000.0,500.0,Phnom Penh,True
+LONG20_01,marathon_20_turn,19,កែដើមទុនខ្ញុំទៅ 2500 ដុល្លារ។,CORRECTION,False,2500.0,500.0,Phnom Penh,True
+LONG20_01,marathon_20_turn,20,តើឥឡូវខ្ញុំមានដើមទុនប្រើប្រាស់ប៉ុន្មាន?,FINANCIAL_CALCULATION,False,2500.0,500.0,Phnom Penh,True
+LONG20_02,marathon_20_turn,1,Hello,GREETING,False,,,,True
+LONG20_02,marathon_20_turn,2,I have $4000 budget,BUDGET_UPDATE,False,4000.0,,,True
+LONG20_02,marathon_20_turn,3,I am based in Battambang province,LOCATION_UPDATE,False,4000.0,,Battambang,True
+LONG20_02,marathon_20_turn,4,I know IT and own a laptop,SKILL_UPDATE,False,4000.0,,Battambang,True
+LONG20_02,marathon_20_turn,5,Reserve $800 for emergencies,RESERVE_UPDATE,False,4000.0,800.0,Battambang,True
+LONG20_02,marathon_20_turn,6,I want to work from home,PROFILE_UPDATE,False,4000.0,800.0,Battambang,True
+LONG20_02,marathon_20_turn,7,Please exclude bar,BUSINESS_EXCLUSION,False,4000.0,800.0,Battambang,True
+LONG20_02,marathon_20_turn,8,What business should I start?,BUSINESS_RECOMMENDATION,False,4000.0,800.0,Battambang,True
+LONG20_02,marathon_20_turn,9,Compare option 1 and option 2,BUSINESS_COMPARISON,False,4000.0,800.0,Battambang,True
+LONG20_02,marathon_20_turn,10,Which one has lower risk?,RISK_ASSESSMENT,False,4000.0,800.0,Battambang,True
+LONG20_02,marathon_20_turn,11,Tell me more about option 1,BUSINESS_DETAILS,False,4000.0,800.0,Battambang,True
+LONG20_02,marathon_20_turn,12,What about Kampot?,CONTEXTUAL_FOLLOW_UP,True,4000.0,800.0,Battambang,True
+LONG20_02,marathon_20_turn,13,What if rent increases by 20%?,FINANCIAL_WHAT_IF,True,4000.0,800.0,Battambang,True
+LONG20_02,marathon_20_turn,14,Return to my original Battambang plan,CONTEXTUAL_FOLLOW_UP,False,4000.0,800.0,Battambang,True
+LONG20_02,marathon_20_turn,15,What is working capital?,KNOWLEDGE_QUESTION,False,4000.0,800.0,Battambang,True
+LONG20_02,marathon_20_turn,16,What if I spend $100 per month on marketing?,FINANCIAL_WHAT_IF,True,4000.0,800.0,Battambang,True
+LONG20_02,marathon_20_turn,17,Show SWOT analysis for option 1,SWOT_ANALYSIS,False,4000.0,800.0,Battambang,True
+LONG20_02,marathon_20_turn,18,Create a 30-day action plan,ACTION_PLAN,False,4000.0,800.0,Battambang,True
+LONG20_02,marathon_20_turn,19,Actually I meant $3200 budget,CORRECTION,False,3200.0,800.0,Battambang,True
+LONG20_02,marathon_20_turn,20,How much capital do I have available right now?,FINANCIAL_CALCULATION,False,3200.0,800.0,Battambang,True
+LONG20_03,marathon_20_turn,1,សួស្តី,GREETING,False,,,,True
+LONG20_03,marathon_20_turn,2,ខ្ញុំមាន 2500 ដុល្លារ ចង់រកស៊ី។,BUDGET_UPDATE,False,2500.0,,,True
+LONG20_03,marathon_20_turn,3,ខ្ញុំនៅសៀមរាប។,LOCATION_UPDATE,False,2500.0,,Siem Reap,True
+LONG20_03,marathon_20_turn,4,ខ្ញុំចេះ IT ហើយមាន Laptop រួចហើយ។,SKILL_UPDATE,False,2500.0,,Siem Reap,True
+LONG20_03,marathon_20_turn,5,ខ្ញុំចង់ទុកប្រាក់បម្រុង 500 ដុល្លារ។,RESERVE_UPDATE,False,2500.0,500.0,Siem Reap,True
+LONG20_03,marathon_20_turn,6,ខ្ញុំចង់ធ្វើការនៅផ្ទះ។,PROFILE_UPDATE,False,2500.0,500.0,Siem Reap,True
+LONG20_03,marathon_20_turn,7,ខ្ញុំមិនចង់ធ្វើអាជីវកម្មបារទេ,BUSINESS_EXCLUSION,False,2500.0,500.0,Siem Reap,True
+LONG20_03,marathon_20_turn,8,តើមានមុខរបរអ្វីខ្លះ?,BUSINESS_RECOMMENDATION,False,2500.0,500.0,Siem Reap,True
+LONG20_03,marathon_20_turn,9,ប្រៀបធៀបទី១ និងទី២។,BUSINESS_COMPARISON,False,2500.0,500.0,Siem Reap,True
+LONG20_03,marathon_20_turn,10,មួយណាមានហានិភ័យទាបជាង?,RISK_ASSESSMENT,False,2500.0,500.0,Siem Reap,True
+LONG20_03,marathon_20_turn,11,ចង់ដឹងលម្អិតពីមួយទី១,BUSINESS_DETAILS,False,2500.0,500.0,Siem Reap,True
+LONG20_03,marathon_20_turn,12,បើខ្ញុំទៅរស់នៅភ្នំពេញវិញ?,CONTEXTUAL_FOLLOW_UP,True,2500.0,500.0,Siem Reap,True
+LONG20_03,marathon_20_turn,13,បើថ្លៃជួលឡើង ២០% វិញ?,FINANCIAL_WHAT_IF,True,2500.0,500.0,Siem Reap,True
+LONG20_03,marathon_20_turn,14,ត្រឡប់ទៅគម្រោងនៅសៀមរាបវិញ។,CONTEXTUAL_FOLLOW_UP,False,2500.0,500.0,Siem Reap,True
+LONG20_03,marathon_20_turn,15,ទុនបង្វិលមានន័យដូចម្តេច?,KNOWLEDGE_QUESTION,False,2500.0,500.0,Siem Reap,True
+LONG20_03,marathon_20_turn,16,បើខ្ញុំចំណាយលើការផ្សព្វផ្សាយ ១០០ ដុល្លារក្នុងមួយខែ?,FINANCIAL_WHAT_IF,True,2500.0,500.0,Siem Reap,True
+LONG20_03,marathon_20_turn,17,ជួយធ្វើការវិភាគ SWOT,SWOT_ANALYSIS,False,2500.0,500.0,Siem Reap,True
+LONG20_03,marathon_20_turn,18,បង្កើតផែនការ 30 ថ្ងៃ,ACTION_PLAN,False,2500.0,500.0,Siem Reap,True
+LONG20_03,marathon_20_turn,19,កែដើមទុនខ្ញុំទៅ 2000 ដុល្លារ។,CORRECTION,False,2000.0,500.0,Siem Reap,True
+LONG20_03,marathon_20_turn,20,តើឥឡូវខ្ញុំមានដើមទុនប្រើប្រាស់ប៉ុន្មាន?,FINANCIAL_CALCULATION,False,2000.0,500.0,Siem Reap,True
+LONG20_04,marathon_20_turn,1,Hello,GREETING,False,,,,True
+LONG20_04,marathon_20_turn,2,I have $1800 budget,BUDGET_UPDATE,False,1800.0,,,True
+LONG20_04,marathon_20_turn,3,I am based in Kampot province,LOCATION_UPDATE,False,1800.0,,Kampot,True
+LONG20_04,marathon_20_turn,4,I know IT and own a laptop,SKILL_UPDATE,False,1800.0,,Kampot,True
+LONG20_04,marathon_20_turn,5,Reserve $300 for emergencies,RESERVE_UPDATE,False,1800.0,300.0,Kampot,True
+LONG20_04,marathon_20_turn,6,I want to work from home,PROFILE_UPDATE,False,1800.0,300.0,Kampot,True
+LONG20_04,marathon_20_turn,7,Please exclude bar,BUSINESS_EXCLUSION,False,1800.0,300.0,Kampot,True
+LONG20_04,marathon_20_turn,8,What business should I start?,BUSINESS_RECOMMENDATION,False,1800.0,300.0,Kampot,True
+LONG20_04,marathon_20_turn,9,Compare option 1 and option 2,BUSINESS_COMPARISON,False,1800.0,300.0,Kampot,True
+LONG20_04,marathon_20_turn,10,Which one has lower risk?,RISK_ASSESSMENT,False,1800.0,300.0,Kampot,True
+LONG20_04,marathon_20_turn,11,Tell me more about option 1,BUSINESS_DETAILS,False,1800.0,300.0,Kampot,True
+LONG20_04,marathon_20_turn,12,What about Kandal?,CONTEXTUAL_FOLLOW_UP,True,1800.0,300.0,Kampot,True
+LONG20_04,marathon_20_turn,13,What if rent increases by 20%?,FINANCIAL_WHAT_IF,True,1800.0,300.0,Kampot,True
+LONG20_04,marathon_20_turn,14,Return to my original Kampot plan,CONTEXTUAL_FOLLOW_UP,False,1800.0,300.0,Kampot,True
+LONG20_04,marathon_20_turn,15,What is working capital?,KNOWLEDGE_QUESTION,False,1800.0,300.0,Kampot,True
+LONG20_04,marathon_20_turn,16,What if I spend $100 per month on marketing?,FINANCIAL_WHAT_IF,True,1800.0,300.0,Kampot,True
+LONG20_04,marathon_20_turn,17,Show SWOT analysis for option 1,SWOT_ANALYSIS,False,1800.0,300.0,Kampot,True
+LONG20_04,marathon_20_turn,18,Create a 30-day action plan,ACTION_PLAN,False,1800.0,300.0,Kampot,True
+LONG20_04,marathon_20_turn,19,Actually I meant $1500 budget,CORRECTION,False,1500.0,300.0,Kampot,True
+LONG20_04,marathon_20_turn,20,How much capital do I have available right now?,FINANCIAL_CALCULATION,False,1500.0,300.0,Kampot,True
+LONG20_05,marathon_20_turn,1,សួស្តី,GREETING,False,,,,True
+LONG20_05,marathon_20_turn,2,ខ្ញុំមាន 5000 ដុល្លារ ចង់រកស៊ី។,BUDGET_UPDATE,False,5000.0,,,True
+LONG20_05,marathon_20_turn,3,ខ្ញុំនៅកណ្តាល។,LOCATION_UPDATE,False,5000.0,,Kandal,True
+LONG20_05,marathon_20_turn,4,ខ្ញុំចេះ IT ហើយមាន Laptop រួចហើយ។,SKILL_UPDATE,False,5000.0,,Kandal,True
+LONG20_05,marathon_20_turn,5,ខ្ញុំចង់ទុកប្រាក់បម្រុង 1000 ដុល្លារ។,RESERVE_UPDATE,False,5000.0,1000.0,Kandal,True
+LONG20_05,marathon_20_turn,6,ខ្ញុំចង់ធ្វើការនៅផ្ទះ។,PROFILE_UPDATE,False,5000.0,1000.0,Kandal,True
+LONG20_05,marathon_20_turn,7,ខ្ញុំមិនចង់ធ្វើអាជីវកម្មបារទេ,BUSINESS_EXCLUSION,False,5000.0,1000.0,Kandal,True
+LONG20_05,marathon_20_turn,8,តើមានមុខរបរអ្វីខ្លះ?,BUSINESS_RECOMMENDATION,False,5000.0,1000.0,Kandal,True
+LONG20_05,marathon_20_turn,9,ប្រៀបធៀបទី១ និងទី២។,BUSINESS_COMPARISON,False,5000.0,1000.0,Kandal,True
+LONG20_05,marathon_20_turn,10,មួយណាមានហានិភ័យទាបជាង?,RISK_ASSESSMENT,False,5000.0,1000.0,Kandal,True
+LONG20_05,marathon_20_turn,11,ចង់ដឹងលម្អិតពីមួយទី១,BUSINESS_DETAILS,False,5000.0,1000.0,Kandal,True
+LONG20_05,marathon_20_turn,12,បើខ្ញុំទៅរស់នៅតាកែវវិញ?,CONTEXTUAL_FOLLOW_UP,True,5000.0,1000.0,Kandal,True
+LONG20_05,marathon_20_turn,13,បើថ្លៃជួលឡើង ២០% វិញ?,FINANCIAL_WHAT_IF,True,5000.0,1000.0,Kandal,True
+LONG20_05,marathon_20_turn,14,ត្រឡប់ទៅគម្រោងនៅកណ្តាលវិញ។,CONTEXTUAL_FOLLOW_UP,False,5000.0,1000.0,Kandal,True
+LONG20_05,marathon_20_turn,15,ទុនបង្វិលមានន័យដូចម្តេច?,KNOWLEDGE_QUESTION,False,5000.0,1000.0,Kandal,True
+LONG20_05,marathon_20_turn,16,បើខ្ញុំចំណាយលើការផ្សព្វផ្សាយ ១០០ ដុល្លារក្នុងមួយខែ?,FINANCIAL_WHAT_IF,True,5000.0,1000.0,Kandal,True
+LONG20_05,marathon_20_turn,17,ជួយធ្វើការវិភាគ SWOT,SWOT_ANALYSIS,False,5000.0,1000.0,Kandal,True
+LONG20_05,marathon_20_turn,18,បង្កើតផែនការ 30 ថ្ងៃ,ACTION_PLAN,False,5000.0,1000.0,Kandal,True
+LONG20_05,marathon_20_turn,19,កែដើមទុនខ្ញុំទៅ 4200 ដុល្លារ។,CORRECTION,False,4200.0,1000.0,Kandal,True
+LONG20_05,marathon_20_turn,20,តើឥឡូវខ្ញុំមានដើមទុនប្រើប្រាស់ប៉ុន្មាន?,FINANCIAL_CALCULATION,False,4200.0,1000.0,Kandal,True

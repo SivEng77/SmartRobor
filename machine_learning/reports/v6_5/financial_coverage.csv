@@ -1,0 +1,116 @@
+id,group,name,financial,geographic,startup_evidence,verified_observations,reason
+011,Agriculture,ការដាំដុះដំណាំធញ្ញជាតិដទៃទៀត ដែលពុំ​​បាន​​រាប់​​បញ្ចូល,missing costs,False,UNAVAILABLE,0,ISBS groups and monthly operating fields cannot establish startup cost.
+012,Agriculture,ការដាំដុះក្រូចឃិ្វច និងក្រូចពោធិ៍សាត់,missing costs,False,UNAVAILABLE,0,ISBS groups and monthly operating fields cannot establish startup cost.
+013,Agriculture,ការបណ្តុះរុក្ខជាតិដោយគ្រាប់(៦),missing costs,False,UNAVAILABLE,0,ISBS groups and monthly operating fields cannot establish startup cost.
+014,Agriculture,ការចិញ្ចឹម ការបង្កាត់ពូជ និង​​ផលិតកម្ម​​ជ្រូក,missing costs,False,UNAVAILABLE,0,ISBS groups and monthly operating fields cannot establish startup cost.
+016,Agriculture,ការកែច្នៃគ្រាប់​ពូជសម្រាប់​បណ្ដុះ​​​,missing costs,False,UNAVAILABLE,0,ISBS groups and monthly operating fields cannot establish startup cost.
+017,Agriculture,ការប្រមាញ់ ការដាក់អន្ទាក់ និងសកម្មភាព​សេវាកម្ម​ដែលទាក់ទង,missing costs,False,UNAVAILABLE,0,ISBS groups and monthly operating fields cannot establish startup cost.
+410,Construction,អាគារមិនមែនលំនៅដ្ឋាន(៣),missing costs,False,UNAVAILABLE,0,ISBS groups and monthly operating fields cannot establish startup cost.
+421,Construction,សំណង់ផ្លូវ ថ្នល់ ស្ពាន និងផ្លូវក្រោមដី២),missing costs,False,UNAVAILABLE,0,ISBS groups and monthly operating fields cannot establish startup cost.
+422,Construction,សំណង់គម្រោងសេវាកម្មអគ្គីសនី និងទូរគមនាគមន៍,missing costs,False,UNAVAILABLE,0,ISBS groups and monthly operating fields cannot establish startup cost.
+429,Construction,សំណង់ផ្លូវទឹក កំពង់ផែ ទំនប់ទឹក និងគម្រោងវិស្វកម្មនានាដែលមិនមែនជាសំណង់អាគារ,missing costs,False,UNAVAILABLE,0,ISBS groups and monthly operating fields cannot establish startup cost.
+431,Construction,ការវាយកម្ទេច​ឬ​បំផ្លាញ​ អាគារ​និងរចនាសម្ព័ន្ធផ្សេងៗទៀត,missing costs,False,UNAVAILABLE,0,ISBS groups and monthly operating fields cannot establish startup cost.
+432,Construction,ការដំឡើង​ប្រព័ន្ធទឹក ប្រព័ន្ធម៉ាស៊ីត្រជាក់ ប្រព័ន្ធកម្តៅ,missing costs,False,UNAVAILABLE,0,ISBS groups and monthly operating fields cannot establish startup cost.
+433,Construction,ការលាបថ្នាំ និងកិច្ចការពាក់ព័ន្ធ,missing costs,False,UNAVAILABLE,0,ISBS groups and monthly operating fields cannot establish startup cost.
+452,Repair and maintenance,ការដំឡើងគ្រឿងបន្លាស់ និងគ្រឿងបន្ទាប់បន្សំផេ្សងៗដែលមិនបានដំឡើងពីរោងចក្រ,missing costs,False,UNAVAILABLE,0,ISBS groups and monthly operating fields cannot establish startup cost.
+461,Wholesale,ការលក់ដុំដោយទទួលប្រាក់កម្រៃ ឬផ្អែកលើកិច្ចសន្យា,missing costs,False,UNAVAILABLE,0,ISBS groups and monthly operating fields cannot establish startup cost.
+462,Wholesale,លក់ដុំជ័រកៅស៊ូ,missing costs,False,UNAVAILABLE,0,ISBS groups and monthly operating fields cannot establish startup cost.
+463,Wholesale,ការលក់ដុំកាហ្វេ តែ កាកាវ និងភេសជ្ជៈផេ្សងទៀត,missing costs,False,UNAVAILABLE,0,ISBS groups and monthly operating fields cannot establish startup cost.
+464,Wholesale,ការលក់ដុំកង់ គ្រឿងបន្លាស់កង់ និងគ្រឿងបន្ទាប់បន្សំ,missing costs,False,UNAVAILABLE,0,ISBS groups and monthly operating fields cannot establish startup cost.
+465,Wholesale,ការលក់ដុំ ឧបករណ៍អេឡិចត្រូនិចដទៃទៀត(៥),missing costs,False,UNAVAILABLE,0,ISBS groups and monthly operating fields cannot establish startup cost.
+466,Wholesale,ការរុះកម្ទេចរថយន្ត កុំព្យូទ័រ ទូរទស្សន៍ និងឧបករណ៍ផ្សេងៗទៀត​ដើម្បីយក និងលក់បន្តនូវផ្នែកណាមួយដែលប្រើប្រាស់បាន(៤),missing costs,False,UNAVAILABLE,0,ISBS groups and monthly operating fields cannot establish startup cost.
+469,Wholesale,ការលក់ដុំសម្រាប់ទំនិញទូទៅ ការលក់ដុំទំនិញច្រើនប្រភេទ​ដោយមិនមានឯកទេសណាមួយ,missing costs,False,UNAVAILABLE,0,ISBS groups and monthly operating fields cannot establish startup cost.
+471,Retail,ការលក់រាយនៅក្នុងហាងមិនឯកទេស,missing costs,False,UNAVAILABLE,0,ISBS groups and monthly operating fields cannot establish startup cost.
+472,Retail,ការលក់រាយ ផលិតផលនំបុ័ង,missing costs,False,UNAVAILABLE,0,ISBS groups and monthly operating fields cannot establish startup cost.
+473,Retail,លក់រាយនូវប្រេងឥន្ធនៈសម្រាប់យានយន្ត ឬទោច្រកយានយន្ត(២),missing costs,False,UNAVAILABLE,0,ISBS groups and monthly operating fields cannot establish startup cost.
+474,Retail,ការលក់រាយកម្មវិធីសម្រាប់ប្រើទូទៅ រួមមានវិឌីអូហ្គេម,missing costs,False,UNAVAILABLE,0,ISBS groups and monthly operating fields cannot establish startup cost.
+475,Retail,ការលក់រាយកម្រាលព្រំ និងក្រណាត់ជូតជើង,missing costs,False,UNAVAILABLE,0,ISBS groups and monthly operating fields cannot establish startup cost.
+476,Retail,ការលក់រាយកង់ និងគ្រឿងបន្លាស់ និងគ្រឿងបន្ទាប់បន្សំ,missing costs,False,UNAVAILABLE,0,ISBS groups and monthly operating fields cannot establish startup cost.
+477,Retail,ការលក់រាយត្រី សត្វចិញ្ចឹម និងចំណីសម្រាប់សត្វចិញ្ចឹម,missing costs,False,UNAVAILABLE,0,ISBS groups and monthly operating fields cannot establish startup cost.
+478,Retail,ការលក់រាយកម្រាលព្រំ និងកម្រាលជើងនៅតាមតូប ឬទីផ្សារ,missing costs,False,UNAVAILABLE,0,ISBS groups and monthly operating fields cannot establish startup cost.
+479,Retail,រលក់រាយតាមកន្លែងបញ្ជាទិញតាមសារ ឬតាមអ៊ីនធឺណេត,missing costs,False,UNAVAILABLE,0,ISBS groups and monthly operating fields cannot establish startup cost.
+491,Transportation and logistics,ការដឹកជញ្ជូនទំនិញតាមផ្លូវដែករវាងទីប្រជុំជន​ តំបន់ជាយក្រុង រវាងទីប្រជុំជន,missing costs,False,UNAVAILABLE,0,ISBS groups and monthly operating fields cannot establish startup cost.
+492,Transportation and logistics,ការជួលរថយន្តដោយមានអ្នកបើកបរ,missing costs,False,UNAVAILABLE,0,ISBS groups and monthly operating fields cannot establish startup cost.
+493,Transportation and logistics,ការដឹកជញ្ជូនតាមប្រព័ន្ធបំពង់,missing costs,False,UNAVAILABLE,0,ISBS groups and monthly operating fields cannot establish startup cost.
+551,Tourism,ផ្ទះសំណាក់ ផ្ទះជួល(២),missing costs,False,UNAVAILABLE,0,ISBS groups and monthly operating fields cannot establish startup cost.
+561,Food and beverage,កន្លែងលក់អាហាររហ័ស(២),missing costs,False,UNAVAILABLE,0,ISBS groups and monthly operating fields cannot establish startup cost.
+562,Food and beverage,ការផ្គត់ផ្គងម្ហូបដល់កម្មវិធី,missing costs,False,UNAVAILABLE,0,ISBS groups and monthly operating fields cannot establish startup cost.
+563,Food and beverage,កន្លែងផ្តល់សេវាកម្មភេសជ្ជៈ និងអាហារផ្សេងៗ ដែលមិនរាប់បញ្ចូ​ល,missing costs,False,UNAVAILABLE,0,ISBS groups and monthly operating fields cannot establish startup cost.
+620,Technology and IT services,សកម្មភាពបង្កើតកម្មវិធីកុំព្យូទ័រ(២),missing costs,False,UNAVAILABLE,0,ISBS groups and monthly operating fields cannot establish startup cost.
+642,Financial services,សកម្មភាពរបស់ក្រុមហ៊ុនភាគហ៊ុន,missing costs,False,UNAVAILABLE,0,ISBS groups and monthly operating fields cannot establish startup cost.
+643,Financial services,មូលនិធិវិនិយោគ មូលនិធិ និងស្ថាប័នហិរញ្ញវត្ថុប្រហាក់ប្រហែល,missing costs,False,UNAVAILABLE,0,ISBS groups and monthly operating fields cannot establish startup cost.
+649,Financial services,ក្រុមហ៊ុន ឬ​ហាង​ទទួល​បញ្ចាំ(២),missing costs,False,UNAVAILABLE,0,ISBS groups and monthly operating fields cannot establish startup cost.
+681,Real estate,ការទិញ ការលក់ ការជួល និង​ការ​ធ្វើ​អាជីវកម្ម​អចលនទ្រព្យ​ផ្ទាល់​​ខ្លួន​ ឬ​ជួល​ពី​គេ,missing costs,False,UNAVAILABLE,0,ISBS groups and monthly operating fields cannot establish startup cost.
+682,Real estate,ការគ្រប់គ្រងអចលនទ្រព្យ ដោយយក​ថ្លៃ​ឈ្នួល​ជាក់​ស្តែង ឬ​តាម​​​កិច្ចសន្យា,missing costs,False,UNAVAILABLE,0,ISBS groups and monthly operating fields cannot establish startup cost.
+701,Professional services,សកម្មភាពរបស់ការិយាល័យកណ្តាល,missing costs,False,UNAVAILABLE,0,ISBS groups and monthly operating fields cannot establish startup cost.
+702,Professional services,សកម្មភាពពិគ្រោះយោបល់ផ្នែកគ្រប់គ្រង,missing costs,False,UNAVAILABLE,0,ISBS groups and monthly operating fields cannot establish startup cost.
+851,Education and training,បឋមសិក្សា,missing costs,False,UNAVAILABLE,0,ISBS groups and monthly operating fields cannot establish startup cost.
+852,Education and training,ការអប់រំបណ្តុះបណ្តាលបចេ្ចកទេស និងវិជ្ជាជីវៈ កម្រិតក្រោមឧត្តមសិក្សា(៥),missing costs,False,UNAVAILABLE,0,ISBS groups and monthly operating fields cannot establish startup cost.
+853,Education and training,វិទ្យាស្ថាន និងសាកលវិទ្យាល័យ (រដ្ឋ),missing costs,False,UNAVAILABLE,0,ISBS groups and monthly operating fields cannot establish startup cost.
+854,Education and training,ការបណ្តុះបណ្តាលកុំព្យូទ័រ,missing costs,False,UNAVAILABLE,0,ISBS groups and monthly operating fields cannot establish startup cost.
+855,Education and training,សេវាគាំទ្រការអប់រំ,missing costs,False,UNAVAILABLE,0,ISBS groups and monthly operating fields cannot establish startup cost.
+861,Healthcare,សកម្មភាពមន្ទីរពេទ្យ,missing costs,False,UNAVAILABLE,0,ISBS groups and monthly operating fields cannot establish startup cost.
+862,Healthcare,វេជ្ជគ្រឹះ និងសេវាកម្មព្យាបាលជំងឺទូទៅ,missing costs,False,UNAVAILABLE,0,ISBS groups and monthly operating fields cannot establish startup cost.
+869,Healthcare,ការព្យាបាលនិងថែទាំសុខភាពក្នុងពេលសម្រាលកូន,missing costs,False,UNAVAILABLE,0,ISBS groups and monthly operating fields cannot establish startup cost.
+apartment,Tourism and hospitality,apartment,missing costs,True,UNAVAILABLE,0,ISBS groups and monthly operating fields cannot establish startup cost.
+bakery,Food and beverage,bakery,missing costs,True,UNAVAILABLE,0,ISBS groups and monthly operating fields cannot establish startup cost.
+bank,Financial services,bank,missing costs,True,UNAVAILABLE,0,ISBS groups and monthly operating fields cannot establish startup cost.
+bar,Food and beverage,Bar,simulated USD,True,SIMULATED,0,ISBS groups and monthly operating fields cannot establish startup cost.
+beauty,Beauty and personal care,beauty,missing costs,True,UNAVAILABLE,0,ISBS groups and monthly operating fields cannot establish startup cost.
+bicycle,Retail,bicycle,missing costs,True,UNAVAILABLE,0,ISBS groups and monthly operating fields cannot establish startup cost.
+biergarten,Food and beverage,biergarten,missing costs,True,UNAVAILABLE,0,ISBS groups and monthly operating fields cannot establish startup cost.
+books,Retail,books,missing costs,True,UNAVAILABLE,0,ISBS groups and monthly operating fields cannot establish startup cost.
+bureau_de_change,Financial services,bureau de change,missing costs,True,UNAVAILABLE,0,ISBS groups and monthly operating fields cannot establish startup cost.
+cafe,Food and beverage,Coffee Shop,simulated USD,True,SIMULATED,0,ISBS groups and monthly operating fields cannot establish startup cost.
+car_rental,Transportation and logistics,car rental,missing costs,True,UNAVAILABLE,0,ISBS groups and monthly operating fields cannot establish startup cost.
+car_repair,Repair and maintenance,Car Repair,simulated USD,True,SIMULATED,0,ISBS groups and monthly operating fields cannot establish startup cost.
+car_wash,Repair and maintenance,car wash,missing costs,True,UNAVAILABLE,0,ISBS groups and monthly operating fields cannot establish startup cost.
+cinema,Services,cinema,missing costs,True,UNAVAILABLE,0,ISBS groups and monthly operating fields cannot establish startup cost.
+clinic,Healthcare,Clinic,simulated USD,True,SIMULATED,0,ISBS groups and monthly operating fields cannot establish startup cost.
+clothes,Retail,Clothing Shop,simulated USD,True,SIMULATED,0,ISBS groups and monthly operating fields cannot establish startup cost.
+computer,Technology and IT services,computer,missing costs,True,UNAVAILABLE,0,ISBS groups and monthly operating fields cannot establish startup cost.
+convenience,Retail,Convenience Store,simulated USD,True,SIMULATED,0,ISBS groups and monthly operating fields cannot establish startup cost.
+cosmetics,Beauty and personal care,cosmetics,missing costs,True,UNAVAILABLE,0,ISBS groups and monthly operating fields cannot establish startup cost.
+craft,Creative and digital services,craft,missing costs,True,UNAVAILABLE,0,ISBS groups and monthly operating fields cannot establish startup cost.
+dentist,Healthcare,dentist,missing costs,True,UNAVAILABLE,0,ISBS groups and monthly operating fields cannot establish startup cost.
+doctors,Healthcare,doctors,missing costs,True,UNAVAILABLE,0,ISBS groups and monthly operating fields cannot establish startup cost.
+electronics,Technology and IT services,electronics,missing costs,True,UNAVAILABLE,0,ISBS groups and monthly operating fields cannot establish startup cost.
+factory,Manufacturing,factory,missing costs,True,UNAVAILABLE,0,ISBS groups and monthly operating fields cannot establish startup cost.
+fast_food,Food and beverage,Fast Food,simulated USD,True,SIMULATED,0,ISBS groups and monthly operating fields cannot establish startup cost.
+florist,Retail,florist,missing costs,True,UNAVAILABLE,0,ISBS groups and monthly operating fields cannot establish startup cost.
+fuel,Retail,fuel,missing costs,True,UNAVAILABLE,0,ISBS groups and monthly operating fields cannot establish startup cost.
+furniture,Retail,furniture,missing costs,True,UNAVAILABLE,0,ISBS groups and monthly operating fields cannot establish startup cost.
+guest_house,Tourism and hospitality,Guesthouse,simulated USD,True,SIMULATED,0,ISBS groups and monthly operating fields cannot establish startup cost.
+hairdresser,Beauty and personal care,hairdresser,missing costs,True,UNAVAILABLE,0,ISBS groups and monthly operating fields cannot establish startup cost.
+hardware,Retail,hardware,missing costs,True,UNAVAILABLE,0,ISBS groups and monthly operating fields cannot establish startup cost.
+hospital,Healthcare,hospital,missing costs,True,UNAVAILABLE,0,ISBS groups and monthly operating fields cannot establish startup cost.
+hostel,Tourism and hospitality,hostel,missing costs,True,UNAVAILABLE,0,ISBS groups and monthly operating fields cannot establish startup cost.
+hotel,Tourism and hospitality,Hotel,simulated USD,True,SIMULATED,0,ISBS groups and monthly operating fields cannot establish startup cost.
+ice_cream,Food and beverage,ice cream,missing costs,True,UNAVAILABLE,0,ISBS groups and monthly operating fields cannot establish startup cost.
+laundry,Services,laundry,missing costs,True,UNAVAILABLE,0,ISBS groups and monthly operating fields cannot establish startup cost.
+mall,Retail,mall,missing costs,True,UNAVAILABLE,0,ISBS groups and monthly operating fields cannot establish startup cost.
+market,Retail,market,missing costs,True,UNAVAILABLE,0,ISBS groups and monthly operating fields cannot establish startup cost.
+mobile_phone,Technology and IT services,mobile phone,missing costs,True,UNAVAILABLE,0,ISBS groups and monthly operating fields cannot establish startup cost.
+money_transfer,Financial services,money transfer,missing costs,True,UNAVAILABLE,0,ISBS groups and monthly operating fields cannot establish startup cost.
+motel,Tourism and hospitality,motel,missing costs,True,UNAVAILABLE,0,ISBS groups and monthly operating fields cannot establish startup cost.
+office,Professional services,office,missing costs,True,UNAVAILABLE,0,ISBS groups and monthly operating fields cannot establish startup cost.
+office_advertising_agency,Creative and digital services,office advertising agency,missing costs,True,UNAVAILABLE,0,ISBS groups and monthly operating fields cannot establish startup cost.
+office_architect,Professional services,office architect,missing costs,True,UNAVAILABLE,0,ISBS groups and monthly operating fields cannot establish startup cost.
+office_company,Unclassified,office company,missing costs,True,UNAVAILABLE,0,ISBS groups and monthly operating fields cannot establish startup cost.
+office_consulting,Professional services,office consulting,missing costs,True,UNAVAILABLE,0,ISBS groups and monthly operating fields cannot establish startup cost.
+office_estate_agent,Real estate,office estate agent,missing costs,True,UNAVAILABLE,0,ISBS groups and monthly operating fields cannot establish startup cost.
+office_financial,Financial services,office financial,missing costs,True,UNAVAILABLE,0,ISBS groups and monthly operating fields cannot establish startup cost.
+office_insurance,Financial services,office insurance,missing costs,True,UNAVAILABLE,0,ISBS groups and monthly operating fields cannot establish startup cost.
+office_it,Technology and IT services,office it,missing costs,True,UNAVAILABLE,0,ISBS groups and monthly operating fields cannot establish startup cost.
+office_lawyer,Professional services,office lawyer,missing costs,True,UNAVAILABLE,0,ISBS groups and monthly operating fields cannot establish startup cost.
+office_logistics,Transportation and logistics,office logistics,missing costs,True,UNAVAILABLE,0,ISBS groups and monthly operating fields cannot establish startup cost.
+office_telecommunication,Technology,office telecommunication,missing costs,True,UNAVAILABLE,0,ISBS groups and monthly operating fields cannot establish startup cost.
+office_travel_agent,Tourism and hospitality,office travel agent,missing costs,True,UNAVAILABLE,0,ISBS groups and monthly operating fields cannot establish startup cost.
+optician,Retail,optician,missing costs,True,UNAVAILABLE,0,ISBS groups and monthly operating fields cannot establish startup cost.
+pharmacy,Healthcare,Pharmacy,simulated USD,True,SIMULATED,0,ISBS groups and monthly operating fields cannot establish startup cost.
+pub,Food and beverage,pub,missing costs,True,UNAVAILABLE,0,ISBS groups and monthly operating fields cannot establish startup cost.
+resort,Tourism and hospitality,resort,missing costs,True,UNAVAILABLE,0,ISBS groups and monthly operating fields cannot establish startup cost.
+restaurant,Food and beverage,Restaurant,simulated USD,True,SIMULATED,0,ISBS groups and monthly operating fields cannot establish startup cost.
+shoes,Retail,shoes,missing costs,True,UNAVAILABLE,0,ISBS groups and monthly operating fields cannot establish startup cost.
+supermarket,Retail,Supermarket,simulated USD,True,SIMULATED,0,ISBS groups and monthly operating fields cannot establish startup cost.
+veterinary,Healthcare,veterinary,missing costs,True,UNAVAILABLE,0,ISBS groups and monthly operating fields cannot establish startup cost.

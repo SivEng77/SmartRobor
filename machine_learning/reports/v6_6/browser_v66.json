@@ -1,0 +1,221 @@
+{
+  "base_url": "http://127.0.0.1:8168/ui",
+  "total_checks": 24,
+  "passed_checks": 24,
+  "failed_checks": 0,
+  "page_errors": [],
+  "console_errors": [],
+  "results": [
+    {
+      "view": "dashboard66",
+      "width": 1440,
+      "height": 900,
+      "ms": 1353.1,
+      "overflow": false,
+      "text_length": 955,
+      "passed": true
+    },
+    {
+      "view": "assistant66",
+      "width": 1440,
+      "height": 900,
+      "ms": 200.2,
+      "overflow": false,
+      "text_length": 864,
+      "passed": true
+    },
+    {
+      "view": "recommend66",
+      "width": 1440,
+      "height": 900,
+      "ms": 205.0,
+      "overflow": false,
+      "text_length": 1250,
+      "passed": true
+    },
+    {
+      "view": "finance66",
+      "width": 1440,
+      "height": 900,
+      "ms": 194.6,
+      "overflow": false,
+      "text_length": 1745,
+      "passed": true
+    },
+    {
+      "view": "simulator66",
+      "width": 1440,
+      "height": 900,
+      "ms": 193.5,
+      "overflow": false,
+      "text_length": 560,
+      "passed": true
+    },
+    {
+      "view": "categories66",
+      "width": 1440,
+      "height": 900,
+      "ms": 263.8,
+      "overflow": false,
+      "text_length": 1995,
+      "passed": true
+    },
+    {
+      "view": "models66",
+      "width": 1440,
+      "height": 900,
+      "ms": 1016.3,
+      "overflow": false,
+      "text_length": 5368,
+      "passed": true
+    },
+    {
+      "view": "evidence66",
+      "width": 1440,
+      "height": 900,
+      "ms": 171.1,
+      "overflow": false,
+      "text_length": 317,
+      "passed": true
+    },
+    {
+      "view": "status66",
+      "width": 1440,
+      "height": 900,
+      "ms": 996.4,
+      "overflow": false,
+      "text_length": 1722,
+      "passed": true
+    },
+    {
+      "view": "settings66",
+      "width": 1440,
+      "height": 900,
+      "ms": 178.8,
+      "overflow": false,
+      "text_length": 378,
+      "passed": true
+    },
+    {
+      "view": "previous66",
+      "width": 1440,
+      "height": 900,
+      "ms": 171.7,
+      "overflow": false,
+      "text_length": 749,
+      "passed": true
+    },
+    {
+      "view": "interactive_khmer_top3",
+      "width": 1440,
+      "height": 900,
+      "card_count": 3,
+      "passed": true
+    },
+    {
+      "view": "interactive_universal_simulator",
+      "width": 1440,
+      "height": 900,
+      "passed": true
+    },
+    {
+      "view": "dashboard66",
+      "width": 390,
+      "height": 844,
+      "ms": 1291.5,
+      "overflow": false,
+      "text_length": 955,
+      "passed": true
+    },
+    {
+      "view": "assistant66",
+      "width": 390,
+      "height": 844,
+      "ms": 206.7,
+      "overflow": false,
+      "text_length": 864,
+      "passed": true
+    },
+    {
+      "view": "recommend66",
+      "width": 390,
+      "height": 844,
+      "ms": 193.8,
+      "overflow": false,
+      "text_length": 1250,
+      "passed": true
+    },
+    {
+      "view": "finance66",
+      "width": 390,
+      "height": 844,
+      "ms": 186.9,
+      "overflow": false,
+      "text_length": 1745,
+      "passed": true
+    },
+    {
+      "view": "simulator66",
+      "width": 390,
+      "height": 844,
+      "ms": 187.6,
+      "overflow": false,
+      "text_length": 560,
+      "passed": true
+    },
+    {
+      "view": "categories66",
+      "width": 390,
+      "height": 844,
+      "ms": 257.9,
+      "overflow": false,
+      "text_length": 1995,
+      "passed": true
+    },
+    {
+      "view": "models66",
+      "width": 390,
+      "height": 844,
+      "ms": 1020.7,
+      "overflow": false,
+      "text_length": 5368,
+      "passed": true
+    },
+    {
+      "view": "evidence66",
+      "width": 390,
+      "height": 844,
+      "ms": 199.3,
+      "overflow": false,
+      "text_length": 317,
+      "passed": true
+    },
+    {
+      "view": "status66",
+      "width": 390,
+      "height": 844,
+      "ms": 987.0,
+      "overflow": false,
+      "text_length": 1722,
+      "passed": true
+    },
+    {
+      "view": "settings66",
+      "width": 390,
+      "height": 844,
+      "ms": 177.1,
+      "overflow": false,
+      "text_length": 378,
+      "passed": true
+    },
+    {
+      "view": "previous66",
+      "width": 390,
+      "height": 844,
+      "ms": 172.4,
+      "overflow": false,
+      "text_length": 749,
+      "passed": true
+    }
+  ]
+}

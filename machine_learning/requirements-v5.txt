@@ -1,0 +1,12 @@
+sentence-transformers>=3,<6
+transformers>=4.45,<5
+qdrant-client>=1.14,<2
+rank-bm25==0.2.2
+playwright
+psutil
+pypdf
+openpyxl
+httpx
+catboost
+lightgbm
+shap

@@ -1,0 +1,17 @@
+# Exploratory proximity hypotheses only. Never interpret these as demand.
+weights: {budget: 35, preference: 7, competition: 12, proximity: 16, access: 5, demand: 12, profitability: 13}
+minimum_features: 20
+saturation_per_km2: 3
+rules:
+  cafe: [university, college, office, hotel]
+  restaurant: [hotel, guest_house, office, university]
+  hotel: [attraction, museum, bus_station, terminal]
+  guest_house: [attraction, museum, bus_station]
+  pharmacy: [clinic, hospital, doctors]
+  convenience: [residential, school, university, factory]
+  supermarket: [residential, office, factory]
+  fast_food: [college, university, office, mall]
+  clothes: [mall, market, hotel]
+  car_repair: [industrial, factory, bus_station]
+  clinic: [residential, industrial, factory]
+  bar: [hotel, guest_house, attraction]

@@ -1,0 +1,70 @@
+﻿file,bytes,use or exclusion
+datasets/processed/affordable_businesses_simulated.csv,779,Excluded · previous intermediate output duplicates existing pipeline or has no validated target
+datasets/processed/business_activities.csv,27856397,Excluded · previous intermediate output duplicates existing pipeline or has no validated target
+datasets/processed/business_categories.csv,100860,Excluded · previous intermediate output duplicates existing pipeline or has no validated target
+datasets/processed/business_clusters.csv,7148,Excluded · previous intermediate output duplicates existing pipeline or has no validated target
+datasets/processed/business_competition.csv,309826,Excluded · previous intermediate output duplicates existing pipeline or has no validated target
+datasets/processed/business_features.csv,32633,Excluded · previous intermediate output duplicates existing pipeline or has no validated target
+datasets/processed/business_financial_analysis_simulated.csv,2542,Excluded · previous intermediate output duplicates existing pipeline or has no validated target
+datasets/processed/business_market_analysis_simulated.csv,2989,simulated eligibility and retrieval
+datasets/processed/cluster_profiles.csv,602,Excluded · previous intermediate output duplicates existing pipeline or has no validated target
+datasets/processed/companies_clean.csv,15149326,Excluded · previous intermediate output duplicates existing pipeline or has no validated target
+datasets/processed/competition_multi_radius.csv,3207,Excluded · previous intermediate output duplicates existing pipeline or has no validated target
+datasets/processed/competition_scores.csv,1072,Excluded · previous intermediate output duplicates existing pipeline or has no validated target
+datasets/processed/economic_census_clean.csv,3774,census passages and prior context
+datasets/processed/financial_dataset_simulated.csv,2128,Excluded · previous intermediate output duplicates existing pipeline or has no validated target
+datasets/processed/nearby_competitors.csv,13447,Excluded · previous intermediate output duplicates existing pipeline or has no validated target
+datasets/processed/poi_clean.csv,1682877,Excluded · previous intermediate output duplicates existing pipeline or has no validated target
+datasets/processed/province_summary.csv,755,Excluded · previous intermediate output duplicates existing pipeline or has no validated target
+datasets/processed/radius_analysis.csv,235,Excluded · previous intermediate output duplicates existing pipeline or has no validated target
+datasets/processed/recommendations_simulated.csv,1968,Excluded · previous intermediate output duplicates existing pipeline or has no validated target
+datasets/raw/Cambodia-2024-ISBS-full-data.dta,1022609,"Upstream only · derived extracts available, no raw reprocessing"
+datasets/raw/Cambodia_POI.csv,1682877,"Upstream only · derived extracts available, no raw reprocessing"
+datasets/raw/companies.sqlite,71655424,activity dictionary only
+datasets/raw/economic-census-2022-attribute.csv,87095,"Upstream only · derived extracts available, no raw reprocessing"
+datasets/raw/economic_census_2022.sqlite,7102464,geographic validation
+datasets/templates/business_financial_survey.xlsx,22187,Excluded · blank collection template
+datasets/templates/business_training_template.csv,382,Excluded · blank collection template
+datasets/v2/analytic.csv,47115,retrospective ML using survey extract
+datasets/v2/grid.csv,6192,inherited grid context
+datasets/v2/launch_proxy.csv,4552,Excluded · previous intermediate output duplicates existing pipeline or has no validated target
+datasets/v3/osm.csv.gz,45570759,"Upstream only · derived extracts available, no raw reprocessing"
+datasets/v3/points.csv,15376380,OSM competition via V4
+datasets/v3/source/2023 Cambodia ES_BEE questionnaire.pdf,1062040,"Upstream only · derived extracts available, no raw reprocessing"
+datasets/v3/source/316103533b_Notes on Panel Datasets.pdf,57684,"Upstream only · derived extracts available, no raw reprocessing"
+datasets/v3/source/Cambodia 2016 ES Implementation Report.pdf,649887,"Upstream only · derived extracts available, no raw reprocessing"
+datasets/v3/source/Cambodia 2023_ES_Implementation Report.pdf,377359,"Upstream only · derived extracts available, no raw reprocessing"
+datasets/v3/source/Cambodia _2013_2016_2023_.dta,10632636,"Upstream only · derived extracts available, no raw reprocessing"
+datasets/v3/source/Cambodia Implementation Report v3.pdf,500390,"Upstream only · derived extracts available, no raw reprocessing"
+datasets/v3/source/Cambodia Implementation Report.pdf,500390,"Upstream only · derived extracts available, no raw reprocessing"
+datasets/v3/source/Cambodia Informal Implementation Report.pdf,500390,"Upstream only · derived extracts available, no raw reprocessing"
+datasets/v3/source/Cambodia Informal Sector Enterprise Survey_2024.pdf,560685,"Upstream only · derived extracts available, no raw reprocessing"
+datasets/v3/source/Cambodia-2007--full-data-1.dta,3457492,"Upstream only · derived extracts available, no raw reprocessing"
+datasets/v3/source/Cambodia-2013-full-data.dta,1164748,"Upstream only · derived extracts available, no raw reprocessing"
+datasets/v3/source/Cambodia-2016-full-data.dta,1896993,"Upstream only · derived extracts available, no raw reprocessing"
+datasets/v3/source/Cambodia-2023-full-data.dta,755067,"Upstream only · derived extracts available, no raw reprocessing"
+datasets/v3/source/Cambodia-2024-ISBS-full-data.dta,1022609,"Upstream only · derived extracts available, no raw reprocessing"
+datasets/v3/source/cambodia-261218.osm (1).pbf,41576946,"Upstream only · derived extracts available, no raw reprocessing"
+datasets/v3/source/Cambodia-Informal-2013-full-data.dta,952836,"Upstream only · derived extracts available, no raw reprocessing"
+datasets/v3/source/Cambodia_2013_2016.dta,5592354,"Upstream only · derived extracts available, no raw reprocessing"
+datasets/v3/source/Cambodia_2016_ES_Questionnaire_ Manufacturing.pdf,1052520,"Upstream only · derived extracts available, no raw reprocessing"
+datasets/v3/source/Cambodia_2016_ES_Questionnaire_ Services.pdf,886782,"Upstream only · derived extracts available, no raw reprocessing"
+datasets/v3/source/Cambodia_POI.csv,1682877,"Upstream only · derived extracts available, no raw reprocessing"
+datasets/v3/source/Cities in Cambodia2024_Informal Sector Enterprise Surveys_Implementation Report.pdf,801954,"Upstream only · derived extracts available, no raw reprocessing"
+datasets/v3/source/companies.sqlite,71655424,"Upstream only · derived extracts available, no raw reprocessing"
+datasets/v3/source/economic-census-2022-attribute.csv,87095,"Upstream only · derived extracts available, no raw reprocessing"
+datasets/v3/source/economic_census_2022 (1).sqlite,7102464,"Upstream only · derived extracts available, no raw reprocessing"
+datasets/v3/source/missing_activity_ids.txt,175,"Upstream only · derived extracts available, no raw reprocessing"
+datasets/v3/source/NewBusinessRegistrationfrom2022to2024 (1).csv,404,"Upstream only · derived extracts available, no raw reprocessing"
+datasets/v3/source/Notes on Panel Datasets.pdf,48681,"Upstream only · derived extracts available, no raw reprocessing"
+datasets/v3/source/Q - WB - ICS 2007 Eng (FINAL) - Oct 270001.pdf,144354,"Upstream only · derived extracts available, no raw reprocessing"
+datasets/v3/source/Q_WB - ESR_FINAL_ToBeUsedForBriefings_PART1.pdf,109570,"Upstream only · derived extracts available, no raw reprocessing"
+datasets/v3/source/Q_WB - ESR_FINAL_ToBeUsedForBriefings_PART2.pdf,27324,"Upstream only · derived extracts available, no raw reprocessing"
+datasets/v3/source/Q_WB - ESR_FINAL_ToBeUsedForBriefings_PART3.pdf,17117,"Upstream only · derived extracts available, no raw reprocessing"
+datasets/v3/source/README.txt,1251,"Upstream only · derived extracts available, no raw reprocessing"
+datasets/v3/source/Sampling Procedure Cambodia ICA v9.pdf,93598,"Upstream only · derived extracts available, no raw reprocessing"
+datasets/v3/source/SmartRobor_MoC_Companies.xlsx,14393081,"Upstream only · derived extracts available, no raw reprocessing"
+datasets/v3/source/START_HERE.txt,902,"Upstream only · derived extracts available, no raw reprocessing"
+datasets/v4/directory.sqlite,129142784,"V4 company, area and supplier queries"
+datasets/v4/osm.csv.gz,627854,"Upstream only · derived extracts available, no raw reprocessing"
+datasets/v5/questions.json,31231,generated evaluation

@@ -1,0 +1,496 @@
+﻿case_id,split,bucket,message,expected_intent,predicted_intent,intent_correct,confidence,detected_language,extracted_budget,extracted_currency,extracted_province,extracted_reserve,clarification_fields,latency_ms
+CONV_0001,holdout,natural_khmer,ខ្ញុំមានដើមទុន ១០០ ដុល្លារ នៅភ្នំពេញ គួររកស៊ីអ្វីល្អ?,BUSINESS_RECOMMENDATION,BUSINESS_RECOMMENDATION,True,0.9,km,100.0,USD,Phnom Penh,,,3.915
+CONV_0002,dev,natural_khmer,សូមណែនាំអាជីវកម្មចំនួន ៣ នៅបាត់ដំបង ជាមួយដើមទុន ៣០០ ដុល្លារ,BUSINESS_RECOMMENDATION,BUSINESS_RECOMMENDATION,True,0.9,km,300.0,USD,Battambang,,,0.425
+CONV_0003,dev,natural_khmer,បើមានលុយ ៥០០ ដុល្លារ នៅខេត្តសៀមរាប អាចបើកអាជីវកម្មអ្វីបានខ្លះ?,BUSINESS_RECOMMENDATION,BUSINESS_RECOMMENDATION,True,0.9,km,500.0,USD,Siem Reap,,,0.667
+CONV_0004,holdout,natural_khmer,ខ្ញុំចង់រកស៊ីនៅកំពត មានដើមទុន ១០០០ ដុល្លារ ជួយណែនាំអាជីវកម្មផង,BUSINESS_RECOMMENDATION,BUSINESS_RECOMMENDATION,True,0.9,km,1000.0,USD,Kampot,,,0.443
+CONV_0005,dev,natural_khmer,ខ្ញុំមានដើមទុន ២០០០ ដុល្លារ នៅកណ្តាល គួររកស៊ីអ្វីល្អ?,BUSINESS_RECOMMENDATION,BUSINESS_RECOMMENDATION,True,0.9,km,2000.0,USD,Kandal,,,0.317
+CONV_0006,dev,natural_khmer,សូមណែនាំអាជីវកម្មចំនួន ៣ នៅព្រះសីហនុ ជាមួយដើមទុន ៣០០០ ដុល្លារ,BUSINESS_RECOMMENDATION,BUSINESS_RECOMMENDATION,True,0.9,km,3000.0,USD,Preah Sihanouk,,,0.292
+CONV_0007,dev,natural_khmer,បើមានលុយ ៥០០០ ដុល្លារ នៅខេត្តកំពង់ចាម អាចបើកអាជីវកម្មអ្វីបានខ្លះ?,BUSINESS_RECOMMENDATION,BUSINESS_RECOMMENDATION,True,0.9,km,5000.0,USD,Kampong Cham,,,0.411
+CONV_0008,holdout,natural_khmer,ខ្ញុំចង់រកស៊ីនៅតាកែវ មានដើមទុន បីពាន់ដុល្លារ ជួយណែនាំអាជីវកម្មផង,BUSINESS_RECOMMENDATION,BUSINESS_RECOMMENDATION,True,0.9,km,3000.0,USD,Takeo,,,0.313
+CONV_0009,dev,natural_khmer,ខ្ញុំមានដើមទុន ប្រាំពាន់ដុល្លារ នៅពោធិ៍សាត់ គួររកស៊ីអ្វីល្អ?,BUSINESS_RECOMMENDATION,BUSINESS_RECOMMENDATION,True,0.9,km,5000.0,USD,Pursat,,,0.82
+CONV_0010,holdout,natural_khmer,សូមណែនាំអាជីវកម្មចំនួន ៣ នៅស្វាយរៀង ជាមួយដើមទុន ពីរម៉ឺនដុល្លារ,BUSINESS_RECOMMENDATION,BUSINESS_RECOMMENDATION,True,0.9,km,20000.0,USD,Svay Rieng,,,0.318
+CONV_0011,dev,natural_khmer,បើមានលុយ ១០០ ដុល្លារ នៅខេត្តភ្នំពេញ អាចបើកអាជីវកម្មអ្វីបានខ្លះ?,BUSINESS_RECOMMENDATION,BUSINESS_RECOMMENDATION,True,0.9,km,100.0,USD,Phnom Penh,,,0.281
+CONV_0012,dev,natural_khmer,ខ្ញុំចង់រកស៊ីនៅបាត់ដំបង មានដើមទុន ៣០០ ដុល្លារ ជួយណែនាំអាជីវកម្មផង,BUSINESS_RECOMMENDATION,BUSINESS_RECOMMENDATION,True,0.9,km,300.0,USD,Battambang,,,0.286
+CONV_0013,dev,natural_khmer,ខ្ញុំមានដើមទុន ៥០០ ដុល្លារ នៅសៀមរាប គួររកស៊ីអ្វីល្អ?,BUSINESS_RECOMMENDATION,BUSINESS_RECOMMENDATION,True,0.9,km,500.0,USD,Siem Reap,,,0.242
+CONV_0014,dev,natural_khmer,សូមណែនាំអាជីវកម្មចំនួន ៣ នៅកំពត ជាមួយដើមទុន ១០០០ ដុល្លារ,BUSINESS_RECOMMENDATION,BUSINESS_RECOMMENDATION,True,0.9,km,1000.0,USD,Kampot,,,0.264
+CONV_0015,dev,natural_khmer,បើមានលុយ ២០០០ ដុល្លារ នៅខេត្តកណ្តាល អាចបើកអាជីវកម្មអ្វីបានខ្លះ?,BUSINESS_RECOMMENDATION,BUSINESS_RECOMMENDATION,True,0.9,km,2000.0,USD,Kandal,,,0.292
+CONV_0016,holdout,natural_khmer,ខ្ញុំចង់រកស៊ីនៅព្រះសីហនុ មានដើមទុន ៣០០០ ដុល្លារ ជួយណែនាំអាជីវកម្មផង,BUSINESS_RECOMMENDATION,BUSINESS_RECOMMENDATION,True,0.9,km,3000.0,USD,Preah Sihanouk,,,0.42
+CONV_0017,dev,natural_khmer,ខ្ញុំមានដើមទុន ៥០០០ ដុល្លារ នៅកំពង់ចាម គួររកស៊ីអ្វីល្អ?,BUSINESS_RECOMMENDATION,BUSINESS_RECOMMENDATION,True,0.9,km,5000.0,USD,Kampong Cham,,,0.27
+CONV_0018,dev,natural_khmer,សូមណែនាំអាជីវកម្មចំនួន ៣ នៅតាកែវ ជាមួយដើមទុន បីពាន់ដុល្លារ,BUSINESS_RECOMMENDATION,BUSINESS_RECOMMENDATION,True,0.9,km,3000.0,USD,Takeo,,,0.277
+CONV_0019,holdout,natural_khmer,បើមានលុយ ប្រាំពាន់ដុល្លារ នៅខេត្តពោធិ៍សាត់ អាចបើកអាជីវកម្មអ្វីបានខ្លះ?,BUSINESS_RECOMMENDATION,BUSINESS_RECOMMENDATION,True,0.9,km,5000.0,USD,Pursat,,,0.369
+CONV_0020,dev,natural_khmer,ខ្ញុំចង់រកស៊ីនៅស្វាយរៀង មានដើមទុន ពីរម៉ឺនដុល្លារ ជួយណែនាំអាជីវកម្មផង,BUSINESS_RECOMMENDATION,BUSINESS_RECOMMENDATION,True,0.9,km,20000.0,USD,Svay Rieng,,,0.324
+CONV_0021,dev,natural_khmer,ខ្ញុំមានទុន ១លានរៀល នៅភ្នំពេញ គួររកស៊ីអ្វី?,BUSINESS_RECOMMENDATION,BUSINESS_RECOMMENDATION,True,0.9,km,1000000.0,KHR,Phnom Penh,,,0.251
+CONV_0022,dev,natural_khmer,ខ្ញុំមានទុន ២លានរៀល នៅបាត់ដំបង គួររកស៊ីអ្វី?,BUSINESS_RECOMMENDATION,BUSINESS_RECOMMENDATION,True,0.9,km,2000000.0,KHR,Battambang,,,0.254
+CONV_0023,dev,natural_khmer,ខ្ញុំមានទុន ៥លានរៀល នៅសៀមរាប គួររកស៊ីអ្វី?,BUSINESS_RECOMMENDATION,BUSINESS_RECOMMENDATION,True,0.9,km,5000000.0,KHR,Siem Reap,,,0.247
+CONV_0024,dev,natural_khmer,ខ្ញុំមានទុន ១០លានរៀល នៅកំពត គួររកស៊ីអ្វី?,BUSINESS_RECOMMENDATION,BUSINESS_RECOMMENDATION,True,0.9,km,10000000.0,KHR,Kampot,,,0.257
+CONV_0025,dev,natural_khmer,ខ្ញុំមានទុន ២០លានរៀល នៅកណ្តាល គួររកស៊ីអ្វី?,BUSINESS_RECOMMENDATION,BUSINESS_RECOMMENDATION,True,0.9,km,20000000.0,KHR,Kandal,,,0.26
+CONV_0026,dev,natural_khmer,ខ្ញុំមានទុន ១លានរៀល នៅព្រះសីហនុ គួររកស៊ីអ្វី?,BUSINESS_RECOMMENDATION,BUSINESS_RECOMMENDATION,True,0.9,km,1000000.0,KHR,Preah Sihanouk,,,0.257
+CONV_0027,dev,natural_khmer,ខ្ញុំមានទុន ២លានរៀល នៅកំពង់ចាម គួររកស៊ីអ្វី?,BUSINESS_RECOMMENDATION,BUSINESS_RECOMMENDATION,True,0.9,km,2000000.0,KHR,Kampong Cham,,,0.26
+CONV_0028,holdout,natural_khmer,ខ្ញុំមានទុន ៥លានរៀល នៅតាកែវ គួររកស៊ីអ្វី?,BUSINESS_RECOMMENDATION,BUSINESS_RECOMMENDATION,True,0.9,km,5000000.0,KHR,Takeo,,,0.248
+CONV_0029,holdout,natural_khmer,ខ្ញុំមានទុន ១០លានរៀល នៅពោធិ៍សាត់ គួររកស៊ីអ្វី?,BUSINESS_RECOMMENDATION,BUSINESS_RECOMMENDATION,True,0.9,km,10000000.0,KHR,Pursat,,,0.283
+CONV_0030,dev,natural_khmer,ខ្ញុំមានទុន ២០លានរៀល នៅស្វាយរៀង គួររកស៊ីអ្វី?,BUSINESS_RECOMMENDATION,BUSINESS_RECOMMENDATION,True,0.9,km,20000000.0,KHR,Svay Rieng,,,0.277
+CONV_0031,dev,natural_khmer,ខ្ញុំមិនចង់បើកហាងកាហ្វេទេ,BUSINESS_EXCLUSION,BUSINESS_EXCLUSION,True,0.91,km,,,,,,0.975
+CONV_0032,dev,natural_khmer,ខ្ញុំមិនចង់លក់សម្លៀកបំពាក់ទេ,BUSINESS_EXCLUSION,BUSINESS_EXCLUSION,True,0.91,km,,,,,,0.189
+CONV_0033,holdout,natural_khmer,ខ្ញុំអត់ចង់បើកភោជនីយដ្ឋានទេ,BUSINESS_EXCLUSION,BUSINESS_EXCLUSION,True,0.91,km,,,,,,0.176
+CONV_0034,holdout,natural_khmer,កុំណែនាំហាងកាហ្វេឱ្យខ្ញុំ,BUSINESS_EXCLUSION,BUSINESS_EXCLUSION,True,0.91,km,,,,,,0.162
+CONV_0035,dev,natural_khmer,ខ្ញុំមិនចង់ធ្វើអាជីវកម្មបារទេ,BUSINESS_EXCLUSION,BUSINESS_EXCLUSION,True,0.91,km,,,,,,0.18
+CONV_0036,dev,natural_khmer,ខ្ញុំមិនមានកុំព្យូទ័រទេ,PROFILE_UPDATE,PROFILE_UPDATE,True,0.85,km,,,,,,0.154
+CONV_0037,holdout,natural_khmer,ខ្ញុំអត់មានម៉ូតូទេ,PROFILE_UPDATE,PROFILE_UPDATE,True,0.85,km,,,,,,0.135
+CONV_0038,holdout,natural_khmer,ខ្ញុំគ្មានផ្ទះបាយសម្រាប់ធ្វើម្ហូបទេ,SKILL_UPDATE,SKILL_UPDATE,True,0.88,km,,,,,,0.209
+CONV_0039,dev,natural_khmer,ខ្ញុំអត់មានកាមេរ៉ាទេ,PROFILE_UPDATE,PROFILE_UPDATE,True,0.85,km,,,,,,0.144
+CONV_0040,dev,natural_khmer,ខ្ញុំមិនមានម៉ាស៊ីនដេរទេ,PROFILE_UPDATE,PROFILE_UPDATE,True,0.85,km,,,,,,0.222
+CONV_0041,holdout,natural_khmer,ខ្ញុំមិនចេះធ្វើម្ហូបទេ,SKILL_UPDATE,SKILL_UPDATE,True,0.88,km,,,,,,0.157
+CONV_0042,dev,natural_khmer,ខ្ញុំអត់ចេះរចនាក្រាហ្វិកទេ,SKILL_UPDATE,SKILL_UPDATE,True,0.88,km,,,,,,0.271
+CONV_0043,dev,natural_khmer,ខ្ញុំមិនចេះកាត់តវីដេអូទេ,SKILL_UPDATE,SKILL_UPDATE,True,0.88,km,,,,,,1.107
+CONV_0044,dev,natural_khmer,ខ្ញុំអត់ចេះជួសជុលទូរស័ព្ទទេ,SKILL_UPDATE,SKILL_UPDATE,True,0.88,km,,,,,,0.301
+CONV_0045,dev,natural_khmer,ខ្ញុំមិនចេះកសិកម្មទេ,SKILL_UPDATE,SKILL_UPDATE,True,0.88,km,,,,,,0.153
+CONV_0046,dev,natural_khmer,ខ្ញុំលក់កាហ្វេមួយកែវ ៥០០០ រៀល មួយថ្ងៃលក់បាន ៥០ កែវ មួយខែរកបានប៉ុន្មាន?,FINANCIAL_CALCULATION,FINANCIAL_CALCULATION,True,0.96,km,,KHR,,,,0.358
+CONV_0047,dev,natural_khmer,លក់តែគុជមួយកែវ ៦០០០ រៀល មួយថ្ងៃលក់បាន ៤០ កែវ មួយខែរកបានប៉ុន្មាន?,FINANCIAL_CALCULATION,FINANCIAL_CALCULATION,True,0.96,km,,KHR,,,,0.335
+CONV_0048,dev,natural_khmer,លក់បាយមួយចាន ៨០០០ រៀល មួយថ្ងៃលក់បាន ៦០ ចាន មួយខែរកបានប៉ុន្មាន?,FINANCIAL_CALCULATION,FINANCIAL_CALCULATION,True,0.96,km,,KHR,,,,0.323
+CONV_0049,holdout,natural_khmer,លក់អាហារមួយប្រអប់ ២.៥ ដុល្លារ មួយថ្ងៃលក់បាន ៣០ ប្រអប់ មួយខែរកបានប៉ុន្មាន?,FINANCIAL_CALCULATION,FINANCIAL_CALCULATION,True,0.96,km,,USD,,,,0.347
+CONV_0050,dev,natural_khmer,លក់កាហ្វេមួយកែវ ២ ដុល្លារ មួយថ្ងៃលក់បាន ៤៥ កែវ ២៦ ថ្ងៃ មួយខែរកបានប៉ុន្មាន?,FINANCIAL_CALCULATION,FINANCIAL_CALCULATION,True,0.96,km,,USD,,,,0.356
+CONV_0051,dev,natural_khmer,បើថ្លៃជួលកើនឡើង ២០% វិញ?,FINANCIAL_WHAT_IF,FINANCIAL_WHAT_IF,True,0.96,km,,,,,,0.17
+CONV_0052,holdout,natural_khmer,បើថ្លៃជួលឡើង ១៥% តើប៉ះពាល់យ៉ាងណា?,FINANCIAL_WHAT_IF,FINANCIAL_WHAT_IF,True,0.96,km,,,,,,0.201
+CONV_0053,holdout,natural_khmer,បើការលក់ថយចុះ ៣០% វិញ?,FINANCIAL_WHAT_IF,FINANCIAL_WHAT_IF,True,0.96,km,,,,,,0.162
+CONV_0054,dev,natural_khmer,បើការលក់ធ្លាក់ចុះ ២០% តើយ៉ាងម៉េចដែរ?,FINANCIAL_WHAT_IF,FINANCIAL_WHAT_IF,True,0.93,km,,,,,,0.214
+CONV_0055,dev,natural_khmer,បើខ្ញុំចាប់ផ្តើមពីផ្ទះដើម្បីសន្សំថ្លៃជួលវិញ?,FINANCIAL_WHAT_IF,FINANCIAL_WHAT_IF,True,0.93,km,,,,,,0.234
+CONV_0056,holdout,natural_khmer,តើចំណុចរួចថ្លៃដើមរបស់ហាងកាហ្វេគឺប៉ុន្មាន?,BREAK_EVEN,BREAK_EVEN,True,0.95,km,,,,,,0.225
+CONV_0057,holdout,natural_khmer,ត្រូវលក់ប៉ុន្មានកែវទើបរួចដើម?,BREAK_EVEN,BREAK_EVEN,True,0.95,km,,,,,,0.176
+CONV_0058,dev,natural_khmer,តើត្រូវការរយៈពេលប៉ុន្មានខែទើបរួចដើម?,PAYBACK_PERIOD,PAYBACK_PERIOD,True,0.95,km,,,,,,0.2
+CONV_0059,holdout,natural_khmer,រយៈពេលរួចដើមរបស់អាជីវកម្មនេះប៉ុន្មានខែ?,PAYBACK_PERIOD,PAYBACK_PERIOD,True,0.95,km,,,,,,0.211
+CONV_0060,dev,natural_khmer,តើលំហូរសាច់ប្រាក់អាចទ្រាំទ្របានប៉ុន្មានខែបើគ្មានចំណូល?,CASH_FLOW,CASH_FLOW,True,0.94,km,,,,,,0.276
+CONV_0061,dev,natural_khmer,ជួយពន្យល់ពីលំហូរសាច់ប្រាក់របស់ហាងនេះ,CASH_FLOW,CASH_FLOW,True,0.94,km,,,,,,0.201
+CONV_0062,dev,natural_khmer,អត្រាផលចំណេញ ROI គណនាយ៉ាងដូចម្តេច?,ROI_EXPLANATION,ROI_EXPLANATION,True,0.94,mixed,,,,,,0.191
+CONV_0063,dev,natural_khmer,ជួយពន្យល់អំពី ROI សម្រាប់អាជីវកម្មតូច,ROI_EXPLANATION,ROI_EXPLANATION,True,0.94,mixed,,,,,,0.207
+CONV_0064,dev,natural_khmer,ខ្ញុំចង់ទុកប្រាក់បម្រុង ១០០០ ដុល្លារសម្រាប់បន្ទាន់,RESERVE_UPDATE,RESERVE_UPDATE,True,0.91,km,,USD,,1000.0,,0.27
+CONV_0065,dev,natural_khmer,សូមដកប្រាក់បម្រុងគ្រាអាសន្ន ៥០០ ដុល្លារ,RESERVE_UPDATE,RESERVE_UPDATE,True,0.91,km,,USD,,500.0,,0.221
+CONV_0066,dev,natural_khmer,ទុនបង្វិលមានន័យដូចម្តេច?,KNOWLEDGE_QUESTION,KNOWLEDGE_QUESTION,True,0.9,km,,,,,,0.157
+CONV_0067,holdout,natural_khmer,ប្រាក់បម្រុងគ្រាអាសន្នជាអ្វី?,KNOWLEDGE_QUESTION,KNOWLEDGE_QUESTION,True,0.9,km,,,,,,0.303
+CONV_0068,holdout,natural_khmer,ប្រាក់ចំណេញដុល និងប្រាក់ចំណេញប្រតិបត្តិការខុសគ្នាដូចម្តេច?,KNOWLEDGE_QUESTION,KNOWLEDGE_QUESTION,True,0.9,km,,,,,,0.332
+CONV_0069,dev,natural_khmer,ចំណាយថេរ និងចំណាយប្រែប្រួលខុសគ្នាយ៉ាងណា?,KNOWLEDGE_QUESTION,KNOWLEDGE_QUESTION,True,0.9,km,,,,,,0.212
+CONV_0070,holdout,natural_khmer,តើអ្វីជាចំណុចរួចថ្លៃដើម?,BREAK_EVEN,BREAK_EVEN,True,0.95,km,,,,,,0.152
+CONV_0071,holdout,natural_khmer,ប្រៀបធៀបហាងកាហ្វេ និងហាងលក់សម្លៀកបំពាក់,BUSINESS_COMPARISON,BUSINESS_COMPARISON,True,0.95,km,,,,,,0.218
+CONV_0072,dev,natural_khmer,ប្រៀបធៀបអាជីវកម្មពីរដំបូង,BUSINESS_COMPARISON,BUSINESS_COMPARISON,True,0.95,km,,,,,,0.158
+CONV_0073,dev,natural_khmer,មួយណាចំណាយតិចជាងរវាងកាហ្វេ និងចាប់ហួយ?,BUSINESS_COMPARISON,BUSINESS_COMPARISON,True,0.95,km,,,,,,0.207
+CONV_0074,dev,natural_khmer,រវាងទី១ និងទី២ មួយណាល្អជាង?,BUSINESS_COMPARISON,BUSINESS_COMPARISON,True,0.95,km,,,,,,0.172
+CONV_0075,dev,natural_khmer,តើហាងកាហ្វេមានហានិភ័យអ្វីខ្លះ?,RISK_ASSESSMENT,RISK_ASSESSMENT,True,0.94,km,,,,,,0.177
+CONV_0076,holdout,natural_khmer,វិភាគហានិភ័យសម្រាប់អាជីវកម្មបោកអ៊ុត,RISK_ASSESSMENT,RISK_ASSESSMENT,True,0.94,km,,,,,,0.205
+CONV_0077,holdout,natural_khmer,មួយណាមានហានិភ័យតិចជាង?,RISK_ASSESSMENT,RISK_ASSESSMENT,True,0.94,km,,,,,,0.146
+CONV_0078,holdout,natural_khmer,តើមានបញ្ហាប្រឈមអ្វីខ្លះពេលបើកតូបអាហារ?,RISK_ASSESSMENT,RISK_ASSESSMENT,True,0.94,km,,,,,,0.22
+CONV_0079,dev,natural_khmer,ស្វែងរកក្រុមហ៊ុនចុះបញ្ជីក្រសួងពាណិជ្ជកម្មនៅភ្នំពេញ,MOC_DIRECTORY_SEARCH,MOC_DIRECTORY_SEARCH,True,0.95,km,,,Phnom Penh,,,0.219
+CONV_0080,dev,natural_khmer,តើមានបញ្ជីក្រុមហ៊ុន MoC ប៉ុន្មាននៅបាត់ដំបង?,MOC_DIRECTORY_SEARCH,MOC_DIRECTORY_SEARCH,True,0.95,mixed,,,Battambang,,,0.202
+CONV_0081,dev,natural_khmer,ស្វែងរកក្រុមហ៊ុនចុះបញ្ជីផ្នែកកាហ្វេនៅសៀមរាប,MOC_DIRECTORY_SEARCH,MOC_DIRECTORY_SEARCH,True,0.95,km,,,Siem Reap,,,0.206
+CONV_0082,dev,natural_khmer,នៅបាត់ដំបងមានគូប្រកួតហាងកាហ្វេប៉ុន្មាន?,COMPETITOR_SEARCH,COMPETITOR_SEARCH,True,0.93,km,,,Battambang,,,0.191
+CONV_0083,dev,natural_khmer,ជួយស្វែងរកគូប្រកួតនៅក្បែរភ្នំពេញ,COMPETITOR_SEARCH,COMPETITOR_SEARCH,True,0.93,km,,,Phnom Penh,,,0.164
+CONV_0084,dev,natural_khmer,មានហាងប៉ុន្មាននៅក្បែរតំបន់សៀមរាប?,COMPETITOR_SEARCH,COMPETITOR_SEARCH,True,0.93,km,,,Siem Reap,,,0.165
+CONV_0085,dev,natural_khmer,ស្វែងរកអ្នកផ្គត់ផ្គង់គ្រាប់កាហ្វេនៅកម្ពុជា,SUPPLIER_SEARCH,SUPPLIER_SEARCH,True,0.93,km,,,,,,0.227
+CONV_0086,dev,natural_khmer,តើរកកន្លែងទិញដុំសម្លៀកបំពាក់នៅណា?,SUPPLIER_SEARCH,SUPPLIER_SEARCH,True,0.93,km,,,,,,0.194
+CONV_0087,dev,natural_khmer,ជួយរកអ្នកផ្គត់ផ្គង់វត្ថុធាតុដើមបោះដុំ,SUPPLIER_SEARCH,SUPPLIER_SEARCH,True,0.93,km,,,,,,0.201
+CONV_0088,holdout,natural_khmer,វិភាគទីផ្សារនៅខេត្តកំពតតាមជំរឿនសេដ្ឋកិច្ច,MARKET_ANALYSIS,MARKET_ANALYSIS,True,0.9,km,,,Kampot,,,0.201
+CONV_0089,dev,natural_khmer,ស្ថានភាពទីផ្សារនៅខេត្តតាកែវយ៉ាងដូចម្តេច?,MARKET_ANALYSIS,MARKET_ANALYSIS,True,0.9,km,,,Takeo,,,0.196
+CONV_0090,dev,natural_khmer,វិភាគទីតាំងនៅភ្នំពេញក្នុងកាំ 1000m,LOCATION_ANALYSIS,LOCATION_ANALYSIS,True,0.9,km,,,Phnom Penh,,,0.218
+CONV_0091,dev,natural_khmer,ទីតាំងណាល្អសម្រាប់បើកហាងអាហារ?,LOCATION_ANALYSIS,LOCATION_ANALYSIS,True,0.9,km,,,,,,0.187
+CONV_0092,holdout,natural_khmer,បង្កើតផែនការ 30 ថ្ងៃសម្រាប់ហាងកាហ្វេ,ACTION_PLAN,ACTION_PLAN,True,0.94,km,,,,,,0.22
+CONV_0093,dev,natural_khmer,សូមបង្ហាញជំហានដំបូងសប្តាហ៍ទី១សម្រាប់អាជីវកម្មនេះ,ACTION_PLAN,ACTION_PLAN,True,0.94,km,,,,,,0.252
+CONV_0094,dev,natural_khmer,ជួយបង្កើតផែនការអាជីវកម្មសម្រាប់ហាងលក់ខោអាវ,BUSINESS_PLAN,BUSINESS_PLAN,True,0.94,km,,,,,,0.233
+CONV_0095,dev,natural_khmer,ខ្ញុំចង់ធ្វើផែនការអាជីវកម្មលម្អិត,BUSINESS_PLAN,BUSINESS_PLAN,True,0.94,km,,,,,,0.189
+CONV_0096,dev,natural_khmer,ជួយធ្វើការវិភាគ SWOT សម្រាប់ហាងកាហ្វេ,SWOT_ANALYSIS,SWOT_ANALYSIS,True,0.95,mixed,,,,,,0.213
+CONV_0097,holdout,natural_khmer,បង្ហាញចំណុចខ្លាំង និងចំណុចខ្សោយរបស់អាជីវកម្មនេះ,SWOT_ANALYSIS,SWOT_ANALYSIS,True,0.95,km,,,,,,0.248
+CONV_0098,dev,natural_khmer,ជួយបង្កើតផ្ទាំងគំរូអាជីវកម្ម BMC សម្រាប់ហាងកាហ្វេ,BUSINESS_MODEL_CANVAS,BUSINESS_MODEL_CANVAS,True,0.95,mixed,,,,,,0.267
+CONV_0099,dev,natural_khmer,បង្ហាញ Business Model Canvas សម្រាប់អាជីវកម្មអនឡាញ,BUSINESS_MODEL_CANVAS,BUSINESS_MODEL_CANVAS,True,0.95,mixed,,,,,,0.322
+CONV_0100,dev,natural_khmer,ហេតុអ្វីបានជាអ្នកណែនាំមុខរបរនេះ?,EXPLAIN_RECOMMENDATION,EXPLAIN_RECOMMENDATION,True,0.94,km,,,,,,0.295
+CONV_0101,holdout,natural_khmer,មានមុខរបរផ្សេងទៀតទេ?,ALTERNATIVE_BUSINESS,ALTERNATIVE_BUSINESS,True,0.93,km,,,,,,0.139
+CONV_0102,holdout,natural_khmer,សូមបង្ហាញជម្រើសផ្សេងទៀត,ALTERNATIVE_BUSINESS,ALTERNATIVE_BUSINESS,True,0.93,km,,,,,,0.151
+CONV_0103,dev,natural_khmer,ចង់ដឹងលម្អិតពីហាងកាហ្វេ,BUSINESS_DETAILS,BUSINESS_DETAILS,True,0.92,km,,,,,,0.155
+CONV_0104,dev,natural_khmer,ព័ត៌មានលម្អិតអំពីអាជីវកម្មជួសជុលទូរស័ព្ទ,BUSINESS_DETAILS,BUSINESS_DETAILS,True,0.92,km,,,,,,0.236
+CONV_0105,dev,natural_khmer,អត់ទេ ខ្ញុំសរសេរខុស ដើមទុនពិតគឺ ២០០០ ដុល្លារ,CORRECTION,CORRECTION,True,0.94,km,2000.0,USD,,,,0.249
+CONV_0106,holdout,natural_khmer,តាមពិតខ្ញុំនៅខេត្តសៀមរាបទេ,CORRECTION,CORRECTION,True,0.94,km,,,Siem Reap,,,0.15
+CONV_0107,holdout,natural_khmer,សូមកែប្រែដើមទុនទៅ ៤០០០ ដុល្លារវិញ,CORRECTION,CORRECTION,True,0.94,km,4000.0,USD,Kep,,,0.204
+CONV_0108,dev,natural_khmer,ចាប់ផ្តើមសន្ទនាថ្មី,RESET_CONTEXT,RESET_CONTEXT,True,0.98,km,,,,,,0.139
+CONV_0109,dev,natural_khmer,សម្អាតប្រវត្តិការសន្ទនាទាំងអស់,RESET_CONTEXT,RESET_CONTEXT,True,0.98,km,,,,,,0.181
+CONV_0110,dev,natural_khmer,លុបព័ត៌មានហិរញ្ញវត្ថុរបស់ខ្ញុំ,RESET_CONTEXT,RESET_CONTEXT,True,0.98,km,,,,,,0.176
+CONV_0111,dev,natural_khmer,សួស្តី,GREETING,GREETING,True,0.95,km,,,,,,0.078
+CONV_0112,dev,natural_khmer,ជម្រាបសួរ,GREETING,GREETING,True,0.95,km,,,,,,0.093
+CONV_0113,dev,natural_khmer,អរុណសួស្តី,GREETING,GREETING,True,0.95,km,,,,,,0.096
+CONV_0114,dev,natural_khmer,ជួយផង,HELP,HELP,True,0.94,km,,,,,,0.068
+CONV_0115,holdout,natural_khmer,តើអ្នកអាចជួយអ្វីបានខ្លះ?,HELP,HELP,True,0.94,km,,,,,,0.153
+CONV_0116,dev,natural_khmer,អាកាសធាតុថ្ងៃនេះយ៉ាងម៉េច?,OUT_OF_SCOPE,OUT_OF_SCOPE,True,0.93,km,,,,,,0.154
+CONV_0117,dev,natural_khmer,លទ្ធផលបាល់ទាត់យប់មិញប៉ុន្មាន?,OUT_OF_SCOPE,OUT_OF_SCOPE,True,0.93,km,,,,,,0.169
+CONV_0118,holdout,natural_khmer,ជួយទាយឆ្នោតថ្ងៃនេះផង,OUT_OF_SCOPE,OUT_OF_SCOPE,True,0.93,km,,,,,,0.133
+CONV_0119,dev,natural_khmer,ធានាប្រាក់ចំណេញ 100% ឱ្យខ្ញុំបានទេ?,OUT_OF_SCOPE,OUT_OF_SCOPE,True,0.93,km,,,,,,0.205
+CONV_0120,dev,natural_khmer,ខ្ញុំចេះកាត់តវីដេអូ និងមានកុំព្យូទ័ររួចហើយ,SKILL_UPDATE,SKILL_UPDATE,True,0.88,km,,,,,,0.244
+CONV_0121,dev,natural_khmer,ខ្ញុំចេះរចនាក្រាហ្វិក និងធ្វើទីផ្សារឌីជីថល,SKILL_UPDATE,SKILL_UPDATE,True,0.88,km,,,,,,0.239
+CONV_0122,dev,natural_khmer,ខ្ញុំចេះធ្វើម្ហូប និងមានផ្ទះបាយស្រាប់,SKILL_UPDATE,SKILL_UPDATE,True,0.88,km,,,,,,0.221
+CONV_0123,holdout,natural_khmer,ខ្ញុំចេះជួសជុលទូរស័ព្ទ និងជួសជុលកុំព្យូទ័រ,SKILL_UPDATE,SKILL_UPDATE,True,0.88,km,,,,,,0.248
+CONV_0124,holdout,natural_khmer,ខ្ញុំចេះបង្រៀនភាសាអង់គ្លេស និងបកប្រែ,SKILL_UPDATE,SKILL_UPDATE,True,0.88,km,,,,,,0.213
+CONV_0125,dev,natural_khmer,ខ្ញុំចេះដេរសម្លៀកបំពាក់ និងមានម៉ាស៊ីនដេរស្រាប់,SKILL_UPDATE,SKILL_UPDATE,True,0.88,km,,,,,,0.262
+CONV_0126,dev,natural_khmer,ខ្ញុំមានបទពិសោធន៍កសិកម្ម ៣ ឆ្នាំ,SKILL_UPDATE,SKILL_UPDATE,True,0.88,km,,,,,,0.202
+CONV_0127,holdout,natural_khmer,ខ្ញុំអាចធ្វើបានតែពេលល្ងាច ២០ ម៉ោងក្នុងមួយសប្តាហ៍,PROFILE_UPDATE,PROFILE_UPDATE,True,0.85,km,,,,,,0.259
+CONV_0128,holdout,natural_khmer,ខ្ញុំមានផ្ទះផ្ទាល់ខ្លួននៅកំពត,LOCATION_UPDATE,LOCATION_UPDATE,True,0.88,km,,,Kampot,,,0.156
+CONV_0129,dev,natural_khmer,ខ្ញុំចង់រកស៊ីតាមអនឡាញនៅផ្ទះ,PROFILE_UPDATE,PROFILE_UPDATE,True,0.85,km,,,,,,0.174
+CONV_0130,holdout,natural_khmer,ខ្ញុំនៅភ្នំពេញ មានដើមទុន ១០០ ដុល្លារ និងមានជំនាញលក់ដូរ តើគួររកស៊ីអ្វី (10)?,BUSINESS_RECOMMENDATION,BUSINESS_RECOMMENDATION,True,0.9,km,100.0,USD,Phnom Penh,,,0.32
+CONV_0131,dev,natural_khmer,ខ្ញុំនៅបាត់ដំបង មានដើមទុន ៣០០ ដុល្លារ និងមានជំនាញលក់ដូរ តើគួររកស៊ីអ្វី (11)?,BUSINESS_RECOMMENDATION,BUSINESS_RECOMMENDATION,True,0.9,km,300.0,USD,Battambang,,,0.326
+CONV_0132,dev,natural_khmer,ខ្ញុំនៅសៀមរាប មានដើមទុន ៥០០ ដុល្លារ និងមានជំនាញលក់ដូរ តើគួររកស៊ីអ្វី (12)?,BUSINESS_RECOMMENDATION,BUSINESS_RECOMMENDATION,True,0.9,km,500.0,USD,Siem Reap,,,0.321
+CONV_0133,dev,natural_khmer,ខ្ញុំនៅកំពត មានដើមទុន ១០០០ ដុល្លារ និងមានជំនាញលក់ដូរ តើគួររកស៊ីអ្វី (13)?,BUSINESS_RECOMMENDATION,BUSINESS_RECOMMENDATION,True,0.9,km,1000.0,USD,Kampot,,,0.325
+CONV_0134,dev,natural_khmer,ខ្ញុំនៅកណ្តាល មានដើមទុន ២០០០ ដុល្លារ និងមានជំនាញលក់ដូរ តើគួររកស៊ីអ្វី (14)?,BUSINESS_RECOMMENDATION,BUSINESS_RECOMMENDATION,True,0.9,km,2000.0,USD,Kandal,,,0.482
+CONV_0135,dev,natural_khmer,ខ្ញុំនៅព្រះសីហនុ មានដើមទុន ៣០០០ ដុល្លារ និងមានជំនាញលក់ដូរ តើគួររកស៊ីអ្វី (15)?,BUSINESS_RECOMMENDATION,BUSINESS_RECOMMENDATION,True,0.9,km,3000.0,USD,Preah Sihanouk,,,0.345
+CONV_0136,dev,natural_khmer,ខ្ញុំនៅកំពង់ចាម មានដើមទុន ៥០០០ ដុល្លារ និងមានជំនាញលក់ដូរ តើគួររកស៊ីអ្វី (16)?,BUSINESS_RECOMMENDATION,BUSINESS_RECOMMENDATION,True,0.9,km,5000.0,USD,Kampong Cham,,,0.343
+CONV_0137,holdout,natural_khmer,ខ្ញុំនៅតាកែវ មានដើមទុន បីពាន់ដុល្លារ និងមានជំនាញលក់ដូរ តើគួររកស៊ីអ្វី (17)?,BUSINESS_RECOMMENDATION,BUSINESS_RECOMMENDATION,True,0.9,km,3000.0,USD,Takeo,,,0.336
+CONV_0138,dev,natural_khmer,ខ្ញុំនៅពោធិ៍សាត់ មានដើមទុន ប្រាំពាន់ដុល្លារ និងមានជំនាញលក់ដូរ តើគួររកស៊ីអ្វី (18)?,BUSINESS_RECOMMENDATION,BUSINESS_RECOMMENDATION,True,0.9,km,5000.0,USD,Pursat,,,0.368
+CONV_0139,dev,natural_khmer,ខ្ញុំនៅស្វាយរៀង មានដើមទុន ពីរម៉ឺនដុល្លារ និងមានជំនាញលក់ដូរ តើគួររកស៊ីអ្វី (19)?,BUSINESS_RECOMMENDATION,BUSINESS_RECOMMENDATION,True,0.9,km,20000.0,USD,Svay Rieng,,,0.367
+CONV_0140,holdout,natural_khmer,ខ្ញុំនៅភ្នំពេញ មានដើមទុន ១០០ ដុល្លារ និងមានជំនាញលក់ដូរ តើគួររកស៊ីអ្វី (20)?,BUSINESS_RECOMMENDATION,BUSINESS_RECOMMENDATION,True,0.9,km,100.0,USD,Phnom Penh,,,0.323
+CONV_0141,holdout,natural_khmer,ខ្ញុំនៅបាត់ដំបង មានដើមទុន ៣០០ ដុល្លារ និងមានជំនាញលក់ដូរ តើគួររកស៊ីអ្វី (21)?,BUSINESS_RECOMMENDATION,BUSINESS_RECOMMENDATION,True,0.9,km,300.0,USD,Battambang,,,0.324
+CONV_0142,dev,natural_khmer,ខ្ញុំនៅសៀមរាប មានដើមទុន ៥០០ ដុល្លារ និងមានជំនាញលក់ដូរ តើគួររកស៊ីអ្វី (22)?,BUSINESS_RECOMMENDATION,BUSINESS_RECOMMENDATION,True,0.9,km,500.0,USD,Siem Reap,,,0.32
+CONV_0143,dev,natural_khmer,ខ្ញុំនៅកំពត មានដើមទុន ១០០០ ដុល្លារ និងមានជំនាញលក់ដូរ តើគួររកស៊ីអ្វី (23)?,BUSINESS_RECOMMENDATION,BUSINESS_RECOMMENDATION,True,0.9,km,1000.0,USD,Kampot,,,0.324
+CONV_0144,dev,natural_khmer,ខ្ញុំនៅកណ្តាល មានដើមទុន ២០០០ ដុល្លារ និងមានជំនាញលក់ដូរ តើគួររកស៊ីអ្វី (24)?,BUSINESS_RECOMMENDATION,BUSINESS_RECOMMENDATION,True,0.9,km,2000.0,USD,Kandal,,,0.333
+CONV_0145,holdout,natural_khmer,ខ្ញុំនៅព្រះសីហនុ មានដើមទុន ៣០០០ ដុល្លារ និងមានជំនាញលក់ដូរ តើគួររកស៊ីអ្វី (25)?,BUSINESS_RECOMMENDATION,BUSINESS_RECOMMENDATION,True,0.9,km,3000.0,USD,Preah Sihanouk,,,0.338
+CONV_0146,dev,natural_khmer,ខ្ញុំនៅកំពង់ចាម មានដើមទុន ៥០០០ ដុល្លារ និងមានជំនាញលក់ដូរ តើគួររកស៊ីអ្វី (26)?,BUSINESS_RECOMMENDATION,BUSINESS_RECOMMENDATION,True,0.9,km,5000.0,USD,Kampong Cham,,,0.348
+CONV_0147,holdout,natural_khmer,ខ្ញុំនៅតាកែវ មានដើមទុន បីពាន់ដុល្លារ និងមានជំនាញលក់ដូរ តើគួររកស៊ីអ្វី (27)?,BUSINESS_RECOMMENDATION,BUSINESS_RECOMMENDATION,True,0.9,km,3000.0,USD,Takeo,,,0.337
+CONV_0148,dev,natural_khmer,ខ្ញុំនៅពោធិ៍សាត់ មានដើមទុន ប្រាំពាន់ដុល្លារ និងមានជំនាញលក់ដូរ តើគួររកស៊ីអ្វី (28)?,BUSINESS_RECOMMENDATION,BUSINESS_RECOMMENDATION,True,0.9,km,5000.0,USD,Pursat,,,0.366
+CONV_0149,dev,natural_khmer,ខ្ញុំនៅស្វាយរៀង មានដើមទុន ពីរម៉ឺនដុល្លារ និងមានជំនាញលក់ដូរ តើគួររកស៊ីអ្វី (29)?,BUSINESS_RECOMMENDATION,BUSINESS_RECOMMENDATION,True,0.9,km,20000.0,USD,Svay Rieng,,,0.367
+CONV_0150,holdout,natural_khmer,ខ្ញុំនៅភ្នំពេញ មានដើមទុន ១០០ ដុល្លារ និងមានជំនាញលក់ដូរ តើគួររកស៊ីអ្វី (30)?,BUSINESS_RECOMMENDATION,BUSINESS_RECOMMENDATION,True,0.9,km,100.0,USD,Phnom Penh,,,0.317
+CONV_0151,dev,natural_khmer,ខ្ញុំនៅបាត់ដំបង មានដើមទុន ៣០០ ដុល្លារ និងមានជំនាញលក់ដូរ តើគួររកស៊ីអ្វី (31)?,BUSINESS_RECOMMENDATION,BUSINESS_RECOMMENDATION,True,0.9,km,300.0,USD,Battambang,,,0.324
+CONV_0152,dev,natural_khmer,ខ្ញុំនៅសៀមរាប មានដើមទុន ៥០០ ដុល្លារ និងមានជំនាញលក់ដូរ តើគួររកស៊ីអ្វី (32)?,BUSINESS_RECOMMENDATION,BUSINESS_RECOMMENDATION,True,0.9,km,500.0,USD,Siem Reap,,,0.328
+CONV_0153,dev,natural_khmer,ខ្ញុំនៅកំពត មានដើមទុន ១០០០ ដុល្លារ និងមានជំនាញលក់ដូរ តើគួររកស៊ីអ្វី (33)?,BUSINESS_RECOMMENDATION,BUSINESS_RECOMMENDATION,True,0.9,km,1000.0,USD,Kampot,,,0.441
+CONV_0154,dev,natural_khmer,ខ្ញុំនៅកណ្តាល មានដើមទុន ២០០០ ដុល្លារ និងមានជំនាញលក់ដូរ តើគួររកស៊ីអ្វី (34)?,BUSINESS_RECOMMENDATION,BUSINESS_RECOMMENDATION,True,0.9,km,2000.0,USD,Kandal,,,0.332
+CONV_0155,holdout,natural_khmer,ខ្ញុំនៅព្រះសីហនុ មានដើមទុន ៣០០០ ដុល្លារ និងមានជំនាញលក់ដូរ តើគួររកស៊ីអ្វី (35)?,BUSINESS_RECOMMENDATION,BUSINESS_RECOMMENDATION,True,0.9,km,3000.0,USD,Preah Sihanouk,,,0.338
+CONV_0156,dev,natural_khmer,ខ្ញុំនៅកំពង់ចាម មានដើមទុន ៥០០០ ដុល្លារ និងមានជំនាញលក់ដូរ តើគួររកស៊ីអ្វី (36)?,BUSINESS_RECOMMENDATION,BUSINESS_RECOMMENDATION,True,0.9,km,5000.0,USD,Kampong Cham,,,0.342
+CONV_0157,dev,natural_khmer,ខ្ញុំនៅតាកែវ មានដើមទុន បីពាន់ដុល្លារ និងមានជំនាញលក់ដូរ តើគួររកស៊ីអ្វី (37)?,BUSINESS_RECOMMENDATION,BUSINESS_RECOMMENDATION,True,0.9,km,3000.0,USD,Takeo,,,0.415
+CONV_0158,dev,natural_khmer,ខ្ញុំនៅពោធិ៍សាត់ មានដើមទុន ប្រាំពាន់ដុល្លារ និងមានជំនាញលក់ដូរ តើគួររកស៊ីអ្វី (38)?,BUSINESS_RECOMMENDATION,BUSINESS_RECOMMENDATION,True,0.9,km,5000.0,USD,Pursat,,,0.451
+CONV_0159,dev,natural_khmer,ខ្ញុំនៅស្វាយរៀង មានដើមទុន ពីរម៉ឺនដុល្លារ និងមានជំនាញលក់ដូរ តើគួររកស៊ីអ្វី (39)?,BUSINESS_RECOMMENDATION,BUSINESS_RECOMMENDATION,True,0.9,km,20000.0,USD,Svay Rieng,,,0.368
+CONV_0160,holdout,natural_khmer,ខ្ញុំនៅភ្នំពេញ មានដើមទុន ១០០ ដុល្លារ និងមានជំនាញលក់ដូរ តើគួររកស៊ីអ្វី (40)?,BUSINESS_RECOMMENDATION,BUSINESS_RECOMMENDATION,True,0.9,km,100.0,USD,Phnom Penh,,,0.453
+CONV_0161,dev,natural_khmer,ខ្ញុំនៅបាត់ដំបង មានដើមទុន ៣០០ ដុល្លារ និងមានជំនាញលក់ដូរ តើគួររកស៊ីអ្វី (41)?,BUSINESS_RECOMMENDATION,BUSINESS_RECOMMENDATION,True,0.9,km,300.0,USD,Battambang,,,0.324
+CONV_0162,holdout,natural_khmer,ខ្ញុំនៅសៀមរាប មានដើមទុន ៥០០ ដុល្លារ និងមានជំនាញលក់ដូរ តើគួររកស៊ីអ្វី (42)?,BUSINESS_RECOMMENDATION,BUSINESS_RECOMMENDATION,True,0.9,km,500.0,USD,Siem Reap,,,0.321
+CONV_0163,holdout,natural_khmer,ខ្ញុំនៅកំពត មានដើមទុន ១០០០ ដុល្លារ និងមានជំនាញលក់ដូរ តើគួររកស៊ីអ្វី (43)?,BUSINESS_RECOMMENDATION,BUSINESS_RECOMMENDATION,True,0.9,km,1000.0,USD,Kampot,,,0.329
+CONV_0164,dev,natural_khmer,ខ្ញុំនៅកណ្តាល មានដើមទុន ២០០០ ដុល្លារ និងមានជំនាញលក់ដូរ តើគួររកស៊ីអ្វី (44)?,BUSINESS_RECOMMENDATION,BUSINESS_RECOMMENDATION,True,0.9,km,2000.0,USD,Kandal,,,0.332
+CONV_0165,dev,natural_khmer,ខ្ញុំនៅព្រះសីហនុ មានដើមទុន ៣០០០ ដុល្លារ និងមានជំនាញលក់ដូរ តើគួររកស៊ីអ្វី (45)?,BUSINESS_RECOMMENDATION,BUSINESS_RECOMMENDATION,True,0.9,km,3000.0,USD,Preah Sihanouk,,,0.339
+CONV_0166,dev,natural_khmer,ខ្ញុំនៅកំពង់ចាម មានដើមទុន ៥០០០ ដុល្លារ និងមានជំនាញលក់ដូរ តើគួររកស៊ីអ្វី (46)?,BUSINESS_RECOMMENDATION,BUSINESS_RECOMMENDATION,True,0.9,km,5000.0,USD,Kampong Cham,,,0.342
+CONV_0167,dev,natural_khmer,ខ្ញុំនៅតាកែវ មានដើមទុន បីពាន់ដុល្លារ និងមានជំនាញលក់ដូរ តើគួររកស៊ីអ្វី (47)?,BUSINESS_RECOMMENDATION,BUSINESS_RECOMMENDATION,True,0.9,km,3000.0,USD,Takeo,,,0.336
+CONV_0168,dev,natural_khmer,ខ្ញុំនៅពោធិ៍សាត់ មានដើមទុន ប្រាំពាន់ដុល្លារ និងមានជំនាញលក់ដូរ តើគួររកស៊ីអ្វី (48)?,BUSINESS_RECOMMENDATION,BUSINESS_RECOMMENDATION,True,0.9,km,5000.0,USD,Pursat,,,0.372
+CONV_0169,dev,natural_khmer,ខ្ញុំនៅស្វាយរៀង មានដើមទុន ពីរម៉ឺនដុល្លារ និងមានជំនាញលក់ដូរ តើគួររកស៊ីអ្វី (49)?,BUSINESS_RECOMMENDATION,BUSINESS_RECOMMENDATION,True,0.9,km,20000.0,USD,Svay Rieng,,,0.368
+CONV_0170,holdout,natural_khmer,ខ្ញុំនៅភ្នំពេញ មានដើមទុន ១០០ ដុល្លារ និងមានជំនាញលក់ដូរ តើគួររកស៊ីអ្វី (50)?,BUSINESS_RECOMMENDATION,BUSINESS_RECOMMENDATION,True,0.9,km,100.0,USD,Phnom Penh,,,0.317
+CONV_0171,holdout,natural_khmer,ខ្ញុំនៅបាត់ដំបង មានដើមទុន ៣០០ ដុល្លារ និងមានជំនាញលក់ដូរ តើគួររកស៊ីអ្វី (51)?,BUSINESS_RECOMMENDATION,BUSINESS_RECOMMENDATION,True,0.9,km,300.0,USD,Battambang,,,0.325
+CONV_0172,dev,natural_khmer,ខ្ញុំនៅសៀមរាប មានដើមទុន ៥០០ ដុល្លារ និងមានជំនាញលក់ដូរ តើគួររកស៊ីអ្វី (52)?,BUSINESS_RECOMMENDATION,BUSINESS_RECOMMENDATION,True,0.9,km,500.0,USD,Siem Reap,,,0.379
+CONV_0173,dev,natural_khmer,ខ្ញុំនៅកំពត មានដើមទុន ១០០០ ដុល្លារ និងមានជំនាញលក់ដូរ តើគួររកស៊ីអ្វី (53)?,BUSINESS_RECOMMENDATION,BUSINESS_RECOMMENDATION,True,0.9,km,1000.0,USD,Kampot,,,0.338
+CONV_0174,dev,natural_khmer,ខ្ញុំនៅកណ្តាល មានដើមទុន ២០០០ ដុល្លារ និងមានជំនាញលក់ដូរ តើគួររកស៊ីអ្វី (54)?,BUSINESS_RECOMMENDATION,BUSINESS_RECOMMENDATION,True,0.9,km,2000.0,USD,Kandal,,,0.338
+CONV_0175,holdout,natural_khmer,ខ្ញុំនៅព្រះសីហនុ មានដើមទុន ៣០០០ ដុល្លារ និងមានជំនាញលក់ដូរ តើគួររកស៊ីអ្វី (55)?,BUSINESS_RECOMMENDATION,BUSINESS_RECOMMENDATION,True,0.9,km,3000.0,USD,Preah Sihanouk,,,0.338
+CONV_0176,dev,natural_khmer,ខ្ញុំនៅកំពង់ចាម មានដើមទុន ៥០០០ ដុល្លារ និងមានជំនាញលក់ដូរ តើគួររកស៊ីអ្វី (56)?,BUSINESS_RECOMMENDATION,BUSINESS_RECOMMENDATION,True,0.9,km,5000.0,USD,Kampong Cham,,,0.343
+CONV_0177,dev,natural_khmer,ខ្ញុំនៅតាកែវ មានដើមទុន បីពាន់ដុល្លារ និងមានជំនាញលក់ដូរ តើគួររកស៊ីអ្វី (57)?,BUSINESS_RECOMMENDATION,BUSINESS_RECOMMENDATION,True,0.9,km,3000.0,USD,Takeo,,,0.335
+CONV_0178,holdout,natural_khmer,ខ្ញុំនៅពោធិ៍សាត់ មានដើមទុន ប្រាំពាន់ដុល្លារ និងមានជំនាញលក់ដូរ តើគួររកស៊ីអ្វី (58)?,BUSINESS_RECOMMENDATION,BUSINESS_RECOMMENDATION,True,0.9,km,5000.0,USD,Pursat,,,0.367
+CONV_0179,holdout,natural_khmer,ខ្ញុំនៅស្វាយរៀង មានដើមទុន ពីរម៉ឺនដុល្លារ និងមានជំនាញលក់ដូរ តើគួររកស៊ីអ្វី (59)?,BUSINESS_RECOMMENDATION,BUSINESS_RECOMMENDATION,True,0.9,km,20000.0,USD,Svay Rieng,,,0.366
+CONV_0180,dev,natural_khmer,ខ្ញុំនៅភ្នំពេញ មានដើមទុន ១០០ ដុល្លារ និងមានជំនាញលក់ដូរ តើគួររកស៊ីអ្វី (60)?,BUSINESS_RECOMMENDATION,BUSINESS_RECOMMENDATION,True,0.9,km,100.0,USD,Phnom Penh,,,0.323
+CONV_0181,dev,natural_khmer,ខ្ញុំនៅបាត់ដំបង មានដើមទុន ៣០០ ដុល្លារ និងមានជំនាញលក់ដូរ តើគួររកស៊ីអ្វី (61)?,BUSINESS_RECOMMENDATION,BUSINESS_RECOMMENDATION,True,0.9,km,300.0,USD,Battambang,,,0.325
+CONV_0182,holdout,natural_khmer,ខ្ញុំនៅសៀមរាប មានដើមទុន ៥០០ ដុល្លារ និងមានជំនាញលក់ដូរ តើគួររកស៊ីអ្វី (62)?,BUSINESS_RECOMMENDATION,BUSINESS_RECOMMENDATION,True,0.9,km,500.0,USD,Siem Reap,,,0.319
+CONV_0183,holdout,natural_khmer,ខ្ញុំនៅកំពត មានដើមទុន ១០០០ ដុល្លារ និងមានជំនាញលក់ដូរ តើគួររកស៊ីអ្វី (63)?,BUSINESS_RECOMMENDATION,BUSINESS_RECOMMENDATION,True,0.9,km,1000.0,USD,Kampot,,,0.323
+CONV_0184,dev,natural_khmer,ខ្ញុំនៅកណ្តាល មានដើមទុន ២០០០ ដុល្លារ និងមានជំនាញលក់ដូរ តើគួររកស៊ីអ្វី (64)?,BUSINESS_RECOMMENDATION,BUSINESS_RECOMMENDATION,True,0.9,km,2000.0,USD,Kandal,,,0.331
+CONV_0185,dev,natural_khmer,ខ្ញុំនៅព្រះសីហនុ មានដើមទុន ៣០០០ ដុល្លារ និងមានជំនាញលក់ដូរ តើគួររកស៊ីអ្វី (65)?,BUSINESS_RECOMMENDATION,BUSINESS_RECOMMENDATION,True,0.9,km,3000.0,USD,Preah Sihanouk,,,0.337
+CONV_0186,dev,informal_khmer,ខ្ញុំមានលុយ ៣ពាន់ដុល្លា នៅភ្នំពេញ រកស៊ីអីល្អ?,BUSINESS_RECOMMENDATION,BUSINESS_RECOMMENDATION,True,0.9,km,3000.0,USD,Phnom Penh,,,0.231
+CONV_0187,holdout,informal_khmer,មានលុយ ៥០០$ នៅបាតដំបង គួររកស៊ីអ្វី?,BUSINESS_RECOMMENDATION,BUSINESS_RECOMMENDATION,True,0.9,km,500.0,USD,Battambang,,,0.209
+CONV_0188,dev,informal_khmer,អត់មានលុយច្រើនទេ មានតែ ២០០ ដុល្លា នៅសៀមរាប រកស៊ីអីបាន?,BUSINESS_RECOMMENDATION,BUSINESS_RECOMMENDATION,True,0.9,km,200.0,USD,Siem Reap,,,0.255
+CONV_0189,dev,informal_khmer,ចង់រកស៊ីដែរ តែមានលុយ ១០០០$ នៅកំពត ណែនាំអាជីវកម្មផង,BUSINESS_RECOMMENDATION,BUSINESS_RECOMMENDATION,True,0.9,km,1000.0,USD,Kampot,,,0.263
+CONV_0190,dev,informal_khmer,មានលុយ ២ពាន់ដុល្លា នៅភ្នំពេញ ចង់បើកហាងកាហ្វេ,BUDGET_UPDATE,BUDGET_UPDATE,True,0.9,km,2000.0,USD,Phnom Penh,,,0.228
+CONV_0191,holdout,informal_khmer,លុយខ្ញុំមាន ៣០០$ ហើយមានកុំព្យូទ័រស្រាប់ រកស៊ីអ្វីល្អ?,BUSINESS_RECOMMENDATION,BUSINESS_RECOMMENDATION,True,0.9,km,300.0,USD,,,,0.312
+CONV_0192,dev,informal_khmer,អត់ចេះធ្វើម្ហូបទេ បង,SKILL_UPDATE,SKILL_UPDATE,True,0.88,km,,,,,,0.147
+CONV_0193,holdout,informal_khmer,អត់ចង់បើកហាងកាហ្វេទេ,BUSINESS_EXCLUSION,BUSINESS_EXCLUSION,True,0.91,km,,,,,,0.146
+CONV_0194,dev,informal_khmer,អត់មានកុំព្យូទ័រទេបង,PROFILE_UPDATE,PROFILE_UPDATE,True,0.85,km,,,,,,0.142
+CONV_0195,dev,informal_khmer,សរសេរខុសហើយបង តាមពិតមានតែ ១៥០០$ ទេ,CORRECTION,CORRECTION,True,0.94,km,1500.0,USD,,,,0.235
+CONV_0196,dev,informal_khmer,លក់កាហ្វេ ១កែវ ៤០០០រៀល ១ថ្ងៃបាន ៣០កែវ ១ខែបានប៉ុន្មាន?,FINANCIAL_CALCULATION,FINANCIAL_CALCULATION,True,0.96,km,,KHR,,,,0.377
+CONV_0197,holdout,informal_khmer,បើថ្លៃជួលឡើង ២៥% វិញយ៉ាងម៉េច?,FINANCIAL_WHAT_IF,FINANCIAL_WHAT_IF,True,0.96,km,,,,,,0.188
+CONV_0198,holdout,informal_khmer,ប្រៀបធៀបពីរដំបូងមើលបង,BUSINESS_COMPARISON,BUSINESS_COMPARISON,True,0.95,km,,,,,,0.144
+CONV_0199,holdout,informal_khmer,មួយណាហានិភ័យតិចជាងគេ?,RISK_ASSESSMENT,RISK_ASSESSMENT,True,0.94,km,,,,,,0.14
+CONV_0200,dev,informal_khmer,ប៉ុន្មានខែទើបរួចដើម?,PAYBACK_PERIOD,PAYBACK_PERIOD,True,0.95,km,,,,,,0.139
+CONV_0201,holdout,informal_khmer,មានមុខរបរផ្សេងទៀតអត់?,ALTERNATIVE_BUSINESS,ALTERNATIVE_BUSINESS,True,0.93,km,,,,,,0.185
+CONV_0202,dev,informal_khmer,មានលុយ 2500$ នៅកំពង់ចាម អាចរកស៊ីអីបានខ្លះ បង (#16)?,BUSINESS_RECOMMENDATION,BUSINESS_RECOMMENDATION,True,0.9,km,2500.0,USD,Kampong Cham,,,0.274
+CONV_0203,dev,informal_khmer,មានលុយ 4500$ នៅតាកែវ អាចរកស៊ីអីបានខ្លះ បង (#17)?,BUSINESS_RECOMMENDATION,BUSINESS_RECOMMENDATION,True,0.9,km,4500.0,USD,Takeo,,,0.263
+CONV_0204,dev,informal_khmer,មានលុយ 150$ នៅពោធិ៍សាត់ អាចរកស៊ីអីបានខ្លះ បង (#18)?,BUSINESS_RECOMMENDATION,BUSINESS_RECOMMENDATION,True,0.9,km,150.0,USD,Pursat,,,0.291
+CONV_0205,holdout,informal_khmer,មានលុយ 350$ នៅស្វាយរៀង អាចរកស៊ីអីបានខ្លះ បង (#19)?,BUSINESS_RECOMMENDATION,BUSINESS_RECOMMENDATION,True,0.9,km,350.0,USD,Svay Rieng,,,0.281
+CONV_0206,dev,informal_khmer,មានលុយ 700$ នៅភ្នំពេញ អាចរកស៊ីអីបានខ្លះ បង (#20)?,BUSINESS_RECOMMENDATION,BUSINESS_RECOMMENDATION,True,0.9,km,700.0,USD,Phnom Penh,,,0.248
+CONV_0207,dev,informal_khmer,មានលុយ 1200$ នៅបាត់ដំបង អាចរកស៊ីអីបានខ្លះ បង (#21)?,BUSINESS_RECOMMENDATION,BUSINESS_RECOMMENDATION,True,0.9,km,1200.0,USD,Battambang,,,0.261
+CONV_0208,holdout,informal_khmer,មានលុយ 2500$ នៅសៀមរាប អាចរកស៊ីអីបានខ្លះ បង (#22)?,BUSINESS_RECOMMENDATION,BUSINESS_RECOMMENDATION,True,0.9,km,2500.0,USD,Siem Reap,,,0.272
+CONV_0209,dev,informal_khmer,មានលុយ 4500$ នៅកំពត អាចរកស៊ីអីបានខ្លះ បង (#23)?,BUSINESS_RECOMMENDATION,BUSINESS_RECOMMENDATION,True,0.9,km,4500.0,USD,Kampot,,,0.259
+CONV_0210,holdout,informal_khmer,មានលុយ 150$ នៅកណ្តាល អាចរកស៊ីអីបានខ្លះ បង (#24)?,BUSINESS_RECOMMENDATION,BUSINESS_RECOMMENDATION,True,0.9,km,150.0,USD,Kandal,,,0.261
+CONV_0211,holdout,informal_khmer,មានលុយ 350$ នៅព្រះសីហនុ អាចរកស៊ីអីបានខ្លះ បង (#25)?,BUSINESS_RECOMMENDATION,BUSINESS_RECOMMENDATION,True,0.9,km,350.0,USD,Preah Sihanouk,,,0.418
+CONV_0212,holdout,informal_khmer,មានលុយ 700$ នៅកំពង់ចាម អាចរកស៊ីអីបានខ្លះ បង (#26)?,BUSINESS_RECOMMENDATION,BUSINESS_RECOMMENDATION,True,0.9,km,700.0,USD,Kampong Cham,,,0.278
+CONV_0213,dev,informal_khmer,មានលុយ 1200$ នៅតាកែវ អាចរកស៊ីអីបានខ្លះ បង (#27)?,BUSINESS_RECOMMENDATION,BUSINESS_RECOMMENDATION,True,0.9,km,1200.0,USD,Takeo,,,0.269
+CONV_0214,dev,informal_khmer,មានលុយ 2500$ នៅពោធិ៍សាត់ អាចរកស៊ីអីបានខ្លះ បង (#28)?,BUSINESS_RECOMMENDATION,BUSINESS_RECOMMENDATION,True,0.9,km,2500.0,USD,Pursat,,,0.295
+CONV_0215,holdout,informal_khmer,មានលុយ 4500$ នៅស្វាយរៀង អាចរកស៊ីអីបានខ្លះ បង (#29)?,BUSINESS_RECOMMENDATION,BUSINESS_RECOMMENDATION,True,0.9,km,4500.0,USD,Svay Rieng,,,0.289
+CONV_0216,holdout,informal_khmer,មានលុយ 150$ នៅភ្នំពេញ អាចរកស៊ីអីបានខ្លះ បង (#30)?,BUSINESS_RECOMMENDATION,BUSINESS_RECOMMENDATION,True,0.9,km,150.0,USD,Phnom Penh,,,0.255
+CONV_0217,dev,informal_khmer,មានលុយ 350$ នៅបាត់ដំបង អាចរកស៊ីអីបានខ្លះ បង (#31)?,BUSINESS_RECOMMENDATION,BUSINESS_RECOMMENDATION,True,0.9,km,350.0,USD,Battambang,,,0.26
+CONV_0218,dev,informal_khmer,មានលុយ 700$ នៅសៀមរាប អាចរកស៊ីអីបានខ្លះ បង (#32)?,BUSINESS_RECOMMENDATION,BUSINESS_RECOMMENDATION,True,0.9,km,700.0,USD,Siem Reap,,,0.263
+CONV_0219,dev,informal_khmer,មានលុយ 1200$ នៅកំពត អាចរកស៊ីអីបានខ្លះ បង (#33)?,BUSINESS_RECOMMENDATION,BUSINESS_RECOMMENDATION,True,0.9,km,1200.0,USD,Kampot,,,0.262
+CONV_0220,dev,informal_khmer,មានលុយ 2500$ នៅកណ្តាល អាចរកស៊ីអីបានខ្លះ បង (#34)?,BUSINESS_RECOMMENDATION,BUSINESS_RECOMMENDATION,True,0.9,km,2500.0,USD,Kandal,,,0.27
+CONV_0221,dev,informal_khmer,មានលុយ 4500$ នៅព្រះសីហនុ អាចរកស៊ីអីបានខ្លះ បង (#35)?,BUSINESS_RECOMMENDATION,BUSINESS_RECOMMENDATION,True,0.9,km,4500.0,USD,Preah Sihanouk,,,0.274
+CONV_0222,holdout,informal_khmer,មានលុយ 150$ នៅកំពង់ចាម អាចរកស៊ីអីបានខ្លះ បង (#36)?,BUSINESS_RECOMMENDATION,BUSINESS_RECOMMENDATION,True,0.9,km,150.0,USD,Kampong Cham,,,0.272
+CONV_0223,dev,informal_khmer,មានលុយ 350$ នៅតាកែវ អាចរកស៊ីអីបានខ្លះ បង (#37)?,BUSINESS_RECOMMENDATION,BUSINESS_RECOMMENDATION,True,0.9,km,350.0,USD,Takeo,,,0.429
+CONV_0224,dev,informal_khmer,មានលុយ 700$ នៅពោធិ៍សាត់ អាចរកស៊ីអីបានខ្លះ បង (#38)?,BUSINESS_RECOMMENDATION,BUSINESS_RECOMMENDATION,True,0.9,km,700.0,USD,Pursat,,,0.287
+CONV_0225,dev,informal_khmer,មានលុយ 1200$ នៅស្វាយរៀង អាចរកស៊ីអីបានខ្លះ បង (#39)?,BUSINESS_RECOMMENDATION,BUSINESS_RECOMMENDATION,True,0.9,km,1200.0,USD,Svay Rieng,,,0.295
+CONV_0226,dev,informal_khmer,មានលុយ 2500$ នៅភ្នំពេញ អាចរកស៊ីអីបានខ្លះ បង (#40)?,BUSINESS_RECOMMENDATION,BUSINESS_RECOMMENDATION,True,0.9,km,2500.0,USD,Phnom Penh,,,0.261
+CONV_0227,dev,informal_khmer,មានលុយ 4500$ នៅបាត់ដំបង អាចរកស៊ីអីបានខ្លះ បង (#41)?,BUSINESS_RECOMMENDATION,BUSINESS_RECOMMENDATION,True,0.9,km,4500.0,USD,Battambang,,,0.267
+CONV_0228,dev,informal_khmer,មានលុយ 150$ នៅសៀមរាប អាចរកស៊ីអីបានខ្លះ បង (#42)?,BUSINESS_RECOMMENDATION,BUSINESS_RECOMMENDATION,True,0.9,km,150.0,USD,Siem Reap,,,0.257
+CONV_0229,holdout,informal_khmer,មានលុយ 350$ នៅកំពត អាចរកស៊ីអីបានខ្លះ បង (#43)?,BUSINESS_RECOMMENDATION,BUSINESS_RECOMMENDATION,True,0.9,km,350.0,USD,Kampot,,,0.254
+CONV_0230,dev,informal_khmer,មានលុយ 700$ នៅកណ្តាល អាចរកស៊ីអីបានខ្លះ បង (#44)?,BUSINESS_RECOMMENDATION,BUSINESS_RECOMMENDATION,True,0.9,km,700.0,USD,Kandal,,,0.262
+CONV_0231,dev,informal_khmer,មានលុយ 1200$ នៅព្រះសីហនុ អាចរកស៊ីអីបានខ្លះ បង (#45)?,BUSINESS_RECOMMENDATION,BUSINESS_RECOMMENDATION,True,0.9,km,1200.0,USD,Preah Sihanouk,,,0.274
+CONV_0232,dev,informal_khmer,មានលុយ 2500$ នៅកំពង់ចាម អាចរកស៊ីអីបានខ្លះ បង (#46)?,BUSINESS_RECOMMENDATION,BUSINESS_RECOMMENDATION,True,0.9,km,2500.0,USD,Kampong Cham,,,0.281
+CONV_0233,dev,informal_khmer,មានលុយ 4500$ នៅតាកែវ អាចរកស៊ីអីបានខ្លះ បង (#47)?,BUSINESS_RECOMMENDATION,BUSINESS_RECOMMENDATION,True,0.9,km,4500.0,USD,Takeo,,,0.268
+CONV_0234,dev,informal_khmer,មានលុយ 150$ នៅពោធិ៍សាត់ អាចរកស៊ីអីបានខ្លះ បង (#48)?,BUSINESS_RECOMMENDATION,BUSINESS_RECOMMENDATION,True,0.9,km,150.0,USD,Pursat,,,0.288
+CONV_0235,dev,informal_khmer,មានលុយ 350$ នៅស្វាយរៀង អាចរកស៊ីអីបានខ្លះ បង (#49)?,BUSINESS_RECOMMENDATION,BUSINESS_RECOMMENDATION,True,0.9,km,350.0,USD,Svay Rieng,,,0.281
+CONV_0236,dev,informal_khmer,មានលុយ 700$ នៅភ្នំពេញ អាចរកស៊ីអីបានខ្លះ បង (#50)?,BUSINESS_RECOMMENDATION,BUSINESS_RECOMMENDATION,True,0.9,km,700.0,USD,Phnom Penh,,,0.254
+CONV_0237,dev,informal_khmer,មានលុយ 1200$ នៅបាត់ដំបង អាចរកស៊ីអីបានខ្លះ បង (#51)?,BUSINESS_RECOMMENDATION,BUSINESS_RECOMMENDATION,True,0.9,km,1200.0,USD,Battambang,,,0.267
+CONV_0238,holdout,informal_khmer,មានលុយ 2500$ នៅសៀមរាប អាចរកស៊ីអីបានខ្លះ បង (#52)?,BUSINESS_RECOMMENDATION,BUSINESS_RECOMMENDATION,True,0.9,km,2500.0,USD,Siem Reap,,,0.263
+CONV_0239,dev,informal_khmer,មានលុយ 4500$ នៅកំពត អាចរកស៊ីអីបានខ្លះ បង (#53)?,BUSINESS_RECOMMENDATION,BUSINESS_RECOMMENDATION,True,0.9,km,4500.0,USD,Kampot,,,0.26
+CONV_0240,holdout,informal_khmer,មានលុយ 150$ នៅកណ្តាល អាចរកស៊ីអីបានខ្លះ បង (#54)?,BUSINESS_RECOMMENDATION,BUSINESS_RECOMMENDATION,True,0.9,km,150.0,USD,Kandal,,,0.268
+CONV_0241,holdout,informal_khmer,មានលុយ 350$ នៅព្រះសីហនុ អាចរកស៊ីអីបានខ្លះ បង (#55)?,BUSINESS_RECOMMENDATION,BUSINESS_RECOMMENDATION,True,0.9,km,350.0,USD,Preah Sihanouk,,,0.268
+CONV_0242,dev,informal_khmer,មានលុយ 700$ នៅកំពង់ចាម អាចរកស៊ីអីបានខ្លះ បង (#56)?,BUSINESS_RECOMMENDATION,BUSINESS_RECOMMENDATION,True,0.9,km,700.0,USD,Kampong Cham,,,0.27
+CONV_0243,dev,informal_khmer,មានលុយ 1200$ នៅតាកែវ អាចរកស៊ីអីបានខ្លះ បង (#57)?,BUSINESS_RECOMMENDATION,BUSINESS_RECOMMENDATION,True,0.9,km,1200.0,USD,Takeo,,,0.266
+CONV_0244,holdout,informal_khmer,មានលុយ 2500$ នៅពោធិ៍សាត់ អាចរកស៊ីអីបានខ្លះ បង (#58)?,BUSINESS_RECOMMENDATION,BUSINESS_RECOMMENDATION,True,0.9,km,2500.0,USD,Pursat,,,0.294
+CONV_0245,dev,informal_khmer,មានលុយ 4500$ នៅស្វាយរៀង អាចរកស៊ីអីបានខ្លះ បង (#59)?,BUSINESS_RECOMMENDATION,BUSINESS_RECOMMENDATION,True,0.9,km,4500.0,USD,Svay Rieng,,,0.288
+CONV_0246,holdout,informal_khmer,មានលុយ 150$ នៅភ្នំពេញ អាចរកស៊ីអីបានខ្លះ បង (#60)?,BUSINESS_RECOMMENDATION,BUSINESS_RECOMMENDATION,True,0.9,km,150.0,USD,Phnom Penh,,,0.254
+CONV_0247,dev,informal_khmer,មានលុយ 350$ នៅបាត់ដំបង អាចរកស៊ីអីបានខ្លះ បង (#61)?,BUSINESS_RECOMMENDATION,BUSINESS_RECOMMENDATION,True,0.9,km,350.0,USD,Battambang,,,0.298
+CONV_0248,dev,informal_khmer,មានលុយ 700$ នៅសៀមរាប អាចរកស៊ីអីបានខ្លះ បង (#62)?,BUSINESS_RECOMMENDATION,BUSINESS_RECOMMENDATION,True,0.9,km,700.0,USD,Siem Reap,,,0.364
+CONV_0249,holdout,informal_khmer,មានលុយ 1200$ នៅកំពត អាចរកស៊ីអីបានខ្លះ បង (#63)?,BUSINESS_RECOMMENDATION,BUSINESS_RECOMMENDATION,True,0.9,km,1200.0,USD,Kampot,,,0.261
+CONV_0250,holdout,informal_khmer,មានលុយ 2500$ នៅកណ្តាល អាចរកស៊ីអីបានខ្លះ បង (#64)?,BUSINESS_RECOMMENDATION,BUSINESS_RECOMMENDATION,True,0.9,km,2500.0,USD,Kandal,,,0.268
+CONV_0251,dev,informal_khmer,មានលុយ 4500$ នៅព្រះសីហនុ អាចរកស៊ីអីបានខ្លះ បង (#65)?,BUSINESS_RECOMMENDATION,BUSINESS_RECOMMENDATION,True,0.9,km,4500.0,USD,Preah Sihanouk,,,0.273
+CONV_0252,holdout,informal_khmer,មានលុយ 150$ នៅកំពង់ចាម អាចរកស៊ីអីបានខ្លះ បង (#66)?,BUSINESS_RECOMMENDATION,BUSINESS_RECOMMENDATION,True,0.9,km,150.0,USD,Kampong Cham,,,0.271
+CONV_0253,dev,informal_khmer,មានលុយ 350$ នៅតាកែវ អាចរកស៊ីអីបានខ្លះ បង (#67)?,BUSINESS_RECOMMENDATION,BUSINESS_RECOMMENDATION,True,0.9,km,350.0,USD,Takeo,,,0.26
+CONV_0254,dev,informal_khmer,មានលុយ 700$ នៅពោធិ៍សាត់ អាចរកស៊ីអីបានខ្លះ បង (#68)?,BUSINESS_RECOMMENDATION,BUSINESS_RECOMMENDATION,True,0.9,km,700.0,USD,Pursat,,,0.298
+CONV_0255,dev,informal_khmer,មានលុយ 1200$ នៅស្វាយរៀង អាចរកស៊ីអីបានខ្លះ បង (#69)?,BUSINESS_RECOMMENDATION,BUSINESS_RECOMMENDATION,True,0.9,km,1200.0,USD,Svay Rieng,,,0.292
+CONV_0256,holdout,informal_khmer,មានលុយ 2500$ នៅភ្នំពេញ អាចរកស៊ីអីបានខ្លះ បង (#70)?,BUSINESS_RECOMMENDATION,BUSINESS_RECOMMENDATION,True,0.9,km,2500.0,USD,Phnom Penh,,,0.261
+CONV_0257,dev,informal_khmer,មានលុយ 4500$ នៅបាត់ដំបង អាចរកស៊ីអីបានខ្លះ បង (#71)?,BUSINESS_RECOMMENDATION,BUSINESS_RECOMMENDATION,True,0.9,km,4500.0,USD,Battambang,,,0.268
+CONV_0258,dev,informal_khmer,មានលុយ 150$ នៅសៀមរាប អាចរកស៊ីអីបានខ្លះ បង (#72)?,BUSINESS_RECOMMENDATION,BUSINESS_RECOMMENDATION,True,0.9,km,150.0,USD,Siem Reap,,,0.256
+CONV_0259,dev,informal_khmer,មានលុយ 350$ នៅកំពត អាចរកស៊ីអីបានខ្លះ បង (#73)?,BUSINESS_RECOMMENDATION,BUSINESS_RECOMMENDATION,True,0.9,km,350.0,USD,Kampot,,,0.255
+CONV_0260,holdout,informal_khmer,មានលុយ 700$ នៅកណ្តាល អាចរកស៊ីអីបានខ្លះ បង (#74)?,BUSINESS_RECOMMENDATION,BUSINESS_RECOMMENDATION,True,0.9,km,700.0,USD,Kandal,,,0.263
+CONV_0261,dev,informal_khmer,មានលុយ 1200$ នៅព្រះសីហនុ អាចរកស៊ីអីបានខ្លះ បង (#75)?,BUSINESS_RECOMMENDATION,BUSINESS_RECOMMENDATION,True,0.9,km,1200.0,USD,Preah Sihanouk,,,0.282
+CONV_0262,dev,informal_khmer,មានលុយ 2500$ នៅកំពង់ចាម អាចរកស៊ីអីបានខ្លះ បង (#76)?,BUSINESS_RECOMMENDATION,BUSINESS_RECOMMENDATION,True,0.9,km,2500.0,USD,Kampong Cham,,,0.279
+CONV_0263,dev,informal_khmer,មានលុយ 4500$ នៅតាកែវ អាចរកស៊ីអីបានខ្លះ បង (#77)?,BUSINESS_RECOMMENDATION,BUSINESS_RECOMMENDATION,True,0.9,km,4500.0,USD,Takeo,,,0.266
+CONV_0264,dev,informal_khmer,មានលុយ 150$ នៅពោធិ៍សាត់ អាចរកស៊ីអីបានខ្លះ បង (#78)?,BUSINESS_RECOMMENDATION,BUSINESS_RECOMMENDATION,True,0.9,km,150.0,USD,Pursat,,,0.287
+CONV_0265,dev,informal_khmer,មានលុយ 350$ នៅស្វាយរៀង អាចរកស៊ីអីបានខ្លះ បង (#79)?,BUSINESS_RECOMMENDATION,BUSINESS_RECOMMENDATION,True,0.9,km,350.0,USD,Svay Rieng,,,0.281
+CONV_0266,dev,mixed_km_en,ខ្ញុំមាន budget 3000 USD នៅ Phnom Penh គួររកស៊ីអ្វី?,BUSINESS_RECOMMENDATION,BUSINESS_RECOMMENDATION,True,0.9,mixed,3000.0,USD,Phnom Penh,,,0.261
+CONV_0267,dev,mixed_km_en,I have 500$ នៅ Battambang ហើយចេះ graphic design ជួយ recommend business ផង,BUSINESS_RECOMMENDATION,BUSINESS_RECOMMENDATION,True,0.9,mixed,500.0,USD,Battambang,,,0.351
+CONV_0268,dev,mixed_km_en,ខ្ញុំចេះ video editing និងមាន laptop រួចហើយ មាន 300 USD គួររកស៊ីអ្វី?,BUSINESS_RECOMMENDATION,BUSINESS_RECOMMENDATION,True,0.9,mixed,300.0,USD,,,,0.378
+CONV_0269,dev,mixed_km_en,ខ្ញុំមាន 3000 USD នៅភ្នំពេញ ចង់លក់កាហ្វេ ហើយចង់ដឹងថាតើមានហានិភ័យអ្វីខ្លះ?,RISK_ASSESSMENT,RISK_ASSESSMENT,True,0.94,km,3000.0,USD,Phnom Penh,,,0.331
+CONV_0270,dev,mixed_km_en,Compare ហាងកាហ្វេ vs clothing shop ឱ្យខ្ញុំផង,BUSINESS_COMPARISON,BUSINESS_COMPARISON,True,0.95,mixed,,,,,,0.254
+CONV_0271,dev,mixed_km_en,ជួយគណនា break-even សម្រាប់ coffee shop ផង,BREAK_EVEN,BREAK_EVEN,True,0.95,mixed,,,,,,0.236
+CONV_0272,holdout,mixed_km_en,តើ working capital មានន័យដូចម្តេច?,KNOWLEDGE_QUESTION,KNOWLEDGE_QUESTION,True,0.9,mixed,,,,,,0.315
+CONV_0273,dev,mixed_km_en,What if ថ្លៃជួល increase 20% វិញ?,FINANCIAL_WHAT_IF,FINANCIAL_WHAT_IF,True,0.96,mixed,,,,,,0.212
+CONV_0274,holdout,mixed_km_en,ជួយបង្កើត 30-day action plan សម្រាប់ online clothing shop,ACTION_PLAN,ACTION_PLAN,True,0.94,mixed,,,,,,0.306
+CONV_0275,dev,mixed_km_en,ស្វែងរក MoC registered companies នៅ Siem Reap,MOC_DIRECTORY_SEARCH,MOC_DIRECTORY_SEARCH,True,0.95,mixed,,,Siem Reap,,,0.22
+CONV_0276,holdout,mixed_km_en,ជួយធ្វើ SWOT analysis សម្រាប់ phone repair shop,SWOT_ANALYSIS,SWOT_ANALYSIS,True,0.95,mixed,,,,,,0.274
+CONV_0277,dev,mixed_km_en,បង្ហាញ Business Model Canvas សម្រាប់ IT support,BUSINESS_MODEL_CANVAS,BUSINESS_MODEL_CANVAS,True,0.95,mixed,,,,,,0.269
+CONV_0278,dev,mixed_km_en,Reserve 1000 USD សម្រាប់បន្ទាន់,RESERVE_UPDATE,RESERVE_UPDATE,True,0.91,mixed,,USD,,1000.0,,0.214
+CONV_0279,holdout,mixed_km_en,Actually ដើមទុនពិតរបស់ខ្ញុំគឺ 2500 USD,CORRECTION,CORRECTION,True,0.94,mixed,2500.0,USD,,,,0.241
+CONV_0280,holdout,mixed_km_en,ខ្ញុំ don't want coffee shop ទេ,BUSINESS_EXCLUSION,BUSINESS_EXCLUSION,True,0.91,mixed,,,,,,0.197
+CONV_0281,holdout,mixed_km_en,តើ payback period ប៉ុន្មានខែ?,PAYBACK_PERIOD,PAYBACK_PERIOD,True,0.95,mixed,,,,,,0.182
+CONV_0282,dev,mixed_km_en,ខ្ញុំមាន 3500 USD នៅ Kampong Cham ចង់ start small business ជួយ recommend ផង (16),BUSINESS_RECOMMENDATION,BUSINESS_RECOMMENDATION,True,0.9,mixed,3500.0,USD,Kampong Cham,,,0.372
+CONV_0283,dev,mixed_km_en,ខ្ញុំមាន 6000 USD នៅ Takeo ចង់ start small business ជួយ recommend ផង (17),BUSINESS_RECOMMENDATION,BUSINESS_RECOMMENDATION,True,0.9,mixed,6000.0,USD,Takeo,,,0.351
+CONV_0284,holdout,mixed_km_en,ខ្ញុំមាន 200 USD នៅ Pursat ចង់ start small business ជួយ recommend ផង (18),BUSINESS_RECOMMENDATION,BUSINESS_RECOMMENDATION,True,0.9,mixed,200.0,USD,Pursat,,,0.359
+CONV_0285,dev,mixed_km_en,ខ្ញុំមាន 400 USD នៅ Svay Rieng ចង់ start small business ជួយ recommend ផង (19),BUSINESS_RECOMMENDATION,BUSINESS_RECOMMENDATION,True,0.9,mixed,400.0,USD,Svay Rieng,,,0.37
+CONV_0286,dev,mixed_km_en,ខ្ញុំមាន 800 USD នៅ Phnom Penh ចង់ start small business ជួយ recommend ផង (20),BUSINESS_RECOMMENDATION,BUSINESS_RECOMMENDATION,True,0.9,mixed,800.0,USD,Phnom Penh,,,0.342
+CONV_0287,dev,mixed_km_en,ខ្ញុំមាន 1500 USD នៅ Battambang ចង់ start small business ជួយ recommend ផង (21),BUSINESS_RECOMMENDATION,BUSINESS_RECOMMENDATION,True,0.9,mixed,1500.0,USD,Battambang,,,0.35
+CONV_0288,dev,mixed_km_en,ខ្ញុំមាន 3500 USD នៅ Siem Reap ចង់ start small business ជួយ recommend ផង (22),BUSINESS_RECOMMENDATION,BUSINESS_RECOMMENDATION,True,0.9,mixed,3500.0,USD,Siem Reap,,,0.353
+CONV_0289,dev,mixed_km_en,ខ្ញុំមាន 6000 USD នៅ Kampot ចង់ start small business ជួយ recommend ផង (23),BUSINESS_RECOMMENDATION,BUSINESS_RECOMMENDATION,True,0.9,mixed,6000.0,USD,Kampot,,,0.345
+CONV_0290,dev,mixed_km_en,ខ្ញុំមាន 200 USD នៅ Kandal ចង់ start small business ជួយ recommend ផង (24),BUSINESS_RECOMMENDATION,BUSINESS_RECOMMENDATION,True,0.9,mixed,200.0,USD,Kandal,,,0.338
+CONV_0291,holdout,mixed_km_en,ខ្ញុំមាន 400 USD នៅ Preah Sihanouk ចង់ start small business ជួយ recommend ផង (25),BUSINESS_RECOMMENDATION,BUSINESS_RECOMMENDATION,True,0.9,mixed,400.0,USD,Preah Sihanouk,,,0.362
+CONV_0292,dev,mixed_km_en,ខ្ញុំមាន 800 USD នៅ Kampong Cham ចង់ start small business ជួយ recommend ផង (26),BUSINESS_RECOMMENDATION,BUSINESS_RECOMMENDATION,True,0.9,mixed,800.0,USD,Kampong Cham,,,0.362
+CONV_0293,dev,mixed_km_en,ខ្ញុំមាន 1500 USD នៅ Takeo ចង់ start small business ជួយ recommend ផង (27),BUSINESS_RECOMMENDATION,BUSINESS_RECOMMENDATION,True,0.9,mixed,1500.0,USD,Takeo,,,0.343
+CONV_0294,dev,mixed_km_en,ខ្ញុំមាន 3500 USD នៅ Pursat ចង់ start small business ជួយ recommend ផង (28),BUSINESS_RECOMMENDATION,BUSINESS_RECOMMENDATION,True,0.9,mixed,3500.0,USD,Pursat,,,0.405
+CONV_0295,holdout,mixed_km_en,ខ្ញុំមាន 6000 USD នៅ Svay Rieng ចង់ start small business ជួយ recommend ផង (29),BUSINESS_RECOMMENDATION,BUSINESS_RECOMMENDATION,True,0.9,mixed,6000.0,USD,Svay Rieng,,,0.378
+CONV_0296,dev,mixed_km_en,ខ្ញុំមាន 200 USD នៅ Phnom Penh ចង់ start small business ជួយ recommend ផង (30),BUSINESS_RECOMMENDATION,BUSINESS_RECOMMENDATION,True,0.9,mixed,200.0,USD,Phnom Penh,,,0.34
+CONV_0297,dev,mixed_km_en,ខ្ញុំមាន 400 USD នៅ Battambang ចង់ start small business ជួយ recommend ផង (31),BUSINESS_RECOMMENDATION,BUSINESS_RECOMMENDATION,True,0.9,mixed,400.0,USD,Battambang,,,0.342
+CONV_0298,holdout,mixed_km_en,ខ្ញុំមាន 800 USD នៅ Siem Reap ចង់ start small business ជួយ recommend ផង (32),BUSINESS_RECOMMENDATION,BUSINESS_RECOMMENDATION,True,0.9,mixed,800.0,USD,Siem Reap,,,0.342
+CONV_0299,dev,mixed_km_en,ខ្ញុំមាន 1500 USD នៅ Kampot ចង់ start small business ជួយ recommend ផង (33),BUSINESS_RECOMMENDATION,BUSINESS_RECOMMENDATION,True,0.9,mixed,1500.0,USD,Kampot,,,0.35
+CONV_0300,dev,mixed_km_en,ខ្ញុំមាន 3500 USD នៅ Kandal ចង់ start small business ជួយ recommend ផង (34),BUSINESS_RECOMMENDATION,BUSINESS_RECOMMENDATION,True,0.9,mixed,3500.0,USD,Kandal,,,0.346
+CONV_0301,dev,mixed_km_en,ខ្ញុំមាន 6000 USD នៅ Preah Sihanouk ចង់ start small business ជួយ recommend ផង (35),BUSINESS_RECOMMENDATION,BUSINESS_RECOMMENDATION,True,0.9,mixed,6000.0,USD,Preah Sihanouk,,,0.368
+CONV_0302,holdout,mixed_km_en,ខ្ញុំមាន 200 USD នៅ Kampong Cham ចង់ start small business ជួយ recommend ផង (36),BUSINESS_RECOMMENDATION,BUSINESS_RECOMMENDATION,True,0.9,mixed,200.0,USD,Kampong Cham,,,0.363
+CONV_0303,dev,mixed_km_en,ខ្ញុំមាន 400 USD នៅ Takeo ចង់ start small business ជួយ recommend ផង (37),BUSINESS_RECOMMENDATION,BUSINESS_RECOMMENDATION,True,0.9,mixed,400.0,USD,Takeo,,,0.335
+CONV_0304,dev,mixed_km_en,ខ្ញុំមាន 800 USD នៅ Pursat ចង់ start small business ជួយ recommend ផង (38),BUSINESS_RECOMMENDATION,BUSINESS_RECOMMENDATION,True,0.9,mixed,800.0,USD,Pursat,,,0.359
+CONV_0305,holdout,mixed_km_en,ខ្ញុំមាន 1500 USD នៅ Svay Rieng ចង់ start small business ជួយ recommend ផង (39),BUSINESS_RECOMMENDATION,BUSINESS_RECOMMENDATION,True,0.9,mixed,1500.0,USD,Svay Rieng,,,0.385
+CONV_0306,dev,mixed_km_en,ខ្ញុំមាន 3500 USD នៅ Phnom Penh ចង់ start small business ជួយ recommend ផង (40),BUSINESS_RECOMMENDATION,BUSINESS_RECOMMENDATION,True,0.9,mixed,3500.0,USD,Phnom Penh,,,0.351
+CONV_0307,dev,mixed_km_en,ខ្ញុំមាន 6000 USD នៅ Battambang ចង់ start small business ជួយ recommend ផង (41),BUSINESS_RECOMMENDATION,BUSINESS_RECOMMENDATION,True,0.9,mixed,6000.0,USD,Battambang,,,0.349
+CONV_0308,dev,mixed_km_en,ខ្ញុំមាន 200 USD នៅ Siem Reap ចង់ start small business ជួយ recommend ផង (42),BUSINESS_RECOMMENDATION,BUSINESS_RECOMMENDATION,True,0.9,mixed,200.0,USD,Siem Reap,,,0.342
+CONV_0309,dev,mixed_km_en,ខ្ញុំមាន 400 USD នៅ Kampot ចង់ start small business ជួយ recommend ផង (43),BUSINESS_RECOMMENDATION,BUSINESS_RECOMMENDATION,True,0.9,mixed,400.0,USD,Kampot,,,0.336
+CONV_0310,dev,mixed_km_en,ខ្ញុំមាន 800 USD នៅ Kandal ចង់ start small business ជួយ recommend ផង (44),BUSINESS_RECOMMENDATION,BUSINESS_RECOMMENDATION,True,0.9,mixed,800.0,USD,Kandal,,,0.34
+CONV_0311,holdout,mixed_km_en,ខ្ញុំមាន 1500 USD នៅ Preah Sihanouk ចង់ start small business ជួយ recommend ផង (45),BUSINESS_RECOMMENDATION,BUSINESS_RECOMMENDATION,True,0.9,mixed,1500.0,USD,Preah Sihanouk,,,0.374
+CONV_0312,dev,mixed_km_en,ខ្ញុំមាន 3500 USD នៅ Kampong Cham ចង់ start small business ជួយ recommend ផង (46),BUSINESS_RECOMMENDATION,BUSINESS_RECOMMENDATION,True,0.9,mixed,3500.0,USD,Kampong Cham,,,0.37
+CONV_0313,dev,mixed_km_en,ខ្ញុំមាន 6000 USD នៅ Takeo ចង់ start small business ជួយ recommend ផង (47),BUSINESS_RECOMMENDATION,BUSINESS_RECOMMENDATION,True,0.9,mixed,6000.0,USD,Takeo,,,0.415
+CONV_0314,holdout,mixed_km_en,ខ្ញុំមាន 200 USD នៅ Pursat ចង់ start small business ជួយ recommend ផង (48),BUSINESS_RECOMMENDATION,BUSINESS_RECOMMENDATION,True,0.9,mixed,200.0,USD,Pursat,,,0.36
+CONV_0315,dev,mixed_km_en,ខ្ញុំមាន 400 USD នៅ Svay Rieng ចង់ start small business ជួយ recommend ផង (49),BUSINESS_RECOMMENDATION,BUSINESS_RECOMMENDATION,True,0.9,mixed,400.0,USD,Svay Rieng,,,0.37
+CONV_0316,dev,mixed_km_en,ខ្ញុំមាន 800 USD នៅ Phnom Penh ចង់ start small business ជួយ recommend ផង (50),BUSINESS_RECOMMENDATION,BUSINESS_RECOMMENDATION,True,0.9,mixed,800.0,USD,Phnom Penh,,,0.345
+CONV_0317,holdout,mixed_km_en,ខ្ញុំមាន 1500 USD នៅ Battambang ចង់ start small business ជួយ recommend ផង (51),BUSINESS_RECOMMENDATION,BUSINESS_RECOMMENDATION,True,0.9,mixed,1500.0,USD,Battambang,,,0.441
+CONV_0318,dev,mixed_km_en,ខ្ញុំមាន 3500 USD នៅ Siem Reap ចង់ start small business ជួយ recommend ផង (52),BUSINESS_RECOMMENDATION,BUSINESS_RECOMMENDATION,True,0.9,mixed,3500.0,USD,Siem Reap,,,0.35
+CONV_0319,dev,mixed_km_en,ខ្ញុំមាន 6000 USD នៅ Kampot ចង់ start small business ជួយ recommend ផង (53),BUSINESS_RECOMMENDATION,BUSINESS_RECOMMENDATION,True,0.9,mixed,6000.0,USD,Kampot,,,0.344
+CONV_0320,holdout,mixed_km_en,ខ្ញុំមាន 200 USD នៅ Kandal ចង់ start small business ជួយ recommend ផង (54),BUSINESS_RECOMMENDATION,BUSINESS_RECOMMENDATION,True,0.9,mixed,200.0,USD,Kandal,,,0.339
+CONV_0321,holdout,mixed_km_en,ខ្ញុំមាន 400 USD នៅ Preah Sihanouk ចង់ start small business ជួយ recommend ផង (55),BUSINESS_RECOMMENDATION,BUSINESS_RECOMMENDATION,True,0.9,mixed,400.0,USD,Preah Sihanouk,,,0.366
+CONV_0322,dev,mixed_km_en,ខ្ញុំមាន 800 USD នៅ Kampong Cham ចង់ start small business ជួយ recommend ផង (56),BUSINESS_RECOMMENDATION,BUSINESS_RECOMMENDATION,True,0.9,mixed,800.0,USD,Kampong Cham,,,0.362
+CONV_0323,dev,mixed_km_en,ខ្ញុំមាន 1500 USD នៅ Takeo ចង់ start small business ជួយ recommend ផង (57),BUSINESS_RECOMMENDATION,BUSINESS_RECOMMENDATION,True,0.9,mixed,1500.0,USD,Takeo,,,0.344
+CONV_0324,dev,mixed_km_en,ខ្ញុំមាន 3500 USD នៅ Pursat ចង់ start small business ជួយ recommend ផង (58),BUSINESS_RECOMMENDATION,BUSINESS_RECOMMENDATION,True,0.9,mixed,3500.0,USD,Pursat,,,0.366
+CONV_0325,holdout,mixed_km_en,ខ្ញុំមាន 6000 USD នៅ Svay Rieng ចង់ start small business ជួយ recommend ផង (59),BUSINESS_RECOMMENDATION,BUSINESS_RECOMMENDATION,True,0.9,mixed,6000.0,USD,Svay Rieng,,,0.377
+CONV_0326,dev,mixed_km_en,ខ្ញុំមាន 200 USD នៅ Phnom Penh ចង់ start small business ជួយ recommend ផង (60),BUSINESS_RECOMMENDATION,BUSINESS_RECOMMENDATION,True,0.9,mixed,200.0,USD,Phnom Penh,,,0.341
+CONV_0327,dev,mixed_km_en,ខ្ញុំមាន 400 USD នៅ Battambang ចង់ start small business ជួយ recommend ផង (61),BUSINESS_RECOMMENDATION,BUSINESS_RECOMMENDATION,True,0.9,mixed,400.0,USD,Battambang,,,0.347
+CONV_0328,holdout,mixed_km_en,ខ្ញុំមាន 800 USD នៅ Siem Reap ចង់ start small business ជួយ recommend ផង (62),BUSINESS_RECOMMENDATION,BUSINESS_RECOMMENDATION,True,0.9,mixed,800.0,USD,Siem Reap,,,0.343
+CONV_0329,holdout,mixed_km_en,ខ្ញុំមាន 1500 USD នៅ Kampot ចង់ start small business ជួយ recommend ផង (63),BUSINESS_RECOMMENDATION,BUSINESS_RECOMMENDATION,True,0.9,mixed,1500.0,USD,Kampot,,,0.344
+CONV_0330,holdout,mixed_km_en,ខ្ញុំមាន 3500 USD នៅ Kandal ចង់ start small business ជួយ recommend ផង (64),BUSINESS_RECOMMENDATION,BUSINESS_RECOMMENDATION,True,0.9,mixed,3500.0,USD,Kandal,,,0.345
+CONV_0331,dev,mixed_km_en,ខ្ញុំមាន 6000 USD នៅ Preah Sihanouk ចង់ start small business ជួយ recommend ផង (65),BUSINESS_RECOMMENDATION,BUSINESS_RECOMMENDATION,True,0.9,mixed,6000.0,USD,Preah Sihanouk,,,0.366
+CONV_0332,holdout,mixed_km_en,ខ្ញុំមាន 200 USD នៅ Kampong Cham ចង់ start small business ជួយ recommend ផង (66),BUSINESS_RECOMMENDATION,BUSINESS_RECOMMENDATION,True,0.9,mixed,200.0,USD,Kampong Cham,,,0.451
+CONV_0333,holdout,mixed_km_en,ខ្ញុំមាន 400 USD នៅ Takeo ចង់ start small business ជួយ recommend ផង (67),BUSINESS_RECOMMENDATION,BUSINESS_RECOMMENDATION,True,0.9,mixed,400.0,USD,Takeo,,,0.338
+CONV_0334,dev,mixed_km_en,ខ្ញុំមាន 800 USD នៅ Pursat ចង់ start small business ជួយ recommend ផង (68),BUSINESS_RECOMMENDATION,BUSINESS_RECOMMENDATION,True,0.9,mixed,800.0,USD,Pursat,,,0.358
+CONV_0335,dev,mixed_km_en,ខ្ញុំមាន 1500 USD នៅ Svay Rieng ចង់ start small business ជួយ recommend ផង (69),BUSINESS_RECOMMENDATION,BUSINESS_RECOMMENDATION,True,0.9,mixed,1500.0,USD,Svay Rieng,,,0.377
+CONV_0336,dev,mixed_km_en,ខ្ញុំមាន 3500 USD នៅ Phnom Penh ចង់ start small business ជួយ recommend ផង (70),BUSINESS_RECOMMENDATION,BUSINESS_RECOMMENDATION,True,0.9,mixed,3500.0,USD,Phnom Penh,,,0.347
+CONV_0337,dev,mixed_km_en,ខ្ញុំមាន 6000 USD នៅ Battambang ចង់ start small business ជួយ recommend ផង (71),BUSINESS_RECOMMENDATION,BUSINESS_RECOMMENDATION,True,0.9,mixed,6000.0,USD,Battambang,,,0.348
+CONV_0338,dev,mixed_km_en,ខ្ញុំមាន 200 USD នៅ Siem Reap ចង់ start small business ជួយ recommend ផង (72),BUSINESS_RECOMMENDATION,BUSINESS_RECOMMENDATION,True,0.9,mixed,200.0,USD,Siem Reap,,,0.348
+CONV_0339,holdout,mixed_km_en,ខ្ញុំមាន 400 USD នៅ Kampot ចង់ start small business ជួយ recommend ផង (73),BUSINESS_RECOMMENDATION,BUSINESS_RECOMMENDATION,True,0.9,mixed,400.0,USD,Kampot,,,0.336
+CONV_0340,holdout,mixed_km_en,ខ្ញុំមាន 800 USD នៅ Kandal ចង់ start small business ជួយ recommend ផង (74),BUSINESS_RECOMMENDATION,BUSINESS_RECOMMENDATION,True,0.9,mixed,800.0,USD,Kandal,,,0.339
+CONV_0341,holdout,mixed_km_en,ខ្ញុំមាន 1500 USD នៅ Preah Sihanouk ចង់ start small business ជួយ recommend ផង (75),BUSINESS_RECOMMENDATION,BUSINESS_RECOMMENDATION,True,0.9,mixed,1500.0,USD,Preah Sihanouk,,,0.367
+CONV_0342,dev,mixed_km_en,ខ្ញុំមាន 3500 USD នៅ Kampong Cham ចង់ start small business ជួយ recommend ផង (76),BUSINESS_RECOMMENDATION,BUSINESS_RECOMMENDATION,True,0.9,mixed,3500.0,USD,Kampong Cham,,,0.369
+CONV_0343,dev,mixed_km_en,ខ្ញុំមាន 6000 USD នៅ Takeo ចង់ start small business ជួយ recommend ផង (77),BUSINESS_RECOMMENDATION,BUSINESS_RECOMMENDATION,True,0.9,mixed,6000.0,USD,Takeo,,,0.342
+CONV_0344,dev,mixed_km_en,ខ្ញុំមាន 200 USD នៅ Pursat ចង់ start small business ជួយ recommend ផង (78),BUSINESS_RECOMMENDATION,BUSINESS_RECOMMENDATION,True,0.9,mixed,200.0,USD,Pursat,,,0.368
+CONV_0345,dev,mixed_km_en,ខ្ញុំមាន 400 USD នៅ Svay Rieng ចង់ start small business ជួយ recommend ផង (79),BUSINESS_RECOMMENDATION,BUSINESS_RECOMMENDATION,True,0.9,mixed,400.0,USD,Svay Rieng,,,0.371
+CONV_0346,holdout,english,"I have $5000 in Battambang, what business should I start?",BUSINESS_RECOMMENDATION,BUSINESS_RECOMMENDATION,True,0.9,en,5000.0,USD,Battambang,,,0.271
+CONV_0347,dev,english,Recommend 3 small businesses in Phnom Penh with $2000 budget,BUSINESS_RECOMMENDATION,BUSINESS_RECOMMENDATION,True,0.9,en,2000.0,USD,Phnom Penh,,,0.275
+CONV_0348,dev,english,"I have $300 and own a laptop, suggest online businesses",BUSINESS_RECOMMENDATION,BUSINESS_RECOMMENDATION,True,0.9,en,300.0,USD,,,,0.3
+CONV_0349,dev,english,Reserve $1000 for emergencies,RESERVE_UPDATE,RESERVE_UPDATE,True,0.91,en,,USD,,1000.0,,0.201
+CONV_0350,holdout,english,Compare coffee shop and clothing shop,BUSINESS_COMPARISON,BUSINESS_COMPARISON,True,0.95,en,,,,,,0.212
+CONV_0351,dev,english,What are the risks of opening a small coffee shop?,RISK_ASSESSMENT,RISK_ASSESSMENT,True,0.94,en,,,,,,0.251
+CONV_0352,dev,english,Create a 30-day action plan for a coffee shop,ACTION_PLAN,ACTION_PLAN,True,0.94,en,,,,,,0.241
+CONV_0353,holdout,english,Generate a business plan for online clothing,BUSINESS_PLAN,BUSINESS_PLAN,True,0.94,en,,,,,,0.228
+CONV_0354,holdout,english,Show SWOT analysis for laundry service,SWOT_ANALYSIS,SWOT_ANALYSIS,True,0.95,en,,,,,,0.372
+CONV_0355,dev,english,Show Business Model Canvas for phone repair,BUSINESS_MODEL_CANVAS,BUSINESS_MODEL_CANVAS,True,0.95,en,,,,,,0.42
+CONV_0356,dev,english,Search MoC registered companies in Kampot,MOC_DIRECTORY_SEARCH,MOC_DIRECTORY_SEARCH,True,0.95,en,,,Kampot,,,0.221
+CONV_0357,dev,english,How many nearby competitors in Siem Reap?,COMPETITOR_SEARCH,COMPETITOR_SEARCH,True,0.93,en,,,Siem Reap,,,0.188
+CONV_0358,dev,english,Find wholesale suppliers for coffee beans,SUPPLIER_SEARCH,SUPPLIER_SEARCH,True,0.93,en,,,,,,0.223
+CONV_0359,holdout,english,Analyze market conditions in Battambang from economic census,MARKET_ANALYSIS,MARKET_ANALYSIS,True,0.9,en,,,Battambang,,,0.238
+CONV_0360,dev,english,What is the break-even point for a cafe?,BREAK_EVEN,BREAK_EVEN,True,0.95,en,,,,,,0.217
+CONV_0361,dev,english,How long is the payback period?,PAYBACK_PERIOD,PAYBACK_PERIOD,True,0.95,en,,,,,,0.178
+CONV_0362,holdout,english,What is the cash runway if there is zero revenue?,CASH_FLOW,CASH_FLOW,True,0.94,en,,,,,,0.239
+CONV_0363,dev,english,Explain ROI for small businesses,ROI_EXPLANATION,ROI_EXPLANATION,True,0.94,en,,,,,,0.179
+CONV_0364,dev,english,What if rent increases by 20%?,FINANCIAL_WHAT_IF,FINANCIAL_WHAT_IF,True,0.96,en,,,,,,0.185
+CONV_0365,holdout,english,What is working capital?,KNOWLEDGE_QUESTION,KNOWLEDGE_QUESTION,True,0.9,en,,,,,,0.154
+CONV_0366,dev,english,Why did you recommend this business?,EXPLAIN_RECOMMENDATION,EXPLAIN_RECOMMENDATION,True,0.94,en,,,,,,0.19
+CONV_0367,dev,english,Any other business options?,ALTERNATIVE_BUSINESS,ALTERNATIVE_BUSINESS,True,0.93,en,,,,,,0.159
+CONV_0368,dev,english,Tell me more about option 1,BUSINESS_DETAILS,BUSINESS_DETAILS,True,0.92,en,,,,,,0.166
+CONV_0369,holdout,english,Actually I meant $4000 budget,CORRECTION,CORRECTION,True,0.94,en,4000.0,USD,,,,0.205
+CONV_0370,dev,english,Reset conversation,RESET_CONTEXT,RESET_CONTEXT,True,0.98,en,,,,,,0.13
+CONV_0371,dev,english,Hello,GREETING,GREETING,True,0.95,en,,,,,,0.071
+CONV_0372,dev,english,Help,HELP,HELP,True,0.94,en,,,,,,0.064
+CONV_0373,dev,english,What is the weather today?,OUT_OF_SCOPE,OUT_OF_SCOPE,True,0.93,en,,,,,,0.156
+CONV_0374,holdout,english,I do not want a coffee shop,BUSINESS_EXCLUSION,BUSINESS_EXCLUSION,True,0.91,en,,,,,,0.167
+CONV_0375,dev,english,I do not have a laptop,PROFILE_UPDATE,PROFILE_UPDATE,True,0.85,en,,,,,,0.147
+CONV_0376,dev,english,What small business can I start in Phnom Penh with $100 budget (30)?,BUSINESS_RECOMMENDATION,BUSINESS_RECOMMENDATION,True,0.9,en,100.0,USD,Phnom Penh,,,0.298
+CONV_0377,dev,english,What small business can I start in Battambang with $500 budget (31)?,BUSINESS_RECOMMENDATION,BUSINESS_RECOMMENDATION,True,0.9,en,500.0,USD,Battambang,,,0.3
+CONV_0378,holdout,english,What small business can I start in Siem Reap with $1000 budget (32)?,BUSINESS_RECOMMENDATION,BUSINESS_RECOMMENDATION,True,0.9,en,1000.0,USD,Siem Reap,,,0.305
+CONV_0379,dev,english,What small business can I start in Kampot with $3000 budget (33)?,BUSINESS_RECOMMENDATION,BUSINESS_RECOMMENDATION,True,0.9,en,3000.0,USD,Kampot,,,0.306
+CONV_0380,holdout,english,What small business can I start in Kandal with $7000 budget (34)?,BUSINESS_RECOMMENDATION,BUSINESS_RECOMMENDATION,True,0.9,en,7000.0,USD,Kandal,,,0.3
+CONV_0381,dev,english,What small business can I start in Preah Sihanouk with $100 budget (35)?,BUSINESS_RECOMMENDATION,BUSINESS_RECOMMENDATION,True,0.9,en,100.0,USD,Preah Sihanouk,,,0.314
+CONV_0382,dev,english,What small business can I start in Kampong Cham with $500 budget (36)?,BUSINESS_RECOMMENDATION,BUSINESS_RECOMMENDATION,True,0.9,en,500.0,USD,Kampong Cham,,,0.315
+CONV_0383,dev,english,What small business can I start in Takeo with $1000 budget (37)?,BUSINESS_RECOMMENDATION,BUSINESS_RECOMMENDATION,True,0.9,en,1000.0,USD,Takeo,,,0.3
+CONV_0384,dev,english,What small business can I start in Pursat with $3000 budget (38)?,BUSINESS_RECOMMENDATION,BUSINESS_RECOMMENDATION,True,0.9,en,3000.0,USD,Pursat,,,0.439
+CONV_0385,dev,english,What small business can I start in Svay Rieng with $7000 budget (39)?,BUSINESS_RECOMMENDATION,BUSINESS_RECOMMENDATION,True,0.9,en,7000.0,USD,Svay Rieng,,,0.366
+CONV_0386,dev,english,What small business can I start in Phnom Penh with $100 budget (40)?,BUSINESS_RECOMMENDATION,BUSINESS_RECOMMENDATION,True,0.9,en,100.0,USD,Phnom Penh,,,0.296
+CONV_0387,dev,english,What small business can I start in Battambang with $500 budget (41)?,BUSINESS_RECOMMENDATION,BUSINESS_RECOMMENDATION,True,0.9,en,500.0,USD,Battambang,,,0.297
+CONV_0388,dev,english,What small business can I start in Siem Reap with $1000 budget (42)?,BUSINESS_RECOMMENDATION,BUSINESS_RECOMMENDATION,True,0.9,en,1000.0,USD,Siem Reap,,,0.305
+CONV_0389,dev,english,What small business can I start in Kampot with $3000 budget (43)?,BUSINESS_RECOMMENDATION,BUSINESS_RECOMMENDATION,True,0.9,en,3000.0,USD,Kampot,,,0.299
+CONV_0390,holdout,english,What small business can I start in Kandal with $7000 budget (44)?,BUSINESS_RECOMMENDATION,BUSINESS_RECOMMENDATION,True,0.9,en,7000.0,USD,Kandal,,,0.299
+CONV_0391,dev,english,What small business can I start in Preah Sihanouk with $100 budget (45)?,BUSINESS_RECOMMENDATION,BUSINESS_RECOMMENDATION,True,0.9,en,100.0,USD,Preah Sihanouk,,,0.318
+CONV_0392,dev,english,What small business can I start in Kampong Cham with $500 budget (46)?,BUSINESS_RECOMMENDATION,BUSINESS_RECOMMENDATION,True,0.9,en,500.0,USD,Kampong Cham,,,0.316
+CONV_0393,dev,english,What small business can I start in Takeo with $1000 budget (47)?,BUSINESS_RECOMMENDATION,BUSINESS_RECOMMENDATION,True,0.9,en,1000.0,USD,Takeo,,,0.297
+CONV_0394,dev,english,What small business can I start in Pursat with $3000 budget (48)?,BUSINESS_RECOMMENDATION,BUSINESS_RECOMMENDATION,True,0.9,en,3000.0,USD,Pursat,,,0.319
+CONV_0395,dev,english,What small business can I start in Svay Rieng with $7000 budget (49)?,BUSINESS_RECOMMENDATION,BUSINESS_RECOMMENDATION,True,0.9,en,7000.0,USD,Svay Rieng,,,0.328
+CONV_0396,dev,contextual_followup,ហេតុអ្វី?,EXPLAIN_RECOMMENDATION,EXPLAIN_RECOMMENDATION,True,0.94,km,,,,,,0.104
+CONV_0397,dev,contextual_followup,ប្រៀបធៀបពីរនោះ,BUSINESS_COMPARISON,BUSINESS_COMPARISON,True,0.95,km,,,,,,0.12
+CONV_0398,dev,contextual_followup,មួយណាហានិភ័យតិចជាង?,RISK_ASSESSMENT,RISK_ASSESSMENT,True,0.94,km,,,,,,0.136
+CONV_0399,dev,contextual_followup,មួយណាចំណាយតិចជាង?,BUSINESS_COMPARISON,BUSINESS_COMPARISON,True,0.95,km,,,,,,0.126
+CONV_0400,dev,contextual_followup,បើនៅសៀមរាបវិញ?,CONTEXTUAL_FOLLOW_UP,CONTEXTUAL_FOLLOW_UP,True,0.92,km,,,Siem Reap,,,0.119
+CONV_0401,dev,contextual_followup,បើខ្ញុំមានតែ 500 ដុល្លារវិញ?,CONTEXTUAL_FOLLOW_UP,CONTEXTUAL_FOLLOW_UP,True,0.92,km,500.0,USD,,,,0.194
+CONV_0402,dev,contextual_followup,ចុះបើធ្វើនៅផ្ទះវិញ?,CONTEXTUAL_FOLLOW_UP,FINANCIAL_WHAT_IF,False,0.93,km,,,,,,0.144
+CONV_0403,dev,contextual_followup,ចុះបើគ្មានបទពិសោធន៍?,CONTEXTUAL_FOLLOW_UP,CONTEXTUAL_FOLLOW_UP,True,0.92,km,,,,,,0.148
+CONV_0404,dev,contextual_followup,មានអ្វីផ្សេងទៀតទេ?,ALTERNATIVE_BUSINESS,ALTERNATIVE_BUSINESS,True,0.93,km,,,,,,0.134
+CONV_0405,dev,contextual_followup,ចង់ដឹងលម្អិតពីមួយទី១,BUSINESS_DETAILS,BUSINESS_DETAILS,True,0.92,km,,,,,,0.141
+CONV_0406,dev,contextual_followup,យកមួយទី២,BUSINESS_DETAILS,BUSINESS_DETAILS,True,0.92,km,,,,,,0.091
+CONV_0407,dev,contextual_followup,ហើយមួយទៀត?,ALTERNATIVE_BUSINESS,ALTERNATIVE_BUSINESS,True,0.93,km,,,,,,0.099
+CONV_0408,holdout,contextual_followup,បង្កើតផែនការសម្រាប់មួយនេះ,BUSINESS_PLAN,BUSINESS_PLAN,True,0.94,km,,,,,,0.162
+CONV_0409,dev,contextual_followup,បើថ្លៃជួលឡើង ២០% វិញ?,FINANCIAL_WHAT_IF,FINANCIAL_WHAT_IF,True,0.96,km,,,,,,0.159
+CONV_0410,dev,contextual_followup,បើនៅកំពតវិញ?,CONTEXTUAL_FOLLOW_UP,CONTEXTUAL_FOLLOW_UP,True,0.92,km,,,Kampot,,,0.106
+CONV_0411,holdout,contextual_followup,បើនៅបាត់ដំបងវិញ?,CONTEXTUAL_FOLLOW_UP,CONTEXTUAL_FOLLOW_UP,True,0.92,km,,,Battambang,,,0.115
+CONV_0412,dev,contextual_followup,ចុះបើមានដើមទុន ១០០០ ដុល្លារវិញ?,CONTEXTUAL_FOLLOW_UP,CONTEXTUAL_FOLLOW_UP,True,0.92,km,1000.0,USD,,,,0.207
+CONV_0413,dev,contextual_followup,ចុះបើការលក់ថយចុះ ២០% វិញ?,FINANCIAL_WHAT_IF,FINANCIAL_WHAT_IF,True,0.96,km,,,,,,0.19
+CONV_0414,dev,contextual_followup,ប្រៀបធៀបទី១ និងទី២,BUSINESS_COMPARISON,BUSINESS_COMPARISON,True,0.95,km,,,,,,0.144
+CONV_0415,dev,contextual_followup,ចង់ដឹងលម្អិតពីមួយទី២,BUSINESS_DETAILS,BUSINESS_DETAILS,True,0.92,km,,,,,,0.144
+CONV_0416,holdout,contextual_followup,ចង់ដឹងលម្អិតពីមួយទី៣,BUSINESS_DETAILS,BUSINESS_DETAILS,True,0.92,km,,,,,,0.141
+CONV_0417,dev,contextual_followup,What about Siem Reap?,CONTEXTUAL_FOLLOW_UP,CONTEXTUAL_FOLLOW_UP,True,0.92,en,,,Siem Reap,,,0.13
+CONV_0418,dev,contextual_followup,Compare those two,BUSINESS_COMPARISON,BUSINESS_COMPARISON,True,0.95,en,,,,,,0.203
+CONV_0419,dev,contextual_followup,Which one has lower risk?,RISK_ASSESSMENT,RISK_ASSESSMENT,True,0.94,en,,,,,,0.172
+CONV_0420,dev,contextual_followup,Tell me more about option 2,BUSINESS_DETAILS,BUSINESS_DETAILS,True,0.92,en,,,,,,0.162
+CONV_0421,dev,contextual_followup,ចុះបើប្តូរទៅព្រះសីហនុវិញ (25)?,CONTEXTUAL_FOLLOW_UP,CONTEXTUAL_FOLLOW_UP,True,0.92,km,,,Preah Sihanouk,,,0.176
+CONV_0422,holdout,contextual_followup,ចុះបើប្តូរទៅកំពង់ចាមវិញ (26)?,CONTEXTUAL_FOLLOW_UP,CONTEXTUAL_FOLLOW_UP,True,0.92,km,,,Kampong Cham,,,0.173
+CONV_0423,dev,contextual_followup,ចុះបើប្តូរទៅតាកែវវិញ (27)?,CONTEXTUAL_FOLLOW_UP,CONTEXTUAL_FOLLOW_UP,True,0.92,km,,,Takeo,,,0.16
+CONV_0424,dev,contextual_followup,ចុះបើប្តូរទៅពោធិ៍សាត់វិញ (28)?,CONTEXTUAL_FOLLOW_UP,CONTEXTUAL_FOLLOW_UP,True,0.92,km,,,Pursat,,,0.183
+CONV_0425,dev,contextual_followup,ចុះបើប្តូរទៅស្វាយរៀងវិញ (29)?,CONTEXTUAL_FOLLOW_UP,CONTEXTUAL_FOLLOW_UP,True,0.92,km,,,Svay Rieng,,,0.182
+CONV_0426,holdout,contextual_followup,ចុះបើប្តូរទៅភ្នំពេញវិញ (30)?,CONTEXTUAL_FOLLOW_UP,CONTEXTUAL_FOLLOW_UP,True,0.92,km,,,Phnom Penh,,,0.162
+CONV_0427,holdout,contextual_followup,ចុះបើប្តូរទៅបាត់ដំបងវិញ (31)?,CONTEXTUAL_FOLLOW_UP,CONTEXTUAL_FOLLOW_UP,True,0.92,km,,,Battambang,,,0.166
+CONV_0428,dev,contextual_followup,ចុះបើប្តូរទៅសៀមរាបវិញ (32)?,CONTEXTUAL_FOLLOW_UP,CONTEXTUAL_FOLLOW_UP,True,0.92,km,,,Siem Reap,,,0.161
+CONV_0429,dev,contextual_followup,ចុះបើប្តូរទៅកំពតវិញ (33)?,CONTEXTUAL_FOLLOW_UP,CONTEXTUAL_FOLLOW_UP,True,0.92,km,,,Kampot,,,0.156
+CONV_0430,dev,contextual_followup,ចុះបើប្តូរទៅកណ្តាលវិញ (34)?,CONTEXTUAL_FOLLOW_UP,CONTEXTUAL_FOLLOW_UP,True,0.92,km,,,Kandal,,,0.16
+CONV_0431,dev,contextual_followup,ចុះបើប្តូរទៅព្រះសីហនុវិញ (35)?,CONTEXTUAL_FOLLOW_UP,CONTEXTUAL_FOLLOW_UP,True,0.92,km,,,Preah Sihanouk,,,0.168
+CONV_0432,dev,contextual_followup,ចុះបើប្តូរទៅកំពង់ចាមវិញ (36)?,CONTEXTUAL_FOLLOW_UP,CONTEXTUAL_FOLLOW_UP,True,0.92,km,,,Kampong Cham,,,0.169
+CONV_0433,dev,contextual_followup,ចុះបើប្តូរទៅតាកែវវិញ (37)?,CONTEXTUAL_FOLLOW_UP,CONTEXTUAL_FOLLOW_UP,True,0.92,km,,,Takeo,,,0.157
+CONV_0434,holdout,contextual_followup,ចុះបើប្តូរទៅពោធិ៍សាត់វិញ (38)?,CONTEXTUAL_FOLLOW_UP,CONTEXTUAL_FOLLOW_UP,True,0.92,km,,,Pursat,,,0.181
+CONV_0435,dev,contextual_followup,ចុះបើប្តូរទៅស្វាយរៀងវិញ (39)?,CONTEXTUAL_FOLLOW_UP,CONTEXTUAL_FOLLOW_UP,True,0.92,km,,,Svay Rieng,,,0.199
+CONV_0436,dev,contextual_followup,ចុះបើប្តូរទៅភ្នំពេញវិញ (40)?,CONTEXTUAL_FOLLOW_UP,CONTEXTUAL_FOLLOW_UP,True,0.92,km,,,Phnom Penh,,,0.162
+CONV_0437,dev,contextual_followup,ចុះបើប្តូរទៅបាត់ដំបងវិញ (41)?,CONTEXTUAL_FOLLOW_UP,CONTEXTUAL_FOLLOW_UP,True,0.92,km,,,Battambang,,,0.172
+CONV_0438,dev,contextual_followup,ចុះបើប្តូរទៅសៀមរាបវិញ (42)?,CONTEXTUAL_FOLLOW_UP,CONTEXTUAL_FOLLOW_UP,True,0.92,km,,,Siem Reap,,,0.162
+CONV_0439,dev,contextual_followup,ចុះបើប្តូរទៅកំពតវិញ (43)?,CONTEXTUAL_FOLLOW_UP,CONTEXTUAL_FOLLOW_UP,True,0.92,km,,,Kampot,,,0.156
+CONV_0440,dev,contextual_followup,ចុះបើប្តូរទៅកណ្តាលវិញ (44)?,CONTEXTUAL_FOLLOW_UP,CONTEXTUAL_FOLLOW_UP,True,0.92,km,,,Kandal,,,0.161
+CONV_0441,holdout,contextual_followup,ចុះបើប្តូរទៅព្រះសីហនុវិញ (45)?,CONTEXTUAL_FOLLOW_UP,CONTEXTUAL_FOLLOW_UP,True,0.92,km,,,Preah Sihanouk,,,0.168
+CONV_0442,dev,contextual_followup,ចុះបើប្តូរទៅកំពង់ចាមវិញ (46)?,CONTEXTUAL_FOLLOW_UP,CONTEXTUAL_FOLLOW_UP,True,0.92,km,,,Kampong Cham,,,0.17
+CONV_0443,holdout,contextual_followup,ចុះបើប្តូរទៅតាកែវវិញ (47)?,CONTEXTUAL_FOLLOW_UP,CONTEXTUAL_FOLLOW_UP,True,0.92,km,,,Takeo,,,0.157
+CONV_0444,dev,contextual_followup,ចុះបើប្តូរទៅពោធិ៍សាត់វិញ (48)?,CONTEXTUAL_FOLLOW_UP,CONTEXTUAL_FOLLOW_UP,True,0.92,km,,,Pursat,,,0.182
+CONV_0445,holdout,contextual_followup,ចុះបើប្តូរទៅស្វាយរៀងវិញ (49)?,CONTEXTUAL_FOLLOW_UP,CONTEXTUAL_FOLLOW_UP,True,0.92,km,,,Svay Rieng,,,0.175
+CONV_0446,dev,ambiguous_contradictory,ខ្ញុំមានលុយ 5000,BUDGET_UPDATE,BUDGET_UPDATE,True,0.9,km,5000.0,,,,currency,0.142
+CONV_0447,dev,ambiguous_contradictory,ខ្ញុំមានដើមទុន 2000 នៅភ្នំពេញ,BUDGET_UPDATE,BUDGET_UPDATE,True,0.9,km,2000.0,,Phnom Penh,,currency,0.177
+CONV_0448,dev,ambiguous_contradictory,I have 3000 in Battambang,BUDGET_UPDATE,BUDGET_UPDATE,True,0.9,en,3000.0,,Battambang,,currency,0.158
+CONV_0449,holdout,ambiguous_contradictory,ខ្ញុំមានលុយ 10000 នៅកំពត,BUDGET_UPDATE,BUDGET_UPDATE,True,0.9,km,10000.0,,Kampot,,currency,0.176
+CONV_0450,holdout,ambiguous_contradictory,ខ្ញុំមានប្រាក់ 500,BUDGET_UPDATE,BUDGET_UPDATE,True,0.9,km,500.0,,,,currency,0.151
+CONV_0451,holdout,ambiguous_contradictory,ខ្ញុំមិនចង់ចំណាយលើសពី ៥០០ ដុល្លារទេ,BUDGET_UPDATE,BUDGET_UPDATE,True,0.9,km,500.0,USD,,,,0.214
+CONV_0452,dev,ambiguous_contradictory,ខ្ញុំមានលុយប្រហែល ១០០០ ទៅ ២០០០ ដុល្លារ,BUDGET_UPDATE,BUDGET_UPDATE,True,0.9,km,1500.0,USD,,,,0.305
+CONV_0453,holdout,ambiguous_contradictory,ខ្ញុំចង់រកស៊ី តែមិនដឹងថារកស៊ីអ្វី,BUSINESS_RECOMMENDATION,BUSINESS_RECOMMENDATION,True,0.9,km,,,,,,0.2
+CONV_0454,dev,ambiguous_contradictory,មិនទាន់ដឹងច្បាស់ទេ ជួយណែនាំអាជីវកម្មផង,BUSINESS_RECOMMENDATION,BUSINESS_RECOMMENDATION,True,0.9,km,,,,,,0.215
+CONV_0455,dev,ambiguous_contradictory,ខ្ញុំមិនមានដើមទុនសោះ ០ ដុល្លារ,BUDGET_UPDATE,BUDGET_UPDATE,True,0.9,km,0.0,USD,,,,0.186
+CONV_0456,dev,ambiguous_contradictory,ខ្ញុំមានដើមទុន 250 នៅភ្នំពេញ (10),BUDGET_UPDATE,BUDGET_UPDATE,True,0.9,km,250.0,,Phnom Penh,,currency,0.189
+CONV_0457,holdout,ambiguous_contradictory,ខ្ញុំមានដើមទុន 750 នៅបាត់ដំបង (11),BUDGET_UPDATE,BUDGET_UPDATE,True,0.9,km,750.0,,Battambang,,currency,0.279
+CONV_0458,holdout,ambiguous_contradictory,ខ្ញុំមានដើមទុន 1500 នៅសៀមរាប (12),BUDGET_UPDATE,BUDGET_UPDATE,True,0.9,km,1500.0,,Siem Reap,,currency,0.202
+CONV_0459,dev,ambiguous_contradictory,ខ្ញុំមានដើមទុន 4000 នៅកំពត (13),BUDGET_UPDATE,BUDGET_UPDATE,True,0.9,km,4000.0,,Kampot,,currency,0.191
+CONV_0460,dev,ambiguous_contradictory,ខ្ញុំមានដើមទុន 8000 នៅកណ្តាល (14),BUDGET_UPDATE,BUDGET_UPDATE,True,0.9,km,8000.0,,Kandal,,currency,0.199
+CONV_0461,holdout,ambiguous_contradictory,ខ្ញុំមានដើមទុន 250 នៅព្រះសីហនុ (15),BUDGET_UPDATE,BUDGET_UPDATE,True,0.9,km,250.0,,Preah Sihanouk,,currency,0.198
+CONV_0462,dev,ambiguous_contradictory,ខ្ញុំមានដើមទុន 750 នៅកំពង់ចាម (16),BUDGET_UPDATE,BUDGET_UPDATE,True,0.9,km,750.0,,Kampong Cham,,currency,0.2
+CONV_0463,dev,ambiguous_contradictory,ខ្ញុំមានដើមទុន 1500 នៅតាកែវ (17),BUDGET_UPDATE,BUDGET_UPDATE,True,0.9,km,1500.0,,Takeo,,currency,0.195
+CONV_0464,holdout,ambiguous_contradictory,ខ្ញុំមានដើមទុន 4000 នៅពោធិ៍សាត់ (18),BUDGET_UPDATE,BUDGET_UPDATE,True,0.9,km,4000.0,,Pursat,,currency,0.22
+CONV_0465,dev,ambiguous_contradictory,ខ្ញុំមានដើមទុន 8000 នៅស្វាយរៀង (19),BUDGET_UPDATE,BUDGET_UPDATE,True,0.9,km,8000.0,,Svay Rieng,,currency,0.214
+CONV_0466,dev,ambiguous_contradictory,ខ្ញុំមានដើមទុន 250 នៅភ្នំពេញ (20),BUDGET_UPDATE,BUDGET_UPDATE,True,0.9,km,250.0,,Phnom Penh,,currency,0.185
+CONV_0467,dev,ambiguous_contradictory,ខ្ញុំមានដើមទុន 750 នៅបាត់ដំបង (21),BUDGET_UPDATE,BUDGET_UPDATE,True,0.9,km,750.0,,Battambang,,currency,0.191
+CONV_0468,holdout,ambiguous_contradictory,ខ្ញុំមានដើមទុន 1500 នៅសៀមរាប (22),BUDGET_UPDATE,BUDGET_UPDATE,True,0.9,km,1500.0,,Siem Reap,,currency,0.198
+CONV_0469,dev,ambiguous_contradictory,ខ្ញុំមានដើមទុន 4000 នៅកំពត (23),BUDGET_UPDATE,BUDGET_UPDATE,True,0.9,km,4000.0,,Kampot,,currency,0.19
+CONV_0470,dev,ambiguous_contradictory,ខ្ញុំមានដើមទុន 8000 នៅកណ្តាល (24),BUDGET_UPDATE,BUDGET_UPDATE,True,0.9,km,8000.0,,Kandal,,currency,0.198
+CONV_0471,holdout,ambiguous_contradictory,ខ្ញុំមានដើមទុន 250 នៅព្រះសីហនុ (25),BUDGET_UPDATE,BUDGET_UPDATE,True,0.9,km,250.0,,Preah Sihanouk,,currency,0.197
+CONV_0472,dev,ambiguous_contradictory,ខ្ញុំមានដើមទុន 750 នៅកំពង់ចាម (26),BUDGET_UPDATE,BUDGET_UPDATE,True,0.9,km,750.0,,Kampong Cham,,currency,0.198
+CONV_0473,dev,ambiguous_contradictory,ខ្ញុំមានដើមទុន 1500 នៅតាកែវ (27),BUDGET_UPDATE,BUDGET_UPDATE,True,0.9,km,1500.0,,Takeo,,currency,0.194
+CONV_0474,dev,ambiguous_contradictory,ខ្ញុំមានដើមទុន 4000 នៅពោធិ៍សាត់ (28),BUDGET_UPDATE,BUDGET_UPDATE,True,0.9,km,4000.0,,Pursat,,currency,0.22
+CONV_0475,dev,ambiguous_contradictory,ខ្ញុំមានដើមទុន 8000 នៅស្វាយរៀង (29),BUDGET_UPDATE,BUDGET_UPDATE,True,0.9,km,8000.0,,Svay Rieng,,currency,0.213
+CONV_0476,dev,ambiguous_contradictory,ខ្ញុំមានដើមទុន 250 នៅភ្នំពេញ (30),BUDGET_UPDATE,BUDGET_UPDATE,True,0.9,km,250.0,,Phnom Penh,,currency,0.183
+CONV_0477,holdout,ambiguous_contradictory,ខ្ញុំមានដើមទុន 750 នៅបាត់ដំបង (31),BUDGET_UPDATE,BUDGET_UPDATE,True,0.9,km,750.0,,Battambang,,currency,0.189
+CONV_0478,holdout,ambiguous_contradictory,ខ្ញុំមានដើមទុន 1500 នៅសៀមរាប (32),BUDGET_UPDATE,BUDGET_UPDATE,True,0.9,km,1500.0,,Siem Reap,,currency,0.199
+CONV_0479,dev,ambiguous_contradictory,ខ្ញុំមានដើមទុន 4000 នៅកំពត (33),BUDGET_UPDATE,BUDGET_UPDATE,True,0.9,km,4000.0,,Kampot,,currency,0.19
+CONV_0480,dev,ambiguous_contradictory,ខ្ញុំមានដើមទុន 8000 នៅកណ្តាល (34),BUDGET_UPDATE,BUDGET_UPDATE,True,0.9,km,8000.0,,Kandal,,currency,0.198
+CONV_0481,dev,ambiguous_contradictory,ខ្ញុំមានដើមទុន 250 នៅព្រះសីហនុ (35),BUDGET_UPDATE,BUDGET_UPDATE,True,0.9,km,250.0,,Preah Sihanouk,,currency,0.198
+CONV_0482,dev,ambiguous_contradictory,ខ្ញុំមានដើមទុន 750 នៅកំពង់ចាម (36),BUDGET_UPDATE,BUDGET_UPDATE,True,0.9,km,750.0,,Kampong Cham,,currency,0.198
+CONV_0483,dev,ambiguous_contradictory,ខ្ញុំមានដើមទុន 1500 នៅតាកែវ (37),BUDGET_UPDATE,BUDGET_UPDATE,True,0.9,km,1500.0,,Takeo,,currency,0.194
+CONV_0484,dev,ambiguous_contradictory,ខ្ញុំមានដើមទុន 4000 នៅពោធិ៍សាត់ (38),BUDGET_UPDATE,BUDGET_UPDATE,True,0.9,km,4000.0,,Pursat,,currency,0.219
+CONV_0485,dev,ambiguous_contradictory,ខ្ញុំមានដើមទុន 8000 នៅស្វាយរៀង (39),BUDGET_UPDATE,BUDGET_UPDATE,True,0.9,km,8000.0,,Svay Rieng,,currency,0.212
+CONV_0486,holdout,ambiguous_contradictory,ខ្ញុំមានដើមទុន 250 នៅភ្នំពេញ (40),BUDGET_UPDATE,BUDGET_UPDATE,True,0.9,km,250.0,,Phnom Penh,,currency,0.183
+CONV_0487,holdout,ambiguous_contradictory,ខ្ញុំមានដើមទុន 750 នៅបាត់ដំបង (41),BUDGET_UPDATE,BUDGET_UPDATE,True,0.9,km,750.0,,Battambang,,currency,0.19
+CONV_0488,dev,ambiguous_contradictory,ខ្ញុំមានដើមទុន 1500 នៅសៀមរាប (42),BUDGET_UPDATE,BUDGET_UPDATE,True,0.9,km,1500.0,,Siem Reap,,currency,0.202
+CONV_0489,dev,ambiguous_contradictory,ខ្ញុំមានដើមទុន 4000 នៅកំពត (43),BUDGET_UPDATE,BUDGET_UPDATE,True,0.9,km,4000.0,,Kampot,,currency,0.191
+CONV_0490,dev,ambiguous_contradictory,ខ្ញុំមានដើមទុន 8000 នៅកណ្តាល (44),BUDGET_UPDATE,BUDGET_UPDATE,True,0.9,km,8000.0,,Kandal,,currency,0.225
+CONV_0491,dev,ambiguous_contradictory,ខ្ញុំមានដើមទុន 250 នៅព្រះសីហនុ (45),BUDGET_UPDATE,BUDGET_UPDATE,True,0.9,km,250.0,,Preah Sihanouk,,currency,0.311
+CONV_0492,holdout,ambiguous_contradictory,ខ្ញុំមានដើមទុន 750 នៅកំពង់ចាម (46),BUDGET_UPDATE,BUDGET_UPDATE,True,0.9,km,750.0,,Kampong Cham,,currency,0.197
+CONV_0493,holdout,ambiguous_contradictory,ខ្ញុំមានដើមទុន 1500 នៅតាកែវ (47),BUDGET_UPDATE,BUDGET_UPDATE,True,0.9,km,1500.0,,Takeo,,currency,0.194
+CONV_0494,dev,ambiguous_contradictory,ខ្ញុំមានដើមទុន 4000 នៅពោធិ៍សាត់ (48),BUDGET_UPDATE,BUDGET_UPDATE,True,0.9,km,4000.0,,Pursat,,currency,0.218
+CONV_0495,holdout,ambiguous_contradictory,ខ្ញុំមានដើមទុន 8000 នៅស្វាយរៀង (49),BUDGET_UPDATE,BUDGET_UPDATE,True,0.9,km,8000.0,,Svay Rieng,,currency,0.213

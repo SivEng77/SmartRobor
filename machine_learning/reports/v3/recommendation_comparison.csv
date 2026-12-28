@@ -1,0 +1,1201 @@
+province,site,budget,preference,variant,eligible,winner,score,ranking,top_changed_vs_v2
+Kampong Chhnang,reference,5000,none,budget,3,fast_food,28.22,fast_food clothes cafe,False
+Kampong Chhnang,reference,5000,none,budget_preference,3,fast_food,28.22,fast_food clothes cafe,False
+Kampong Chhnang,reference,5000,none,geographic,3,clothes,40.56,clothes fast_food cafe,True
+Kampong Chhnang,reference,5000,none,market_context,3,clothes,31.11,clothes cafe fast_food,True
+Kampong Chhnang,reference,5000,none,v3,3,clothes,40.17,clothes fast_food cafe,True
+Kampong Chhnang,reference,5000,none,v2,3,fast_food,28.22,fast_food clothes cafe,False
+Kampong Chhnang,reference,10000,none,budget,7,fast_food,66.0,fast_food clothes cafe convenience car_repair restaurant bar,False
+Kampong Chhnang,reference,10000,none,budget_preference,7,fast_food,66.0,fast_food clothes cafe convenience car_repair restaurant bar,False
+Kampong Chhnang,reference,10000,none,geographic,7,clothes,66.22,clothes fast_food cafe convenience car_repair restaurant bar,True
+Kampong Chhnang,reference,10000,none,market_context,7,clothes,57.28,clothes cafe fast_food convenience restaurant car_repair bar,True
+Kampong Chhnang,reference,10000,none,v3,7,clothes,59.79,clothes cafe fast_food convenience restaurant bar car_repair,True
+Kampong Chhnang,reference,10000,none,v2,7,fast_food,66.0,fast_food clothes cafe convenience car_repair restaurant bar,False
+Kampong Chhnang,reference,10000,cafe,budget,7,fast_food,66.0,fast_food clothes cafe convenience car_repair restaurant bar,True
+Kampong Chhnang,reference,10000,cafe,budget_preference,7,cafe,66.84,cafe fast_food clothes convenience car_repair restaurant bar,False
+Kampong Chhnang,reference,10000,cafe,geographic,7,cafe,63.99,cafe clothes fast_food convenience restaurant car_repair bar,False
+Kampong Chhnang,reference,10000,cafe,market_context,7,cafe,59.13,cafe clothes fast_food convenience restaurant car_repair bar,False
+Kampong Chhnang,reference,10000,cafe,v3,7,cafe,57.61,cafe clothes fast_food convenience restaurant bar car_repair,False
+Kampong Chhnang,reference,10000,cafe,v2,7,cafe,66.84,cafe fast_food clothes convenience car_repair restaurant bar,False
+Kampong Chhnang,reference,30000,none,budget,10,fast_food,89.05,fast_food clothes cafe convenience car_repair restaurant bar pharmacy guest_house clinic,False
+Kampong Chhnang,reference,30000,none,budget_preference,10,fast_food,89.05,fast_food clothes cafe convenience car_repair restaurant bar pharmacy guest_house clinic,False
+Kampong Chhnang,reference,30000,none,geographic,10,clothes,81.88,clothes cafe convenience fast_food car_repair bar pharmacy restaurant guest_house clinic,True
+Kampong Chhnang,reference,30000,none,market_context,10,clothes,73.25,clothes cafe restaurant convenience fast_food bar car_repair pharmacy guest_house clinic,True
+Kampong Chhnang,reference,30000,none,v3,10,clothes,71.77,clothes cafe bar convenience fast_food restaurant car_repair pharmacy guest_house clinic,True
+Kampong Chhnang,reference,30000,none,v2,10,fast_food,89.05,fast_food clothes cafe convenience car_repair restaurant bar pharmacy guest_house clinic,False
+Kampong Chhnang,offset,5000,none,budget,3,fast_food,28.22,fast_food clothes cafe,
+Kampong Chhnang,offset,5000,none,budget_preference,3,fast_food,28.22,fast_food clothes cafe,
+Kampong Chhnang,offset,5000,none,geographic,3,fast_food,28.22,fast_food clothes cafe,
+Kampong Chhnang,offset,5000,none,market_context,3,fast_food,28.22,fast_food clothes cafe,
+Kampong Chhnang,offset,5000,none,v3,3,fast_food,28.22,fast_food clothes cafe,
+Kampong Chhnang,offset,5000,none,v2,0,,,,
+Kampong Chhnang,offset,10000,none,budget,7,fast_food,66.0,fast_food clothes cafe convenience car_repair restaurant bar,
+Kampong Chhnang,offset,10000,none,budget_preference,7,fast_food,66.0,fast_food clothes cafe convenience car_repair restaurant bar,
+Kampong Chhnang,offset,10000,none,geographic,7,fast_food,66.0,fast_food clothes cafe convenience car_repair restaurant bar,
+Kampong Chhnang,offset,10000,none,market_context,7,fast_food,66.0,fast_food clothes cafe convenience car_repair restaurant bar,
+Kampong Chhnang,offset,10000,none,v3,7,fast_food,66.0,fast_food clothes cafe convenience car_repair restaurant bar,
+Kampong Chhnang,offset,10000,none,v2,0,,,,
+Kampong Chhnang,offset,10000,cafe,budget,7,fast_food,66.0,fast_food clothes cafe convenience car_repair restaurant bar,
+Kampong Chhnang,offset,10000,cafe,budget_preference,7,cafe,66.84,cafe fast_food clothes convenience car_repair restaurant bar,
+Kampong Chhnang,offset,10000,cafe,geographic,7,cafe,66.84,cafe fast_food clothes convenience car_repair restaurant bar,
+Kampong Chhnang,offset,10000,cafe,market_context,7,cafe,66.84,cafe fast_food clothes convenience car_repair restaurant bar,
+Kampong Chhnang,offset,10000,cafe,v3,7,cafe,66.84,cafe fast_food clothes convenience car_repair restaurant bar,
+Kampong Chhnang,offset,10000,cafe,v2,0,,,,
+Kampong Chhnang,offset,30000,none,budget,10,fast_food,89.05,fast_food clothes cafe convenience car_repair restaurant bar pharmacy guest_house clinic,
+Kampong Chhnang,offset,30000,none,budget_preference,10,fast_food,89.05,fast_food clothes cafe convenience car_repair restaurant bar pharmacy guest_house clinic,
+Kampong Chhnang,offset,30000,none,geographic,10,fast_food,89.05,fast_food clothes cafe convenience car_repair restaurant bar pharmacy guest_house clinic,
+Kampong Chhnang,offset,30000,none,market_context,10,fast_food,89.05,fast_food clothes cafe convenience car_repair restaurant bar pharmacy guest_house clinic,
+Kampong Chhnang,offset,30000,none,v3,10,fast_food,89.05,fast_food clothes cafe convenience car_repair restaurant bar pharmacy guest_house clinic,
+Kampong Chhnang,offset,30000,none,v2,0,,,,
+Kandal,reference,5000,none,budget,3,fast_food,28.22,fast_food clothes cafe,False
+Kandal,reference,5000,none,budget_preference,3,fast_food,28.22,fast_food clothes cafe,False
+Kandal,reference,5000,none,geographic,3,fast_food,34.52,fast_food clothes cafe,False
+Kandal,reference,5000,none,market_context,3,clothes,29.79,clothes fast_food cafe,True
+Kandal,reference,5000,none,v3,3,clothes,34.14,clothes fast_food cafe,True
+Kandal,reference,5000,none,v2,3,fast_food,28.22,fast_food clothes cafe,False
+Kandal,reference,10000,none,budget,7,fast_food,66.0,fast_food clothes cafe convenience car_repair restaurant bar,False
+Kandal,reference,10000,none,budget_preference,7,fast_food,66.0,fast_food clothes cafe convenience car_repair restaurant bar,False
+Kandal,reference,10000,none,geographic,7,fast_food,67.57,fast_food clothes cafe convenience car_repair restaurant bar,False
+Kandal,reference,10000,none,market_context,7,clothes,55.95,clothes fast_food cafe convenience car_repair restaurant bar,True
+Kandal,reference,10000,none,v3,7,clothes,57.97,clothes fast_food cafe convenience car_repair restaurant bar,True
+Kandal,reference,10000,none,v2,7,fast_food,66.0,fast_food clothes cafe convenience car_repair restaurant bar,False
+Kandal,reference,10000,cafe,budget,7,fast_food,66.0,fast_food clothes cafe convenience car_repair restaurant bar,True
+Kandal,reference,10000,cafe,budget_preference,7,cafe,66.84,cafe fast_food clothes convenience car_repair restaurant bar,False
+Kandal,reference,10000,cafe,geographic,7,cafe,67.05,cafe fast_food clothes convenience car_repair restaurant bar,False
+Kandal,reference,10000,cafe,market_context,7,cafe,55.06,cafe clothes fast_food convenience car_repair restaurant bar,False
+Kandal,reference,10000,cafe,v3,7,cafe,57.89,cafe clothes fast_food convenience car_repair restaurant bar,False
+Kandal,reference,10000,cafe,v2,7,cafe,66.84,cafe fast_food clothes convenience car_repair restaurant bar,False
+Kandal,reference,30000,none,budget,10,fast_food,89.05,fast_food clothes cafe convenience car_repair restaurant bar pharmacy guest_house clinic,False
+Kandal,reference,30000,none,budget_preference,10,fast_food,89.05,fast_food clothes cafe convenience car_repair restaurant bar pharmacy guest_house clinic,False
+Kandal,reference,30000,none,geographic,10,fast_food,87.74,fast_food clothes convenience cafe car_repair bar pharmacy restaurant guest_house clinic,False
+Kandal,reference,30000,none,market_context,10,car_repair,76.44,car_repair clothes convenience fast_food cafe restaurant pharmacy bar guest_house clinic,True
+Kandal,reference,30000,none,v3,10,car_repair,76.71,car_repair clothes convenience fast_food cafe bar restaurant pharmacy guest_house clinic,True
+Kandal,reference,30000,none,v2,10,fast_food,89.05,fast_food clothes cafe convenience car_repair restaurant bar pharmacy guest_house clinic,False
+Kandal,offset,5000,none,budget,3,fast_food,28.22,fast_food clothes cafe,False
+Kandal,offset,5000,none,budget_preference,3,fast_food,28.22,fast_food clothes cafe,False
+Kandal,offset,5000,none,geographic,3,fast_food,28.22,fast_food clothes cafe,False
+Kandal,offset,5000,none,market_context,3,fast_food,28.22,fast_food clothes cafe,False
+Kandal,offset,5000,none,v3,3,fast_food,28.22,fast_food clothes cafe,False
+Kandal,offset,5000,none,v2,3,fast_food,28.22,fast_food clothes cafe,False
+Kandal,offset,10000,none,budget,7,fast_food,66.0,fast_food clothes cafe convenience car_repair restaurant bar,False
+Kandal,offset,10000,none,budget_preference,7,fast_food,66.0,fast_food clothes cafe convenience car_repair restaurant bar,False
+Kandal,offset,10000,none,geographic,7,fast_food,66.0,fast_food clothes cafe convenience car_repair restaurant bar,False
+Kandal,offset,10000,none,market_context,7,fast_food,66.0,fast_food clothes cafe convenience car_repair restaurant bar,False
+Kandal,offset,10000,none,v3,7,fast_food,66.0,fast_food clothes cafe convenience car_repair restaurant bar,False
+Kandal,offset,10000,none,v2,7,fast_food,66.0,fast_food clothes cafe convenience car_repair restaurant bar,False
+Kandal,offset,10000,cafe,budget,7,fast_food,66.0,fast_food clothes cafe convenience car_repair restaurant bar,True
+Kandal,offset,10000,cafe,budget_preference,7,cafe,66.84,cafe fast_food clothes convenience car_repair restaurant bar,False
+Kandal,offset,10000,cafe,geographic,7,cafe,66.84,cafe fast_food clothes convenience car_repair restaurant bar,False
+Kandal,offset,10000,cafe,market_context,7,cafe,66.84,cafe fast_food clothes convenience car_repair restaurant bar,False
+Kandal,offset,10000,cafe,v3,7,cafe,66.84,cafe fast_food clothes convenience car_repair restaurant bar,False
+Kandal,offset,10000,cafe,v2,7,cafe,66.84,cafe fast_food clothes convenience car_repair restaurant bar,False
+Kandal,offset,30000,none,budget,10,fast_food,89.05,fast_food clothes cafe convenience car_repair restaurant bar pharmacy guest_house clinic,False
+Kandal,offset,30000,none,budget_preference,10,fast_food,89.05,fast_food clothes cafe convenience car_repair restaurant bar pharmacy guest_house clinic,False
+Kandal,offset,30000,none,geographic,10,fast_food,89.05,fast_food clothes cafe convenience car_repair restaurant bar pharmacy guest_house clinic,False
+Kandal,offset,30000,none,market_context,10,fast_food,89.05,fast_food clothes cafe convenience car_repair restaurant bar pharmacy guest_house clinic,False
+Kandal,offset,30000,none,v3,10,fast_food,89.05,fast_food clothes cafe convenience car_repair restaurant bar pharmacy guest_house clinic,False
+Kandal,offset,30000,none,v2,10,fast_food,89.05,fast_food clothes cafe convenience car_repair restaurant bar pharmacy guest_house clinic,False
+Phnom Penh,reference,5000,none,budget,3,fast_food,28.22,fast_food clothes cafe,False
+Phnom Penh,reference,5000,none,budget_preference,3,fast_food,28.22,fast_food clothes cafe,False
+Phnom Penh,reference,5000,none,geographic,3,fast_food,45.16,fast_food clothes cafe,False
+Phnom Penh,reference,5000,none,market_context,3,fast_food,48.18,fast_food clothes cafe,False
+Phnom Penh,reference,5000,none,v3,3,fast_food,56.14,fast_food clothes cafe,False
+Phnom Penh,reference,5000,none,v2,3,fast_food,28.22,fast_food clothes cafe,False
+Phnom Penh,reference,10000,none,budget,7,fast_food,66.0,fast_food clothes cafe convenience car_repair restaurant bar,False
+Phnom Penh,reference,10000,none,budget_preference,7,fast_food,66.0,fast_food clothes cafe convenience car_repair restaurant bar,False
+Phnom Penh,reference,10000,none,geographic,7,fast_food,70.59,fast_food clothes cafe convenience car_repair restaurant bar,False
+Phnom Penh,reference,10000,none,market_context,7,fast_food,74.11,fast_food clothes cafe convenience restaurant bar car_repair,False
+Phnom Penh,reference,10000,none,v3,7,fast_food,75.59,fast_food clothes cafe convenience car_repair restaurant bar,False
+Phnom Penh,reference,10000,none,v2,7,fast_food,66.0,fast_food clothes cafe convenience car_repair restaurant bar,False
+Phnom Penh,reference,10000,cafe,budget,7,fast_food,66.0,fast_food clothes cafe convenience car_repair restaurant bar,True
+Phnom Penh,reference,10000,cafe,budget_preference,7,cafe,66.84,cafe fast_food clothes convenience car_repair restaurant bar,False
+Phnom Penh,reference,10000,cafe,geographic,7,cafe,64.18,cafe fast_food clothes convenience car_repair restaurant bar,False
+Phnom Penh,reference,10000,cafe,market_context,7,cafe,74.73,cafe fast_food clothes convenience restaurant bar car_repair,False
+Phnom Penh,reference,10000,cafe,v3,7,cafe,70.85,cafe fast_food clothes convenience car_repair restaurant bar,False
+Phnom Penh,reference,10000,cafe,v2,7,cafe,66.84,cafe fast_food clothes convenience car_repair restaurant bar,False
+Phnom Penh,reference,30000,none,budget,10,fast_food,89.05,fast_food clothes cafe convenience car_repair restaurant bar pharmacy guest_house clinic,False
+Phnom Penh,reference,30000,none,budget_preference,10,fast_food,89.05,fast_food clothes cafe convenience car_repair restaurant bar pharmacy guest_house clinic,False
+Phnom Penh,reference,30000,none,geographic,10,fast_food,86.1,fast_food clothes convenience car_repair cafe pharmacy bar restaurant guest_house clinic,False
+Phnom Penh,reference,30000,none,market_context,10,fast_food,89.92,fast_food clothes cafe convenience restaurant car_repair bar pharmacy guest_house clinic,False
+Phnom Penh,reference,30000,none,v3,10,fast_food,87.45,fast_food clothes convenience car_repair cafe bar pharmacy restaurant guest_house clinic,False
+Phnom Penh,reference,30000,none,v2,10,fast_food,89.05,fast_food clothes cafe convenience car_repair restaurant bar pharmacy guest_house clinic,False
+Phnom Penh,offset,5000,none,budget,3,fast_food,28.22,fast_food clothes cafe,False
+Phnom Penh,offset,5000,none,budget_preference,3,fast_food,28.22,fast_food clothes cafe,False
+Phnom Penh,offset,5000,none,geographic,3,fast_food,45.79,fast_food clothes cafe,False
+Phnom Penh,offset,5000,none,market_context,3,clothes,47.4,clothes fast_food cafe,True
+Phnom Penh,offset,5000,none,v3,3,clothes,55.92,clothes fast_food cafe,True
+Phnom Penh,offset,5000,none,v2,3,fast_food,28.22,fast_food clothes cafe,False
+Phnom Penh,offset,10000,none,budget,7,fast_food,66.0,fast_food clothes cafe convenience car_repair restaurant bar,False
+Phnom Penh,offset,10000,none,budget_preference,7,fast_food,66.0,fast_food clothes cafe convenience car_repair restaurant bar,False
+Phnom Penh,offset,10000,none,geographic,7,fast_food,71.21,fast_food clothes cafe convenience car_repair restaurant bar,False
+Phnom Penh,offset,10000,none,market_context,7,clothes,73.56,clothes fast_food cafe convenience restaurant bar car_repair,True
+Phnom Penh,offset,10000,none,v3,7,clothes,75.55,clothes fast_food cafe convenience restaurant car_repair bar,True
+Phnom Penh,offset,10000,none,v2,7,fast_food,66.0,fast_food clothes cafe convenience car_repair restaurant bar,False
+Phnom Penh,offset,10000,cafe,budget,7,fast_food,66.0,fast_food clothes cafe convenience car_repair restaurant bar,True
+Phnom Penh,offset,10000,cafe,budget_preference,7,cafe,66.84,cafe fast_food clothes convenience car_repair restaurant bar,False
+Phnom Penh,offset,10000,cafe,geographic,7,cafe,66.14,cafe fast_food clothes convenience car_repair restaurant bar,False
+Phnom Penh,offset,10000,cafe,market_context,7,cafe,73.88,cafe clothes fast_food convenience restaurant bar car_repair,False
+Phnom Penh,offset,10000,cafe,v3,7,cafe,71.73,cafe clothes fast_food convenience restaurant car_repair bar,False
+Phnom Penh,offset,10000,cafe,v2,7,cafe,66.84,cafe fast_food clothes convenience car_repair restaurant bar,False
+Phnom Penh,offset,30000,none,budget,10,fast_food,89.05,fast_food clothes cafe convenience car_repair restaurant bar pharmacy guest_house clinic,False
+Phnom Penh,offset,30000,none,budget_preference,10,fast_food,89.05,fast_food clothes cafe convenience car_repair restaurant bar pharmacy guest_house clinic,False
+Phnom Penh,offset,30000,none,geographic,10,fast_food,86.73,fast_food clothes car_repair convenience cafe pharmacy bar restaurant guest_house clinic,False
+Phnom Penh,offset,30000,none,market_context,10,clothes,89.53,clothes cafe fast_food convenience restaurant bar pharmacy car_repair guest_house clinic,True
+Phnom Penh,offset,30000,none,v3,10,clothes,87.52,clothes fast_food convenience cafe bar restaurant car_repair pharmacy guest_house clinic,True
+Phnom Penh,offset,30000,none,v2,10,fast_food,89.05,fast_food clothes cafe convenience car_repair restaurant bar pharmacy guest_house clinic,False
+Prey Veng,reference,5000,none,budget,3,fast_food,28.22,fast_food clothes cafe,False
+Prey Veng,reference,5000,none,budget_preference,3,fast_food,28.22,fast_food clothes cafe,False
+Prey Veng,reference,5000,none,geographic,3,cafe,31.77,cafe fast_food clothes,True
+Prey Veng,reference,5000,none,market_context,3,fast_food,34.69,fast_food clothes cafe,False
+Prey Veng,reference,5000,none,v3,3,cafe,38.43,cafe fast_food clothes,True
+Prey Veng,reference,5000,none,v2,3,fast_food,28.22,fast_food clothes cafe,False
+Prey Veng,reference,10000,none,budget,7,fast_food,66.0,fast_food clothes cafe convenience car_repair restaurant bar,False
+Prey Veng,reference,10000,none,budget_preference,7,fast_food,66.0,fast_food clothes cafe convenience car_repair restaurant bar,False
+Prey Veng,reference,10000,none,geographic,7,fast_food,66.0,fast_food clothes cafe convenience restaurant car_repair bar,False
+Prey Veng,reference,10000,none,market_context,7,fast_food,60.62,fast_food cafe clothes convenience restaurant car_repair bar,False
+Prey Veng,reference,10000,none,v3,7,cafe,62.99,cafe fast_food clothes convenience restaurant car_repair bar,True
+Prey Veng,reference,10000,none,v2,7,fast_food,66.0,fast_food clothes cafe convenience car_repair restaurant bar,False
+Prey Veng,reference,10000,cafe,budget,7,fast_food,66.0,fast_food clothes cafe convenience car_repair restaurant bar,True
+Prey Veng,reference,10000,cafe,budget_preference,7,cafe,66.84,cafe fast_food clothes convenience car_repair restaurant bar,False
+Prey Veng,reference,10000,cafe,geographic,7,cafe,69.27,cafe fast_food clothes convenience restaurant car_repair bar,False
+Prey Veng,reference,10000,cafe,market_context,7,cafe,64.4,cafe fast_food clothes convenience restaurant car_repair bar,False
+Prey Veng,reference,10000,cafe,v3,7,cafe,66.69,cafe fast_food clothes convenience restaurant car_repair bar,False
+Prey Veng,reference,10000,cafe,v2,7,cafe,66.84,cafe fast_food clothes convenience car_repair restaurant bar,False
+Prey Veng,reference,30000,none,budget,10,fast_food,89.05,fast_food clothes cafe convenience car_repair restaurant bar pharmacy guest_house clinic,False
+Prey Veng,reference,30000,none,budget_preference,10,fast_food,89.05,fast_food clothes cafe convenience car_repair restaurant bar pharmacy guest_house clinic,False
+Prey Veng,reference,30000,none,geographic,10,fast_food,89.05,fast_food clothes cafe convenience car_repair restaurant bar pharmacy guest_house clinic,False
+Prey Veng,reference,30000,none,market_context,10,cafe,78.02,cafe fast_food car_repair clothes restaurant convenience bar pharmacy guest_house clinic,True
+Prey Veng,reference,30000,none,v3,10,cafe,77.97,cafe fast_food car_repair clothes restaurant convenience bar pharmacy guest_house clinic,True
+Prey Veng,reference,30000,none,v2,10,fast_food,89.05,fast_food clothes cafe convenience car_repair restaurant bar pharmacy guest_house clinic,False
+Prey Veng,offset,5000,none,budget,3,fast_food,28.22,fast_food clothes cafe,False
+Prey Veng,offset,5000,none,budget_preference,3,fast_food,28.22,fast_food clothes cafe,False
+Prey Veng,offset,5000,none,geographic,3,fast_food,28.22,fast_food clothes cafe,False
+Prey Veng,offset,5000,none,market_context,3,fast_food,28.22,fast_food clothes cafe,False
+Prey Veng,offset,5000,none,v3,3,fast_food,28.22,fast_food clothes cafe,False
+Prey Veng,offset,5000,none,v2,3,fast_food,28.22,fast_food clothes cafe,False
+Prey Veng,offset,10000,none,budget,7,fast_food,66.0,fast_food clothes cafe convenience car_repair restaurant bar,False
+Prey Veng,offset,10000,none,budget_preference,7,fast_food,66.0,fast_food clothes cafe convenience car_repair restaurant bar,False
+Prey Veng,offset,10000,none,geographic,7,fast_food,66.0,fast_food clothes cafe convenience car_repair restaurant bar,False
+Prey Veng,offset,10000,none,market_context,7,fast_food,66.0,fast_food clothes cafe convenience car_repair restaurant bar,False
+Prey Veng,offset,10000,none,v3,7,fast_food,66.0,fast_food clothes cafe convenience car_repair restaurant bar,False
+Prey Veng,offset,10000,none,v2,7,fast_food,66.0,fast_food clothes cafe convenience car_repair restaurant bar,False
+Prey Veng,offset,10000,cafe,budget,7,fast_food,66.0,fast_food clothes cafe convenience car_repair restaurant bar,True
+Prey Veng,offset,10000,cafe,budget_preference,7,cafe,66.84,cafe fast_food clothes convenience car_repair restaurant bar,False
+Prey Veng,offset,10000,cafe,geographic,7,cafe,66.84,cafe fast_food clothes convenience car_repair restaurant bar,False
+Prey Veng,offset,10000,cafe,market_context,7,cafe,66.84,cafe fast_food clothes convenience car_repair restaurant bar,False
+Prey Veng,offset,10000,cafe,v3,7,cafe,66.84,cafe fast_food clothes convenience car_repair restaurant bar,False
+Prey Veng,offset,10000,cafe,v2,7,cafe,66.84,cafe fast_food clothes convenience car_repair restaurant bar,False
+Prey Veng,offset,30000,none,budget,10,fast_food,89.05,fast_food clothes cafe convenience car_repair restaurant bar pharmacy guest_house clinic,False
+Prey Veng,offset,30000,none,budget_preference,10,fast_food,89.05,fast_food clothes cafe convenience car_repair restaurant bar pharmacy guest_house clinic,False
+Prey Veng,offset,30000,none,geographic,10,fast_food,89.05,fast_food clothes cafe convenience car_repair restaurant bar pharmacy guest_house clinic,False
+Prey Veng,offset,30000,none,market_context,10,fast_food,89.05,fast_food clothes cafe convenience car_repair restaurant bar pharmacy guest_house clinic,False
+Prey Veng,offset,30000,none,v3,10,fast_food,89.05,fast_food clothes cafe convenience car_repair restaurant bar pharmacy guest_house clinic,False
+Prey Veng,offset,30000,none,v2,10,fast_food,89.05,fast_food clothes cafe convenience car_repair restaurant bar pharmacy guest_house clinic,False
+Svay Rieng,reference,5000,none,budget,3,fast_food,28.22,fast_food clothes cafe,False
+Svay Rieng,reference,5000,none,budget_preference,3,fast_food,28.22,fast_food clothes cafe,False
+Svay Rieng,reference,5000,none,geographic,3,fast_food,37.88,fast_food clothes cafe,False
+Svay Rieng,reference,5000,none,market_context,3,fast_food,24.86,fast_food clothes cafe,False
+Svay Rieng,reference,5000,none,v3,3,fast_food,33.09,fast_food cafe clothes,False
+Svay Rieng,reference,5000,none,v2,3,fast_food,28.22,fast_food clothes cafe,False
+Svay Rieng,reference,10000,none,budget,7,fast_food,66.0,fast_food clothes cafe convenience car_repair restaurant bar,False
+Svay Rieng,reference,10000,none,budget_preference,7,fast_food,66.0,fast_food clothes cafe convenience car_repair restaurant bar,False
+Svay Rieng,reference,10000,none,geographic,7,fast_food,63.31,fast_food clothes cafe convenience restaurant car_repair bar,False
+Svay Rieng,reference,10000,none,market_context,7,fast_food,50.79,fast_food clothes cafe convenience restaurant car_repair bar,False
+Svay Rieng,reference,10000,none,v3,7,fast_food,52.53,fast_food cafe clothes restaurant convenience car_repair bar,False
+Svay Rieng,reference,10000,none,v2,7,fast_food,66.0,fast_food clothes cafe convenience car_repair restaurant bar,False
+Svay Rieng,reference,10000,cafe,budget,7,fast_food,66.0,fast_food clothes cafe convenience car_repair restaurant bar,True
+Svay Rieng,reference,10000,cafe,budget_preference,7,cafe,66.84,cafe fast_food clothes convenience car_repair restaurant bar,False
+Svay Rieng,reference,10000,cafe,geographic,7,cafe,61.0,cafe fast_food clothes convenience restaurant car_repair bar,False
+Svay Rieng,reference,10000,cafe,market_context,7,cafe,55.06,cafe fast_food clothes convenience restaurant car_repair bar,False
+Svay Rieng,reference,10000,cafe,v3,7,cafe,53.14,cafe fast_food clothes restaurant convenience car_repair bar,False
+Svay Rieng,reference,10000,cafe,v2,7,cafe,66.84,cafe fast_food clothes convenience car_repair restaurant bar,False
+Svay Rieng,reference,30000,none,budget,10,fast_food,89.05,fast_food clothes cafe convenience car_repair restaurant bar pharmacy guest_house clinic,False
+Svay Rieng,reference,30000,none,budget_preference,10,fast_food,89.05,fast_food clothes cafe convenience car_repair restaurant bar pharmacy guest_house clinic,False
+Svay Rieng,reference,30000,none,geographic,10,clothes,80.96,clothes fast_food convenience cafe car_repair restaurant bar pharmacy guest_house clinic,True
+Svay Rieng,reference,30000,none,market_context,10,car_repair,76.44,car_repair cafe fast_food clothes restaurant convenience bar pharmacy guest_house clinic,True
+Svay Rieng,reference,30000,none,v3,10,car_repair,70.01,car_repair fast_food restaurant clothes cafe convenience bar pharmacy guest_house clinic,True
+Svay Rieng,reference,30000,none,v2,10,fast_food,89.05,fast_food clothes cafe convenience car_repair restaurant bar pharmacy guest_house clinic,False
+Svay Rieng,offset,5000,none,budget,3,fast_food,28.22,fast_food clothes cafe,False
+Svay Rieng,offset,5000,none,budget_preference,3,fast_food,28.22,fast_food clothes cafe,False
+Svay Rieng,offset,5000,none,geographic,3,fast_food,28.22,fast_food clothes cafe,False
+Svay Rieng,offset,5000,none,market_context,3,fast_food,28.22,fast_food clothes cafe,False
+Svay Rieng,offset,5000,none,v3,3,fast_food,28.22,fast_food clothes cafe,False
+Svay Rieng,offset,5000,none,v2,3,fast_food,28.22,fast_food clothes cafe,False
+Svay Rieng,offset,10000,none,budget,7,fast_food,66.0,fast_food clothes cafe convenience car_repair restaurant bar,False
+Svay Rieng,offset,10000,none,budget_preference,7,fast_food,66.0,fast_food clothes cafe convenience car_repair restaurant bar,False
+Svay Rieng,offset,10000,none,geographic,7,fast_food,66.0,fast_food clothes cafe convenience car_repair restaurant bar,False
+Svay Rieng,offset,10000,none,market_context,7,fast_food,66.0,fast_food clothes cafe convenience car_repair restaurant bar,False
+Svay Rieng,offset,10000,none,v3,7,fast_food,66.0,fast_food clothes cafe convenience car_repair restaurant bar,False
+Svay Rieng,offset,10000,none,v2,7,fast_food,66.0,fast_food clothes cafe convenience car_repair restaurant bar,False
+Svay Rieng,offset,10000,cafe,budget,7,fast_food,66.0,fast_food clothes cafe convenience car_repair restaurant bar,True
+Svay Rieng,offset,10000,cafe,budget_preference,7,cafe,66.84,cafe fast_food clothes convenience car_repair restaurant bar,False
+Svay Rieng,offset,10000,cafe,geographic,7,cafe,66.84,cafe fast_food clothes convenience car_repair restaurant bar,False
+Svay Rieng,offset,10000,cafe,market_context,7,cafe,66.84,cafe fast_food clothes convenience car_repair restaurant bar,False
+Svay Rieng,offset,10000,cafe,v3,7,cafe,66.84,cafe fast_food clothes convenience car_repair restaurant bar,False
+Svay Rieng,offset,10000,cafe,v2,7,cafe,66.84,cafe fast_food clothes convenience car_repair restaurant bar,False
+Svay Rieng,offset,30000,none,budget,10,fast_food,89.05,fast_food clothes cafe convenience car_repair restaurant bar pharmacy guest_house clinic,False
+Svay Rieng,offset,30000,none,budget_preference,10,fast_food,89.05,fast_food clothes cafe convenience car_repair restaurant bar pharmacy guest_house clinic,False
+Svay Rieng,offset,30000,none,geographic,10,fast_food,89.05,fast_food clothes cafe convenience car_repair restaurant bar pharmacy guest_house clinic,False
+Svay Rieng,offset,30000,none,market_context,10,fast_food,89.05,fast_food clothes cafe convenience car_repair restaurant bar pharmacy guest_house clinic,False
+Svay Rieng,offset,30000,none,v3,10,fast_food,89.05,fast_food clothes cafe convenience car_repair restaurant bar pharmacy guest_house clinic,False
+Svay Rieng,offset,30000,none,v2,10,fast_food,89.05,fast_food clothes cafe convenience car_repair restaurant bar pharmacy guest_house clinic,False
+Kampong Speu,reference,5000,none,budget,3,fast_food,28.22,fast_food clothes cafe,False
+Kampong Speu,reference,5000,none,budget_preference,3,fast_food,28.22,fast_food clothes cafe,False
+Kampong Speu,reference,5000,none,geographic,3,fast_food,28.22,fast_food clothes cafe,False
+Kampong Speu,reference,5000,none,market_context,3,fast_food,28.22,fast_food clothes cafe,False
+Kampong Speu,reference,5000,none,v3,3,fast_food,28.22,fast_food clothes cafe,False
+Kampong Speu,reference,5000,none,v2,3,fast_food,28.22,fast_food clothes cafe,False
+Kampong Speu,reference,10000,none,budget,7,fast_food,66.0,fast_food clothes cafe convenience car_repair restaurant bar,False
+Kampong Speu,reference,10000,none,budget_preference,7,fast_food,66.0,fast_food clothes cafe convenience car_repair restaurant bar,False
+Kampong Speu,reference,10000,none,geographic,7,fast_food,66.0,fast_food clothes cafe convenience car_repair restaurant bar,False
+Kampong Speu,reference,10000,none,market_context,7,fast_food,66.0,fast_food clothes cafe convenience car_repair restaurant bar,False
+Kampong Speu,reference,10000,none,v3,7,fast_food,66.0,fast_food clothes cafe convenience car_repair restaurant bar,False
+Kampong Speu,reference,10000,none,v2,7,fast_food,66.0,fast_food clothes cafe convenience car_repair restaurant bar,False
+Kampong Speu,reference,10000,cafe,budget,7,fast_food,66.0,fast_food clothes cafe convenience car_repair restaurant bar,True
+Kampong Speu,reference,10000,cafe,budget_preference,7,cafe,66.84,cafe fast_food clothes convenience car_repair restaurant bar,False
+Kampong Speu,reference,10000,cafe,geographic,7,cafe,66.84,cafe fast_food clothes convenience car_repair restaurant bar,False
+Kampong Speu,reference,10000,cafe,market_context,7,cafe,66.84,cafe fast_food clothes convenience car_repair restaurant bar,False
+Kampong Speu,reference,10000,cafe,v3,7,cafe,66.84,cafe fast_food clothes convenience car_repair restaurant bar,False
+Kampong Speu,reference,10000,cafe,v2,7,cafe,66.84,cafe fast_food clothes convenience car_repair restaurant bar,False
+Kampong Speu,reference,30000,none,budget,10,fast_food,89.05,fast_food clothes cafe convenience car_repair restaurant bar pharmacy guest_house clinic,False
+Kampong Speu,reference,30000,none,budget_preference,10,fast_food,89.05,fast_food clothes cafe convenience car_repair restaurant bar pharmacy guest_house clinic,False
+Kampong Speu,reference,30000,none,geographic,10,fast_food,89.05,fast_food clothes cafe convenience car_repair restaurant bar pharmacy guest_house clinic,False
+Kampong Speu,reference,30000,none,market_context,10,fast_food,89.05,fast_food clothes cafe convenience car_repair restaurant bar pharmacy guest_house clinic,False
+Kampong Speu,reference,30000,none,v3,10,fast_food,89.05,fast_food clothes cafe convenience car_repair restaurant bar pharmacy guest_house clinic,False
+Kampong Speu,reference,30000,none,v2,10,fast_food,89.05,fast_food clothes cafe convenience car_repair restaurant bar pharmacy guest_house clinic,False
+Kampong Speu,offset,5000,none,budget,3,fast_food,28.22,fast_food clothes cafe,
+Kampong Speu,offset,5000,none,budget_preference,3,fast_food,28.22,fast_food clothes cafe,
+Kampong Speu,offset,5000,none,geographic,3,fast_food,28.22,fast_food clothes cafe,
+Kampong Speu,offset,5000,none,market_context,3,fast_food,28.22,fast_food clothes cafe,
+Kampong Speu,offset,5000,none,v3,3,fast_food,28.22,fast_food clothes cafe,
+Kampong Speu,offset,5000,none,v2,0,,,,
+Kampong Speu,offset,10000,none,budget,7,fast_food,66.0,fast_food clothes cafe convenience car_repair restaurant bar,
+Kampong Speu,offset,10000,none,budget_preference,7,fast_food,66.0,fast_food clothes cafe convenience car_repair restaurant bar,
+Kampong Speu,offset,10000,none,geographic,7,fast_food,66.0,fast_food clothes cafe convenience car_repair restaurant bar,
+Kampong Speu,offset,10000,none,market_context,7,fast_food,66.0,fast_food clothes cafe convenience car_repair restaurant bar,
+Kampong Speu,offset,10000,none,v3,7,fast_food,66.0,fast_food clothes cafe convenience car_repair restaurant bar,
+Kampong Speu,offset,10000,none,v2,0,,,,
+Kampong Speu,offset,10000,cafe,budget,7,fast_food,66.0,fast_food clothes cafe convenience car_repair restaurant bar,
+Kampong Speu,offset,10000,cafe,budget_preference,7,cafe,66.84,cafe fast_food clothes convenience car_repair restaurant bar,
+Kampong Speu,offset,10000,cafe,geographic,7,cafe,66.84,cafe fast_food clothes convenience car_repair restaurant bar,
+Kampong Speu,offset,10000,cafe,market_context,7,cafe,66.84,cafe fast_food clothes convenience car_repair restaurant bar,
+Kampong Speu,offset,10000,cafe,v3,7,cafe,66.84,cafe fast_food clothes convenience car_repair restaurant bar,
+Kampong Speu,offset,10000,cafe,v2,0,,,,
+Kampong Speu,offset,30000,none,budget,10,fast_food,89.05,fast_food clothes cafe convenience car_repair restaurant bar pharmacy guest_house clinic,
+Kampong Speu,offset,30000,none,budget_preference,10,fast_food,89.05,fast_food clothes cafe convenience car_repair restaurant bar pharmacy guest_house clinic,
+Kampong Speu,offset,30000,none,geographic,10,fast_food,89.05,fast_food clothes cafe convenience car_repair restaurant bar pharmacy guest_house clinic,
+Kampong Speu,offset,30000,none,market_context,10,fast_food,89.05,fast_food clothes cafe convenience car_repair restaurant bar pharmacy guest_house clinic,
+Kampong Speu,offset,30000,none,v3,10,fast_food,89.05,fast_food clothes cafe convenience car_repair restaurant bar pharmacy guest_house clinic,
+Kampong Speu,offset,30000,none,v2,0,,,,
+Kampot,reference,5000,none,budget,3,fast_food,28.22,fast_food clothes cafe,False
+Kampot,reference,5000,none,budget_preference,3,fast_food,28.22,fast_food clothes cafe,False
+Kampot,reference,5000,none,geographic,3,clothes,48.81,clothes fast_food cafe,True
+Kampot,reference,5000,none,market_context,3,clothes,42.59,clothes fast_food cafe,True
+Kampot,reference,5000,none,v3,3,clothes,55.08,clothes fast_food cafe,True
+Kampot,reference,5000,none,v2,3,fast_food,28.22,fast_food clothes cafe,False
+Kampot,reference,10000,none,budget,7,fast_food,66.0,fast_food clothes cafe convenience car_repair restaurant bar,False
+Kampot,reference,10000,none,budget_preference,7,fast_food,66.0,fast_food clothes cafe convenience car_repair restaurant bar,False
+Kampot,reference,10000,none,geographic,7,clothes,74.47,clothes fast_food cafe convenience car_repair restaurant bar,True
+Kampot,reference,10000,none,market_context,7,clothes,68.75,clothes cafe fast_food convenience restaurant car_repair bar,True
+Kampot,reference,10000,none,v3,7,clothes,74.71,clothes fast_food cafe convenience restaurant car_repair bar,True
+Kampot,reference,10000,none,v2,7,fast_food,66.0,fast_food clothes cafe convenience car_repair restaurant bar,False
+Kampot,reference,10000,cafe,budget,7,fast_food,66.0,fast_food clothes cafe convenience car_repair restaurant bar,True
+Kampot,reference,10000,cafe,budget_preference,7,cafe,66.84,cafe fast_food clothes convenience car_repair restaurant bar,False
+Kampot,reference,10000,cafe,geographic,7,cafe,66.27,cafe clothes fast_food convenience car_repair restaurant bar,False
+Kampot,reference,10000,cafe,market_context,7,cafe,71.12,cafe clothes fast_food convenience restaurant car_repair bar,False
+Kampot,reference,10000,cafe,v3,7,cafe,69.7,cafe clothes fast_food convenience restaurant car_repair bar,False
+Kampot,reference,10000,cafe,v2,7,cafe,66.84,cafe fast_food clothes convenience car_repair restaurant bar,False
+Kampot,reference,30000,none,budget,10,fast_food,89.05,fast_food clothes cafe convenience car_repair restaurant bar pharmacy guest_house clinic,False
+Kampot,reference,30000,none,budget_preference,10,fast_food,89.05,fast_food clothes cafe convenience car_repair restaurant bar pharmacy guest_house clinic,False
+Kampot,reference,30000,none,geographic,10,clothes,90.13,clothes fast_food convenience cafe car_repair pharmacy bar restaurant guest_house clinic,True
+Kampot,reference,30000,none,market_context,10,cafe,85.67,cafe clothes fast_food restaurant bar convenience car_repair pharmacy guest_house clinic,True
+Kampot,reference,30000,none,v3,10,clothes,86.68,clothes fast_food cafe convenience car_repair bar restaurant pharmacy guest_house clinic,True
+Kampot,reference,30000,none,v2,10,fast_food,89.05,fast_food clothes cafe convenience car_repair restaurant bar pharmacy guest_house clinic,False
+Kampot,offset,5000,none,budget,3,fast_food,28.22,fast_food clothes cafe,False
+Kampot,offset,5000,none,budget_preference,3,fast_food,28.22,fast_food clothes cafe,False
+Kampot,offset,5000,none,geographic,3,fast_food,40.9,fast_food clothes cafe,False
+Kampot,offset,5000,none,market_context,3,clothes,33.31,clothes cafe fast_food,True
+Kampot,offset,5000,none,v3,3,clothes,33.91,clothes fast_food cafe,True
+Kampot,offset,5000,none,v2,3,fast_food,28.22,fast_food clothes cafe,False
+Kampot,offset,10000,none,budget,7,fast_food,66.0,fast_food clothes cafe convenience car_repair restaurant bar,False
+Kampot,offset,10000,none,budget_preference,7,fast_food,66.0,fast_food clothes cafe convenience car_repair restaurant bar,False
+Kampot,offset,10000,none,geographic,7,fast_food,66.33,fast_food clothes cafe convenience car_repair restaurant bar,False
+Kampot,offset,10000,none,market_context,7,clothes,59.48,clothes cafe fast_food restaurant convenience car_repair bar,True
+Kampot,offset,10000,none,v3,7,clothes,57.74,clothes fast_food cafe convenience restaurant car_repair bar,True
+Kampot,offset,10000,none,v2,7,fast_food,66.0,fast_food clothes cafe convenience car_repair restaurant bar,False
+Kampot,offset,10000,cafe,budget,7,fast_food,66.0,fast_food clothes cafe convenience car_repair restaurant bar,True
+Kampot,offset,10000,cafe,budget_preference,7,cafe,66.84,cafe fast_food clothes convenience car_repair restaurant bar,False
+Kampot,offset,10000,cafe,geographic,7,cafe,63.99,cafe fast_food clothes convenience car_repair restaurant bar,False
+Kampot,offset,10000,cafe,market_context,7,cafe,59.13,cafe clothes fast_food restaurant convenience car_repair bar,False
+Kampot,offset,10000,cafe,v3,7,cafe,57.61,cafe clothes fast_food convenience restaurant car_repair bar,False
+Kampot,offset,10000,cafe,v2,7,cafe,66.84,cafe fast_food clothes convenience car_repair restaurant bar,False
+Kampot,offset,30000,none,budget,10,fast_food,89.05,fast_food clothes cafe convenience car_repair restaurant bar pharmacy guest_house clinic,False
+Kampot,offset,30000,none,budget_preference,10,fast_food,89.05,fast_food clothes cafe convenience car_repair restaurant bar pharmacy guest_house clinic,False
+Kampot,offset,30000,none,geographic,10,clothes,82.83,clothes fast_food cafe convenience car_repair pharmacy bar restaurant guest_house clinic,True
+Kampot,offset,30000,none,market_context,10,clothes,75.45,clothes cafe restaurant bar pharmacy fast_food convenience car_repair guest_house clinic,True
+Kampot,offset,30000,none,v3,10,clothes,72.28,clothes cafe pharmacy fast_food bar restaurant convenience car_repair guest_house clinic,True
+Kampot,offset,30000,none,v2,10,fast_food,89.05,fast_food clothes cafe convenience car_repair restaurant bar pharmacy guest_house clinic,False
+Koh Kong,reference,5000,none,budget,3,fast_food,28.22,fast_food clothes cafe,False
+Koh Kong,reference,5000,none,budget_preference,3,fast_food,28.22,fast_food clothes cafe,False
+Koh Kong,reference,5000,none,geographic,3,fast_food,44.32,fast_food clothes cafe,False
+Koh Kong,reference,5000,none,market_context,3,clothes,32.28,clothes fast_food cafe,True
+Koh Kong,reference,5000,none,v3,3,fast_food,44.32,fast_food clothes cafe,False
+Koh Kong,reference,5000,none,v2,3,fast_food,28.22,fast_food clothes cafe,False
+Koh Kong,reference,10000,none,budget,7,fast_food,66.0,fast_food clothes cafe convenience car_repair restaurant bar,False
+Koh Kong,reference,10000,none,budget_preference,7,fast_food,66.0,fast_food clothes cafe convenience car_repair restaurant bar,False
+Koh Kong,reference,10000,none,geographic,7,fast_food,69.74,fast_food clothes cafe convenience car_repair restaurant bar,False
+Koh Kong,reference,10000,none,market_context,7,fast_food,66.0,fast_food clothes cafe convenience restaurant car_repair bar,False
+Koh Kong,reference,10000,none,v3,7,fast_food,69.74,fast_food clothes cafe convenience car_repair restaurant bar,False
+Koh Kong,reference,10000,none,v2,7,fast_food,66.0,fast_food clothes cafe convenience car_repair restaurant bar,False
+Koh Kong,reference,10000,cafe,budget,7,fast_food,66.0,fast_food clothes cafe convenience car_repair restaurant bar,True
+Koh Kong,reference,10000,cafe,budget_preference,7,cafe,66.84,cafe fast_food clothes convenience car_repair restaurant bar,False
+Koh Kong,reference,10000,cafe,geographic,7,cafe,61.99,cafe fast_food clothes convenience car_repair restaurant bar,False
+Koh Kong,reference,10000,cafe,market_context,7,cafe,59.13,cafe fast_food clothes convenience restaurant car_repair bar,False
+Koh Kong,reference,10000,cafe,v3,7,fast_food,61.47,fast_food cafe clothes convenience car_repair restaurant bar,True
+Koh Kong,reference,10000,cafe,v2,7,cafe,66.84,cafe fast_food clothes convenience car_repair restaurant bar,False
+Koh Kong,reference,30000,none,budget,10,fast_food,89.05,fast_food clothes cafe convenience car_repair restaurant bar pharmacy guest_house clinic,False
+Koh Kong,reference,30000,none,budget_preference,10,fast_food,89.05,fast_food clothes cafe convenience car_repair restaurant bar pharmacy guest_house clinic,False
+Koh Kong,reference,30000,none,geographic,10,fast_food,85.26,fast_food clothes convenience car_repair cafe pharmacy bar restaurant guest_house clinic,False
+Koh Kong,reference,30000,none,market_context,10,fast_food,89.05,fast_food clothes restaurant cafe bar convenience car_repair pharmacy guest_house clinic,False
+Koh Kong,reference,30000,none,v3,10,fast_food,85.26,fast_food clothes convenience bar cafe restaurant car_repair pharmacy guest_house clinic,False
+Koh Kong,reference,30000,none,v2,10,fast_food,89.05,fast_food clothes cafe convenience car_repair restaurant bar pharmacy guest_house clinic,False
+Koh Kong,offset,5000,none,budget,3,fast_food,28.22,fast_food clothes cafe,False
+Koh Kong,offset,5000,none,budget_preference,3,fast_food,28.22,fast_food clothes cafe,False
+Koh Kong,offset,5000,none,geographic,3,fast_food,28.22,fast_food clothes cafe,False
+Koh Kong,offset,5000,none,market_context,3,fast_food,28.22,fast_food clothes cafe,False
+Koh Kong,offset,5000,none,v3,3,fast_food,28.22,fast_food clothes cafe,False
+Koh Kong,offset,5000,none,v2,3,fast_food,28.22,fast_food clothes cafe,False
+Koh Kong,offset,10000,none,budget,7,fast_food,66.0,fast_food clothes cafe convenience car_repair restaurant bar,False
+Koh Kong,offset,10000,none,budget_preference,7,fast_food,66.0,fast_food clothes cafe convenience car_repair restaurant bar,False
+Koh Kong,offset,10000,none,geographic,7,fast_food,66.0,fast_food clothes cafe convenience car_repair restaurant bar,False
+Koh Kong,offset,10000,none,market_context,7,fast_food,66.0,fast_food clothes cafe convenience car_repair restaurant bar,False
+Koh Kong,offset,10000,none,v3,7,fast_food,66.0,fast_food clothes cafe convenience car_repair restaurant bar,False
+Koh Kong,offset,10000,none,v2,7,fast_food,66.0,fast_food clothes cafe convenience car_repair restaurant bar,False
+Koh Kong,offset,10000,cafe,budget,7,fast_food,66.0,fast_food clothes cafe convenience car_repair restaurant bar,True
+Koh Kong,offset,10000,cafe,budget_preference,7,cafe,66.84,cafe fast_food clothes convenience car_repair restaurant bar,False
+Koh Kong,offset,10000,cafe,geographic,7,cafe,66.84,cafe fast_food clothes convenience car_repair restaurant bar,False
+Koh Kong,offset,10000,cafe,market_context,7,cafe,66.84,cafe fast_food clothes convenience car_repair restaurant bar,False
+Koh Kong,offset,10000,cafe,v3,7,cafe,66.84,cafe fast_food clothes convenience car_repair restaurant bar,False
+Koh Kong,offset,10000,cafe,v2,7,cafe,66.84,cafe fast_food clothes convenience car_repair restaurant bar,False
+Koh Kong,offset,30000,none,budget,10,fast_food,89.05,fast_food clothes cafe convenience car_repair restaurant bar pharmacy guest_house clinic,False
+Koh Kong,offset,30000,none,budget_preference,10,fast_food,89.05,fast_food clothes cafe convenience car_repair restaurant bar pharmacy guest_house clinic,False
+Koh Kong,offset,30000,none,geographic,10,fast_food,89.05,fast_food clothes cafe convenience car_repair restaurant bar pharmacy guest_house clinic,False
+Koh Kong,offset,30000,none,market_context,10,fast_food,89.05,fast_food clothes cafe convenience car_repair restaurant bar pharmacy guest_house clinic,False
+Koh Kong,offset,30000,none,v3,10,fast_food,89.05,fast_food clothes cafe convenience car_repair restaurant bar pharmacy guest_house clinic,False
+Koh Kong,offset,30000,none,v2,10,fast_food,89.05,fast_food clothes cafe convenience car_repair restaurant bar pharmacy guest_house clinic,False
+Preah Sihanouk,reference,5000,none,budget,3,fast_food,28.22,fast_food clothes cafe,False
+Preah Sihanouk,reference,5000,none,budget_preference,3,fast_food,28.22,fast_food clothes cafe,False
+Preah Sihanouk,reference,5000,none,geographic,3,fast_food,48.98,fast_food clothes cafe,False
+Preah Sihanouk,reference,5000,none,market_context,3,clothes,34.24,clothes fast_food cafe,True
+Preah Sihanouk,reference,5000,none,v3,3,clothes,47.91,clothes fast_food cafe,True
+Preah Sihanouk,reference,5000,none,v2,3,fast_food,28.22,fast_food clothes cafe,False
+Preah Sihanouk,reference,10000,none,budget,7,fast_food,66.0,fast_food clothes cafe convenience car_repair restaurant bar,False
+Preah Sihanouk,reference,10000,none,budget_preference,7,fast_food,66.0,fast_food clothes cafe convenience car_repair restaurant bar,False
+Preah Sihanouk,reference,10000,none,geographic,7,fast_food,74.4,fast_food clothes cafe convenience car_repair restaurant bar,False
+Preah Sihanouk,reference,10000,none,market_context,7,convenience,62.79,convenience clothes cafe fast_food restaurant car_repair bar,True
+Preah Sihanouk,reference,10000,none,v3,7,convenience,70.02,convenience clothes fast_food cafe car_repair restaurant bar,True
+Preah Sihanouk,reference,10000,none,v2,7,fast_food,66.0,fast_food clothes cafe convenience car_repair restaurant bar,False
+Preah Sihanouk,reference,10000,cafe,budget,7,fast_food,66.0,fast_food clothes cafe convenience car_repair restaurant bar,True
+Preah Sihanouk,reference,10000,cafe,budget_preference,7,cafe,66.84,cafe fast_food clothes convenience car_repair restaurant bar,False
+Preah Sihanouk,reference,10000,cafe,geographic,7,cafe,70.94,cafe fast_food clothes convenience car_repair restaurant bar,False
+Preah Sihanouk,reference,10000,cafe,market_context,7,cafe,63.85,cafe convenience clothes fast_food restaurant car_repair bar,False
+Preah Sihanouk,reference,10000,cafe,v3,7,cafe,67.75,cafe convenience clothes fast_food car_repair restaurant bar,False
+Preah Sihanouk,reference,10000,cafe,v2,7,cafe,66.84,cafe fast_food clothes convenience car_repair restaurant bar,False
+Preah Sihanouk,reference,30000,none,budget,10,fast_food,89.05,fast_food clothes cafe convenience car_repair restaurant bar pharmacy guest_house clinic,False
+Preah Sihanouk,reference,30000,none,budget_preference,10,fast_food,89.05,fast_food clothes cafe convenience car_repair restaurant bar pharmacy guest_house clinic,False
+Preah Sihanouk,reference,30000,none,geographic,10,fast_food,89.92,fast_food clothes convenience cafe car_repair bar restaurant pharmacy guest_house clinic,False
+Preah Sihanouk,reference,30000,none,market_context,10,convenience,87.48,convenience cafe clothes fast_food restaurant car_repair bar pharmacy guest_house clinic,True
+Preah Sihanouk,reference,30000,none,v3,10,convenience,88.53,convenience clothes cafe fast_food car_repair restaurant bar pharmacy guest_house clinic,True
+Preah Sihanouk,reference,30000,none,v2,10,fast_food,89.05,fast_food clothes cafe convenience car_repair restaurant bar pharmacy guest_house clinic,False
+Preah Sihanouk,offset,5000,none,budget,3,fast_food,28.22,fast_food clothes cafe,False
+Preah Sihanouk,offset,5000,none,budget_preference,3,fast_food,28.22,fast_food clothes cafe,False
+Preah Sihanouk,offset,5000,none,geographic,3,fast_food,28.22,fast_food clothes cafe,False
+Preah Sihanouk,offset,5000,none,market_context,3,fast_food,28.22,fast_food clothes cafe,False
+Preah Sihanouk,offset,5000,none,v3,3,fast_food,28.22,fast_food clothes cafe,False
+Preah Sihanouk,offset,5000,none,v2,3,fast_food,28.22,fast_food clothes cafe,False
+Preah Sihanouk,offset,10000,none,budget,7,fast_food,66.0,fast_food clothes cafe convenience car_repair restaurant bar,False
+Preah Sihanouk,offset,10000,none,budget_preference,7,fast_food,66.0,fast_food clothes cafe convenience car_repair restaurant bar,False
+Preah Sihanouk,offset,10000,none,geographic,7,fast_food,66.0,fast_food clothes cafe convenience car_repair restaurant bar,False
+Preah Sihanouk,offset,10000,none,market_context,7,fast_food,66.0,fast_food clothes cafe convenience car_repair restaurant bar,False
+Preah Sihanouk,offset,10000,none,v3,7,fast_food,66.0,fast_food clothes cafe convenience car_repair restaurant bar,False
+Preah Sihanouk,offset,10000,none,v2,7,fast_food,66.0,fast_food clothes cafe convenience car_repair restaurant bar,False
+Preah Sihanouk,offset,10000,cafe,budget,7,fast_food,66.0,fast_food clothes cafe convenience car_repair restaurant bar,True
+Preah Sihanouk,offset,10000,cafe,budget_preference,7,cafe,66.84,cafe fast_food clothes convenience car_repair restaurant bar,False
+Preah Sihanouk,offset,10000,cafe,geographic,7,cafe,66.84,cafe fast_food clothes convenience car_repair restaurant bar,False
+Preah Sihanouk,offset,10000,cafe,market_context,7,cafe,66.84,cafe fast_food clothes convenience car_repair restaurant bar,False
+Preah Sihanouk,offset,10000,cafe,v3,7,cafe,66.84,cafe fast_food clothes convenience car_repair restaurant bar,False
+Preah Sihanouk,offset,10000,cafe,v2,7,cafe,66.84,cafe fast_food clothes convenience car_repair restaurant bar,False
+Preah Sihanouk,offset,30000,none,budget,10,fast_food,89.05,fast_food clothes cafe convenience car_repair restaurant bar pharmacy guest_house clinic,False
+Preah Sihanouk,offset,30000,none,budget_preference,10,fast_food,89.05,fast_food clothes cafe convenience car_repair restaurant bar pharmacy guest_house clinic,False
+Preah Sihanouk,offset,30000,none,geographic,10,fast_food,89.05,fast_food clothes cafe convenience car_repair restaurant bar pharmacy guest_house clinic,False
+Preah Sihanouk,offset,30000,none,market_context,10,fast_food,89.05,fast_food clothes cafe convenience car_repair restaurant bar pharmacy guest_house clinic,False
+Preah Sihanouk,offset,30000,none,v3,10,fast_food,89.05,fast_food clothes cafe convenience car_repair restaurant bar pharmacy guest_house clinic,False
+Preah Sihanouk,offset,30000,none,v2,10,fast_food,89.05,fast_food clothes cafe convenience car_repair restaurant bar pharmacy guest_house clinic,False
+Takeo,reference,5000,none,budget,3,fast_food,28.22,fast_food clothes cafe,False
+Takeo,reference,5000,none,budget_preference,3,fast_food,28.22,fast_food clothes cafe,False
+Takeo,reference,5000,none,geographic,3,fast_food,40.98,fast_food cafe clothes,False
+Takeo,reference,5000,none,market_context,3,fast_food,28.72,fast_food clothes cafe,False
+Takeo,reference,5000,none,v3,3,fast_food,38.35,fast_food cafe clothes,False
+Takeo,reference,5000,none,v2,3,fast_food,28.22,fast_food clothes cafe,False
+Takeo,reference,10000,none,budget,7,fast_food,66.0,fast_food clothes cafe convenience car_repair restaurant bar,False
+Takeo,reference,10000,none,budget_preference,7,fast_food,66.0,fast_food clothes cafe convenience car_repair restaurant bar,False
+Takeo,reference,10000,none,geographic,7,fast_food,66.41,fast_food cafe clothes convenience car_repair restaurant bar,False
+Takeo,reference,10000,none,market_context,7,fast_food,54.64,fast_food cafe clothes convenience restaurant car_repair bar,False
+Takeo,reference,10000,none,v3,7,fast_food,57.79,fast_food cafe clothes convenience restaurant car_repair bar,False
+Takeo,reference,10000,none,v2,7,fast_food,66.0,fast_food clothes cafe convenience car_repair restaurant bar,False
+Takeo,reference,10000,cafe,budget,7,fast_food,66.0,fast_food clothes cafe convenience car_repair restaurant bar,True
+Takeo,reference,10000,cafe,budget_preference,7,cafe,66.84,cafe fast_food clothes convenience car_repair restaurant bar,False
+Takeo,reference,10000,cafe,geographic,7,cafe,66.96,cafe fast_food clothes convenience car_repair restaurant bar,False
+Takeo,reference,10000,cafe,market_context,7,cafe,57.96,cafe fast_food clothes convenience restaurant car_repair bar,False
+Takeo,reference,10000,cafe,v3,7,cafe,60.07,cafe fast_food clothes convenience restaurant car_repair bar,False
+Takeo,reference,10000,cafe,v2,7,cafe,66.84,cafe fast_food clothes convenience car_repair restaurant bar,False
+Takeo,reference,30000,none,budget,10,fast_food,89.05,fast_food clothes cafe convenience car_repair restaurant bar pharmacy guest_house clinic,False
+Takeo,reference,30000,none,budget_preference,10,fast_food,89.05,fast_food clothes cafe convenience car_repair restaurant bar pharmacy guest_house clinic,False
+Takeo,reference,30000,none,geographic,10,fast_food,81.92,fast_food clothes cafe convenience car_repair pharmacy bar restaurant guest_house clinic,False
+Takeo,reference,30000,none,market_context,10,car_repair,76.44,car_repair convenience cafe restaurant fast_food clothes bar pharmacy guest_house clinic,True
+Takeo,reference,30000,none,v3,10,car_repair,70.01,car_repair cafe fast_food convenience clothes bar restaurant pharmacy guest_house clinic,True
+Takeo,reference,30000,none,v2,10,fast_food,89.05,fast_food clothes cafe convenience car_repair restaurant bar pharmacy guest_house clinic,False
+Takeo,offset,5000,none,budget,3,fast_food,28.22,fast_food clothes cafe,
+Takeo,offset,5000,none,budget_preference,3,fast_food,28.22,fast_food clothes cafe,
+Takeo,offset,5000,none,geographic,3,fast_food,28.22,fast_food clothes cafe,
+Takeo,offset,5000,none,market_context,3,fast_food,28.22,fast_food clothes cafe,
+Takeo,offset,5000,none,v3,3,fast_food,28.22,fast_food clothes cafe,
+Takeo,offset,5000,none,v2,0,,,,
+Takeo,offset,10000,none,budget,7,fast_food,66.0,fast_food clothes cafe convenience car_repair restaurant bar,
+Takeo,offset,10000,none,budget_preference,7,fast_food,66.0,fast_food clothes cafe convenience car_repair restaurant bar,
+Takeo,offset,10000,none,geographic,7,fast_food,66.0,fast_food clothes cafe convenience car_repair restaurant bar,
+Takeo,offset,10000,none,market_context,7,fast_food,66.0,fast_food clothes cafe convenience car_repair restaurant bar,
+Takeo,offset,10000,none,v3,7,fast_food,66.0,fast_food clothes cafe convenience car_repair restaurant bar,
+Takeo,offset,10000,none,v2,0,,,,
+Takeo,offset,10000,cafe,budget,7,fast_food,66.0,fast_food clothes cafe convenience car_repair restaurant bar,
+Takeo,offset,10000,cafe,budget_preference,7,cafe,66.84,cafe fast_food clothes convenience car_repair restaurant bar,
+Takeo,offset,10000,cafe,geographic,7,cafe,66.84,cafe fast_food clothes convenience car_repair restaurant bar,
+Takeo,offset,10000,cafe,market_context,7,cafe,66.84,cafe fast_food clothes convenience car_repair restaurant bar,
+Takeo,offset,10000,cafe,v3,7,cafe,66.84,cafe fast_food clothes convenience car_repair restaurant bar,
+Takeo,offset,10000,cafe,v2,0,,,,
+Takeo,offset,30000,none,budget,10,fast_food,89.05,fast_food clothes cafe convenience car_repair restaurant bar pharmacy guest_house clinic,
+Takeo,offset,30000,none,budget_preference,10,fast_food,89.05,fast_food clothes cafe convenience car_repair restaurant bar pharmacy guest_house clinic,
+Takeo,offset,30000,none,geographic,10,fast_food,89.05,fast_food clothes cafe convenience car_repair restaurant bar pharmacy guest_house clinic,
+Takeo,offset,30000,none,market_context,10,fast_food,89.05,fast_food clothes cafe convenience car_repair restaurant bar pharmacy guest_house clinic,
+Takeo,offset,30000,none,v3,10,fast_food,89.05,fast_food clothes cafe convenience car_repair restaurant bar pharmacy guest_house clinic,
+Takeo,offset,30000,none,v2,0,,,,
+Kep,reference,5000,none,budget,3,fast_food,28.22,fast_food clothes cafe,False
+Kep,reference,5000,none,budget_preference,3,fast_food,28.22,fast_food clothes cafe,False
+Kep,reference,5000,none,geographic,3,cafe,28.84,cafe fast_food clothes,True
+Kep,reference,5000,none,market_context,3,clothes,41.16,clothes cafe fast_food,True
+Kep,reference,5000,none,v3,3,clothes,41.16,clothes cafe fast_food,True
+Kep,reference,5000,none,v2,3,fast_food,28.22,fast_food clothes cafe,False
+Kep,reference,10000,none,budget,7,fast_food,66.0,fast_food clothes cafe convenience car_repair restaurant bar,False
+Kep,reference,10000,none,budget_preference,7,fast_food,66.0,fast_food clothes cafe convenience car_repair restaurant bar,False
+Kep,reference,10000,none,geographic,7,fast_food,66.0,fast_food clothes cafe convenience car_repair restaurant bar,False
+Kep,reference,10000,none,market_context,7,clothes,67.33,clothes fast_food cafe convenience restaurant car_repair bar,True
+Kep,reference,10000,none,v3,7,clothes,67.33,clothes fast_food cafe convenience restaurant car_repair bar,True
+Kep,reference,10000,none,v2,7,fast_food,66.0,fast_food clothes cafe convenience car_repair restaurant bar,False
+Kep,reference,10000,cafe,budget,7,fast_food,66.0,fast_food clothes cafe convenience car_repair restaurant bar,True
+Kep,reference,10000,cafe,budget_preference,7,cafe,66.84,cafe fast_food clothes convenience car_repair restaurant bar,False
+Kep,reference,10000,cafe,geographic,7,cafe,66.72,cafe fast_food clothes convenience car_repair restaurant bar,False
+Kep,reference,10000,cafe,market_context,7,cafe,67.72,cafe clothes fast_food convenience restaurant car_repair bar,False
+Kep,reference,10000,cafe,v3,7,cafe,67.47,cafe clothes fast_food convenience restaurant car_repair bar,False
+Kep,reference,10000,cafe,v2,7,cafe,66.84,cafe fast_food clothes convenience car_repair restaurant bar,False
+Kep,reference,30000,none,budget,10,fast_food,89.05,fast_food clothes cafe convenience car_repair restaurant bar pharmacy guest_house clinic,False
+Kep,reference,30000,none,budget_preference,10,fast_food,89.05,fast_food clothes cafe convenience car_repair restaurant bar pharmacy guest_house clinic,False
+Kep,reference,30000,none,geographic,10,fast_food,89.05,fast_food clothes convenience cafe car_repair pharmacy bar restaurant guest_house clinic,False
+Kep,reference,30000,none,market_context,10,fast_food,89.05,fast_food clothes convenience cafe car_repair restaurant bar pharmacy guest_house clinic,False
+Kep,reference,30000,none,v3,10,fast_food,89.05,fast_food convenience clothes cafe car_repair pharmacy bar restaurant guest_house clinic,False
+Kep,reference,30000,none,v2,10,fast_food,89.05,fast_food clothes cafe convenience car_repair restaurant bar pharmacy guest_house clinic,False
+Kep,offset,5000,none,budget,3,fast_food,28.22,fast_food clothes cafe,False
+Kep,offset,5000,none,budget_preference,3,fast_food,28.22,fast_food clothes cafe,False
+Kep,offset,5000,none,geographic,3,fast_food,28.22,fast_food clothes cafe,False
+Kep,offset,5000,none,market_context,3,fast_food,28.22,fast_food clothes cafe,False
+Kep,offset,5000,none,v3,3,fast_food,28.22,fast_food clothes cafe,False
+Kep,offset,5000,none,v2,3,fast_food,28.22,fast_food clothes cafe,False
+Kep,offset,10000,none,budget,7,fast_food,66.0,fast_food clothes cafe convenience car_repair restaurant bar,False
+Kep,offset,10000,none,budget_preference,7,fast_food,66.0,fast_food clothes cafe convenience car_repair restaurant bar,False
+Kep,offset,10000,none,geographic,7,fast_food,66.0,fast_food clothes cafe convenience car_repair restaurant bar,False
+Kep,offset,10000,none,market_context,7,fast_food,66.0,fast_food clothes cafe convenience car_repair restaurant bar,False
+Kep,offset,10000,none,v3,7,fast_food,66.0,fast_food clothes cafe convenience car_repair restaurant bar,False
+Kep,offset,10000,none,v2,7,fast_food,66.0,fast_food clothes cafe convenience car_repair restaurant bar,False
+Kep,offset,10000,cafe,budget,7,fast_food,66.0,fast_food clothes cafe convenience car_repair restaurant bar,True
+Kep,offset,10000,cafe,budget_preference,7,cafe,66.84,cafe fast_food clothes convenience car_repair restaurant bar,False
+Kep,offset,10000,cafe,geographic,7,cafe,66.84,cafe fast_food clothes convenience car_repair restaurant bar,False
+Kep,offset,10000,cafe,market_context,7,cafe,66.84,cafe fast_food clothes convenience car_repair restaurant bar,False
+Kep,offset,10000,cafe,v3,7,cafe,66.84,cafe fast_food clothes convenience car_repair restaurant bar,False
+Kep,offset,10000,cafe,v2,7,cafe,66.84,cafe fast_food clothes convenience car_repair restaurant bar,False
+Kep,offset,30000,none,budget,10,fast_food,89.05,fast_food clothes cafe convenience car_repair restaurant bar pharmacy guest_house clinic,False
+Kep,offset,30000,none,budget_preference,10,fast_food,89.05,fast_food clothes cafe convenience car_repair restaurant bar pharmacy guest_house clinic,False
+Kep,offset,30000,none,geographic,10,fast_food,89.05,fast_food clothes cafe convenience car_repair restaurant bar pharmacy guest_house clinic,False
+Kep,offset,30000,none,market_context,10,fast_food,89.05,fast_food clothes cafe convenience car_repair restaurant bar pharmacy guest_house clinic,False
+Kep,offset,30000,none,v3,10,fast_food,89.05,fast_food clothes cafe convenience car_repair restaurant bar pharmacy guest_house clinic,False
+Kep,offset,30000,none,v2,10,fast_food,89.05,fast_food clothes cafe convenience car_repair restaurant bar pharmacy guest_house clinic,False
+Battambang,reference,5000,none,budget,3,fast_food,28.22,fast_food clothes cafe,False
+Battambang,reference,5000,none,budget_preference,3,fast_food,28.22,fast_food clothes cafe,False
+Battambang,reference,5000,none,geographic,3,fast_food,46.46,fast_food clothes cafe,False
+Battambang,reference,5000,none,market_context,3,clothes,43.47,clothes fast_food cafe,True
+Battambang,reference,5000,none,v3,3,fast_food,50.97,fast_food clothes cafe,False
+Battambang,reference,5000,none,v2,3,fast_food,28.22,fast_food clothes cafe,False
+Battambang,reference,10000,none,budget,7,fast_food,66.0,fast_food clothes cafe convenience car_repair restaurant bar,False
+Battambang,reference,10000,none,budget_preference,7,fast_food,66.0,fast_food clothes cafe convenience car_repair restaurant bar,False
+Battambang,reference,10000,none,geographic,7,fast_food,71.89,fast_food clothes cafe convenience car_repair restaurant bar,False
+Battambang,reference,10000,none,market_context,7,clothes,69.64,clothes cafe fast_food convenience restaurant car_repair bar,True
+Battambang,reference,10000,none,v3,7,fast_food,70.42,fast_food clothes cafe convenience car_repair restaurant bar,False
+Battambang,reference,10000,none,v2,7,fast_food,66.0,fast_food clothes cafe convenience car_repair restaurant bar,False
+Battambang,reference,10000,cafe,budget,7,fast_food,66.0,fast_food clothes cafe convenience car_repair restaurant bar,True
+Battambang,reference,10000,cafe,budget_preference,7,cafe,66.84,cafe fast_food clothes convenience car_repair restaurant bar,False
+Battambang,reference,10000,cafe,geographic,7,cafe,64.32,cafe fast_food clothes convenience car_repair restaurant bar,False
+Battambang,reference,10000,cafe,market_context,7,cafe,71.46,cafe clothes fast_food convenience restaurant car_repair bar,False
+Battambang,reference,10000,cafe,v3,7,cafe,68.43,cafe fast_food clothes convenience car_repair restaurant bar,False
+Battambang,reference,10000,cafe,v2,7,cafe,66.84,cafe fast_food clothes convenience car_repair restaurant bar,False
+Battambang,reference,30000,none,budget,10,fast_food,89.05,fast_food clothes cafe convenience car_repair restaurant bar pharmacy guest_house clinic,False
+Battambang,reference,30000,none,budget_preference,10,fast_food,89.05,fast_food clothes cafe convenience car_repair restaurant bar pharmacy guest_house clinic,False
+Battambang,reference,30000,none,geographic,10,fast_food,87.4,fast_food clothes convenience car_repair cafe bar pharmacy restaurant guest_house clinic,False
+Battambang,reference,30000,none,market_context,10,cafe,86.06,cafe clothes fast_food convenience restaurant bar car_repair pharmacy guest_house clinic,True
+Battambang,reference,30000,none,v3,10,fast_food,82.28,fast_food clothes convenience cafe bar car_repair restaurant pharmacy guest_house clinic,False
+Battambang,reference,30000,none,v2,10,fast_food,89.05,fast_food clothes cafe convenience car_repair restaurant bar pharmacy guest_house clinic,False
+Battambang,offset,5000,none,budget,3,fast_food,28.22,fast_food clothes cafe,False
+Battambang,offset,5000,none,budget_preference,3,fast_food,28.22,fast_food clothes cafe,False
+Battambang,offset,5000,none,geographic,3,fast_food,28.22,fast_food clothes cafe,False
+Battambang,offset,5000,none,market_context,3,fast_food,28.22,fast_food clothes cafe,False
+Battambang,offset,5000,none,v3,3,fast_food,28.22,fast_food clothes cafe,False
+Battambang,offset,5000,none,v2,3,fast_food,28.22,fast_food clothes cafe,False
+Battambang,offset,10000,none,budget,7,fast_food,66.0,fast_food clothes cafe convenience car_repair restaurant bar,False
+Battambang,offset,10000,none,budget_preference,7,fast_food,66.0,fast_food clothes cafe convenience car_repair restaurant bar,False
+Battambang,offset,10000,none,geographic,7,fast_food,66.0,fast_food clothes cafe convenience car_repair restaurant bar,False
+Battambang,offset,10000,none,market_context,7,fast_food,66.0,fast_food clothes cafe convenience car_repair restaurant bar,False
+Battambang,offset,10000,none,v3,7,fast_food,66.0,fast_food clothes cafe convenience car_repair restaurant bar,False
+Battambang,offset,10000,none,v2,7,fast_food,66.0,fast_food clothes cafe convenience car_repair restaurant bar,False
+Battambang,offset,10000,cafe,budget,7,fast_food,66.0,fast_food clothes cafe convenience car_repair restaurant bar,True
+Battambang,offset,10000,cafe,budget_preference,7,cafe,66.84,cafe fast_food clothes convenience car_repair restaurant bar,False
+Battambang,offset,10000,cafe,geographic,7,cafe,66.84,cafe fast_food clothes convenience car_repair restaurant bar,False
+Battambang,offset,10000,cafe,market_context,7,cafe,66.84,cafe fast_food clothes convenience car_repair restaurant bar,False
+Battambang,offset,10000,cafe,v3,7,cafe,66.84,cafe fast_food clothes convenience car_repair restaurant bar,False
+Battambang,offset,10000,cafe,v2,7,cafe,66.84,cafe fast_food clothes convenience car_repair restaurant bar,False
+Battambang,offset,30000,none,budget,10,fast_food,89.05,fast_food clothes cafe convenience car_repair restaurant bar pharmacy guest_house clinic,False
+Battambang,offset,30000,none,budget_preference,10,fast_food,89.05,fast_food clothes cafe convenience car_repair restaurant bar pharmacy guest_house clinic,False
+Battambang,offset,30000,none,geographic,10,fast_food,89.05,fast_food clothes cafe convenience car_repair restaurant bar pharmacy guest_house clinic,False
+Battambang,offset,30000,none,market_context,10,fast_food,89.05,fast_food clothes cafe convenience car_repair restaurant bar pharmacy guest_house clinic,False
+Battambang,offset,30000,none,v3,10,fast_food,89.05,fast_food clothes cafe convenience car_repair restaurant bar pharmacy guest_house clinic,False
+Battambang,offset,30000,none,v2,10,fast_food,89.05,fast_food clothes cafe convenience car_repair restaurant bar pharmacy guest_house clinic,False
+Pursat,reference,5000,none,budget,3,fast_food,28.22,fast_food clothes cafe,False
+Pursat,reference,5000,none,budget_preference,3,fast_food,28.22,fast_food clothes cafe,False
+Pursat,reference,5000,none,geographic,3,fast_food,29.69,fast_food clothes cafe,False
+Pursat,reference,5000,none,market_context,3,fast_food,36.26,fast_food clothes cafe,False
+Pursat,reference,5000,none,v3,3,cafe,37.72,cafe fast_food clothes,True
+Pursat,reference,5000,none,v2,3,fast_food,28.22,fast_food clothes cafe,False
+Pursat,reference,10000,none,budget,7,fast_food,66.0,fast_food clothes cafe convenience car_repair restaurant bar,False
+Pursat,reference,10000,none,budget_preference,7,fast_food,66.0,fast_food clothes cafe convenience car_repair restaurant bar,False
+Pursat,reference,10000,none,geographic,7,fast_food,62.75,fast_food clothes cafe convenience car_repair restaurant bar,False
+Pursat,reference,10000,none,market_context,7,cafe,62.29,cafe fast_food clothes convenience restaurant car_repair bar,True
+Pursat,reference,10000,none,v3,7,cafe,60.48,cafe fast_food clothes convenience restaurant car_repair bar,True
+Pursat,reference,10000,none,v2,7,fast_food,66.0,fast_food clothes cafe convenience car_repair restaurant bar,False
+Pursat,reference,10000,cafe,budget,7,fast_food,66.0,fast_food clothes cafe convenience car_repair restaurant bar,True
+Pursat,reference,10000,cafe,budget_preference,7,cafe,66.84,cafe fast_food clothes convenience car_repair restaurant bar,False
+Pursat,reference,10000,cafe,geographic,7,cafe,63.44,cafe fast_food clothes convenience car_repair restaurant bar,False
+Pursat,reference,10000,cafe,market_context,7,cafe,66.84,cafe fast_food clothes convenience restaurant car_repair bar,False
+Pursat,reference,10000,cafe,v3,7,cafe,64.16,cafe fast_food clothes convenience restaurant car_repair bar,False
+Pursat,reference,10000,cafe,v2,7,cafe,66.84,cafe fast_food clothes convenience car_repair restaurant bar,False
+Pursat,reference,30000,none,budget,10,fast_food,89.05,fast_food clothes cafe convenience car_repair restaurant bar pharmacy guest_house clinic,False
+Pursat,reference,30000,none,budget_preference,10,fast_food,89.05,fast_food clothes cafe convenience car_repair restaurant bar pharmacy guest_house clinic,False
+Pursat,reference,30000,none,geographic,10,fast_food,82.92,fast_food clothes convenience cafe car_repair pharmacy restaurant bar guest_house clinic,False
+Pursat,reference,30000,none,market_context,10,cafe,80.8,cafe convenience fast_food clothes restaurant bar pharmacy car_repair guest_house clinic,True
+Pursat,reference,30000,none,v3,10,convenience,74.81,convenience fast_food cafe clothes restaurant pharmacy bar car_repair guest_house clinic,True
+Pursat,reference,30000,none,v2,10,fast_food,89.05,fast_food clothes cafe convenience car_repair restaurant bar pharmacy guest_house clinic,False
+Pursat,offset,5000,none,budget,3,fast_food,28.22,fast_food clothes cafe,False
+Pursat,offset,5000,none,budget_preference,3,fast_food,28.22,fast_food clothes cafe,False
+Pursat,offset,5000,none,geographic,3,fast_food,28.22,fast_food clothes cafe,False
+Pursat,offset,5000,none,market_context,3,fast_food,28.22,fast_food clothes cafe,False
+Pursat,offset,5000,none,v3,3,fast_food,28.22,fast_food clothes cafe,False
+Pursat,offset,5000,none,v2,3,fast_food,28.22,fast_food clothes cafe,False
+Pursat,offset,10000,none,budget,7,fast_food,66.0,fast_food clothes cafe convenience car_repair restaurant bar,False
+Pursat,offset,10000,none,budget_preference,7,fast_food,66.0,fast_food clothes cafe convenience car_repair restaurant bar,False
+Pursat,offset,10000,none,geographic,7,fast_food,66.0,fast_food clothes cafe convenience car_repair restaurant bar,False
+Pursat,offset,10000,none,market_context,7,fast_food,66.0,fast_food clothes cafe convenience car_repair restaurant bar,False
+Pursat,offset,10000,none,v3,7,fast_food,66.0,fast_food clothes cafe convenience car_repair restaurant bar,False
+Pursat,offset,10000,none,v2,7,fast_food,66.0,fast_food clothes cafe convenience car_repair restaurant bar,False
+Pursat,offset,10000,cafe,budget,7,fast_food,66.0,fast_food clothes cafe convenience car_repair restaurant bar,True
+Pursat,offset,10000,cafe,budget_preference,7,cafe,66.84,cafe fast_food clothes convenience car_repair restaurant bar,False
+Pursat,offset,10000,cafe,geographic,7,cafe,66.84,cafe fast_food clothes convenience car_repair restaurant bar,False
+Pursat,offset,10000,cafe,market_context,7,cafe,66.84,cafe fast_food clothes convenience car_repair restaurant bar,False
+Pursat,offset,10000,cafe,v3,7,cafe,66.84,cafe fast_food clothes convenience car_repair restaurant bar,False
+Pursat,offset,10000,cafe,v2,7,cafe,66.84,cafe fast_food clothes convenience car_repair restaurant bar,False
+Pursat,offset,30000,none,budget,10,fast_food,89.05,fast_food clothes cafe convenience car_repair restaurant bar pharmacy guest_house clinic,False
+Pursat,offset,30000,none,budget_preference,10,fast_food,89.05,fast_food clothes cafe convenience car_repair restaurant bar pharmacy guest_house clinic,False
+Pursat,offset,30000,none,geographic,10,fast_food,89.05,fast_food clothes cafe convenience car_repair restaurant bar pharmacy guest_house clinic,False
+Pursat,offset,30000,none,market_context,10,fast_food,89.05,fast_food clothes cafe convenience car_repair restaurant bar pharmacy guest_house clinic,False
+Pursat,offset,30000,none,v3,10,fast_food,89.05,fast_food clothes cafe convenience car_repair restaurant bar pharmacy guest_house clinic,False
+Pursat,offset,30000,none,v2,10,fast_food,89.05,fast_food clothes cafe convenience car_repair restaurant bar pharmacy guest_house clinic,False
+Pailin,reference,5000,none,budget,3,fast_food,28.22,fast_food clothes cafe,False
+Pailin,reference,5000,none,budget_preference,3,fast_food,28.22,fast_food clothes cafe,False
+Pailin,reference,5000,none,geographic,3,fast_food,28.22,fast_food clothes cafe,False
+Pailin,reference,5000,none,market_context,3,fast_food,28.22,fast_food clothes cafe,False
+Pailin,reference,5000,none,v3,3,fast_food,28.22,fast_food clothes cafe,False
+Pailin,reference,5000,none,v2,3,fast_food,28.22,fast_food clothes cafe,False
+Pailin,reference,10000,none,budget,7,fast_food,66.0,fast_food clothes cafe convenience car_repair restaurant bar,False
+Pailin,reference,10000,none,budget_preference,7,fast_food,66.0,fast_food clothes cafe convenience car_repair restaurant bar,False
+Pailin,reference,10000,none,geographic,7,fast_food,66.0,fast_food clothes cafe convenience car_repair restaurant bar,False
+Pailin,reference,10000,none,market_context,7,fast_food,66.0,fast_food clothes cafe convenience car_repair restaurant bar,False
+Pailin,reference,10000,none,v3,7,fast_food,66.0,fast_food clothes cafe convenience car_repair restaurant bar,False
+Pailin,reference,10000,none,v2,7,fast_food,66.0,fast_food clothes cafe convenience car_repair restaurant bar,False
+Pailin,reference,10000,cafe,budget,7,fast_food,66.0,fast_food clothes cafe convenience car_repair restaurant bar,True
+Pailin,reference,10000,cafe,budget_preference,7,cafe,66.84,cafe fast_food clothes convenience car_repair restaurant bar,False
+Pailin,reference,10000,cafe,geographic,7,cafe,66.84,cafe fast_food clothes convenience car_repair restaurant bar,False
+Pailin,reference,10000,cafe,market_context,7,cafe,66.84,cafe fast_food clothes convenience car_repair restaurant bar,False
+Pailin,reference,10000,cafe,v3,7,cafe,66.84,cafe fast_food clothes convenience car_repair restaurant bar,False
+Pailin,reference,10000,cafe,v2,7,cafe,66.84,cafe fast_food clothes convenience car_repair restaurant bar,False
+Pailin,reference,30000,none,budget,10,fast_food,89.05,fast_food clothes cafe convenience car_repair restaurant bar pharmacy guest_house clinic,False
+Pailin,reference,30000,none,budget_preference,10,fast_food,89.05,fast_food clothes cafe convenience car_repair restaurant bar pharmacy guest_house clinic,False
+Pailin,reference,30000,none,geographic,10,fast_food,89.05,fast_food clothes cafe convenience car_repair restaurant bar pharmacy guest_house clinic,False
+Pailin,reference,30000,none,market_context,10,fast_food,89.05,fast_food clothes cafe convenience car_repair restaurant bar pharmacy guest_house clinic,False
+Pailin,reference,30000,none,v3,10,fast_food,89.05,fast_food clothes cafe convenience car_repair restaurant bar pharmacy guest_house clinic,False
+Pailin,reference,30000,none,v2,10,fast_food,89.05,fast_food clothes cafe convenience car_repair restaurant bar pharmacy guest_house clinic,False
+Pailin,offset,5000,none,budget,3,fast_food,28.22,fast_food clothes cafe,False
+Pailin,offset,5000,none,budget_preference,3,fast_food,28.22,fast_food clothes cafe,False
+Pailin,offset,5000,none,geographic,3,fast_food,28.22,fast_food clothes cafe,False
+Pailin,offset,5000,none,market_context,3,fast_food,28.22,fast_food clothes cafe,False
+Pailin,offset,5000,none,v3,3,fast_food,28.22,fast_food clothes cafe,False
+Pailin,offset,5000,none,v2,3,fast_food,28.22,fast_food clothes cafe,False
+Pailin,offset,10000,none,budget,7,fast_food,66.0,fast_food clothes cafe convenience car_repair restaurant bar,False
+Pailin,offset,10000,none,budget_preference,7,fast_food,66.0,fast_food clothes cafe convenience car_repair restaurant bar,False
+Pailin,offset,10000,none,geographic,7,fast_food,66.0,fast_food clothes cafe convenience car_repair restaurant bar,False
+Pailin,offset,10000,none,market_context,7,fast_food,66.0,fast_food clothes cafe convenience car_repair restaurant bar,False
+Pailin,offset,10000,none,v3,7,fast_food,66.0,fast_food clothes cafe convenience car_repair restaurant bar,False
+Pailin,offset,10000,none,v2,7,fast_food,66.0,fast_food clothes cafe convenience car_repair restaurant bar,False
+Pailin,offset,10000,cafe,budget,7,fast_food,66.0,fast_food clothes cafe convenience car_repair restaurant bar,True
+Pailin,offset,10000,cafe,budget_preference,7,cafe,66.84,cafe fast_food clothes convenience car_repair restaurant bar,False
+Pailin,offset,10000,cafe,geographic,7,cafe,66.84,cafe fast_food clothes convenience car_repair restaurant bar,False
+Pailin,offset,10000,cafe,market_context,7,cafe,66.84,cafe fast_food clothes convenience car_repair restaurant bar,False
+Pailin,offset,10000,cafe,v3,7,cafe,66.84,cafe fast_food clothes convenience car_repair restaurant bar,False
+Pailin,offset,10000,cafe,v2,7,cafe,66.84,cafe fast_food clothes convenience car_repair restaurant bar,False
+Pailin,offset,30000,none,budget,10,fast_food,89.05,fast_food clothes cafe convenience car_repair restaurant bar pharmacy guest_house clinic,False
+Pailin,offset,30000,none,budget_preference,10,fast_food,89.05,fast_food clothes cafe convenience car_repair restaurant bar pharmacy guest_house clinic,False
+Pailin,offset,30000,none,geographic,10,fast_food,89.05,fast_food clothes cafe convenience car_repair restaurant bar pharmacy guest_house clinic,False
+Pailin,offset,30000,none,market_context,10,fast_food,89.05,fast_food clothes cafe convenience car_repair restaurant bar pharmacy guest_house clinic,False
+Pailin,offset,30000,none,v3,10,fast_food,89.05,fast_food clothes cafe convenience car_repair restaurant bar pharmacy guest_house clinic,False
+Pailin,offset,30000,none,v2,10,fast_food,89.05,fast_food clothes cafe convenience car_repair restaurant bar pharmacy guest_house clinic,False
+Banteay Meanchey,reference,5000,none,budget,3,fast_food,28.22,fast_food clothes cafe,False
+Banteay Meanchey,reference,5000,none,budget_preference,3,fast_food,28.22,fast_food clothes cafe,False
+Banteay Meanchey,reference,5000,none,geographic,3,clothes,47.15,clothes fast_food cafe,True
+Banteay Meanchey,reference,5000,none,market_context,3,clothes,35.06,clothes cafe fast_food,True
+Banteay Meanchey,reference,5000,none,v3,3,clothes,48.17,clothes cafe fast_food,True
+Banteay Meanchey,reference,5000,none,v2,3,fast_food,28.22,fast_food clothes cafe,False
+Banteay Meanchey,reference,10000,none,budget,7,fast_food,66.0,fast_food clothes cafe convenience car_repair restaurant bar,False
+Banteay Meanchey,reference,10000,none,budget_preference,7,fast_food,66.0,fast_food clothes cafe convenience car_repair restaurant bar,False
+Banteay Meanchey,reference,10000,none,geographic,7,clothes,72.81,clothes fast_food cafe convenience car_repair restaurant bar,True
+Banteay Meanchey,reference,10000,none,market_context,7,clothes,61.23,clothes cafe convenience fast_food restaurant car_repair bar,True
+Banteay Meanchey,reference,10000,none,v3,7,clothes,67.79,clothes convenience cafe fast_food restaurant bar car_repair,True
+Banteay Meanchey,reference,10000,none,v2,7,fast_food,66.0,fast_food clothes cafe convenience car_repair restaurant bar,False
+Banteay Meanchey,reference,10000,cafe,budget,7,fast_food,66.0,fast_food clothes cafe convenience car_repair restaurant bar,True
+Banteay Meanchey,reference,10000,cafe,budget_preference,7,cafe,66.84,cafe fast_food clothes convenience car_repair restaurant bar,False
+Banteay Meanchey,reference,10000,cafe,geographic,7,clothes,64.18,clothes cafe fast_food convenience car_repair restaurant bar,True
+Banteay Meanchey,reference,10000,cafe,market_context,7,cafe,61.88,cafe clothes convenience fast_food restaurant car_repair bar,False
+Banteay Meanchey,reference,10000,cafe,v3,7,clothes,61.47,clothes cafe convenience fast_food restaurant bar car_repair,True
+Banteay Meanchey,reference,10000,cafe,v2,7,cafe,66.84,cafe fast_food clothes convenience car_repair restaurant bar,False
+Banteay Meanchey,reference,30000,none,budget,10,fast_food,89.05,fast_food clothes cafe convenience car_repair restaurant bar pharmacy guest_house clinic,False
+Banteay Meanchey,reference,30000,none,budget_preference,10,fast_food,89.05,fast_food clothes cafe convenience car_repair restaurant bar pharmacy guest_house clinic,False
+Banteay Meanchey,reference,30000,none,geographic,10,clothes,88.47,clothes fast_food convenience cafe car_repair bar pharmacy restaurant guest_house clinic,True
+Banteay Meanchey,reference,30000,none,market_context,10,convenience,77.49,convenience clothes cafe restaurant bar car_repair fast_food pharmacy guest_house clinic,True
+Banteay Meanchey,reference,30000,none,v3,10,clothes,79.77,clothes convenience bar cafe car_repair restaurant pharmacy fast_food guest_house clinic,True
+Banteay Meanchey,reference,30000,none,v2,10,fast_food,89.05,fast_food clothes cafe convenience car_repair restaurant bar pharmacy guest_house clinic,False
+Banteay Meanchey,offset,5000,none,budget,3,fast_food,28.22,fast_food clothes cafe,False
+Banteay Meanchey,offset,5000,none,budget_preference,3,fast_food,28.22,fast_food clothes cafe,False
+Banteay Meanchey,offset,5000,none,geographic,3,fast_food,27.82,fast_food clothes cafe,False
+Banteay Meanchey,offset,5000,none,market_context,3,fast_food,28.72,fast_food clothes cafe,False
+Banteay Meanchey,offset,5000,none,v3,3,fast_food,28.38,fast_food cafe clothes,False
+Banteay Meanchey,offset,5000,none,v2,3,fast_food,28.22,fast_food clothes cafe,False
+Banteay Meanchey,offset,10000,none,budget,7,fast_food,66.0,fast_food clothes cafe convenience car_repair restaurant bar,False
+Banteay Meanchey,offset,10000,none,budget_preference,7,fast_food,66.0,fast_food clothes cafe convenience car_repair restaurant bar,False
+Banteay Meanchey,offset,10000,none,geographic,7,fast_food,60.88,fast_food clothes cafe convenience restaurant car_repair bar,False
+Banteay Meanchey,offset,10000,none,market_context,7,fast_food,54.64,fast_food cafe clothes convenience restaurant car_repair bar,False
+Banteay Meanchey,offset,10000,none,v3,7,fast_food,52.0,fast_food cafe clothes convenience restaurant car_repair bar,False
+Banteay Meanchey,offset,10000,none,v2,7,fast_food,66.0,fast_food clothes cafe convenience car_repair restaurant bar,False
+Banteay Meanchey,offset,10000,cafe,budget,7,fast_food,66.0,fast_food clothes cafe convenience car_repair restaurant bar,True
+Banteay Meanchey,offset,10000,cafe,budget_preference,7,cafe,66.84,cafe fast_food clothes convenience car_repair restaurant bar,False
+Banteay Meanchey,offset,10000,cafe,geographic,7,cafe,58.95,cafe fast_food clothes convenience restaurant car_repair bar,False
+Banteay Meanchey,offset,10000,cafe,market_context,7,cafe,57.96,cafe fast_food clothes convenience restaurant car_repair bar,False
+Banteay Meanchey,offset,10000,cafe,v3,7,cafe,53.77,cafe fast_food clothes convenience restaurant car_repair bar,False
+Banteay Meanchey,offset,10000,cafe,v2,7,cafe,66.84,cafe fast_food clothes convenience car_repair restaurant bar,False
+Banteay Meanchey,offset,30000,none,budget,10,fast_food,89.05,fast_food clothes cafe convenience car_repair restaurant bar pharmacy guest_house clinic,False
+Banteay Meanchey,offset,30000,none,budget_preference,10,fast_food,89.05,fast_food clothes cafe convenience car_repair restaurant bar pharmacy guest_house clinic,False
+Banteay Meanchey,offset,30000,none,geographic,10,fast_food,81.04,fast_food clothes convenience cafe car_repair restaurant bar pharmacy guest_house clinic,False
+Banteay Meanchey,offset,30000,none,market_context,10,car_repair,76.44,car_repair cafe fast_food convenience restaurant clothes bar pharmacy guest_house clinic,True
+Banteay Meanchey,offset,30000,none,v3,10,car_repair,70.01,car_repair fast_food convenience restaurant cafe clothes bar pharmacy guest_house clinic,True
+Banteay Meanchey,offset,30000,none,v2,10,fast_food,89.05,fast_food clothes cafe convenience car_repair restaurant bar pharmacy guest_house clinic,False
+Kampong Thom,reference,5000,none,budget,3,fast_food,28.22,fast_food clothes cafe,False
+Kampong Thom,reference,5000,none,budget_preference,3,fast_food,28.22,fast_food clothes cafe,False
+Kampong Thom,reference,5000,none,geographic,3,cafe,32.4,cafe fast_food clothes,True
+Kampong Thom,reference,5000,none,market_context,3,fast_food,39.55,fast_food clothes cafe,False
+Kampong Thom,reference,5000,none,v3,3,cafe,41.86,cafe fast_food clothes,True
+Kampong Thom,reference,5000,none,v2,3,fast_food,28.22,fast_food clothes cafe,False
+Kampong Thom,reference,10000,none,budget,7,fast_food,66.0,fast_food clothes cafe convenience car_repair restaurant bar,False
+Kampong Thom,reference,10000,none,budget_preference,7,fast_food,66.0,fast_food clothes cafe convenience car_repair restaurant bar,False
+Kampong Thom,reference,10000,none,geographic,7,fast_food,64.89,fast_food clothes cafe convenience car_repair restaurant bar,False
+Kampong Thom,reference,10000,none,market_context,7,fast_food,65.48,fast_food cafe clothes convenience restaurant car_repair bar,False
+Kampong Thom,reference,10000,none,v3,7,fast_food,64.73,fast_food cafe clothes convenience restaurant car_repair bar,False
+Kampong Thom,reference,10000,none,v2,7,fast_food,66.0,fast_food clothes cafe convenience car_repair restaurant bar,False
+Kampong Thom,reference,10000,cafe,budget,7,fast_food,66.0,fast_food clothes cafe convenience car_repair restaurant bar,True
+Kampong Thom,reference,10000,cafe,budget_preference,7,cafe,66.84,cafe fast_food clothes convenience car_repair restaurant bar,False
+Kampong Thom,reference,10000,cafe,geographic,7,cafe,66.65,cafe fast_food clothes convenience car_repair restaurant bar,False
+Kampong Thom,reference,10000,cafe,market_context,7,cafe,68.44,cafe fast_food clothes convenience restaurant car_repair bar,False
+Kampong Thom,reference,10000,cafe,v3,7,cafe,67.92,cafe fast_food clothes convenience restaurant car_repair bar,False
+Kampong Thom,reference,10000,cafe,v2,7,cafe,66.84,cafe fast_food clothes convenience car_repair restaurant bar,False
+Kampong Thom,reference,30000,none,budget,10,fast_food,89.05,fast_food clothes cafe convenience car_repair restaurant bar pharmacy guest_house clinic,False
+Kampong Thom,reference,30000,none,budget_preference,10,fast_food,89.05,fast_food clothes cafe convenience car_repair restaurant bar pharmacy guest_house clinic,False
+Kampong Thom,reference,30000,none,geographic,10,fast_food,85.06,fast_food clothes cafe convenience car_repair restaurant bar pharmacy guest_house clinic,False
+Kampong Thom,reference,30000,none,market_context,10,cafe,82.62,cafe fast_food clothes restaurant convenience bar car_repair pharmacy guest_house clinic,True
+Kampong Thom,reference,30000,none,v3,10,fast_food,79.14,fast_food cafe clothes convenience restaurant bar car_repair pharmacy guest_house clinic,False
+Kampong Thom,reference,30000,none,v2,10,fast_food,89.05,fast_food clothes cafe convenience car_repair restaurant bar pharmacy guest_house clinic,False
+Kampong Thom,offset,5000,none,budget,3,fast_food,28.22,fast_food clothes cafe,False
+Kampong Thom,offset,5000,none,budget_preference,3,fast_food,28.22,fast_food clothes cafe,False
+Kampong Thom,offset,5000,none,geographic,3,fast_food,28.22,fast_food clothes cafe,False
+Kampong Thom,offset,5000,none,market_context,3,fast_food,28.22,fast_food clothes cafe,False
+Kampong Thom,offset,5000,none,v3,3,fast_food,28.22,fast_food clothes cafe,False
+Kampong Thom,offset,5000,none,v2,3,fast_food,28.22,fast_food clothes cafe,False
+Kampong Thom,offset,10000,none,budget,7,fast_food,66.0,fast_food clothes cafe convenience car_repair restaurant bar,False
+Kampong Thom,offset,10000,none,budget_preference,7,fast_food,66.0,fast_food clothes cafe convenience car_repair restaurant bar,False
+Kampong Thom,offset,10000,none,geographic,7,fast_food,66.0,fast_food clothes cafe convenience car_repair restaurant bar,False
+Kampong Thom,offset,10000,none,market_context,7,fast_food,66.0,fast_food clothes cafe convenience car_repair restaurant bar,False
+Kampong Thom,offset,10000,none,v3,7,fast_food,66.0,fast_food clothes cafe convenience car_repair restaurant bar,False
+Kampong Thom,offset,10000,none,v2,7,fast_food,66.0,fast_food clothes cafe convenience car_repair restaurant bar,False
+Kampong Thom,offset,10000,cafe,budget,7,fast_food,66.0,fast_food clothes cafe convenience car_repair restaurant bar,True
+Kampong Thom,offset,10000,cafe,budget_preference,7,cafe,66.84,cafe fast_food clothes convenience car_repair restaurant bar,False
+Kampong Thom,offset,10000,cafe,geographic,7,cafe,66.84,cafe fast_food clothes convenience car_repair restaurant bar,False
+Kampong Thom,offset,10000,cafe,market_context,7,cafe,66.84,cafe fast_food clothes convenience car_repair restaurant bar,False
+Kampong Thom,offset,10000,cafe,v3,7,cafe,66.84,cafe fast_food clothes convenience car_repair restaurant bar,False
+Kampong Thom,offset,10000,cafe,v2,7,cafe,66.84,cafe fast_food clothes convenience car_repair restaurant bar,False
+Kampong Thom,offset,30000,none,budget,10,fast_food,89.05,fast_food clothes cafe convenience car_repair restaurant bar pharmacy guest_house clinic,False
+Kampong Thom,offset,30000,none,budget_preference,10,fast_food,89.05,fast_food clothes cafe convenience car_repair restaurant bar pharmacy guest_house clinic,False
+Kampong Thom,offset,30000,none,geographic,10,fast_food,89.05,fast_food clothes cafe convenience car_repair restaurant bar pharmacy guest_house clinic,False
+Kampong Thom,offset,30000,none,market_context,10,fast_food,89.05,fast_food clothes cafe convenience car_repair restaurant bar pharmacy guest_house clinic,False
+Kampong Thom,offset,30000,none,v3,10,fast_food,89.05,fast_food clothes cafe convenience car_repair restaurant bar pharmacy guest_house clinic,False
+Kampong Thom,offset,30000,none,v2,10,fast_food,89.05,fast_food clothes cafe convenience car_repair restaurant bar pharmacy guest_house clinic,False
+Preah Vihear,reference,5000,none,budget,3,fast_food,28.22,fast_food clothes cafe,False
+Preah Vihear,reference,5000,none,budget_preference,3,fast_food,28.22,fast_food clothes cafe,False
+Preah Vihear,reference,5000,none,geographic,3,fast_food,31.84,fast_food clothes cafe,False
+Preah Vihear,reference,5000,none,market_context,3,clothes,29.79,clothes fast_food cafe,True
+Preah Vihear,reference,5000,none,v3,3,clothes,32.23,clothes cafe fast_food,True
+Preah Vihear,reference,5000,none,v2,3,fast_food,28.22,fast_food clothes cafe,False
+Preah Vihear,reference,10000,none,budget,7,fast_food,66.0,fast_food clothes cafe convenience car_repair restaurant bar,False
+Preah Vihear,reference,10000,none,budget_preference,7,fast_food,66.0,fast_food clothes cafe convenience car_repair restaurant bar,False
+Preah Vihear,reference,10000,none,geographic,7,fast_food,64.89,fast_food clothes cafe convenience car_repair restaurant bar,False
+Preah Vihear,reference,10000,none,market_context,7,clothes,55.95,clothes cafe fast_food convenience restaurant car_repair bar,True
+Preah Vihear,reference,10000,none,v3,7,clothes,56.06,clothes cafe fast_food convenience restaurant car_repair bar,True
+Preah Vihear,reference,10000,none,v2,7,fast_food,66.0,fast_food clothes cafe convenience car_repair restaurant bar,False
+Preah Vihear,reference,10000,cafe,budget,7,fast_food,66.0,fast_food clothes cafe convenience car_repair restaurant bar,True
+Preah Vihear,reference,10000,cafe,budget_preference,7,cafe,66.84,cafe fast_food clothes convenience car_repair restaurant bar,False
+Preah Vihear,reference,10000,cafe,geographic,7,cafe,65.23,cafe fast_food clothes convenience car_repair restaurant bar,False
+Preah Vihear,reference,10000,cafe,market_context,7,cafe,57.96,cafe clothes fast_food convenience restaurant car_repair bar,False
+Preah Vihear,reference,10000,cafe,v3,7,cafe,58.71,cafe clothes fast_food convenience restaurant car_repair bar,False
+Preah Vihear,reference,10000,cafe,v2,7,cafe,66.84,cafe fast_food clothes convenience car_repair restaurant bar,False
+Preah Vihear,reference,30000,none,budget,10,fast_food,89.05,fast_food clothes cafe convenience car_repair restaurant bar pharmacy guest_house clinic,False
+Preah Vihear,reference,30000,none,budget_preference,10,fast_food,89.05,fast_food clothes cafe convenience car_repair restaurant bar pharmacy guest_house clinic,False
+Preah Vihear,reference,30000,none,geographic,10,fast_food,85.06,fast_food clothes convenience cafe car_repair bar pharmacy restaurant guest_house clinic,False
+Preah Vihear,reference,30000,none,market_context,10,clothes,71.92,clothes restaurant cafe convenience fast_food bar pharmacy car_repair guest_house clinic,True
+Preah Vihear,reference,30000,none,v3,10,clothes,70.6,clothes cafe convenience fast_food bar pharmacy restaurant car_repair guest_house clinic,True
+Preah Vihear,reference,30000,none,v2,10,fast_food,89.05,fast_food clothes cafe convenience car_repair restaurant bar pharmacy guest_house clinic,False
+Preah Vihear,offset,5000,none,budget,3,fast_food,28.22,fast_food clothes cafe,False
+Preah Vihear,offset,5000,none,budget_preference,3,fast_food,28.22,fast_food clothes cafe,False
+Preah Vihear,offset,5000,none,geographic,3,fast_food,28.22,fast_food clothes cafe,False
+Preah Vihear,offset,5000,none,market_context,3,fast_food,28.22,fast_food clothes cafe,False
+Preah Vihear,offset,5000,none,v3,3,fast_food,28.22,fast_food clothes cafe,False
+Preah Vihear,offset,5000,none,v2,3,fast_food,28.22,fast_food clothes cafe,False
+Preah Vihear,offset,10000,none,budget,7,fast_food,66.0,fast_food clothes cafe convenience car_repair restaurant bar,False
+Preah Vihear,offset,10000,none,budget_preference,7,fast_food,66.0,fast_food clothes cafe convenience car_repair restaurant bar,False
+Preah Vihear,offset,10000,none,geographic,7,fast_food,66.0,fast_food clothes cafe convenience car_repair restaurant bar,False
+Preah Vihear,offset,10000,none,market_context,7,fast_food,66.0,fast_food clothes cafe convenience car_repair restaurant bar,False
+Preah Vihear,offset,10000,none,v3,7,fast_food,66.0,fast_food clothes cafe convenience car_repair restaurant bar,False
+Preah Vihear,offset,10000,none,v2,7,fast_food,66.0,fast_food clothes cafe convenience car_repair restaurant bar,False
+Preah Vihear,offset,10000,cafe,budget,7,fast_food,66.0,fast_food clothes cafe convenience car_repair restaurant bar,True
+Preah Vihear,offset,10000,cafe,budget_preference,7,cafe,66.84,cafe fast_food clothes convenience car_repair restaurant bar,False
+Preah Vihear,offset,10000,cafe,geographic,7,cafe,66.84,cafe fast_food clothes convenience car_repair restaurant bar,False
+Preah Vihear,offset,10000,cafe,market_context,7,cafe,66.84,cafe fast_food clothes convenience car_repair restaurant bar,False
+Preah Vihear,offset,10000,cafe,v3,7,cafe,66.84,cafe fast_food clothes convenience car_repair restaurant bar,False
+Preah Vihear,offset,10000,cafe,v2,7,cafe,66.84,cafe fast_food clothes convenience car_repair restaurant bar,False
+Preah Vihear,offset,30000,none,budget,10,fast_food,89.05,fast_food clothes cafe convenience car_repair restaurant bar pharmacy guest_house clinic,False
+Preah Vihear,offset,30000,none,budget_preference,10,fast_food,89.05,fast_food clothes cafe convenience car_repair restaurant bar pharmacy guest_house clinic,False
+Preah Vihear,offset,30000,none,geographic,10,fast_food,89.05,fast_food clothes cafe convenience car_repair restaurant bar pharmacy guest_house clinic,False
+Preah Vihear,offset,30000,none,market_context,10,fast_food,89.05,fast_food clothes cafe convenience car_repair restaurant bar pharmacy guest_house clinic,False
+Preah Vihear,offset,30000,none,v3,10,fast_food,89.05,fast_food clothes cafe convenience car_repair restaurant bar pharmacy guest_house clinic,False
+Preah Vihear,offset,30000,none,v2,10,fast_food,89.05,fast_food clothes cafe convenience car_repair restaurant bar pharmacy guest_house clinic,False
+Siem Reap,reference,5000,none,budget,3,fast_food,28.22,fast_food clothes cafe,False
+Siem Reap,reference,5000,none,budget_preference,3,fast_food,28.22,fast_food clothes cafe,False
+Siem Reap,reference,5000,none,geographic,3,fast_food,46.34,fast_food clothes cafe,False
+Siem Reap,reference,5000,none,market_context,3,clothes,49.04,clothes fast_food cafe,True
+Siem Reap,reference,5000,none,v3,3,clothes,56.38,clothes fast_food cafe,True
+Siem Reap,reference,5000,none,v2,3,fast_food,28.22,fast_food clothes cafe,False
+Siem Reap,reference,10000,none,budget,7,fast_food,66.0,fast_food clothes cafe convenience car_repair restaurant bar,False
+Siem Reap,reference,10000,none,budget_preference,7,fast_food,66.0,fast_food clothes cafe convenience car_repair restaurant bar,False
+Siem Reap,reference,10000,none,geographic,7,fast_food,71.77,fast_food clothes cafe convenience car_repair restaurant bar,False
+Siem Reap,reference,10000,none,market_context,7,clothes,75.21,clothes cafe fast_food convenience restaurant car_repair bar,True
+Siem Reap,reference,10000,none,v3,7,clothes,76.0,clothes fast_food cafe convenience car_repair restaurant bar,True
+Siem Reap,reference,10000,none,v2,7,fast_food,66.0,fast_food clothes cafe convenience car_repair restaurant bar,False
+Siem Reap,reference,10000,cafe,budget,7,fast_food,66.0,fast_food clothes cafe convenience car_repair restaurant bar,True
+Siem Reap,reference,10000,cafe,budget_preference,7,cafe,66.84,cafe fast_food clothes convenience car_repair restaurant bar,False
+Siem Reap,reference,10000,cafe,geographic,7,cafe,65.1,cafe fast_food clothes convenience car_repair restaurant bar,False
+Siem Reap,reference,10000,cafe,market_context,7,cafe,74.97,cafe clothes fast_food convenience restaurant car_repair bar,False
+Siem Reap,reference,10000,cafe,v3,7,cafe,71.76,cafe clothes fast_food convenience car_repair restaurant bar,False
+Siem Reap,reference,10000,cafe,v2,7,cafe,66.84,cafe fast_food clothes convenience car_repair restaurant bar,False
+Siem Reap,reference,30000,none,budget,10,fast_food,89.05,fast_food clothes cafe convenience car_repair restaurant bar pharmacy guest_house clinic,False
+Siem Reap,reference,30000,none,budget_preference,10,fast_food,89.05,fast_food clothes cafe convenience car_repair restaurant bar pharmacy guest_house clinic,False
+Siem Reap,reference,30000,none,geographic,10,fast_food,87.29,fast_food clothes convenience car_repair cafe pharmacy bar restaurant guest_house clinic,False
+Siem Reap,reference,30000,none,market_context,10,clothes,91.18,clothes cafe fast_food convenience restaurant bar car_repair pharmacy guest_house clinic,True
+Siem Reap,reference,30000,none,v3,10,clothes,87.98,clothes fast_food cafe convenience car_repair bar pharmacy restaurant guest_house clinic,True
+Siem Reap,reference,30000,none,v2,10,fast_food,89.05,fast_food clothes cafe convenience car_repair restaurant bar pharmacy guest_house clinic,False
+Siem Reap,offset,5000,none,budget,3,fast_food,28.22,fast_food clothes cafe,False
+Siem Reap,offset,5000,none,budget_preference,3,fast_food,28.22,fast_food clothes cafe,False
+Siem Reap,offset,5000,none,geographic,3,fast_food,46.14,fast_food clothes cafe,False
+Siem Reap,offset,5000,none,market_context,3,clothes,47.08,clothes cafe fast_food,True
+Siem Reap,offset,5000,none,v3,3,clothes,54.44,clothes fast_food cafe,True
+Siem Reap,offset,5000,none,v2,3,fast_food,28.22,fast_food clothes cafe,False
+Siem Reap,offset,10000,none,budget,7,fast_food,66.0,fast_food clothes cafe convenience car_repair restaurant bar,False
+Siem Reap,offset,10000,none,budget_preference,7,fast_food,66.0,fast_food clothes cafe convenience car_repair restaurant bar,False
+Siem Reap,offset,10000,none,geographic,7,fast_food,71.57,fast_food clothes cafe convenience car_repair restaurant bar,False
+Siem Reap,offset,10000,none,market_context,7,clothes,73.25,clothes cafe fast_food convenience restaurant bar car_repair,True
+Siem Reap,offset,10000,none,v3,7,clothes,74.07,clothes fast_food cafe convenience restaurant bar car_repair,True
+Siem Reap,offset,10000,none,v2,7,fast_food,66.0,fast_food clothes cafe convenience car_repair restaurant bar,False
+Siem Reap,offset,10000,cafe,budget,7,fast_food,66.0,fast_food clothes cafe convenience car_repair restaurant bar,True
+Siem Reap,offset,10000,cafe,budget_preference,7,cafe,66.84,cafe fast_food clothes convenience car_repair restaurant bar,False
+Siem Reap,offset,10000,cafe,geographic,7,fast_food,63.08,fast_food cafe clothes convenience car_repair restaurant bar,True
+Siem Reap,offset,10000,cafe,market_context,7,cafe,73.37,cafe clothes fast_food convenience restaurant bar car_repair,False
+Siem Reap,offset,10000,cafe,v3,7,cafe,68.64,cafe clothes fast_food convenience restaurant bar car_repair,False
+Siem Reap,offset,10000,cafe,v2,7,cafe,66.84,cafe fast_food clothes convenience car_repair restaurant bar,False
+Siem Reap,offset,30000,none,budget,10,fast_food,89.05,fast_food clothes cafe convenience car_repair restaurant bar pharmacy guest_house clinic,False
+Siem Reap,offset,30000,none,budget_preference,10,fast_food,89.05,fast_food clothes cafe convenience car_repair restaurant bar pharmacy guest_house clinic,False
+Siem Reap,offset,30000,none,geographic,10,fast_food,87.09,fast_food clothes convenience car_repair cafe pharmacy bar restaurant guest_house clinic,False
+Siem Reap,offset,30000,none,market_context,10,clothes,89.22,clothes cafe restaurant fast_food convenience bar car_repair pharmacy guest_house clinic,True
+Siem Reap,offset,30000,none,v3,10,clothes,86.04,clothes fast_food cafe convenience bar restaurant pharmacy car_repair guest_house clinic,True
+Siem Reap,offset,30000,none,v2,10,fast_food,89.05,fast_food clothes cafe convenience car_repair restaurant bar pharmacy guest_house clinic,False
+Oddar Meanchey,reference,5000,none,budget,3,fast_food,28.22,fast_food clothes cafe,False
+Oddar Meanchey,reference,5000,none,budget_preference,3,fast_food,28.22,fast_food clothes cafe,False
+Oddar Meanchey,reference,5000,none,geographic,3,fast_food,28.22,fast_food clothes cafe,False
+Oddar Meanchey,reference,5000,none,market_context,3,fast_food,28.22,fast_food clothes cafe,False
+Oddar Meanchey,reference,5000,none,v3,3,fast_food,28.22,fast_food clothes cafe,False
+Oddar Meanchey,reference,5000,none,v2,3,fast_food,28.22,fast_food clothes cafe,False
+Oddar Meanchey,reference,10000,none,budget,7,fast_food,66.0,fast_food clothes cafe convenience car_repair restaurant bar,False
+Oddar Meanchey,reference,10000,none,budget_preference,7,fast_food,66.0,fast_food clothes cafe convenience car_repair restaurant bar,False
+Oddar Meanchey,reference,10000,none,geographic,7,fast_food,66.0,fast_food clothes cafe convenience car_repair restaurant bar,False
+Oddar Meanchey,reference,10000,none,market_context,7,fast_food,66.0,fast_food clothes cafe convenience car_repair restaurant bar,False
+Oddar Meanchey,reference,10000,none,v3,7,fast_food,66.0,fast_food clothes cafe convenience car_repair restaurant bar,False
+Oddar Meanchey,reference,10000,none,v2,7,fast_food,66.0,fast_food clothes cafe convenience car_repair restaurant bar,False
+Oddar Meanchey,reference,10000,cafe,budget,7,fast_food,66.0,fast_food clothes cafe convenience car_repair restaurant bar,True
+Oddar Meanchey,reference,10000,cafe,budget_preference,7,cafe,66.84,cafe fast_food clothes convenience car_repair restaurant bar,False
+Oddar Meanchey,reference,10000,cafe,geographic,7,cafe,66.84,cafe fast_food clothes convenience car_repair restaurant bar,False
+Oddar Meanchey,reference,10000,cafe,market_context,7,cafe,66.84,cafe fast_food clothes convenience car_repair restaurant bar,False
+Oddar Meanchey,reference,10000,cafe,v3,7,cafe,66.84,cafe fast_food clothes convenience car_repair restaurant bar,False
+Oddar Meanchey,reference,10000,cafe,v2,7,cafe,66.84,cafe fast_food clothes convenience car_repair restaurant bar,False
+Oddar Meanchey,reference,30000,none,budget,10,fast_food,89.05,fast_food clothes cafe convenience car_repair restaurant bar pharmacy guest_house clinic,False
+Oddar Meanchey,reference,30000,none,budget_preference,10,fast_food,89.05,fast_food clothes cafe convenience car_repair restaurant bar pharmacy guest_house clinic,False
+Oddar Meanchey,reference,30000,none,geographic,10,fast_food,89.05,fast_food clothes cafe convenience car_repair restaurant bar pharmacy guest_house clinic,False
+Oddar Meanchey,reference,30000,none,market_context,10,fast_food,89.05,fast_food clothes cafe convenience car_repair restaurant bar pharmacy guest_house clinic,False
+Oddar Meanchey,reference,30000,none,v3,10,fast_food,89.05,fast_food clothes cafe convenience car_repair restaurant bar pharmacy guest_house clinic,False
+Oddar Meanchey,reference,30000,none,v2,10,fast_food,89.05,fast_food clothes cafe convenience car_repair restaurant bar pharmacy guest_house clinic,False
+Oddar Meanchey,offset,5000,none,budget,3,fast_food,28.22,fast_food clothes cafe,
+Oddar Meanchey,offset,5000,none,budget_preference,3,fast_food,28.22,fast_food clothes cafe,
+Oddar Meanchey,offset,5000,none,geographic,3,fast_food,28.22,fast_food clothes cafe,
+Oddar Meanchey,offset,5000,none,market_context,3,fast_food,28.22,fast_food clothes cafe,
+Oddar Meanchey,offset,5000,none,v3,3,fast_food,28.22,fast_food clothes cafe,
+Oddar Meanchey,offset,5000,none,v2,0,,,,
+Oddar Meanchey,offset,10000,none,budget,7,fast_food,66.0,fast_food clothes cafe convenience car_repair restaurant bar,
+Oddar Meanchey,offset,10000,none,budget_preference,7,fast_food,66.0,fast_food clothes cafe convenience car_repair restaurant bar,
+Oddar Meanchey,offset,10000,none,geographic,7,fast_food,66.0,fast_food clothes cafe convenience car_repair restaurant bar,
+Oddar Meanchey,offset,10000,none,market_context,7,fast_food,66.0,fast_food clothes cafe convenience car_repair restaurant bar,
+Oddar Meanchey,offset,10000,none,v3,7,fast_food,66.0,fast_food clothes cafe convenience car_repair restaurant bar,
+Oddar Meanchey,offset,10000,none,v2,0,,,,
+Oddar Meanchey,offset,10000,cafe,budget,7,fast_food,66.0,fast_food clothes cafe convenience car_repair restaurant bar,
+Oddar Meanchey,offset,10000,cafe,budget_preference,7,cafe,66.84,cafe fast_food clothes convenience car_repair restaurant bar,
+Oddar Meanchey,offset,10000,cafe,geographic,7,cafe,66.84,cafe fast_food clothes convenience car_repair restaurant bar,
+Oddar Meanchey,offset,10000,cafe,market_context,7,cafe,66.84,cafe fast_food clothes convenience car_repair restaurant bar,
+Oddar Meanchey,offset,10000,cafe,v3,7,cafe,66.84,cafe fast_food clothes convenience car_repair restaurant bar,
+Oddar Meanchey,offset,10000,cafe,v2,0,,,,
+Oddar Meanchey,offset,30000,none,budget,10,fast_food,89.05,fast_food clothes cafe convenience car_repair restaurant bar pharmacy guest_house clinic,
+Oddar Meanchey,offset,30000,none,budget_preference,10,fast_food,89.05,fast_food clothes cafe convenience car_repair restaurant bar pharmacy guest_house clinic,
+Oddar Meanchey,offset,30000,none,geographic,10,fast_food,89.05,fast_food clothes cafe convenience car_repair restaurant bar pharmacy guest_house clinic,
+Oddar Meanchey,offset,30000,none,market_context,10,fast_food,89.05,fast_food clothes cafe convenience car_repair restaurant bar pharmacy guest_house clinic,
+Oddar Meanchey,offset,30000,none,v3,10,fast_food,89.05,fast_food clothes cafe convenience car_repair restaurant bar pharmacy guest_house clinic,
+Oddar Meanchey,offset,30000,none,v2,0,,,,
+Kampong Cham,reference,5000,none,budget,3,fast_food,28.22,fast_food clothes cafe,False
+Kampong Cham,reference,5000,none,budget_preference,3,fast_food,28.22,fast_food clothes cafe,False
+Kampong Cham,reference,5000,none,geographic,3,fast_food,45.04,fast_food clothes cafe,False
+Kampong Cham,reference,5000,none,market_context,3,fast_food,40.69,fast_food clothes cafe,False
+Kampong Cham,reference,5000,none,v3,3,fast_food,50.43,fast_food clothes cafe,False
+Kampong Cham,reference,5000,none,v2,3,fast_food,28.22,fast_food clothes cafe,False
+Kampong Cham,reference,10000,none,budget,7,fast_food,66.0,fast_food clothes cafe convenience car_repair restaurant bar,False
+Kampong Cham,reference,10000,none,budget_preference,7,fast_food,66.0,fast_food clothes cafe convenience car_repair restaurant bar,False
+Kampong Cham,reference,10000,none,geographic,7,fast_food,70.47,fast_food clothes cafe convenience car_repair restaurant bar,False
+Kampong Cham,reference,10000,none,market_context,7,fast_food,66.62,fast_food clothes cafe restaurant convenience car_repair bar,False
+Kampong Cham,reference,10000,none,v3,7,fast_food,69.88,fast_food clothes cafe convenience restaurant car_repair bar,False
+Kampong Cham,reference,10000,none,v2,7,fast_food,66.0,fast_food clothes cafe convenience car_repair restaurant bar,False
+Kampong Cham,reference,10000,cafe,budget,7,fast_food,66.0,fast_food clothes cafe convenience car_repair restaurant bar,True
+Kampong Cham,reference,10000,cafe,budget_preference,7,cafe,66.84,cafe fast_food clothes convenience car_repair restaurant bar,False
+Kampong Cham,reference,10000,cafe,geographic,7,cafe,62.93,cafe fast_food clothes convenience car_repair restaurant bar,False
+Kampong Cham,reference,10000,cafe,market_context,7,cafe,70.14,cafe fast_food clothes restaurant convenience car_repair bar,False
+Kampong Cham,reference,10000,cafe,v3,7,cafe,66.32,cafe fast_food clothes convenience restaurant car_repair bar,False
+Kampong Cham,reference,10000,cafe,v2,7,cafe,66.84,cafe fast_food clothes convenience car_repair restaurant bar,False
+Kampong Cham,reference,30000,none,budget,10,fast_food,89.05,fast_food clothes cafe convenience car_repair restaurant bar pharmacy guest_house clinic,False
+Kampong Cham,reference,30000,none,budget_preference,10,fast_food,89.05,fast_food clothes cafe convenience car_repair restaurant bar pharmacy guest_house clinic,False
+Kampong Cham,reference,30000,none,geographic,10,fast_food,85.98,fast_food clothes convenience car_repair cafe bar restaurant pharmacy guest_house clinic,False
+Kampong Cham,reference,30000,none,market_context,10,cafe,84.55,cafe fast_food clothes restaurant bar convenience pharmacy car_repair guest_house clinic,True
+Kampong Cham,reference,30000,none,v3,10,fast_food,81.74,fast_food clothes cafe bar restaurant car_repair convenience pharmacy guest_house clinic,False
+Kampong Cham,reference,30000,none,v2,10,fast_food,89.05,fast_food clothes cafe convenience car_repair restaurant bar pharmacy guest_house clinic,False
+Kampong Cham,offset,5000,none,budget,3,fast_food,28.22,fast_food clothes cafe,False
+Kampong Cham,offset,5000,none,budget_preference,3,fast_food,28.22,fast_food clothes cafe,False
+Kampong Cham,offset,5000,none,geographic,3,clothes,38.96,clothes fast_food cafe,True
+Kampong Cham,offset,5000,none,market_context,3,clothes,26.49,clothes fast_food cafe,True
+Kampong Cham,offset,5000,none,v3,3,clothes,35.2,clothes cafe fast_food,True
+Kampong Cham,offset,5000,none,v2,3,fast_food,28.22,fast_food clothes cafe,False
+Kampong Cham,offset,10000,none,budget,7,fast_food,66.0,fast_food clothes cafe convenience car_repair restaurant bar,False
+Kampong Cham,offset,10000,none,budget_preference,7,fast_food,66.0,fast_food clothes cafe convenience car_repair restaurant bar,False
+Kampong Cham,offset,10000,none,geographic,7,clothes,67.35,clothes fast_food cafe convenience car_repair restaurant bar,True
+Kampong Cham,offset,10000,none,market_context,7,clothes,52.65,clothes fast_food cafe convenience car_repair restaurant bar,True
+Kampong Cham,offset,10000,none,v3,7,clothes,56.38,clothes cafe fast_food convenience car_repair restaurant bar,True
+Kampong Cham,offset,10000,none,v2,7,fast_food,66.0,fast_food clothes cafe convenience car_repair restaurant bar,False
+Kampong Cham,offset,10000,cafe,budget,7,fast_food,66.0,fast_food clothes cafe convenience car_repair restaurant bar,True
+Kampong Cham,offset,10000,cafe,budget_preference,7,cafe,66.84,cafe fast_food clothes convenience car_repair restaurant bar,False
+Kampong Cham,offset,10000,cafe,geographic,7,cafe,64.55,cafe clothes fast_food convenience car_repair restaurant bar,False
+Kampong Cham,offset,10000,cafe,market_context,7,cafe,56.62,cafe clothes fast_food convenience restaurant car_repair bar,False
+Kampong Cham,offset,10000,cafe,v3,7,cafe,56.61,cafe clothes fast_food convenience car_repair restaurant bar,False
+Kampong Cham,offset,10000,cafe,v2,7,cafe,66.84,cafe fast_food clothes convenience car_repair restaurant bar,False
+Kampong Cham,offset,30000,none,budget,10,fast_food,89.05,fast_food clothes cafe convenience car_repair restaurant bar pharmacy guest_house clinic,False
+Kampong Cham,offset,30000,none,budget_preference,10,fast_food,89.05,fast_food clothes cafe convenience car_repair restaurant bar pharmacy guest_house clinic,False
+Kampong Cham,offset,30000,none,geographic,10,fast_food,89.05,fast_food clothes convenience cafe car_repair bar restaurant pharmacy guest_house clinic,False
+Kampong Cham,offset,30000,none,market_context,10,convenience,82.92,convenience car_repair cafe clothes fast_food restaurant bar pharmacy guest_house clinic,True
+Kampong Cham,offset,30000,none,v3,10,convenience,82.92,convenience car_repair clothes cafe fast_food restaurant bar guest_house pharmacy clinic,True
+Kampong Cham,offset,30000,none,v2,10,fast_food,89.05,fast_food clothes cafe convenience car_repair restaurant bar pharmacy guest_house clinic,False
+Tboung Khmum,reference,5000,none,budget,3,fast_food,28.22,fast_food clothes cafe,False
+Tboung Khmum,reference,5000,none,budget_preference,3,fast_food,28.22,fast_food clothes cafe,False
+Tboung Khmum,reference,5000,none,geographic,3,fast_food,28.22,fast_food clothes cafe,False
+Tboung Khmum,reference,5000,none,market_context,3,fast_food,28.22,fast_food clothes cafe,False
+Tboung Khmum,reference,5000,none,v3,3,fast_food,28.22,fast_food clothes cafe,False
+Tboung Khmum,reference,5000,none,v2,3,fast_food,28.22,fast_food clothes cafe,False
+Tboung Khmum,reference,10000,none,budget,7,fast_food,66.0,fast_food clothes cafe convenience car_repair restaurant bar,False
+Tboung Khmum,reference,10000,none,budget_preference,7,fast_food,66.0,fast_food clothes cafe convenience car_repair restaurant bar,False
+Tboung Khmum,reference,10000,none,geographic,7,fast_food,66.0,fast_food clothes cafe convenience car_repair restaurant bar,False
+Tboung Khmum,reference,10000,none,market_context,7,fast_food,66.0,fast_food clothes cafe convenience car_repair restaurant bar,False
+Tboung Khmum,reference,10000,none,v3,7,fast_food,66.0,fast_food clothes cafe convenience car_repair restaurant bar,False
+Tboung Khmum,reference,10000,none,v2,7,fast_food,66.0,fast_food clothes cafe convenience car_repair restaurant bar,False
+Tboung Khmum,reference,10000,cafe,budget,7,fast_food,66.0,fast_food clothes cafe convenience car_repair restaurant bar,True
+Tboung Khmum,reference,10000,cafe,budget_preference,7,cafe,66.84,cafe fast_food clothes convenience car_repair restaurant bar,False
+Tboung Khmum,reference,10000,cafe,geographic,7,cafe,66.84,cafe fast_food clothes convenience car_repair restaurant bar,False
+Tboung Khmum,reference,10000,cafe,market_context,7,cafe,66.84,cafe fast_food clothes convenience car_repair restaurant bar,False
+Tboung Khmum,reference,10000,cafe,v3,7,cafe,66.84,cafe fast_food clothes convenience car_repair restaurant bar,False
+Tboung Khmum,reference,10000,cafe,v2,7,cafe,66.84,cafe fast_food clothes convenience car_repair restaurant bar,False
+Tboung Khmum,reference,30000,none,budget,10,fast_food,89.05,fast_food clothes cafe convenience car_repair restaurant bar pharmacy guest_house clinic,False
+Tboung Khmum,reference,30000,none,budget_preference,10,fast_food,89.05,fast_food clothes cafe convenience car_repair restaurant bar pharmacy guest_house clinic,False
+Tboung Khmum,reference,30000,none,geographic,10,fast_food,89.05,fast_food clothes cafe convenience car_repair restaurant bar pharmacy guest_house clinic,False
+Tboung Khmum,reference,30000,none,market_context,10,fast_food,89.05,fast_food clothes cafe convenience car_repair restaurant bar pharmacy guest_house clinic,False
+Tboung Khmum,reference,30000,none,v3,10,fast_food,89.05,fast_food clothes cafe convenience car_repair restaurant bar pharmacy guest_house clinic,False
+Tboung Khmum,reference,30000,none,v2,10,fast_food,89.05,fast_food clothes cafe convenience car_repair restaurant bar pharmacy guest_house clinic,False
+Tboung Khmum,offset,5000,none,budget,3,fast_food,28.22,fast_food clothes cafe,False
+Tboung Khmum,offset,5000,none,budget_preference,3,fast_food,28.22,fast_food clothes cafe,False
+Tboung Khmum,offset,5000,none,geographic,3,fast_food,28.22,fast_food clothes cafe,False
+Tboung Khmum,offset,5000,none,market_context,3,fast_food,28.22,fast_food clothes cafe,False
+Tboung Khmum,offset,5000,none,v3,3,fast_food,28.22,fast_food clothes cafe,False
+Tboung Khmum,offset,5000,none,v2,3,fast_food,28.22,fast_food clothes cafe,False
+Tboung Khmum,offset,10000,none,budget,7,fast_food,66.0,fast_food clothes cafe convenience car_repair restaurant bar,False
+Tboung Khmum,offset,10000,none,budget_preference,7,fast_food,66.0,fast_food clothes cafe convenience car_repair restaurant bar,False
+Tboung Khmum,offset,10000,none,geographic,7,fast_food,66.0,fast_food clothes cafe convenience car_repair restaurant bar,False
+Tboung Khmum,offset,10000,none,market_context,7,fast_food,66.0,fast_food clothes cafe convenience car_repair restaurant bar,False
+Tboung Khmum,offset,10000,none,v3,7,fast_food,66.0,fast_food clothes cafe convenience car_repair restaurant bar,False
+Tboung Khmum,offset,10000,none,v2,7,fast_food,66.0,fast_food clothes cafe convenience car_repair restaurant bar,False
+Tboung Khmum,offset,10000,cafe,budget,7,fast_food,66.0,fast_food clothes cafe convenience car_repair restaurant bar,True
+Tboung Khmum,offset,10000,cafe,budget_preference,7,cafe,66.84,cafe fast_food clothes convenience car_repair restaurant bar,False
+Tboung Khmum,offset,10000,cafe,geographic,7,cafe,66.84,cafe fast_food clothes convenience car_repair restaurant bar,False
+Tboung Khmum,offset,10000,cafe,market_context,7,cafe,66.84,cafe fast_food clothes convenience car_repair restaurant bar,False
+Tboung Khmum,offset,10000,cafe,v3,7,cafe,66.84,cafe fast_food clothes convenience car_repair restaurant bar,False
+Tboung Khmum,offset,10000,cafe,v2,7,cafe,66.84,cafe fast_food clothes convenience car_repair restaurant bar,False
+Tboung Khmum,offset,30000,none,budget,10,fast_food,89.05,fast_food clothes cafe convenience car_repair restaurant bar pharmacy guest_house clinic,False
+Tboung Khmum,offset,30000,none,budget_preference,10,fast_food,89.05,fast_food clothes cafe convenience car_repair restaurant bar pharmacy guest_house clinic,False
+Tboung Khmum,offset,30000,none,geographic,10,fast_food,89.05,fast_food clothes cafe convenience car_repair restaurant bar pharmacy guest_house clinic,False
+Tboung Khmum,offset,30000,none,market_context,10,fast_food,89.05,fast_food clothes cafe convenience car_repair restaurant bar pharmacy guest_house clinic,False
+Tboung Khmum,offset,30000,none,v3,10,fast_food,89.05,fast_food clothes cafe convenience car_repair restaurant bar pharmacy guest_house clinic,False
+Tboung Khmum,offset,30000,none,v2,10,fast_food,89.05,fast_food clothes cafe convenience car_repair restaurant bar pharmacy guest_house clinic,False
+Kratie,reference,5000,none,budget,3,fast_food,28.22,fast_food clothes cafe,False
+Kratie,reference,5000,none,budget_preference,3,fast_food,28.22,fast_food clothes cafe,False
+Kratie,reference,5000,none,geographic,3,fast_food,44.25,fast_food clothes cafe,False
+Kratie,reference,5000,none,market_context,3,fast_food,33.77,fast_food clothes cafe,False
+Kratie,reference,5000,none,v3,3,fast_food,44.64,fast_food cafe clothes,False
+Kratie,reference,5000,none,v2,3,fast_food,28.22,fast_food clothes cafe,False
+Kratie,reference,10000,none,budget,7,fast_food,66.0,fast_food clothes cafe convenience car_repair restaurant bar,False
+Kratie,reference,10000,none,budget_preference,7,fast_food,66.0,fast_food clothes cafe convenience car_repair restaurant bar,False
+Kratie,reference,10000,none,geographic,7,fast_food,69.68,fast_food clothes cafe convenience car_repair restaurant bar,False
+Kratie,reference,10000,none,market_context,7,fast_food,59.7,fast_food cafe clothes convenience restaurant car_repair bar,False
+Kratie,reference,10000,none,v3,7,fast_food,64.08,fast_food cafe clothes convenience restaurant bar car_repair,False
+Kratie,reference,10000,none,v2,7,fast_food,66.0,fast_food clothes cafe convenience car_repair restaurant bar,False
+Kratie,reference,10000,cafe,budget,7,fast_food,66.0,fast_food clothes cafe convenience car_repair restaurant bar,True
+Kratie,reference,10000,cafe,budget_preference,7,cafe,66.84,cafe fast_food clothes convenience car_repair restaurant bar,False
+Kratie,reference,10000,cafe,geographic,7,cafe,65.38,cafe fast_food clothes convenience car_repair restaurant bar,False
+Kratie,reference,10000,cafe,market_context,7,cafe,64.4,cafe fast_food clothes convenience restaurant car_repair bar,False
+Kratie,reference,10000,cafe,v3,7,cafe,63.8,cafe fast_food clothes convenience restaurant bar car_repair,False
+Kratie,reference,10000,cafe,v2,7,cafe,66.84,cafe fast_food clothes convenience car_repair restaurant bar,False
+Kratie,reference,30000,none,budget,10,fast_food,89.05,fast_food clothes cafe convenience car_repair restaurant bar pharmacy guest_house clinic,False
+Kratie,reference,30000,none,budget_preference,10,fast_food,89.05,fast_food clothes cafe convenience car_repair restaurant bar pharmacy guest_house clinic,False
+Kratie,reference,30000,none,geographic,10,clothes,86.16,clothes fast_food convenience cafe car_repair bar pharmacy restaurant guest_house clinic,True
+Kratie,reference,30000,none,market_context,10,cafe,78.02,cafe restaurant fast_food clothes bar convenience car_repair pharmacy guest_house clinic,True
+Kratie,reference,30000,none,v3,10,fast_food,75.95,fast_food cafe clothes bar convenience restaurant car_repair pharmacy guest_house clinic,False
+Kratie,reference,30000,none,v2,10,fast_food,89.05,fast_food clothes cafe convenience car_repair restaurant bar pharmacy guest_house clinic,False
+Kratie,offset,5000,none,budget,3,fast_food,28.22,fast_food clothes cafe,False
+Kratie,offset,5000,none,budget_preference,3,fast_food,28.22,fast_food clothes cafe,False
+Kratie,offset,5000,none,geographic,3,fast_food,36.52,fast_food clothes cafe,False
+Kratie,offset,5000,none,market_context,3,fast_food,28.72,fast_food clothes cafe,False
+Kratie,offset,5000,none,v3,3,fast_food,34.94,fast_food cafe clothes,False
+Kratie,offset,5000,none,v2,3,fast_food,28.22,fast_food clothes cafe,False
+Kratie,offset,10000,none,budget,7,fast_food,66.0,fast_food clothes cafe convenience car_repair restaurant bar,False
+Kratie,offset,10000,none,budget_preference,7,fast_food,66.0,fast_food clothes cafe convenience car_repair restaurant bar,False
+Kratie,offset,10000,none,geographic,7,fast_food,61.95,fast_food clothes cafe convenience car_repair restaurant bar,False
+Kratie,offset,10000,none,market_context,7,fast_food,54.64,fast_food cafe clothes convenience restaurant car_repair bar,False
+Kratie,offset,10000,none,v3,7,fast_food,54.38,fast_food cafe clothes convenience restaurant car_repair bar,False
+Kratie,offset,10000,none,v2,7,fast_food,66.0,fast_food clothes cafe convenience car_repair restaurant bar,False
+Kratie,offset,10000,cafe,budget,7,fast_food,66.0,fast_food clothes cafe convenience car_repair restaurant bar,True
+Kratie,offset,10000,cafe,budget_preference,7,cafe,66.84,cafe fast_food clothes convenience car_repair restaurant bar,False
+Kratie,offset,10000,cafe,geographic,7,cafe,58.48,cafe fast_food clothes convenience car_repair restaurant bar,False
+Kratie,offset,10000,cafe,market_context,7,cafe,59.13,cafe fast_food clothes convenience restaurant car_repair bar,False
+Kratie,offset,10000,cafe,v3,7,cafe,54.31,cafe fast_food clothes convenience restaurant bar car_repair,False
+Kratie,offset,10000,cafe,v2,7,cafe,66.84,cafe fast_food clothes convenience car_repair restaurant bar,False
+Kratie,offset,30000,none,budget,10,fast_food,89.05,fast_food clothes cafe convenience car_repair restaurant bar pharmacy guest_house clinic,False
+Kratie,offset,30000,none,budget_preference,10,fast_food,89.05,fast_food clothes cafe convenience car_repair restaurant bar pharmacy guest_house clinic,False
+Kratie,offset,30000,none,geographic,10,clothes,80.96,clothes fast_food convenience cafe car_repair bar pharmacy restaurant guest_house clinic,True
+Kratie,offset,30000,none,market_context,10,car_repair,76.44,car_repair cafe fast_food restaurant clothes convenience bar pharmacy guest_house clinic,True
+Kratie,offset,30000,none,v3,10,car_repair,70.01,car_repair fast_food cafe clothes bar convenience restaurant pharmacy guest_house clinic,True
+Kratie,offset,30000,none,v2,10,fast_food,89.05,fast_food clothes cafe convenience car_repair restaurant bar pharmacy guest_house clinic,False
+Mondul Kiri,reference,5000,none,budget,3,fast_food,28.22,fast_food clothes cafe,False
+Mondul Kiri,reference,5000,none,budget_preference,3,fast_food,28.22,fast_food clothes cafe,False
+Mondul Kiri,reference,5000,none,geographic,3,fast_food,33.79,fast_food clothes cafe,False
+Mondul Kiri,reference,5000,none,market_context,3,clothes,33.31,clothes fast_food cafe,True
+Mondul Kiri,reference,5000,none,v3,3,clothes,36.83,clothes cafe fast_food,True
+Mondul Kiri,reference,5000,none,v2,3,fast_food,28.22,fast_food clothes cafe,False
+Mondul Kiri,reference,10000,none,budget,7,fast_food,66.0,fast_food clothes cafe convenience car_repair restaurant bar,False
+Mondul Kiri,reference,10000,none,budget_preference,7,fast_food,66.0,fast_food clothes cafe convenience car_repair restaurant bar,False
+Mondul Kiri,reference,10000,none,geographic,7,fast_food,66.84,fast_food clothes cafe convenience car_repair restaurant bar,False
+Mondul Kiri,reference,10000,none,market_context,7,clothes,59.48,clothes cafe fast_food convenience restaurant car_repair bar,True
+Mondul Kiri,reference,10000,none,v3,7,clothes,60.66,clothes fast_food cafe convenience restaurant bar car_repair,True
+Mondul Kiri,reference,10000,none,v2,7,fast_food,66.0,fast_food clothes cafe convenience car_repair restaurant bar,False
+Mondul Kiri,reference,10000,cafe,budget,7,fast_food,66.0,fast_food clothes cafe convenience car_repair restaurant bar,True
+Mondul Kiri,reference,10000,cafe,budget_preference,7,cafe,66.84,cafe fast_food clothes convenience car_repair restaurant bar,False
+Mondul Kiri,reference,10000,cafe,geographic,7,cafe,64.34,cafe fast_food clothes convenience car_repair restaurant bar,False
+Mondul Kiri,reference,10000,cafe,market_context,7,cafe,63.26,cafe clothes fast_food convenience restaurant car_repair bar,False
+Mondul Kiri,reference,10000,cafe,v3,7,cafe,62.1,cafe clothes fast_food convenience restaurant bar car_repair,False
+Mondul Kiri,reference,10000,cafe,v2,7,cafe,66.84,cafe fast_food clothes convenience car_repair restaurant bar,False
+Mondul Kiri,reference,30000,none,budget,10,fast_food,89.05,fast_food clothes cafe convenience car_repair restaurant bar pharmacy guest_house clinic,False
+Mondul Kiri,reference,30000,none,budget_preference,10,fast_food,89.05,fast_food clothes cafe convenience car_repair restaurant bar pharmacy guest_house clinic,False
+Mondul Kiri,reference,30000,none,geographic,10,fast_food,87.01,fast_food clothes convenience cafe car_repair bar pharmacy restaurant guest_house clinic,False
+Mondul Kiri,reference,30000,none,market_context,10,cafe,76.73,cafe clothes restaurant fast_food convenience bar car_repair pharmacy guest_house clinic,True
+Mondul Kiri,reference,30000,none,v3,10,clothes,75.2,clothes fast_food bar cafe convenience restaurant car_repair pharmacy guest_house clinic,True
+Mondul Kiri,reference,30000,none,v2,10,fast_food,89.05,fast_food clothes cafe convenience car_repair restaurant bar pharmacy guest_house clinic,False
+Mondul Kiri,offset,5000,none,budget,3,fast_food,28.22,fast_food clothes cafe,False
+Mondul Kiri,offset,5000,none,budget_preference,3,fast_food,28.22,fast_food clothes cafe,False
+Mondul Kiri,offset,5000,none,geographic,3,fast_food,28.22,fast_food clothes cafe,False
+Mondul Kiri,offset,5000,none,market_context,3,fast_food,28.22,fast_food clothes cafe,False
+Mondul Kiri,offset,5000,none,v3,3,fast_food,28.22,fast_food clothes cafe,False
+Mondul Kiri,offset,5000,none,v2,3,fast_food,28.22,fast_food clothes cafe,False
+Mondul Kiri,offset,10000,none,budget,7,fast_food,66.0,fast_food clothes cafe convenience car_repair restaurant bar,False
+Mondul Kiri,offset,10000,none,budget_preference,7,fast_food,66.0,fast_food clothes cafe convenience car_repair restaurant bar,False
+Mondul Kiri,offset,10000,none,geographic,7,fast_food,66.0,fast_food clothes cafe convenience car_repair restaurant bar,False
+Mondul Kiri,offset,10000,none,market_context,7,fast_food,66.0,fast_food clothes cafe convenience car_repair restaurant bar,False
+Mondul Kiri,offset,10000,none,v3,7,fast_food,66.0,fast_food clothes cafe convenience car_repair restaurant bar,False
+Mondul Kiri,offset,10000,none,v2,7,fast_food,66.0,fast_food clothes cafe convenience car_repair restaurant bar,False
+Mondul Kiri,offset,10000,cafe,budget,7,fast_food,66.0,fast_food clothes cafe convenience car_repair restaurant bar,True
+Mondul Kiri,offset,10000,cafe,budget_preference,7,cafe,66.84,cafe fast_food clothes convenience car_repair restaurant bar,False
+Mondul Kiri,offset,10000,cafe,geographic,7,cafe,66.84,cafe fast_food clothes convenience car_repair restaurant bar,False
+Mondul Kiri,offset,10000,cafe,market_context,7,cafe,66.84,cafe fast_food clothes convenience car_repair restaurant bar,False
+Mondul Kiri,offset,10000,cafe,v3,7,cafe,66.84,cafe fast_food clothes convenience car_repair restaurant bar,False
+Mondul Kiri,offset,10000,cafe,v2,7,cafe,66.84,cafe fast_food clothes convenience car_repair restaurant bar,False
+Mondul Kiri,offset,30000,none,budget,10,fast_food,89.05,fast_food clothes cafe convenience car_repair restaurant bar pharmacy guest_house clinic,False
+Mondul Kiri,offset,30000,none,budget_preference,10,fast_food,89.05,fast_food clothes cafe convenience car_repair restaurant bar pharmacy guest_house clinic,False
+Mondul Kiri,offset,30000,none,geographic,10,fast_food,89.05,fast_food clothes cafe convenience car_repair restaurant bar pharmacy guest_house clinic,False
+Mondul Kiri,offset,30000,none,market_context,10,fast_food,89.05,fast_food clothes cafe convenience car_repair restaurant bar pharmacy guest_house clinic,False
+Mondul Kiri,offset,30000,none,v3,10,fast_food,89.05,fast_food clothes cafe convenience car_repair restaurant bar pharmacy guest_house clinic,False
+Mondul Kiri,offset,30000,none,v2,10,fast_food,89.05,fast_food clothes cafe convenience car_repair restaurant bar pharmacy guest_house clinic,False
+Ratanak Kiri,reference,5000,none,budget,3,fast_food,28.22,fast_food clothes cafe,False
+Ratanak Kiri,reference,5000,none,budget_preference,3,fast_food,28.22,fast_food clothes cafe,False
+Ratanak Kiri,reference,5000,none,geographic,3,fast_food,32.51,fast_food clothes cafe,False
+Ratanak Kiri,reference,5000,none,market_context,3,clothes,35.81,clothes cafe fast_food,True
+Ratanak Kiri,reference,5000,none,v3,3,clothes,38.19,clothes cafe fast_food,True
+Ratanak Kiri,reference,5000,none,v2,3,fast_food,28.22,fast_food clothes cafe,False
+Ratanak Kiri,reference,10000,none,budget,7,fast_food,66.0,fast_food clothes cafe convenience car_repair restaurant bar,False
+Ratanak Kiri,reference,10000,none,budget_preference,7,fast_food,66.0,fast_food clothes cafe convenience car_repair restaurant bar,False
+Ratanak Kiri,reference,10000,none,geographic,7,fast_food,65.56,fast_food clothes cafe convenience car_repair restaurant bar,False
+Ratanak Kiri,reference,10000,none,market_context,7,clothes,61.97,clothes cafe fast_food convenience restaurant car_repair bar,True
+Ratanak Kiri,reference,10000,none,v3,7,clothes,62.02,clothes cafe fast_food convenience restaurant bar car_repair,True
+Ratanak Kiri,reference,10000,none,v2,7,fast_food,66.0,fast_food clothes cafe convenience car_repair restaurant bar,False
+Ratanak Kiri,reference,10000,cafe,budget,7,fast_food,66.0,fast_food clothes cafe convenience car_repair restaurant bar,True
+Ratanak Kiri,reference,10000,cafe,budget_preference,7,cafe,66.84,cafe fast_food clothes convenience car_repair restaurant bar,False
+Ratanak Kiri,reference,10000,cafe,geographic,7,cafe,63.36,cafe fast_food clothes convenience car_repair restaurant bar,False
+Ratanak Kiri,reference,10000,cafe,market_context,7,cafe,64.89,cafe clothes fast_food convenience restaurant car_repair bar,False
+Ratanak Kiri,reference,10000,cafe,v3,7,cafe,62.59,cafe clothes convenience fast_food restaurant bar car_repair,False
+Ratanak Kiri,reference,10000,cafe,v2,7,cafe,66.84,cafe fast_food clothes convenience car_repair restaurant bar,False
+Ratanak Kiri,reference,30000,none,budget,10,fast_food,89.05,fast_food clothes cafe convenience car_repair restaurant bar pharmacy guest_house clinic,False
+Ratanak Kiri,reference,30000,none,budget_preference,10,fast_food,89.05,fast_food clothes cafe convenience car_repair restaurant bar pharmacy guest_house clinic,False
+Ratanak Kiri,reference,30000,none,geographic,10,fast_food,85.73,fast_food clothes convenience cafe car_repair bar pharmacy restaurant guest_house clinic,False
+Ratanak Kiri,reference,30000,none,market_context,10,cafe,78.58,cafe clothes restaurant fast_food convenience bar pharmacy car_repair guest_house clinic,True
+Ratanak Kiri,reference,30000,none,v3,10,clothes,76.56,clothes convenience cafe bar fast_food restaurant pharmacy car_repair guest_house clinic,True
+Ratanak Kiri,reference,30000,none,v2,10,fast_food,89.05,fast_food clothes cafe convenience car_repair restaurant bar pharmacy guest_house clinic,False
+Ratanak Kiri,offset,5000,none,budget,3,fast_food,28.22,fast_food clothes cafe,False
+Ratanak Kiri,offset,5000,none,budget_preference,3,fast_food,28.22,fast_food clothes cafe,False
+Ratanak Kiri,offset,5000,none,geographic,3,fast_food,28.22,fast_food clothes cafe,False
+Ratanak Kiri,offset,5000,none,market_context,3,clothes,29.79,clothes fast_food cafe,True
+Ratanak Kiri,offset,5000,none,v3,3,clothes,29.79,clothes fast_food cafe,True
+Ratanak Kiri,offset,5000,none,v2,3,fast_food,28.22,fast_food clothes cafe,False
+Ratanak Kiri,offset,10000,none,budget,7,fast_food,66.0,fast_food clothes cafe convenience car_repair restaurant bar,False
+Ratanak Kiri,offset,10000,none,budget_preference,7,fast_food,66.0,fast_food clothes cafe convenience car_repair restaurant bar,False
+Ratanak Kiri,offset,10000,none,geographic,7,fast_food,66.0,fast_food clothes cafe convenience car_repair restaurant bar,False
+Ratanak Kiri,offset,10000,none,market_context,7,fast_food,66.0,fast_food clothes cafe convenience restaurant car_repair bar,False
+Ratanak Kiri,offset,10000,none,v3,7,fast_food,66.0,fast_food clothes cafe convenience restaurant car_repair bar,False
+Ratanak Kiri,offset,10000,none,v2,7,fast_food,66.0,fast_food clothes cafe convenience car_repair restaurant bar,False
+Ratanak Kiri,offset,10000,cafe,budget,7,fast_food,66.0,fast_food clothes cafe convenience car_repair restaurant bar,True
+Ratanak Kiri,offset,10000,cafe,budget_preference,7,cafe,66.84,cafe fast_food clothes convenience car_repair restaurant bar,False
+Ratanak Kiri,offset,10000,cafe,geographic,7,cafe,66.84,cafe fast_food clothes convenience car_repair restaurant bar,False
+Ratanak Kiri,offset,10000,cafe,market_context,7,cafe,57.96,cafe fast_food clothes convenience restaurant car_repair bar,False
+Ratanak Kiri,offset,10000,cafe,v3,7,cafe,57.96,cafe fast_food clothes convenience restaurant car_repair bar,False
+Ratanak Kiri,offset,10000,cafe,v2,7,cafe,66.84,cafe fast_food clothes convenience car_repair restaurant bar,False
+Ratanak Kiri,offset,30000,none,budget,10,fast_food,89.05,fast_food clothes cafe convenience car_repair restaurant bar pharmacy guest_house clinic,False
+Ratanak Kiri,offset,30000,none,budget_preference,10,fast_food,89.05,fast_food clothes cafe convenience car_repair restaurant bar pharmacy guest_house clinic,False
+Ratanak Kiri,offset,30000,none,geographic,10,fast_food,89.05,fast_food clothes cafe convenience car_repair bar pharmacy restaurant guest_house clinic,False
+Ratanak Kiri,offset,30000,none,market_context,10,fast_food,89.05,fast_food car_repair clothes cafe restaurant convenience bar pharmacy guest_house clinic,False
+Ratanak Kiri,offset,30000,none,v3,10,fast_food,89.05,fast_food car_repair clothes cafe convenience bar restaurant pharmacy guest_house clinic,False
+Ratanak Kiri,offset,30000,none,v2,10,fast_food,89.05,fast_food clothes cafe convenience car_repair restaurant bar pharmacy guest_house clinic,False
+Stung Treng,reference,5000,none,budget,3,fast_food,28.22,fast_food clothes cafe,False
+Stung Treng,reference,5000,none,budget_preference,3,fast_food,28.22,fast_food clothes cafe,False
+Stung Treng,reference,5000,none,geographic,3,fast_food,45.74,fast_food cafe clothes,False
+Stung Treng,reference,5000,none,market_context,3,clothes,33.31,clothes fast_food cafe,True
+Stung Treng,reference,5000,none,v3,3,fast_food,44.13,fast_food cafe clothes,False
+Stung Treng,reference,5000,none,v2,3,fast_food,28.22,fast_food clothes cafe,False
+Stung Treng,reference,10000,none,budget,7,fast_food,66.0,fast_food clothes cafe convenience car_repair restaurant bar,False
+Stung Treng,reference,10000,none,budget_preference,7,fast_food,66.0,fast_food clothes cafe convenience car_repair restaurant bar,False
+Stung Treng,reference,10000,none,geographic,7,fast_food,71.16,fast_food clothes cafe convenience restaurant car_repair bar,False
+Stung Treng,reference,10000,none,market_context,7,cafe,59.51,cafe clothes fast_food convenience restaurant car_repair bar,True
+Stung Treng,reference,10000,none,v3,7,fast_food,63.57,fast_food cafe clothes convenience restaurant car_repair bar,False
+Stung Treng,reference,10000,none,v2,7,fast_food,66.0,fast_food clothes cafe convenience car_repair restaurant bar,False
+Stung Treng,reference,10000,cafe,budget,7,fast_food,66.0,fast_food clothes cafe convenience car_repair restaurant bar,True
+Stung Treng,reference,10000,cafe,budget_preference,7,cafe,66.84,cafe fast_food clothes convenience car_repair restaurant bar,False
+Stung Treng,reference,10000,cafe,geographic,7,cafe,67.09,cafe fast_food clothes convenience restaurant car_repair bar,False
+Stung Treng,reference,10000,cafe,market_context,7,cafe,64.4,cafe clothes fast_food convenience restaurant car_repair bar,False
+Stung Treng,reference,10000,cafe,v3,7,cafe,65.15,cafe fast_food clothes convenience restaurant car_repair bar,False
+Stung Treng,reference,10000,cafe,v2,7,cafe,66.84,cafe fast_food clothes convenience car_repair restaurant bar,False
+Stung Treng,reference,30000,none,budget,10,fast_food,89.05,fast_food clothes cafe convenience car_repair restaurant bar pharmacy guest_house clinic,False
+Stung Treng,reference,30000,none,budget_preference,10,fast_food,89.05,fast_food clothes cafe convenience car_repair restaurant bar pharmacy guest_house clinic,False
+Stung Treng,reference,30000,none,geographic,10,fast_food,86.68,fast_food clothes convenience cafe car_repair pharmacy restaurant bar guest_house clinic,False
+Stung Treng,reference,30000,none,market_context,10,cafe,78.02,cafe clothes restaurant fast_food convenience bar car_repair pharmacy guest_house clinic,True
+Stung Treng,reference,30000,none,v3,10,fast_food,75.44,fast_food cafe clothes convenience restaurant bar car_repair pharmacy guest_house clinic,False
+Stung Treng,reference,30000,none,v2,10,fast_food,89.05,fast_food clothes cafe convenience car_repair restaurant bar pharmacy guest_house clinic,False
+Stung Treng,offset,5000,none,budget,3,fast_food,28.22,fast_food clothes cafe,
+Stung Treng,offset,5000,none,budget_preference,3,fast_food,28.22,fast_food clothes cafe,
+Stung Treng,offset,5000,none,geographic,3,fast_food,28.22,fast_food clothes cafe,
+Stung Treng,offset,5000,none,market_context,3,fast_food,28.22,fast_food clothes cafe,
+Stung Treng,offset,5000,none,v3,3,fast_food,28.22,fast_food clothes cafe,
+Stung Treng,offset,5000,none,v2,0,,,,
+Stung Treng,offset,10000,none,budget,7,fast_food,66.0,fast_food clothes cafe convenience car_repair restaurant bar,
+Stung Treng,offset,10000,none,budget_preference,7,fast_food,66.0,fast_food clothes cafe convenience car_repair restaurant bar,
+Stung Treng,offset,10000,none,geographic,7,fast_food,66.0,fast_food clothes cafe convenience car_repair restaurant bar,
+Stung Treng,offset,10000,none,market_context,7,fast_food,66.0,fast_food clothes cafe convenience car_repair restaurant bar,
+Stung Treng,offset,10000,none,v3,7,fast_food,66.0,fast_food clothes cafe convenience car_repair restaurant bar,
+Stung Treng,offset,10000,none,v2,0,,,,
+Stung Treng,offset,10000,cafe,budget,7,fast_food,66.0,fast_food clothes cafe convenience car_repair restaurant bar,
+Stung Treng,offset,10000,cafe,budget_preference,7,cafe,66.84,cafe fast_food clothes convenience car_repair restaurant bar,
+Stung Treng,offset,10000,cafe,geographic,7,cafe,66.84,cafe fast_food clothes convenience car_repair restaurant bar,
+Stung Treng,offset,10000,cafe,market_context,7,cafe,66.84,cafe fast_food clothes convenience car_repair restaurant bar,
+Stung Treng,offset,10000,cafe,v3,7,cafe,66.84,cafe fast_food clothes convenience car_repair restaurant bar,
+Stung Treng,offset,10000,cafe,v2,0,,,,
+Stung Treng,offset,30000,none,budget,10,fast_food,89.05,fast_food clothes cafe convenience car_repair restaurant bar pharmacy guest_house clinic,
+Stung Treng,offset,30000,none,budget_preference,10,fast_food,89.05,fast_food clothes cafe convenience car_repair restaurant bar pharmacy guest_house clinic,
+Stung Treng,offset,30000,none,geographic,10,fast_food,89.05,fast_food clothes cafe convenience car_repair restaurant bar pharmacy guest_house clinic,
+Stung Treng,offset,30000,none,market_context,10,fast_food,89.05,fast_food clothes cafe convenience car_repair restaurant bar pharmacy guest_house clinic,
+Stung Treng,offset,30000,none,v3,10,fast_food,89.05,fast_food clothes cafe convenience car_repair restaurant bar pharmacy guest_house clinic,
+Stung Treng,offset,30000,none,v2,0,,,,

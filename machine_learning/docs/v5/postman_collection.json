@@ -1,0 +1,284 @@
+{
+  "info": {
+    "name": "SmartRobor V5 · local",
+    "schema": "https://schema.getpostman.com/json/collection/v2.1.0/collection.json"
+  },
+  "variable": [
+    {
+      "key": "baseUrl",
+      "value": "http://127.0.0.1:8000"
+    },
+    {
+      "key": "token",
+      "value": ""
+    },
+    {
+      "key": "reviewToken",
+      "value": ""
+    }
+  ],
+  "auth": {
+    "type": "bearer",
+    "bearer": [
+      {
+        "key": "token",
+        "value": "{{token}}",
+        "type": "string"
+      }
+    ]
+  },
+  "item": [
+    {
+      "name": "health",
+      "request": {
+        "method": "GET",
+        "header": [],
+        "url": "{{baseUrl}}/api/v5/health"
+      }
+    },
+    {
+      "name": "models/status",
+      "request": {
+        "method": "GET",
+        "header": [],
+        "url": "{{baseUrl}}/api/v5/models/status"
+      }
+    },
+    {
+      "name": "providers",
+      "request": {
+        "method": "GET",
+        "header": [],
+        "url": "{{baseUrl}}/api/v5/providers"
+      }
+    },
+    {
+      "name": "knowledge/status",
+      "request": {
+        "method": "GET",
+        "header": [],
+        "url": "{{baseUrl}}/api/v5/knowledge/status"
+      }
+    },
+    {
+      "name": "system/info",
+      "request": {
+        "method": "GET",
+        "header": [],
+        "url": "{{baseUrl}}/api/v5/system/info"
+      }
+    },
+    {
+      "name": "evaluation",
+      "request": {
+        "method": "GET",
+        "header": [],
+        "url": "{{baseUrl}}/api/v5/evaluation"
+      }
+    },
+    {
+      "name": "intent/extract",
+      "request": {
+        "method": "POST",
+        "header": [
+          {
+            "key": "Content-Type",
+            "value": "application/json"
+          }
+        ],
+        "url": "{{baseUrl}}/api/v5/intent/extract",
+        "body": {
+          "mode": "raw",
+          "raw": "{\n  \"message\": \"Find registered technology companies in Banteay Meanchey\"\n}"
+        }
+      }
+    },
+    {
+      "name": "chat",
+      "request": {
+        "method": "POST",
+        "header": [
+          {
+            "key": "Content-Type",
+            "value": "application/json"
+          }
+        ],
+        "url": "{{baseUrl}}/api/v5/chat",
+        "body": {
+          "mode": "raw",
+          "raw": "{\n  \"message\": \"Find registered technology companies in Banteay Meanchey\"\n}"
+        }
+      }
+    },
+    {
+      "name": "chat/stream",
+      "request": {
+        "method": "POST",
+        "header": [
+          {
+            "key": "Content-Type",
+            "value": "application/json"
+          }
+        ],
+        "url": "{{baseUrl}}/api/v5/chat/stream",
+        "body": {
+          "mode": "raw",
+          "raw": "{\n  \"message\": \"Find registered technology companies in Banteay Meanchey\"\n}"
+        }
+      }
+    },
+    {
+      "name": "explain",
+      "request": {
+        "method": "POST",
+        "header": [
+          {
+            "key": "Content-Type",
+            "value": "application/json"
+          }
+        ],
+        "url": "{{baseUrl}}/api/v5/explain",
+        "body": {
+          "mode": "raw",
+          "raw": "{\n  \"province\": \"Banteay Meanchey\",\n  \"latitude\": 13.5870174,\n  \"longitude\": 102.972497,\n  \"investment_budget\": 8000,\n  \"currency\": \"USD\",\n  \"emergency_reserve\": 1000,\n  \"max_monthly_rent\": 450,\n  \"available_space\": 70\n}"
+        }
+      }
+    },
+    {
+      "name": "recommend",
+      "request": {
+        "method": "POST",
+        "header": [
+          {
+            "key": "Content-Type",
+            "value": "application/json"
+          }
+        ],
+        "url": "{{baseUrl}}/api/v5/recommend",
+        "body": {
+          "mode": "raw",
+          "raw": "{\n  \"province\": \"Banteay Meanchey\",\n  \"latitude\": 13.5870174,\n  \"longitude\": 102.972497,\n  \"investment_budget\": 8000,\n  \"currency\": \"USD\",\n  \"emergency_reserve\": 1000,\n  \"max_monthly_rent\": 450,\n  \"available_space\": 70\n}"
+        }
+      }
+    },
+    {
+      "name": "business/compare",
+      "request": {
+        "method": "POST",
+        "header": [
+          {
+            "key": "Content-Type",
+            "value": "application/json"
+          }
+        ],
+        "url": "{{baseUrl}}/api/v5/business/compare",
+        "body": {
+          "mode": "raw",
+          "raw": "{\n  \"province\": \"Banteay Meanchey\",\n  \"latitude\": 13.5870174,\n  \"longitude\": 102.972497,\n  \"investment_budget\": 8000,\n  \"currency\": \"USD\",\n  \"emergency_reserve\": 1000,\n  \"max_monthly_rent\": 450,\n  \"available_space\": 70,\n  \"categories_to_compare\": [\n    \"cafe\",\n    \"restaurant\"\n  ]\n}"
+        }
+      }
+    },
+    {
+      "name": "business/search",
+      "request": {
+        "method": "POST",
+        "header": [
+          {
+            "key": "Content-Type",
+            "value": "application/json"
+          }
+        ],
+        "url": "{{baseUrl}}/api/v5/business/search",
+        "body": {
+          "mode": "raw",
+          "raw": "{\n  \"source\": \"MoC\",\n  \"province\": \"Phnom Penh\"\n}"
+        }
+      }
+    },
+    {
+      "name": "suppliers/search",
+      "request": {
+        "method": "POST",
+        "header": [
+          {
+            "key": "Content-Type",
+            "value": "application/json"
+          }
+        ],
+        "url": "{{baseUrl}}/api/v5/suppliers/search",
+        "body": {
+          "mode": "raw",
+          "raw": "{\n  \"province\": \"Phnom Penh\"\n}"
+        }
+      }
+    },
+    {
+      "name": "knowledge/search",
+      "request": {
+        "method": "POST",
+        "header": [
+          {
+            "key": "Content-Type",
+            "value": "application/json"
+          }
+        ],
+        "url": "{{baseUrl}}/api/v5/knowledge/search",
+        "body": {
+          "mode": "raw",
+          "raw": "{\n  \"q\": \"working capital\"\n}"
+        }
+      }
+    },
+    {
+      "name": "business-report",
+      "request": {
+        "method": "POST",
+        "header": [
+          {
+            "key": "Content-Type",
+            "value": "application/json"
+          }
+        ],
+        "url": "{{baseUrl}}/api/v5/business-report",
+        "body": {
+          "mode": "raw",
+          "raw": "{\n  \"province\": \"Banteay Meanchey\",\n  \"latitude\": 13.5870174,\n  \"longitude\": 102.972497,\n  \"investment_budget\": 8000,\n  \"currency\": \"USD\",\n  \"emergency_reserve\": 1000,\n  \"max_monthly_rent\": 450,\n  \"available_space\": 70,\n  \"format\": \"json\"\n}"
+        }
+      }
+    },
+    {
+      "name": "admin/knowledge/reindex",
+      "request": {
+        "method": "POST",
+        "header": [
+          {
+            "key": "Content-Type",
+            "value": "application/json"
+          },
+          {
+            "key": "X-Review-Token",
+            "value": "{{reviewToken}}"
+          }
+        ],
+        "url": "{{baseUrl}}/api/v5/admin/knowledge/reindex"
+      }
+    },
+    {
+      "name": "admin/knowledge/refresh",
+      "request": {
+        "method": "POST",
+        "header": [
+          {
+            "key": "Content-Type",
+            "value": "application/json"
+          },
+          {
+            "key": "X-Review-Token",
+            "value": "{{reviewToken}}"
+          }
+        ],
+        "url": "{{baseUrl}}/api/v5/admin/knowledge/refresh"
+      }
+    }
+  ]
+}

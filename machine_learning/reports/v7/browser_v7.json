@@ -1,0 +1,195 @@
+{
+  "base_url": "http://127.0.0.1:8169/ui",
+  "total_checks": 21,
+  "passed_checks": 21,
+  "failed_checks": 0,
+  "page_errors": [],
+  "console_errors": [],
+  "results": [
+    {
+      "view": "interactive_wizard_to_17_sections",
+      "width": 1440,
+      "passed": true
+    },
+    {
+      "view": "projects7",
+      "width": 1440,
+      "height": 900,
+      "ms": 248.9,
+      "overflow": false,
+      "text_length": 760,
+      "passed": true
+    },
+    {
+      "view": "wizard7",
+      "width": 1440,
+      "height": 900,
+      "ms": 194.9,
+      "overflow": false,
+      "text_length": 5240,
+      "passed": true
+    },
+    {
+      "view": "editor7",
+      "width": 1440,
+      "height": 900,
+      "ms": 250.7,
+      "overflow": false,
+      "text_length": 977,
+      "passed": true
+    },
+    {
+      "view": "canvas7",
+      "width": 1440,
+      "height": 900,
+      "ms": 248.6,
+      "overflow": false,
+      "text_length": 1423,
+      "passed": true
+    },
+    {
+      "view": "swot7",
+      "width": 1440,
+      "height": 900,
+      "ms": 257.9,
+      "overflow": false,
+      "text_length": 3052,
+      "passed": true
+    },
+    {
+      "view": "marketing7",
+      "width": 1440,
+      "height": 900,
+      "ms": 248.0,
+      "overflow": false,
+      "text_length": 1993,
+      "passed": true
+    },
+    {
+      "view": "financial7",
+      "width": 1440,
+      "height": 900,
+      "ms": 280.7,
+      "overflow": false,
+      "text_length": 1099,
+      "passed": true
+    },
+    {
+      "view": "suppliers7",
+      "width": 1440,
+      "height": 900,
+      "ms": 2005.3,
+      "overflow": false,
+      "text_length": 1311,
+      "passed": true
+    },
+    {
+      "view": "roadmap7",
+      "width": 1440,
+      "height": 900,
+      "ms": 248.1,
+      "overflow": false,
+      "text_length": 2940,
+      "passed": true
+    },
+    {
+      "view": "exports7",
+      "width": 1440,
+      "height": 900,
+      "ms": 250.1,
+      "overflow": false,
+      "text_length": 596,
+      "passed": true
+    },
+    {
+      "view": "projects7",
+      "width": 390,
+      "height": 844,
+      "ms": 862.4,
+      "overflow": false,
+      "text_length": 374,
+      "passed": true
+    },
+    {
+      "view": "wizard7",
+      "width": 390,
+      "height": 844,
+      "ms": 195.5,
+      "overflow": false,
+      "text_length": 5240,
+      "passed": true
+    },
+    {
+      "view": "editor7",
+      "width": 390,
+      "height": 844,
+      "ms": 198.9,
+      "overflow": false,
+      "text_length": 112,
+      "passed": true
+    },
+    {
+      "view": "canvas7",
+      "width": 390,
+      "height": 844,
+      "ms": 203.5,
+      "overflow": false,
+      "text_length": 112,
+      "passed": true
+    },
+    {
+      "view": "swot7",
+      "width": 390,
+      "height": 844,
+      "ms": 193.3,
+      "overflow": false,
+      "text_length": 112,
+      "passed": true
+    },
+    {
+      "view": "marketing7",
+      "width": 390,
+      "height": 844,
+      "ms": 189.4,
+      "overflow": false,
+      "text_length": 112,
+      "passed": true
+    },
+    {
+      "view": "financial7",
+      "width": 390,
+      "height": 844,
+      "ms": 203.9,
+      "overflow": false,
+      "text_length": 112,
+      "passed": true
+    },
+    {
+      "view": "suppliers7",
+      "width": 390,
+      "height": 844,
+      "ms": 201.1,
+      "overflow": false,
+      "text_length": 112,
+      "passed": true
+    },
+    {
+      "view": "roadmap7",
+      "width": 390,
+      "height": 844,
+      "ms": 186.3,
+      "overflow": false,
+      "text_length": 112,
+      "passed": true
+    },
+    {
+      "view": "exports7",
+      "width": 390,
+      "height": 844,
+      "ms": 201.8,
+      "overflow": false,
+      "text_length": 112,
+      "passed": true
+    }
+  ]
+}

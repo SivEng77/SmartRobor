@@ -1,0 +1,227 @@
+{
+  "version": "7.7.1",
+  "base_url": "http://127.0.0.1:57455",
+  "isolated_test_db": "C:\\Users\\NAMCHH~1\\AppData\\Local\\Temp\\smartrobor_v771_e2e_o8xva8o9\\e2e_v771.sqlite",
+  "environment_note": "Mobile viewports tested via Playwright Chromium device viewport emulation, distinct from physical smartphone hardware.",
+  "viewports": [
+    {
+      "viewport": "desktop_1440x900",
+      "device_environment": "desktop_emulated",
+      "width": 1440,
+      "height": 900,
+      "executed_steps": [
+        "open_landing_and_switch_language",
+        "verify_underage_and_decline_consent",
+        "start_consent_and_private_receipt",
+        "profile_scenarios_ai_chat_and_task",
+        "evaluate_recs_fin_khmer_and_save_questionnaire",
+        "refresh_and_manual_credential_recovery",
+        "feedback_review_submit_and_duplicate_check",
+        "withdraw_separate_submission_via_ui_modal",
+        "admin_stats_isolation_and_exports"
+      ],
+      "passed_steps": [
+        "open_landing_and_switch_language",
+        "verify_underage_and_decline_consent",
+        "start_consent_and_private_receipt",
+        "profile_scenarios_ai_chat_and_task",
+        "evaluate_recs_fin_khmer_and_save_questionnaire",
+        "refresh_and_manual_credential_recovery",
+        "feedback_review_submit_and_duplicate_check",
+        "withdraw_separate_submission_via_ui_modal",
+        "admin_stats_isolation_and_exports"
+      ],
+      "failed_steps": [],
+      "screenshots": [
+        "reports\\v7_7_1\\screenshots\\desktop_1440x900_01_welcome.png",
+        "reports\\v7_7_1\\screenshots\\desktop_1440x900_04_receipt.png",
+        "reports\\v7_7_1\\screenshots\\desktop_1440x900_14_confirmed.png",
+        "reports\\v7_7_1\\screenshots\\desktop_1440x900_admin.png"
+      ],
+      "console_errors": [],
+      "js_page_errors": [],
+      "unexpected_http_errors": [],
+      "overflow_eval_px": 0,
+      "overflow_admin_px": 0,
+      "duplicate_submit_requests": 0,
+      "workflow_duration_sec": 27.0,
+      "passed": true
+    },
+    {
+      "viewport": "desktop_1920x1080",
+      "device_environment": "desktop_emulated",
+      "width": 1920,
+      "height": 1080,
+      "executed_steps": [
+        "open_landing_and_switch_language",
+        "verify_underage_and_decline_consent",
+        "start_consent_and_private_receipt",
+        "profile_scenarios_ai_chat_and_task",
+        "evaluate_recs_fin_khmer_and_save_questionnaire",
+        "refresh_and_manual_credential_recovery",
+        "feedback_review_submit_and_duplicate_check",
+        "withdraw_separate_submission_via_ui_modal",
+        "admin_stats_isolation_and_exports"
+      ],
+      "passed_steps": [
+        "open_landing_and_switch_language",
+        "verify_underage_and_decline_consent",
+        "start_consent_and_private_receipt",
+        "profile_scenarios_ai_chat_and_task",
+        "evaluate_recs_fin_khmer_and_save_questionnaire",
+        "refresh_and_manual_credential_recovery",
+        "feedback_review_submit_and_duplicate_check",
+        "withdraw_separate_submission_via_ui_modal",
+        "admin_stats_isolation_and_exports"
+      ],
+      "failed_steps": [],
+      "screenshots": [
+        "reports\\v7_7_1\\screenshots\\desktop_1920x1080_01_welcome.png",
+        "reports\\v7_7_1\\screenshots\\desktop_1920x1080_04_receipt.png",
+        "reports\\v7_7_1\\screenshots\\desktop_1920x1080_14_confirmed.png",
+        "reports\\v7_7_1\\screenshots\\desktop_1920x1080_admin.png"
+      ],
+      "console_errors": [],
+      "js_page_errors": [],
+      "unexpected_http_errors": [],
+      "overflow_eval_px": 0,
+      "overflow_admin_px": 0,
+      "duplicate_submit_requests": 0,
+      "workflow_duration_sec": 6.72,
+      "passed": true
+    },
+    {
+      "viewport": "mobile_375x812",
+      "device_environment": "emulated_mobile_viewport",
+      "width": 375,
+      "height": 812,
+      "executed_steps": [
+        "open_landing_and_switch_language",
+        "verify_underage_and_decline_consent",
+        "start_consent_and_private_receipt",
+        "profile_scenarios_ai_chat_and_task",
+        "evaluate_recs_fin_khmer_and_save_questionnaire",
+        "refresh_and_manual_credential_recovery",
+        "feedback_review_submit_and_duplicate_check",
+        "withdraw_separate_submission_via_ui_modal",
+        "admin_stats_isolation_and_exports"
+      ],
+      "passed_steps": [
+        "open_landing_and_switch_language",
+        "verify_underage_and_decline_consent",
+        "start_consent_and_private_receipt",
+        "profile_scenarios_ai_chat_and_task",
+        "evaluate_recs_fin_khmer_and_save_questionnaire",
+        "refresh_and_manual_credential_recovery",
+        "feedback_review_submit_and_duplicate_check",
+        "withdraw_separate_submission_via_ui_modal",
+        "admin_stats_isolation_and_exports"
+      ],
+      "failed_steps": [],
+      "screenshots": [
+        "reports\\v7_7_1\\screenshots\\mobile_375x812_01_welcome.png",
+        "reports\\v7_7_1\\screenshots\\mobile_375x812_04_receipt.png",
+        "reports\\v7_7_1\\screenshots\\mobile_375x812_14_confirmed.png",
+        "reports\\v7_7_1\\screenshots\\mobile_375x812_admin.png"
+      ],
+      "console_errors": [],
+      "js_page_errors": [],
+      "unexpected_http_errors": [],
+      "overflow_eval_px": 0,
+      "overflow_admin_px": 0,
+      "duplicate_submit_requests": 0,
+      "workflow_duration_sec": 15.01,
+      "passed": true
+    },
+    {
+      "viewport": "mobile_390x844",
+      "device_environment": "emulated_mobile_viewport",
+      "width": 390,
+      "height": 844,
+      "executed_steps": [
+        "open_landing_and_switch_language",
+        "verify_underage_and_decline_consent",
+        "start_consent_and_private_receipt",
+        "profile_scenarios_ai_chat_and_task",
+        "evaluate_recs_fin_khmer_and_save_questionnaire",
+        "refresh_and_manual_credential_recovery",
+        "feedback_review_submit_and_duplicate_check",
+        "withdraw_separate_submission_via_ui_modal",
+        "admin_stats_isolation_and_exports"
+      ],
+      "passed_steps": [
+        "open_landing_and_switch_language",
+        "verify_underage_and_decline_consent",
+        "start_consent_and_private_receipt",
+        "profile_scenarios_ai_chat_and_task",
+        "evaluate_recs_fin_khmer_and_save_questionnaire",
+        "refresh_and_manual_credential_recovery",
+        "feedback_review_submit_and_duplicate_check",
+        "withdraw_separate_submission_via_ui_modal",
+        "admin_stats_isolation_and_exports"
+      ],
+      "failed_steps": [],
+      "screenshots": [
+        "reports\\v7_7_1\\screenshots\\mobile_390x844_01_welcome.png",
+        "reports\\v7_7_1\\screenshots\\mobile_390x844_04_receipt.png",
+        "reports\\v7_7_1\\screenshots\\mobile_390x844_14_confirmed.png",
+        "reports\\v7_7_1\\screenshots\\mobile_390x844_admin.png"
+      ],
+      "console_errors": [],
+      "js_page_errors": [],
+      "unexpected_http_errors": [],
+      "overflow_eval_px": 0,
+      "overflow_admin_px": 0,
+      "duplicate_submit_requests": 0,
+      "workflow_duration_sec": 15.12,
+      "passed": true
+    },
+    {
+      "viewport": "mobile_412x915",
+      "device_environment": "emulated_mobile_viewport",
+      "width": 412,
+      "height": 915,
+      "executed_steps": [
+        "open_landing_and_switch_language",
+        "verify_underage_and_decline_consent",
+        "start_consent_and_private_receipt",
+        "profile_scenarios_ai_chat_and_task",
+        "evaluate_recs_fin_khmer_and_save_questionnaire",
+        "refresh_and_manual_credential_recovery",
+        "feedback_review_submit_and_duplicate_check",
+        "withdraw_separate_submission_via_ui_modal",
+        "admin_stats_isolation_and_exports"
+      ],
+      "passed_steps": [
+        "open_landing_and_switch_language",
+        "verify_underage_and_decline_consent",
+        "start_consent_and_private_receipt",
+        "profile_scenarios_ai_chat_and_task",
+        "evaluate_recs_fin_khmer_and_save_questionnaire",
+        "refresh_and_manual_credential_recovery",
+        "feedback_review_submit_and_duplicate_check",
+        "withdraw_separate_submission_via_ui_modal",
+        "admin_stats_isolation_and_exports"
+      ],
+      "failed_steps": [],
+      "screenshots": [
+        "reports\\v7_7_1\\screenshots\\mobile_412x915_01_welcome.png",
+        "reports\\v7_7_1\\screenshots\\mobile_412x915_04_receipt.png",
+        "reports\\v7_7_1\\screenshots\\mobile_412x915_14_confirmed.png",
+        "reports\\v7_7_1\\screenshots\\mobile_412x915_admin.png"
+      ],
+      "console_errors": [],
+      "js_page_errors": [],
+      "unexpected_http_errors": [],
+      "overflow_eval_px": 0,
+      "overflow_admin_px": 0,
+      "duplicate_submit_requests": 0,
+      "workflow_duration_sec": 13.01,
+      "passed": true
+    }
+  ],
+  "all_5_viewports_full_workflow_passed": true,
+  "all_viewports_zero_overflow": true,
+  "all_viewports_zero_console_errors": true,
+  "all_viewports_zero_js_errors": true
+}

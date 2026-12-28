@@ -1,0 +1,466 @@
+[
+ {
+  "page": "advisor",
+  "port": 8166,
+  "width": 1440,
+  "overflow": 0,
+  "errors": [],
+  "length": 495
+ },
+ {
+  "page": "advisor",
+  "port": 8000,
+  "width": 1440,
+  "overflow": 0,
+  "errors": [],
+  "length": 495
+ },
+ {
+  "page": "home",
+  "port": 8167,
+  "width": 1440,
+  "overflow": 0,
+  "errors": [],
+  "length": 730
+ },
+ {
+  "page": "recommend",
+  "port": 8167,
+  "width": 1440,
+  "overflow": 0,
+  "errors": [],
+  "length": 2109
+ },
+ {
+  "page": "financial-analysis",
+  "port": 8167,
+  "width": 1440,
+  "overflow": 0,
+  "errors": [],
+  "length": 883
+ },
+ {
+  "page": "location-analysis",
+  "port": 8167,
+  "width": 1440,
+  "overflow": 0,
+  "errors": [],
+  "length": 962
+ },
+ {
+  "page": "competition-analysis",
+  "port": 8167,
+  "width": 1440,
+  "overflow": 0,
+  "errors": [],
+  "length": 1109
+ },
+ {
+  "page": "compare-businesses",
+  "port": 8167,
+  "width": 1440,
+  "overflow": 0,
+  "errors": [],
+  "length": 2242
+ },
+ {
+  "page": "risk-assessment",
+  "port": 8167,
+  "width": 1440,
+  "overflow": 0,
+  "errors": [],
+  "length": 834
+ },
+ {
+  "page": "business-cluster",
+  "port": 8167,
+  "width": 1440,
+  "overflow": 0,
+  "errors": [],
+  "length": 966
+ },
+ {
+  "page": "datasets",
+  "port": 8167,
+  "width": 1440,
+  "overflow": 0,
+  "errors": [],
+  "length": 6316
+ },
+ {
+  "page": "location-intelligence",
+  "port": 8167,
+  "width": 1440,
+  "overflow": 0,
+  "errors": [],
+  "length": 1111
+ },
+ {
+  "page": "model-info",
+  "port": 8167,
+  "width": 1440,
+  "overflow": 0,
+  "errors": [],
+  "length": 612
+ },
+ {
+  "page": "api",
+  "port": 8167,
+  "width": 1440,
+  "overflow": 0,
+  "errors": [],
+  "length": 605
+ },
+ {
+  "page": "history",
+  "port": 8167,
+  "width": 1440,
+  "overflow": 0,
+  "errors": [],
+  "length": 223
+ },
+ {
+  "page": "directory",
+  "port": 8167,
+  "width": 1440,
+  "overflow": 0,
+  "errors": [],
+  "length": 3407
+ },
+ {
+  "page": "registered",
+  "port": 8167,
+  "width": 1440,
+  "overflow": 0,
+  "errors": [],
+  "length": 3409
+ },
+ {
+  "page": "nearby",
+  "port": 8167,
+  "width": 1440,
+  "overflow": 0,
+  "errors": [],
+  "length": 2774
+ },
+ {
+  "page": "taxonomy",
+  "port": 8167,
+  "width": 1440,
+  "overflow": 0,
+  "errors": [],
+  "length": 5053
+ },
+ {
+  "page": "statistics",
+  "port": 8167,
+  "width": 1440,
+  "overflow": 0,
+  "errors": [],
+  "length": 412
+ },
+ {
+  "page": "insights",
+  "port": 8167,
+  "width": 1440,
+  "overflow": 0,
+  "errors": [],
+  "length": 1193
+ },
+ {
+  "page": "matching",
+  "port": 8167,
+  "width": 1440,
+  "overflow": 0,
+  "errors": [],
+  "length": 129
+ },
+ {
+  "page": "coverage",
+  "port": 8167,
+  "width": 1440,
+  "overflow": 0,
+  "errors": [],
+  "length": 395
+ },
+ {
+  "page": "evaluation",
+  "port": 8167,
+  "width": 1440,
+  "overflow": 0,
+  "errors": [],
+  "length": 3356
+ },
+ {
+  "page": "assistant",
+  "port": 8167,
+  "width": 1440,
+  "overflow": 0,
+  "errors": [],
+  "length": 430
+ },
+ {
+  "page": "suppliers",
+  "port": 8167,
+  "width": 1440,
+  "overflow": 0,
+  "errors": [],
+  "length": 2072
+ },
+ {
+  "page": "reports",
+  "port": 8167,
+  "width": 1440,
+  "overflow": 0,
+  "errors": [],
+  "length": 622
+ },
+ {
+  "page": "knowledge",
+  "port": 8167,
+  "width": 1440,
+  "overflow": 0,
+  "errors": [],
+  "length": 412
+ },
+ {
+  "page": "ai-evaluation",
+  "port": 8167,
+  "width": 1440,
+  "overflow": 0,
+  "errors": [],
+  "length": 4731
+ },
+ {
+  "page": "settings",
+  "port": 8167,
+  "width": 1440,
+  "overflow": 0,
+  "errors": [],
+  "length": 582
+ },
+ {
+  "page": "home",
+  "port": 8167,
+  "width": 390,
+  "overflow": 0,
+  "errors": [],
+  "length": 730
+ },
+ {
+  "page": "recommend",
+  "port": 8167,
+  "width": 390,
+  "overflow": 0,
+  "errors": [],
+  "length": 2109
+ },
+ {
+  "page": "financial-analysis",
+  "port": 8167,
+  "width": 390,
+  "overflow": 0,
+  "errors": [],
+  "length": 883
+ },
+ {
+  "page": "location-analysis",
+  "port": 8167,
+  "width": 390,
+  "overflow": 0,
+  "errors": [],
+  "length": 962
+ },
+ {
+  "page": "competition-analysis",
+  "port": 8167,
+  "width": 390,
+  "overflow": 0,
+  "errors": [],
+  "length": 1109
+ },
+ {
+  "page": "compare-businesses",
+  "port": 8167,
+  "width": 390,
+  "overflow": 0,
+  "errors": [],
+  "length": 2242
+ },
+ {
+  "page": "risk-assessment",
+  "port": 8167,
+  "width": 390,
+  "overflow": 0,
+  "errors": [],
+  "length": 834
+ },
+ {
+  "page": "business-cluster",
+  "port": 8167,
+  "width": 390,
+  "overflow": 0,
+  "errors": [],
+  "length": 966
+ },
+ {
+  "page": "datasets",
+  "port": 8167,
+  "width": 390,
+  "overflow": 0,
+  "errors": [],
+  "length": 6316
+ },
+ {
+  "page": "location-intelligence",
+  "port": 8167,
+  "width": 390,
+  "overflow": 0,
+  "errors": [],
+  "length": 1111
+ },
+ {
+  "page": "model-info",
+  "port": 8167,
+  "width": 390,
+  "overflow": 0,
+  "errors": [],
+  "length": 612
+ },
+ {
+  "page": "api",
+  "port": 8167,
+  "width": 390,
+  "overflow": 0,
+  "errors": [],
+  "length": 605
+ },
+ {
+  "page": "history",
+  "port": 8167,
+  "width": 390,
+  "overflow": 0,
+  "errors": [],
+  "length": 223
+ },
+ {
+  "page": "directory",
+  "port": 8167,
+  "width": 390,
+  "overflow": 0,
+  "errors": [],
+  "length": 3407
+ },
+ {
+  "page": "registered",
+  "port": 8167,
+  "width": 390,
+  "overflow": 0,
+  "errors": [],
+  "length": 3409
+ },
+ {
+  "page": "nearby",
+  "port": 8167,
+  "width": 390,
+  "overflow": 0,
+  "errors": [],
+  "length": 2774
+ },
+ {
+  "page": "taxonomy",
+  "port": 8167,
+  "width": 390,
+  "overflow": 0,
+  "errors": [],
+  "length": 5053
+ },
+ {
+  "page": "statistics",
+  "port": 8167,
+  "width": 390,
+  "overflow": 0,
+  "errors": [],
+  "length": 412
+ },
+ {
+  "page": "insights",
+  "port": 8167,
+  "width": 390,
+  "overflow": 0,
+  "errors": [],
+  "length": 1193
+ },
+ {
+  "page": "matching",
+  "port": 8167,
+  "width": 390,
+  "overflow": 0,
+  "errors": [],
+  "length": 129
+ },
+ {
+  "page": "coverage",
+  "port": 8167,
+  "width": 390,
+  "overflow": 0,
+  "errors": [],
+  "length": 395
+ },
+ {
+  "page": "evaluation",
+  "port": 8167,
+  "width": 390,
+  "overflow": 0,
+  "errors": [],
+  "length": 3356
+ },
+ {
+  "page": "assistant",
+  "port": 8167,
+  "width": 390,
+  "overflow": 0,
+  "errors": [],
+  "length": 430
+ },
+ {
+  "page": "suppliers",
+  "port": 8167,
+  "width": 390,
+  "overflow": 0,
+  "errors": [],
+  "length": 2072
+ },
+ {
+  "page": "reports",
+  "port": 8167,
+  "width": 390,
+  "overflow": 0,
+  "errors": [],
+  "length": 622
+ },
+ {
+  "page": "knowledge",
+  "port": 8167,
+  "width": 390,
+  "overflow": 0,
+  "errors": [],
+  "length": 412
+ },
+ {
+  "page": "ai-evaluation",
+  "port": 8167,
+  "width": 390,
+  "overflow": 0,
+  "errors": [],
+  "length": 4731
+ },
+ {
+  "page": "settings",
+  "port": 8167,
+  "width": 390,
+  "overflow": 0,
+  "errors": [],
+  "length": 582
+ }
+]

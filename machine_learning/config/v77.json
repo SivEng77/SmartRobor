@@ -1,0 +1,70 @@
+{
+  "version": "7.7.2",
+  "previous_version": "7.7.1",
+  "study_code": "STUDY-SMARTROBOR-V77",
+  "questionnaire_version": "V7.7.2-Q3",
+  "default_mode": "TEST",
+  "allowed_modes": ["TEST", "PILOT", "REAL"],
+  "session_ttl_hours": 72,
+  "profitability_prediction_enabled": false,
+  "store_raw_chat_by_default": false,
+  "small_cell_suppression_threshold": 5,
+  "allow_export_in_modes": ["TEST", "PILOT", "REAL"],
+  "estimated_duration_minutes": {
+    "min": 10,
+    "max": 20
+  },
+  "scenarios_per_participant": {
+    "min": 3,
+    "max": 4
+  },
+  "researcher_metadata": {
+    "study_title_en": "Controlled Usability and AI Business Recommendation Evaluation of SmartRobor AI",
+    "study_title_km": "ការវាយតម្លៃភាពងាយស្រួលប្រើប្រាស់ និងគុណភាពនៃប្រព័ន្ធណែនាំអាជីវកម្ម AI SmartRobor",
+    "researcher_name": "Namchheav",
+    "researcher_name_status": "DRAFT_PREFERRED_NAME_CONFIRM_LEGAL_NAME",
+    "research_team_members": "",
+    "university_name": "ACLEDA University of Business",
+    "university_status": "DRAFT_CONFIRM_BEFORE_REAL",
+    "faculty_name": "",
+    "department_name": "",
+    "academic_program": "Business Information Technology and Financial Technology",
+    "research_fields": "Business Information Technology and Financial Technology",
+    "supervisor_name": "",
+    "contact_info": "",
+    "academic_year": "",
+    "research_purpose_en": "To evaluate the usability, recommendation relevance, financial explanation clarity, and Khmer language quality of the SmartRobor AI academic prototype for Cambodian entrepreneurs and students.",
+    "research_purpose_km": "ដើម្បីវាយតម្លៃភាពងាយស្រួលប្រើប្រាស់ ភាពសមស្របនៃការណែនាំអាជីវកម្ម ភាពច្បាស់លាស់នៃការពន្យល់ហិរញ្ញវត្ថុ និងគុណភាពភាសាខ្មែររបស់ប្រព័ន្ធគំរូសិក្សា SmartRobor AI សម្រាប់សហគ្រិន និងនិស្សិតកម្ពុជា។",
+    "expected_duration_en": "10–20 minutes",
+    "expected_duration_km": "ប្រហែល ១០–២០ នាទី",
+    "data_retention_period": "Until thesis defense completion and institutional verification period (exact months pending supervisor confirmation)",
+    "data_retention_policy_en": "Pseudonymous research records are retained locally for academic thesis analysis and verification only, subject to university policy and supervisor guidance.",
+    "data_retention_policy_km": "ទិន្នន័យស្រាវជ្រាវអនាមិកក្លែងកាយត្រូវបានរក្សាទុកក្នុងម៉ាស៊ីនមូលដ្ឋានសម្រាប់តែការវិភាគនិក្ខេបបទសិក្សា និងការផ្ទៀងផ្ទាត់ប៉ុណ្ណោះ ដោយអនុលោមតាមគោលការណ៍សាកលវិទ្យាល័យ។",
+    "ethics_review_status": "PENDING_SUPERVISOR_REVIEW",
+    "approval_reference": ""
+  },
+  "recruitment_plan": {
+    "status": "PRELIMINARY_CONFIGURABLE_PLAN",
+    "note": "Preliminary configurable recruitment plan for thesis planning; not a statistically powered final sample-size claim.",
+    "pilot_target_min": 5,
+    "pilot_target_max": 10,
+    "targets": {
+      "university_student": 20,
+      "potential_entrepreneur": 20,
+      "existing_business_owner": 10,
+      "business_financial_expert": 5,
+      "it_ai_specialist": 5
+    },
+    "total_target": 60
+  },
+  "likert_scale": {
+    "min": 1,
+    "max": 5,
+    "allow_na": true,
+    "na_code": "NA"
+  },
+  "expert_relevance_scale": {
+    "min": 0,
+    "max": 3
+  }
+}
