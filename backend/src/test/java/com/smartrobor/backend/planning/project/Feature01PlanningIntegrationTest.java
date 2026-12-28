@@ -572,7 +572,7 @@ class Feature01PlanningIntegrationTest extends AbstractPostgisIntegrationTest {
             CountDownLatch allowDeleteCommit = new CountDownLatch(1);
 
             Future<?> lockingDeleter = executor.submit(() -> requiresNewTx.executeWithoutResult(status -> {
-                assertThat(projectRepository.lockProjectRowForUpdate(projectBId)).isTrue();
+                assertThat(projectRepository.lockOwnedProjectRowForUpdate(projectBId, owner.getId())).isTrue();
                 var locked = projectRepository.findById(projectBId).orElseThrow();
                 projectLockedForDelete.countDown();
                 awaitLatch(allowDeleteCommit);

@@ -177,6 +177,7 @@ class BusinessProjectServiceTest {
         existing.setGoals("Serve morning commuters");
 
         ProjectCoordinatesProjection existingCoords = projection(existing.getId(), 11.5564, 104.9282);
+        when(projectRepository.lockOwnedProjectRowForUpdate(existing.getId(), ownerId)).thenReturn(true);
         when(projectRepository.findById(existing.getId())).thenReturn(Optional.of(existing));
         when(projectRepository.saveAndFlush(any(BusinessProject.class))).thenAnswer(inv -> inv.getArgument(0));
         when(projectRepository.findCoordinatesByProjectId(existing.getId())).thenReturn(Optional.of(existingCoords));
@@ -210,6 +211,7 @@ class BusinessProjectServiceTest {
     void updateMyProjectUpdatesAndClearsCoordinatesAndRejectsConflictingInputs() {
         UUID ownerId = UUID.randomUUID();
         BusinessProject existing = buildProject(ownerId, "Map Shop", EntryMode.NEW, ProjectStatus.DRAFT);
+        when(projectRepository.lockOwnedProjectRowForUpdate(existing.getId(), ownerId)).thenReturn(true);
         when(projectRepository.findById(existing.getId())).thenReturn(Optional.of(existing));
         when(projectRepository.saveAndFlush(any(BusinessProject.class))).thenAnswer(inv -> inv.getArgument(0));
 
@@ -245,6 +247,7 @@ class BusinessProjectServiceTest {
     void rejectsInvalidBudgetBlankFieldsIncompleteCoordinatesAndOperatingWithoutOpenedOn() {
         UUID ownerId = UUID.randomUUID();
         BusinessProject existing = buildProject(ownerId, "Valid Shop", EntryMode.NEW, ProjectStatus.DRAFT);
+        when(projectRepository.lockOwnedProjectRowForUpdate(existing.getId(), ownerId)).thenReturn(true);
         when(projectRepository.findById(existing.getId())).thenReturn(Optional.of(existing));
 
         // Negative budget
@@ -285,21 +288,22 @@ class BusinessProjectServiceTest {
     }
 
     @Test
-    void deleteMyProjectAcquiresRowLockDeletesUnreferencedProjectAndProtectsDependentRecords() {
+    void deleteMyProjectAcquiresOwnerScopedRowLockDeletesUnreferencedProjectAndProtectsDependentRecords() {
         UUID ownerId = UUID.randomUUID();
         BusinessProject unreferenced = buildProject(ownerId, "Draft Shop", EntryMode.NEW, ProjectStatus.DRAFT);
-        when(projectRepository.lockProjectRowForUpdate(unreferenced.getId())).thenReturn(true);
+        when(projectRepository.lockOwnedProjectRowForUpdate(unreferenced.getId(), ownerId)).thenReturn(true);
         when(projectRepository.findById(unreferenced.getId())).thenReturn(Optional.of(unreferenced));
         when(projectRepository.hasProtectedDependentRecords(unreferenced.getId())).thenReturn(false);
 
         projectService.deleteMyProject(ownerId, unreferenced.getId());
-        verify(projectRepository).lockProjectRowForUpdate(unreferenced.getId());
+        verify(projectRepository).lockOwnedProjectRowForUpdate(unreferenced.getId(), ownerId);
+        verify(projectRepository, never()).lockProjectRowForUpdate(any());
         verify(projectRepository).delete(unreferenced);
         verify(projectRepository).flush();
 
         // Project with dependent financial/report records -> 409 Conflict without calling delete
         BusinessProject protectedProject = buildProject(ownerId, "Operating Shop", EntryMode.EXISTING, ProjectStatus.OPERATING);
-        when(projectRepository.lockProjectRowForUpdate(protectedProject.getId())).thenReturn(true);
+        when(projectRepository.lockOwnedProjectRowForUpdate(protectedProject.getId(), ownerId)).thenReturn(true);
         when(projectRepository.findById(protectedProject.getId())).thenReturn(Optional.of(protectedProject));
         when(projectRepository.hasProtectedDependentRecords(protectedProject.getId())).thenReturn(true);
 
@@ -309,7 +313,7 @@ class BusinessProjectServiceTest {
 
         // DB-level FK RESTRICT error on flush -> 409 Conflict
         BusinessProject dbRestricted = buildProject(ownerId, "Restricted Shop", EntryMode.NEW, ProjectStatus.DRAFT);
-        when(projectRepository.lockProjectRowForUpdate(dbRestricted.getId())).thenReturn(true);
+        when(projectRepository.lockOwnedProjectRowForUpdate(dbRestricted.getId(), ownerId)).thenReturn(true);
         when(projectRepository.findById(dbRestricted.getId())).thenReturn(Optional.of(dbRestricted));
         when(projectRepository.hasProtectedDependentRecords(dbRestricted.getId())).thenReturn(false);
         doThrow(new DataIntegrityViolationException("fk violation")).when(projectRepository).flush();
@@ -319,19 +323,24 @@ class BusinessProjectServiceTest {
     }
 
     @Test
-    void returnsNotFoundForMissingProjectAndBlocksCrossOwnerReadUpdateAndDelete() {
+    void returnsNotFoundForMissingProjectAndBlocksCrossOwnerReadUpdateAndDeleteWithoutUnscopedLocks() {
         UUID ownerA = UUID.randomUUID();
         UUID ownerB = UUID.randomUUID();
         UUID missingId = UUID.randomUUID();
         BusinessProject ownedByA = buildProject(ownerA, "Owner A Secret Shop", EntryMode.NEW, ProjectStatus.DRAFT);
 
         when(projectRepository.findById(missingId)).thenReturn(Optional.empty());
-        when(projectRepository.lockProjectRowForUpdate(missingId)).thenReturn(false);
+        when(projectRepository.lockOwnedProjectRowForUpdate(missingId, ownerA)).thenReturn(false);
+        when(projectRepository.existsById(missingId)).thenReturn(false);
         when(projectRepository.findById(ownedByA.getId())).thenReturn(Optional.of(ownedByA));
-        when(projectRepository.lockProjectRowForUpdate(ownedByA.getId())).thenReturn(true);
+        when(projectRepository.lockOwnedProjectRowForUpdate(ownedByA.getId(), ownerB)).thenReturn(false);
+        when(projectRepository.existsById(ownedByA.getId())).thenReturn(true);
 
         assertThatThrownBy(() -> projectService.getMyProject(ownerA, missingId))
                 .isInstanceOf(ResourceNotFoundException.class);
+        assertThatThrownBy(() -> projectService.updateMyProject(ownerA, missingId, new UpdateProjectRequest(
+                "Missing", null, null, null, null, null, null, null, null, null
+        ))).isInstanceOf(ResourceNotFoundException.class);
         assertThatThrownBy(() -> projectService.deleteMyProject(ownerA, missingId))
                 .isInstanceOf(ResourceNotFoundException.class);
 
@@ -342,6 +351,8 @@ class BusinessProjectServiceTest {
         ))).isInstanceOf(ForbiddenException.class);
         assertThatThrownBy(() -> projectService.deleteMyProject(ownerB, ownedByA.getId()))
                 .isInstanceOf(ForbiddenException.class);
+
+        verify(projectRepository, never()).lockProjectRowForUpdate(any());
     }
 
     private void stubSaveAndFlush() {
