@@ -1,0 +1,8 @@
+﻿metric,value,expected_policy,verified
+TEST_submitted_participants,1,Isolated E2E participant=1,True
+TEST_response_status_ANSWERED,2,Exact numeric 1..5 count=2,True
+TEST_response_status_NOT_APPLICABLE,1,Explicit NA count=1,True
+TEST_response_status_UNANSWERED,28,Explicit UNANSWERED count=28 (never merged with NA),True
+TEST_PU_construct_mean,4.5,(5+4)/2=4.5 with min_items_required=2,True
+TEST_expert_judged_vs_unjudged,2 judged / 6 unjudged,"Explicit 0 preserved, unjudged excluded",True
+REAL_mode_state,NOT_STARTED,NOT_STARTED (0 real participants),True

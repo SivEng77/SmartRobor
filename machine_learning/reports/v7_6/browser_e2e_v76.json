@@ -1,0 +1,73 @@
+{
+  "port": 8176,
+  "engine": "7.6.0",
+  "viewports": [
+    {
+      "viewport": "desktop_1440x900",
+      "width": 1440,
+      "height": 900,
+      "scroll_width": 1440,
+      "client_width": 1440,
+      "horizontal_overflow": false,
+      "citations_rendered": true,
+      "page_errors": [],
+      "passed": true
+    },
+    {
+      "viewport": "desktop_1920x1080",
+      "width": 1920,
+      "height": 1080,
+      "scroll_width": 1920,
+      "client_width": 1920,
+      "horizontal_overflow": false,
+      "citations_rendered": true,
+      "page_errors": [],
+      "passed": true
+    },
+    {
+      "viewport": "mobile_375x812",
+      "width": 375,
+      "height": 812,
+      "scroll_width": 375,
+      "client_width": 375,
+      "horizontal_overflow": false,
+      "citations_rendered": true,
+      "page_errors": [],
+      "passed": true
+    },
+    {
+      "viewport": "mobile_390x844",
+      "width": 390,
+      "height": 844,
+      "scroll_width": 390,
+      "client_width": 390,
+      "horizontal_overflow": false,
+      "citations_rendered": true,
+      "page_errors": [],
+      "passed": true
+    },
+    {
+      "viewport": "mobile_412x915",
+      "width": 412,
+      "height": 915,
+      "scroll_width": 412,
+      "client_width": 412,
+      "horizontal_overflow": false,
+      "citations_rendered": true,
+      "page_errors": [],
+      "passed": true
+    }
+  ],
+  "interactive_chat_checks": {
+    "turn1_ai_rendered": true,
+    "clickable_business_cards_count": 5,
+    "suggested_followup_chips_count": 5,
+    "copy_buttons_count": 1,
+    "followup_chip_click_succeeded": true,
+    "khmer_financial_6500000_rendered": true,
+    "reset_cleared_chat": true,
+    "console_errors": [],
+    "page_errors": []
+  },
+  "all_passed": true
+}

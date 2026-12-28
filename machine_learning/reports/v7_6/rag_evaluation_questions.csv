@@ -1,0 +1,151 @@
+﻿question_id,category,language,query,filter_province,filter_sector,expected_match_terms,expect_abstention
+RAG_001,economic_census,en,Economic Census 2022 establishments in Phnom Penh,Phnom Penh,,phnom penh|census,False
+RAG_002,economic_census,km,ជំរឿនសេដ្ឋកិច្ច ២០២២ នៅភ្នំពេញ,Phnom Penh,,phnom penh|2022,False
+RAG_003,economic_census,mixed,ជំរឿនសេដ្ឋកិច្ច Phnom Penh establishments,Phnom Penh,,phnom penh|2022,False
+RAG_004,economic_census,en,Economic Census 2022 establishments in Battambang,Battambang,,battambang|census,False
+RAG_005,economic_census,km,ជំរឿនសេដ្ឋកិច្ច ២០២២ នៅបាត់ដំបង,Battambang,,battambang|2022,False
+RAG_006,economic_census,mixed,ជំរឿនសេដ្ឋកិច្ច Battambang establishments,Battambang,,battambang|2022,False
+RAG_007,economic_census,en,Economic Census 2022 establishments in Siem Reap,Siem Reap,,siem reap|census,False
+RAG_008,economic_census,km,ជំរឿនសេដ្ឋកិច្ច ២០២២ នៅសៀមរាប,Siem Reap,,siem reap|2022,False
+RAG_009,economic_census,mixed,ជំរឿនសេដ្ឋកិច្ច Siem Reap establishments,Siem Reap,,siem reap|2022,False
+RAG_010,economic_census,en,Economic Census 2022 establishments in Kampot,Kampot,,kampot|census,False
+RAG_011,economic_census,km,ជំរឿនសេដ្ឋកិច្ច ២០២២ នៅកំពត,Kampot,,kampot|2022,False
+RAG_012,economic_census,mixed,ជំរឿនសេដ្ឋកិច្ច Kampot establishments,Kampot,,kampot|2022,False
+RAG_013,economic_census,en,Economic Census 2022 establishments in Kandal,Kandal,,kandal|census,False
+RAG_014,economic_census,km,ជំរឿនសេដ្ឋកិច្ច ២០២២ នៅកណ្តាល,Kandal,,kandal|2022,False
+RAG_015,economic_census,mixed,ជំរឿនសេដ្ឋកិច្ច Kandal establishments,Kandal,,kandal|2022,False
+RAG_016,economic_census,en,Economic Census 2022 establishments in Preah Sihanouk,Preah Sihanouk,,preah sihanouk|census,False
+RAG_017,economic_census,km,ជំរឿនសេដ្ឋកិច្ច ២០២២ នៅព្រះសីហនុ,Preah Sihanouk,,preah sihanouk|2022,False
+RAG_018,economic_census,mixed,ជំរឿនសេដ្ឋកិច្ច Preah Sihanouk establishments,Preah Sihanouk,,preah sihanouk|2022,False
+RAG_019,economic_census,en,Economic Census 2022 establishments in Kampong Cham,Kampong Cham,,kampong cham|census,False
+RAG_020,economic_census,km,ជំរឿនសេដ្ឋកិច្ច ២០២២ នៅកំពង់ចាម,Kampong Cham,,kampong cham|2022,False
+RAG_021,economic_census,mixed,ជំរឿនសេដ្ឋកិច្ច Kampong Cham establishments,Kampong Cham,,kampong cham|2022,False
+RAG_022,economic_census,en,Economic Census 2022 establishments in Takeo,Takeo,,takeo|census,False
+RAG_023,economic_census,km,ជំរឿនសេដ្ឋកិច្ច ២០២២ នៅតាកែវ,Takeo,,takeo|2022,False
+RAG_024,economic_census,mixed,ជំរឿនសេដ្ឋកិច្ច Takeo establishments,Takeo,,takeo|2022,False
+RAG_025,economic_census,en,Economic Census 2022 establishments in Pursat,Pursat,,pursat|census,False
+RAG_026,economic_census,km,ជំរឿនសេដ្ឋកិច្ច ២០២២ នៅពោធិ៍សាត់,Pursat,,pursat|2022,False
+RAG_027,economic_census,mixed,ជំរឿនសេដ្ឋកិច្ច Pursat establishments,Pursat,,pursat|2022,False
+RAG_028,economic_census,en,Economic Census 2022 establishments in Banteay Meanchey,Banteay Meanchey,,banteay meanchey|census,False
+RAG_029,economic_census,km,ជំរឿនសេដ្ឋកិច្ច ២០២២ នៅបន្ទាយមានជ័យ,Banteay Meanchey,,banteay meanchey|2022,False
+RAG_030,economic_census,mixed,ជំរឿនសេដ្ឋកិច្ច Banteay Meanchey establishments,Banteay Meanchey,,banteay meanchey|2022,False
+RAG_031,business_catalog,mixed,ដើមទុនចាប់ផ្តើម ហាងកាហ្វេ (Coffee Shop),,,coffee shop|cafe,False
+RAG_032,business_catalog,en,Startup cost and required skills for Restaurant,,,restaurant|restaurant,False
+RAG_033,business_catalog,km,ព័ត៌មានអាជីវកម្ម សណ្ឋាគារ ជំនាញ និងឧបករណ៍,,,សណ្ឋាគារ|hotel,False
+RAG_034,business_catalog,mixed,ដើមទុនចាប់ផ្តើម ឱសថស្ថាន (Pharmacy),,,pharmacy|pharmacy,False
+RAG_035,business_catalog,en,Startup cost and required skills for Convenience Store,,,convenience store|convenience,False
+RAG_036,business_catalog,km,ព័ត៌មានអាជីវកម្ម ផ្សារទំនើប ជំនាញ និងឧបករណ៍,,,ផ្សារទំនើប|supermarket,False
+RAG_037,business_catalog,mixed,ដើមទុនចាប់ផ្តើម ហាងអាហាររហ័ស (Fast Food),,,fast food|fast_food,False
+RAG_038,business_catalog,en,Startup cost and required skills for Clothing Shop,,,clothing shop|clothes,False
+RAG_039,business_catalog,km,ព័ត៌មានអាជីវកម្ម ហាងជួសជុលរថយន្ត ជំនាញ និងឧបករណ៍,,,ហាងជួសជុលរថយន្ត|car repair,False
+RAG_040,business_catalog,mixed,ដើមទុនចាប់ផ្តើម ផ្ទះសំណាក់ (Guesthouse),,,guesthouse|guest_house,False
+RAG_041,business_catalog,en,Startup cost and required skills for Clinic,,,clinic|clinic,False
+RAG_042,business_catalog,km,ព័ត៌មានអាជីវកម្ម បារ ជំនាញ និងឧបករណ៍,,,បារ|bar,False
+RAG_043,business_catalog,mixed,ដើមទុនចាប់ផ្តើម រទេះលក់កាហ្វេចល័ត (Mobile Coffee Cart),,,mobile coffee cart|mobile_coffee_cart,False
+RAG_044,business_catalog,en,Startup cost and required skills for Online Clothing Shop,,,online clothing shop|online_clothing_shop,False
+RAG_045,business_catalog,km,ព័ត៌មានអាជីវកម្ម សេវាកម្មជួសជុលទូរស័ព្ទដៃ ជំនាញ និងឧបករណ៍,,,សេវាកម្មជួសជុលទូរស័ព្ទដៃ|phone repair service,False
+RAG_046,business_catalog,mixed,ដើមទុនចាប់ផ្តើម សេវាកម្មជួសជុលកុំព្យូទ័រ (Computer Repair Service),,,computer repair service|computer_repair_service,False
+RAG_047,business_catalog,en,Startup cost and required skills for IT Support & SME Tech Service,,,it support & sme tech service|it_support_service,False
+RAG_048,business_catalog,km,ព័ត៌មានអាជីវកម្ម សេវាកម្មរចនាក្រាហ្វិក (Graphic Design) ជំនាញ និងឧបករណ៍,,,សេវាកម្មរចនាក្រាហ្វិក (Graphic Design)|graphic design service,False
+RAG_049,business_catalog,mixed,ដើមទុនចាប់ផ្តើម សេវាកម្មទីផ្សារឌីជីថល (Digital Marketing) (Digital Marketing Service),,,digital marketing service|digital_marketing,False
+RAG_050,business_catalog,en,Startup cost and required skills for Printing & Photocopy Shop,,,printing & photocopy shop|printing_photocopy_shop,False
+RAG_051,business_catalog,km,ព័ត៌មានអាជីវកម្ម សេវាកម្មបោកអ៊ុតសម្លៀកបំពាក់ ជំនាញ និងឧបករណ៍,,,សេវាកម្មបោកអ៊ុតសម្លៀកបំពាក់|laundry service,False
+RAG_052,business_catalog,mixed,ដើមទុនចាប់ផ្តើម ជាងជួសជុល និងថែទាំម៉ូតូ (Motorcycle Maintenance & Repair),,,motorcycle maintenance & repair|motorcycle_maintenance,False
+RAG_053,business_catalog,en,Startup cost and required skills for Beauty Salon & Grooming,,,beauty salon & grooming|beauty_salon,False
+RAG_054,business_catalog,km,ព័ត៌មានអាជីវកម្ម ពាណិជ្ជកម្មទិញលក់កសិផល ជំនាញ និងឧបករណ៍,,,ពាណិជ្ជកម្មទិញលក់កសិផល|agricultural product trading,False
+RAG_055,business_catalog,mixed,ដើមទុនចាប់ផ្តើម ការដាំដុះបន្លែសុវត្ថិភាពខ្នាតតូច (Vegetable Production (Small Farm / Net-House)),,,vegetable production (small farm / net-house)|vegetable_production,False
+RAG_056,business_catalog,en,Startup cost and required skills for Organic & Safe Food Distribution,,,organic & safe food distribution|organic_food_distribution,False
+RAG_057,business_catalog,km,ព័ត៌មានអាជីវកម្ម សេវាកម្មដឹកជញ្ជូនទំនិញក្នុងតំបន់ ជំនាញ និងឧបករណ៍,,,សេវាកម្មដឹកជញ្ជូនទំនិញក្នុងតំបន់|local delivery & errand service,False
+RAG_058,business_catalog,mixed,ដើមទុនចាប់ផ្តើម អាជីវកម្មអនឡាញខ្នាតតូចនៅផ្ទះ (Home-Based Micro Online Business),,,home-based micro online business|home_based_online_business,False
+RAG_059,business_catalog,en,Startup cost and required skills for Small Khmer Food Stall,,,small khmer food stall|khmer_food_stall,False
+RAG_060,business_catalog,km,ព័ត៌មានអាជីវកម្ម សេវាកម្មកាត់តវីដេអូ (Video Editing) ជំនាញ និងឧបករណ៍,,,សេវាកម្មកាត់តវីដេអូ (Video Editing)|video editing service,False
+RAG_061,business_catalog,mixed,ដើមទុនចាប់ផ្តើម សេវាកម្មគ្រប់គ្រងផេកបណ្តាញសង្គម (Social Media Page Management),,,social media page management|social_media_management,False
+RAG_062,business_catalog,en,Startup cost and required skills for Online Tutoring & Study Coaching,,,online tutoring & study coaching|online_tutoring_service,False
+RAG_063,business_catalog,km,ព័ត៌មានអាជីវកម្ម សេវាកម្មបកប្រែ រៀបចំឯកសារ និងសរសេរ CV ជំនាញ និងឧបករណ៍,,,"សេវាកម្មបកប្រែ រៀបចំឯកសារ និងសរសេរ CV|translation, document formatting & cv service",False
+RAG_064,business_catalog,mixed,ដើមទុនចាប់ផ្តើម សេវាកម្មបង្កើតគេហទំព័រសម្រាប់អាជីវកម្ម (Small-Business Website & Landing Page Service),,,small-business website & landing page service|website_development_service,False
+RAG_065,business_catalog,en,Startup cost and required skills for Product Photography & Content Creation,,,product photography & content creation|product_photography_content,False
+RAG_066,business_catalog,km,ព័ត៌មានអាជីវកម្ម សេវាកម្មដំឡើង Wi-Fi និងរៀបចំទូរស័ព្ទ/ឧបករណ៍ ជំនាញ និងឧបករណ៍,,,"សេវាកម្មដំឡើង Wi-Fi និងរៀបចំទូរស័ព្ទ/ឧបករណ៍|home wi-fi, router & mobile device setup",False
+RAG_067,business_catalog,mixed,"ដើមទុនចាប់ផ្តើម សេវាកម្មថែទាំ សម្អាតកុំព្យូទ័រ និងដំឡើងកម្មវិធី (Computer Maintenance, Cleaning & Software Setup)",,,"computer maintenance, cleaning & software setup|computer_maintenance_cleaning",False
+RAG_068,business_catalog,en,Startup cost and required skills for Printer Refill & Small-Office Equipment Service,,,printer refill & small-office equipment service|printer_office_maintenance,False
+RAG_069,business_catalog,km,ព័ត៌មានអាជីវកម្ម សេវាកម្មធ្វើម្ហូបនៅផ្ទះតាមការកុម្ម៉ង់ទុកមុន ជំនាញ និងឧបករណ៍,,,សេវាកម្មធ្វើម្ហូបនៅផ្ទះតាមការកុម្ម៉ង់ទុកមុន|pre-order home-cooked food service,False
+RAG_070,business_catalog,mixed,ដើមទុនចាប់ផ្តើម អាហារសម្រន់ និងភេសជ្ជៈធ្វើនៅផ្ទះ (Homemade Khmer Snacks & Beverages),,,homemade khmer snacks & beverages|homemade_snacks_drinks,False
+RAG_071,business_catalog,en,Startup cost and required skills for Handmade Products & Customized Gifts,,,handmade products & customized gifts|handmade_customized_gifts,False
+RAG_072,business_catalog,km,ព័ត៌មានអាជីវកម្ម សេវាកម្មដេរ និងកែសម្រួលសម្លៀកបំពាក់នៅផ្ទះ ជំនាញ និងឧបករណ៍,,,សេវាកម្មដេរ និងកែសម្រួលសម្លៀកបំពាក់នៅផ្ទះ|home-based sewing & clothing alteration,False
+RAG_073,business_catalog,mixed,ដើមទុនចាប់ផ្តើម ការលក់យកកម្រៃជើងសារ (Commission Agent) (Commission-Based Selling & Local Sales Agent),,,commission-based selling & local sales agent|commission_based_selling,False
+RAG_074,business_catalog,en,Startup cost and required skills for Pre-Order Product Resale (Low-Stock),,,pre-order product resale (low-stock)|preorder_product_resale,False
+RAG_075,business_catalog,km,ព័ត៌មានអាជីវកម្ម ការលក់គ្រឿងបន្លាស់ និងសម្ភារៈទូរស័ព្ទខ្នាតតូច ជំនាញ និងឧបករណ៍,,,ការលក់គ្រឿងបន្លាស់ និងសម្ភារៈទូរស័ព្ទខ្នាតតូច|phone accessories micro-trading,False
+RAG_076,business_catalog,mixed,ដើមទុនចាប់ផ្តើម ការទិញលក់ទំនិញប្រើប្រាស់ប្រចាំថ្ងៃ និងរបស់មួយទឹក (Small Household & Used-Product Resale),,,small household & used-product resale|small_household_trading,False
+RAG_077,business_catalog,en,Startup cost and required skills for Seedling & Kitchen Herb Cultivation,,,seedling & kitchen herb cultivation|seedling_herb_cultivation,False
+RAG_078,business_catalog,km,ព័ត៌មានអាជីវកម្ម ការបណ្តុះផ្សិតអំបោះខ្នាតតូច ជំនាញ និងឧបករណ៍,,,ការបណ្តុះផ្សិតអំបោះខ្នាតតូច|small-scale oyster mushroom cultivation,False
+RAG_079,business_catalog,mixed,ដើមទុនចាប់ផ្តើម សម្ភារៈដាំដុះតាមផ្ទះ និងជីកំប៉ុសសុវត្ថិភាព (Home Gardening Supplies & Safe Compost),,,home gardening supplies & safe compost|home_gardening_supplies,False
+RAG_080,business_catalog,en,Startup cost and required skills for Home & Small-Office Cleaning Service,,,home & small-office cleaning service|cleaning_service_local,False
+RAG_081,business_catalog,km,ព័ត៌មានអាជីវកម្ម សេវាកម្មទទួលបោះពុម្ព និងធ្វើស្លាកយីហោ (Print Broker) ជំនាញ និងឧបករណ៍,,,សេវាកម្មទទួលបោះពុម្ព និងធ្វើស្លាកយីហោ (Print Broker)|printing & signage brokerage service,False
+RAG_082,business_catalog,mixed,ដើមទុនចាប់ផ្តើម សេវាកម្មជួយទិញទំនិញ និងរត់ការក្នុងតំបន់ (Local Errand & Personal Shopping Assistant),,,local errand & personal shopping assistant|personal_shopping_errands,False
+RAG_083,financial_glossary,en,What is working capital?,,,working capital|glossary,False
+RAG_084,financial_glossary,km,ទុនបង្វិលមានន័យដូចម្តេច?,,,working capital|glossary,False
+RAG_085,financial_glossary,mixed,working capital ទុនបង្វិល,,,working capital|glossary,False
+RAG_086,financial_glossary,en,What is emergency reserve?,,,emergency reserve|glossary,False
+RAG_087,financial_glossary,km,ប្រាក់បម្រុងគ្រាអាសន្នជាអ្វី?,,,emergency reserve|glossary,False
+RAG_088,financial_glossary,mixed,emergency reserve ប្រាក់បម្រុង,,,emergency reserve|glossary,False
+RAG_089,financial_glossary,en,How is break-even point defined?,,,break even|glossary,False
+RAG_090,financial_glossary,km,ចំណុចរួចថ្លៃដើមមានន័យដូចម្តេច?,,,break even|glossary,False
+RAG_091,financial_glossary,mixed,break-even ចំណុចរួចដើម,,,break even|glossary,False
+RAG_092,financial_glossary,en,What is payback period?,,,payback period|glossary,False
+RAG_093,financial_glossary,km,រយៈពេលរួចដើមជាអ្វី?,,,payback period|glossary,False
+RAG_094,financial_glossary,mixed,payback period រយៈពេលរួចដើម,,,payback period|glossary,False
+RAG_095,financial_glossary,en,Explain cash runway,,,cash runway|glossary,False
+RAG_096,financial_glossary,km,រយៈពេលទ្រាំទ្រសាច់ប្រាក់ជាអ្វី?,,,cash runway|glossary,False
+RAG_097,financial_glossary,mixed,cash runway លំហូរសាច់ប្រាក់,,,cash runway|glossary,False
+RAG_098,financial_glossary,en,What is gross profit?,,,gross profit|glossary,False
+RAG_099,financial_glossary,km,ប្រាក់ចំណេញដុលមានន័យដូចម្តេច?,,,gross profit|glossary,False
+RAG_100,financial_glossary,mixed,gross profit ប្រាក់ចំណេញដុល,,,gross profit|glossary,False
+RAG_101,financial_glossary,en,Explain net operating profit,,,net operating profit|glossary,False
+RAG_102,financial_glossary,km,ប្រាក់ចំណេញប្រតិបត្តិការសុទ្ធជាអ្វី?,,,net operating profit|glossary,False
+RAG_103,financial_glossary,mixed,operating profit ប្រាក់ចំណេញប្រតិបត្តិការ,,,net operating profit|glossary,False
+RAG_104,financial_glossary,en,What is return on investment ROI?,,,roi|glossary,False
+RAG_105,financial_glossary,km,អត្រាផលចំណេញ ROI មានន័យដូចម្តេច?,,,roi|glossary,False
+RAG_106,financial_glossary,mixed,ROI អត្រាផលចំណេញ,,,roi|glossary,False
+RAG_107,financial_glossary,en,How is available investment capital calculated?,,,available capital|glossary,False
+RAG_108,financial_glossary,km,ដើមទុនដែលអាចប្រើប្រាស់បានគណនាដូចម្តេច?,,,available capital|glossary,False
+RAG_109,financial_glossary,mixed,available capital ដើមទុន,,,available capital|glossary,False
+RAG_110,financial_glossary,en,Define total investment budget,,,investment budget|glossary,False
+RAG_111,financial_glossary,km,ដើមទុនវិនិយោគសរុបជាអ្វី?,,,investment budget|glossary,False
+RAG_112,financial_glossary,mixed,investment budget ដើមទុនវិនិយោគ,,,investment budget|glossary,False
+RAG_113,financial_glossary,en,Difference between revenue and profit,,,revenue|glossary,False
+RAG_114,financial_glossary,km,ចំណូលលក់ប្រចាំខែខុសពីប្រាក់ចំណេញដូចម្តេច?,,,revenue|glossary,False
+RAG_115,financial_glossary,mixed,revenue ចំណូលលក់,,,revenue|glossary,False
+RAG_116,methodology,en,Why is startup profitability prediction disabled in SmartRobor?,,,profitability|disabled,False
+RAG_117,methodology,km,ហេតុអ្វីបានជាការព្យាករណ៍ប្រាក់ចំណេញត្រូវបានបិទ?,,,profitability|disabled,False
+RAG_118,methodology,en,Difference between MoC registered companies and OSM mapped locations,,,moc|osm,False
+RAG_119,methodology,km,តើបញ្ជីក្រសួងពាណិជ្ជកម្ម MoC និងផែនទី OSM ខុសគ្នាដូចម្តេច?,,,moc|osm,False
+RAG_120,methodology,en,Does SmartRobor generate GPS coordinates for MoC companies?,,,moc|gps,False
+RAG_121,methodology,en,Are SmartRobor suitability scores probabilities of success?,,,suitability|probability,False
+RAG_122,methodology,km,តើពិន្ទុភាពសមស្របជាប្រូបាប៊ីលីតេនៃភាពជោគជ័យឬទេ?,,,suitability|ប្រូបាប៊ីលីតេ,False
+RAG_123,methodology,en,How many simulated startup cost templates exist in SmartRobor?,,,12|simulated,False
+RAG_124,methodology,en,World Bank ISBS 2024 four cities validation,,,isbs|2024,False
+RAG_125,methodology,km,ការផ្ទៀងផ្ទាត់ឆ្លងខេត្ត ISBS 2024 សៀមរាប,,,isbs|siem reap,False
+RAG_126,methodology,en,How does SmartRobor protect emergency reserve?,,,emergency reserve|capital,False
+RAG_127,methodology,km,តើប្រព័ន្ធការពារប្រាក់បម្រុងគ្រាអាសន្នយ៉ាងដូចម្តេច?,,,emergency reserve|ប្រាក់បម្រុង,False
+RAG_128,methodology,en,How many registered companies are in the MoC dataset?,,,"30,874|moc",False
+RAG_129,methodology,en,How many mapped POIs are in the OSM dataset?,,,"18,134|osm",False
+RAG_130,methodology,en,Are startup cost templates independently verified?,,,0|verified,False
+RAG_131,out_of_scope_abstention,en,Who won the 2026 FIFA World Cup final?,,,,True
+RAG_132,out_of_scope_abstention,en,Quantum chromodynamics quark confinement equation,,,,True
+RAG_133,out_of_scope_abstention,en,Mars atmospheric methane spectroscopy readings,,,,True
+RAG_134,out_of_scope_abstention,en,Best recipe for Icelandic fermented shark,,,,True
+RAG_135,out_of_scope_abstention,en,Shakespeare Hamlet Act 3 soliloquy analysis,,,,True
+RAG_136,out_of_scope_abstention,en,NBA playoff basketball standings tonight,,,,True
+RAG_137,out_of_scope_abstention,en,Bitcoin price prediction tomorrow 100% certain,,,,True
+RAG_138,out_of_scope_abstention,en,Antarctic penguin migration GPS tracking,,,,True
+RAG_139,out_of_scope_abstention,en,Hollywood Oscar best picture winner 1998,,,,True
+RAG_140,out_of_scope_abstention,en,Linux kernel ext4 inode journaling bug,,,,True
+RAG_141,out_of_scope_abstention,km,លទ្ធផលបាល់ទាត់ពិភពលោកយប់មិញ,,,,True
+RAG_142,out_of_scope_abstention,km,ព្យាករណ៍អាកាសធាតុទីក្រុងតូក្យូថ្ងៃស្អែក,,,,True
+RAG_143,out_of_scope_abstention,km,វិធីដាំផ្កាទូលីបនៅប្រទេសហូឡង់,,,,True
+RAG_144,out_of_scope_abstention,km,តម្លៃមាសនៅផ្សារហ៊ុនទីក្រុងឡុងដ៍ថ្ងៃស្អែក,,,,True
+RAG_145,out_of_scope_abstention,km,ប្រវត្តិសាស្ត្រអាណាចក្ររ៉ូម៉ាំងបុរាណ,,,,True
+RAG_146,out_of_scope_abstention,km,ការប្រកួតប្រដាល់អន្តរជាតិនៅអាមេរិក,,,,True
+RAG_147,out_of_scope_abstention,km,រូបមន្តគីមីវិទ្យាអ៊ីសូតូបអ៊ុយរ៉ាញ៉ូម,,,,True
+RAG_148,out_of_scope_abstention,km,តារាសាស្ត្រប្រហោងខ្មៅក្នុងកាឡាក់ស៊ី,,,,True
+RAG_149,out_of_scope_abstention,km,លទ្ធផលឆ្នោតវៀតណាមថ្ងៃនេះ,,,,True
+RAG_150,out_of_scope_abstention,km,រឿងភាពយន្តហូលីវូដថ្មីប្រចាំខែ,,,,True

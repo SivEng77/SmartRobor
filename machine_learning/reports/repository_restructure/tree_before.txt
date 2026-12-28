@@ -1,0 +1,299 @@
+.baseline-v4-temp/  (ACL-restricted legacy scratch dir)
+.pytest_cache/  (4 top entries)
+  ├── v/
+  ├── .gitignore
+  ├── CACHEDIR.TAG
+  ├── README.md
+.ruff_cache/  (3 top entries)
+  ├── 0.17.8/
+  ├── .gitignore
+  ├── CACHEDIR.TAG
+.test-v4-1/  (ACL-restricted legacy scratch dir)
+.test-v4-2/  (ACL-restricted legacy scratch dir)
+.v6-base-01/  (2 top entries)
+  ├── test_import0/
+  ├── test_reviews_isolated0/
+.v6-final-a/  (ACL-restricted legacy scratch dir)
+.v6-final-b/  (ACL-restricted legacy scratch dir)
+.v6-final-c/  (ACL-restricted legacy scratch dir)
+.v6-test-a/  (ACL-restricted legacy scratch dir)
+.v6-test-c/  (ACL-restricted legacy scratch dir)
+.venv/  (Python 3.12 virtual environment — preserved)
+.vscode/  (1 top entries)
+  ├── settings.json
+.workbook/  (53 top entries)
+  ├── full65a/
+  ├── full65b/
+  ├── full65c/
+  ├── kernel-check/
+  ├── pytest-442c8065-93e3-4562-ba8e-0d008c968b32/
+  ├── pytest-561d0282-6c56-49e8-864f-90abaef65d33/
+  ├── pytest-62c2023b-c2d9-4dc9-aa9f-0cfeadf00dd9/
+  ├── pytest-726ce9f5-5b48-4454-95f7-f7ab734a4218/
+  ├── pytest-a204f11d-5e3a-4f48-be4c-3b56ce09d9ab/
+  ├── pytest-a7745987-15fc-4d1b-bd23-8772405da69d/
+  ├── pytest-ef0baee6-bb53-49d8-a7be-c936d7ad1c63/
+  ├── pytest-fe8491b0-c08b-4a25-8a61-d19092649697/
+  ├── pytest-v4-final/
+  ├── test65a/
+  ├── v4-ipython/
+  ├── v5/
+  ├── v5-ipython/
+  ├── v51/
+  ├── v5base/
+  ├── v6-ipython/
+  └── ... (+33 more)
+api/  (17 top entries)
+  ├── __pycache__/
+  ├── __init__.py
+  ├── dashboard.py
+  ├── locations.py
+  ├── main.py
+  ├── schemas.py
+  ├── v2.py
+  ├── v3.py
+  ├── v4.py
+  ├── v5.py
+  ├── v6.py
+  ├── v65.py
+  ├── v66.py
+  ├── v7.py
+  ├── v71.py
+  ├── v72.py
+  ├── v73.py
+backups/  (18 top entries)
+  ├── 20261222-164225-382100/
+  ├── 20261222-164655-240458/
+  ├── initial_v2/
+  ├── original/
+  ├── pre-dashboard/
+  ├── pre-location/
+  ├── pre-restructure-20261226/
+  ├── pre-v4-20261223/
+  ├── pre-v5-20261224/
+  ├── pre-v6/
+  ├── pre-v6_5/
+  ├── pre-v6_6/
+  ├── pre-v7/
+  ├── pre-v7_1/
+  ├── pre-v7_2/
+  ├── pre-v7_3/
+  ├── pre-v7_3_maintainability/
+  ├── pre-kernel-20261223.zip
+catboost_info/  (5 top entries)
+  ├── learn/
+  ├── tmp/
+  ├── catboost_training.json
+  ├── learn_error.tsv
+  ├── time_left.tsv
+config/  (9 top entries)
+  ├── scoring_weights.yaml
+  ├── settings.yaml
+  ├── v3.yaml
+  ├── v4.json
+  ├── v6.json
+  ├── v65.json
+  ├── v66.json
+  ├── v71.json
+  ├── v73.json
+datasets/  (7 top entries)
+  ├── processed/
+  ├── raw/
+  ├── templates/
+  ├── v2/
+  ├── v3/
+  ├── v4/
+  ├── v5/
+docs/  (52 top entries)
+  ├── v5/
+  ├── v6/
+  ├── v6_5/
+  ├── v6_6/
+  ├── v7/
+  ├── v7_1/
+  ├── advanced_ml_methodology.md
+  ├── algorithm_comparison.md
+  ├── api_contract.md
+  ├── business_category_mapping.md
+  ├── business_directory.md
+  ├── business_entity_resolution.md
+  ├── business_survey_english.md
+  ├── business_survey_khmer.md
+  ├── competitor_analysis_v4.md
+  ├── data_collection_methodology.md
+  ├── data_dictionary.md
+  ├── data_limitations.md
+  ├── data_preprocessing.md
+  ├── dataset_description.md
+  └── ... (+32 more)
+models/  (9 top entries)
+  ├── v2/
+  ├── v4/
+  ├── v5/
+  ├── business_clustering_model.pkl
+  ├── decision_tree_model.pkl
+  ├── improved_profitability_model.pkl
+  ├── profitability_model.pkl
+  ├── random_forest_model.pkl
+  ├── xgboost_model.pkl
+notebooks/  (155 top entries)
+  ├── 01_data_exploration.ipynb
+  ├── 02_random_forest.ipynb
+  ├── 03_decision_tree.ipynb
+  ├── 04_xgboost.ipynb
+  ├── 05_feature_engineering.ipynb
+  ├── 06_business_analysis.ipynb
+  ├── 07_geographic_analysis.ipynb
+  ├── 08_competitor_analysis.ipynb
+  ├── 09_business_clustering.ipynb
+  ├── 100_financial_data_expansion.ipynb
+  ├── 101_machine_learning_usage_audit.ipynb
+  ├── 102_khmer_conversation_evaluation.ipynb
+  ├── 103_rag_quality_analysis.ipynb
+  ├── 104_v6_6_engine_comparison.ipynb
+  ├── 105_v6_6_final_research_results.ipynb
+  ├── 106_business_plan_architecture.ipynb
+  ├── 107_business_profile_integration.ipynb
+  ├── 108_market_research_generation.ipynb
+  ├── 109_business_model_canvas.ipynb
+  ├── 10_investment_budget.ipynb
+  └── ... (+135 more)
+outputs/  (4 top entries)
+  ├── smartrobor-v5/
+  ├── smartrobor-v7/
+  ├── smartrobor-v7_1/
+  ├── v6_5/
+reports/  (45 top entries)
+  ├── repository_restructure/
+  ├── v2/
+  ├── v3/
+  ├── v4/
+  ├── v5/
+  ├── v5_1/
+  ├── v6/
+  ├── v6_5/
+  ├── v6_6/
+  ├── v7/
+  ├── v7_1/
+  ├── v7_2/
+  ├── v7_3/
+  ├── business_clusters.png
+  ├── business_distribution.png
+  ├── business_map.html
+  ├── cluster_heatmap.png
+  ├── clustering_evaluation.csv
+  ├── clustering_evaluation.png
+  ├── competition_analysis.png
+  └── ... (+25 more)
+scripts/  (62 top entries)
+  ├── __pycache__/
+  ├── archive.py
+  ├── audit.py
+  ├── baseline.py
+  ├── build_v73_notebooks.py
+  ├── charts.py
+  ├── cluster.py
+  ├── evaluate.py
+  ├── examples.py
+  ├── import_survey.py
+  ├── notebooks.py
+  ├── smoke.py
+  ├── train.py
+  ├── v3_compare.py
+  ├── v3_context.py
+  ├── v3_inventory.py
+  ├── v3_osm.py
+  ├── v3_panel.py
+  ├── v3_research.py
+  ├── v3_sources.py
+  └── ... (+42 more)
+src/  (21 top entries)
+  ├── __pycache__/
+  ├── v5/
+  ├── v6/
+  ├── v6_5/
+  ├── v6_6/
+  ├── v7/
+  ├── v7_1/
+  ├── v7_2/
+  ├── v7_3/
+  ├── __init__.py
+  ├── directory.py
+  ├── evaluation.py
+  ├── explanation_engine.py
+  ├── financial_engine.py
+  ├── geographic_engine.py
+  ├── opportunity.py
+  ├── recommendation_engine.py
+  ├── recommendation_engine_v2.py
+  ├── recommendation_engine_v3.py
+  ├── recommendation_engine_v4.py
+  └── ... (+1 more)
+tests/  (26 top entries)
+  ├── __pycache__/
+  ├── browser_dashboard.py
+  ├── browser_locations.py
+  ├── browser_review_v4.py
+  ├── browser_v4.py
+  ├── browser_v5.py
+  ├── browser_v51.py
+  ├── conftest.py
+  ├── test_collection.py
+  ├── test_dashboard.py
+  ├── test_evidence.py
+  ├── test_locations.py
+  ├── test_service.py
+  ├── test_v3.py
+  ├── test_v4.py
+  ├── test_v5.py
+  ├── test_v51.py
+  ├── test_v5_live.py
+  ├── test_v6.py
+  ├── test_v65.py
+  └── ... (+6 more)
+web/  (9 top entries)
+  ├── assets/
+  ├── css/
+  ├── js/
+  ├── index.html
+  ├── index65.html
+  ├── index66.html
+  ├── index7.html
+  ├── index71.html
+  ├── index73.html
+.dockerignore
+.env.example
+.gitignore
+ACTIVE_FILES.md
+AGENT_HANDOVER.md
+AI_RESEARCH_EVALUATION.md
+AI_WORKFLOW.md
+baseline-v6-host.log
+baseline-v6.log
+baseline-verified.log
+browser-v6.log
+compose.yaml
+DATASET_GUIDE.md
+delivery-v6.log
+Dockerfile
+eval-v6.log
+HOW_MY_AI_WORKS.md
+MODEL_GUIDE.md
+models-v6.log
+notebook-kernel-verification.csv
+notebook-v6.log
+PROJECT_PROGRESS.md
+PROJECT_STRUCTURE.md
+pytest.ini
+README.md
+requirements-service.txt
+requirements-v5.txt
+requirements.txt
+run.ps1
+RUN_AND_TEST.md
+SmartRobor-Development.code-workspace
+SmartRobor-Research.code-workspace
+START_HERE.md
+THESIS_DEFENSE_GUIDE.md
+v6-focus.log
+v6-tests.log

@@ -1,0 +1,29 @@
+dataset,source,year,coverage,rows,columns,duplicates,missing,locations
+affordable_businesses_simulated.csv,Simulation,unknown or synthetic,see data_quality_report.md,3,26,0,0,
+business_activities.csv,Company registry,unknown or synthetic,see data_quality_report.md,44852,19,0,45,25.0
+business_categories.csv,Company registry,unknown or synthetic,see data_quality_report.md,689,3,0,1,
+business_clusters.csv,POI derivative,unknown or synthetic,see data_quality_report.md,166,16,0,0,
+business_competition.csv,Company registry,unknown or synthetic,see data_quality_report.md,5837,4,0,0,25.0
+business_features.csv,ISES 2024 derivative,2024,four survey cities,1460,8,941,7,4.0
+business_financial_analysis_simulated.csv,Simulation,unknown or synthetic,see data_quality_report.md,12,31,0,0,
+business_market_analysis_simulated.csv,Simulation,unknown or synthetic,see data_quality_report.md,12,35,0,0,1.0
+cluster_profiles.csv,POI derivative,unknown or synthetic,see data_quality_report.md,2,13,0,0,
+companies_clean.csv,Company registry,unknown or synthetic,see data_quality_report.md,30776,17,0,12,25.0
+competition_multi_radius.csv,POI derivative,unknown or synthetic,see data_quality_report.md,48,9,0,2,
+competition_scores.csv,POI derivative,unknown or synthetic,see data_quality_report.md,12,11,0,0,
+economic_census_clean.csv,Census 2022,2022,province aggregates,25,16,0,0,25.0
+financial_dataset_simulated.csv,Simulation,unknown or synthetic,see data_quality_report.md,12,26,0,0,
+nearby_competitors.csv,POI derivative,unknown or synthetic,see data_quality_report.md,111,14,0,520,0.0
+poi_clean.csv,OSM POI,unknown or synthetic,see data_quality_report.md,18067,12,0,85630,1.0
+province_summary.csv,Company registry,unknown or synthetic,see data_quality_report.md,25,2,0,0,25.0
+radius_analysis.csv,POI derivative,unknown or synthetic,see data_quality_report.md,4,9,0,0,
+recommendations_simulated.csv,Simulation,unknown or synthetic,see data_quality_report.md,3,42,0,0,1.0
+Cambodia-2024-ISBS-full-data.dta,ISES 2024,2024,four survey cities,1759,192,0,75801,4.0
+Cambodia_POI.csv,OSM POI,unknown or synthetic,see data_quality_report.md,18067,12,0,85630,1.0
+companies.sqlite.companies,Company registry,unknown or synthetic,see data_quality_report.md,30874,17,0,12,25.0
+companies.sqlite.activities,Company registry,unknown or synthetic,see data_quality_report.md,120009,5,0,0,
+companies.sqlite.detail_errors,Company registry,unknown or synthetic,see data_quality_report.md,0,4,0,0,
+companies.sqlite.planned_searches,Company registry,unknown or synthetic,see data_quality_report.md,1,1,0,0,
+companies.sqlite.search_runs,Company registry,unknown or synthetic,see data_quality_report.md,1,4,0,0,
+economic-census-2022-attribute.csv,Census 2022,2022,province aggregates,339,4,0,0,
+economic_census_2022.sqlite.economic,Census 2022,2022,province aggregates,25,342,0,2,25.0

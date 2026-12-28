@@ -1,0 +1,30 @@
+dataset,records,role
+Companies,30874,Excel multiset differences 0
+Business Activities,120009,Excel multiset differences 0
+missing_activity_ids,16,Confirmed against SQLite
+NewBusinessRegistrationfrom2022to2024 (1).csv,12,Reference only
+activity_mapping.csv,1583,Reference only
+affordable_businesses_simulated.csv,3,Simulated only
+business_activities.csv,44852,Reference only
+business_categories.csv,689,Reference only
+business_clusters.csv,166,Reference only
+business_competition.csv,5837,Reference only
+business_features.csv,1460,Reference only
+business_financial_analysis_simulated.csv,12,Simulated only
+business_market_analysis_simulated.csv,12,Simulated only
+cluster_profiles.csv,2,Reference only
+companies_clean.csv,30776,Reference only
+competition_multi_radius.csv,48,Reference only
+competition_scores.csv,12,Reference only
+economic_census_clean.csv,25,Reference only
+financial_dataset_simulated.csv,12,Simulated only
+nearby_competitors.csv,111,Reference only
+poi_clean.csv,18067,Reference only
+province_summary.csv,25,Reference only
+radius_analysis.csv,4,Reference only
+recommendations_simulated.csv,3,Simulated only
+companies.sqlite,30874,Primary registry
+Cambodia PBF,18134,Business features in census boundaries
+Informal 2024,1515,Existing-firm labeled analytic subset
+Panel,197,Disjoint temporal train and test observations
+V2 grid,163,Exploratory clustering

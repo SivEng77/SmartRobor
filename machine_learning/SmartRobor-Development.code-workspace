@@ -1,0 +1,46 @@
+{
+  "folders": [
+    {
+      "name": "SmartRobor AI — Development",
+      "path": "."
+    }
+  ],
+  "settings": {
+    "python.defaultInterpreterPath": "${workspaceFolder}/.venv/Scripts/python.exe",
+    "python.terminal.activateEnvironment": true,
+    "jupyter.notebookFileRoot": "${fileDirname}",
+    "files.exclude": {
+      "**/.git": true,
+      "**/__pycache__": true,
+      "**/*.pyc": true,
+      ".pytest_cache": true,
+      ".ruff_cache": true,
+      ".venv": true,
+      "**/.ipynb_checkpoints": true,
+      ".test-v4-*": true,
+      ".v6-{base,final,test}-*": true,
+      "*.log": true,
+      "archive": true,
+      ".baseline-v4-temp": true,
+      "catboost_info": true,
+      "backups": true,
+      "notebooks": true,
+      "outputs": true,
+      "reports": true,
+      "models": true,
+      "datasets": true,
+      ".workbook": true,
+      "notebook-kernel-verification.csv": true
+    },
+    "search.exclude": {
+      ".venv/**": true,
+      "backups/**": true,
+      "datasets/**": true,
+      "models/**": true,
+      "notebooks/**": true,
+      "reports/**": true,
+      ".workbook/**": true,
+      "outputs/**": true
+    }
+  }
+}

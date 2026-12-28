@@ -1,0 +1,11 @@
+benchmark,engine,mode,provider,model,latency_ms,ram_used_pct,gpu_vram_used_mib,notes
+single_section_cold_en,V7.1,llm,ollama,qwen3:4b,8042.4,90.4,2758,First call loads qwen3:4b into VRAM with keep_alive=15m
+single_section_warm_median_en,V7.1,llm,ollama,qwen3:4b,3953.8,90.4,2758,"3 warm trials: [3953.8, 3942.8, 3975.9] ms; P95=3975.9 ms"
+two_sections_sequential_c1,V7.1,llm,ollama,qwen3:4b,8085.1,93.4,2758,Sequential concurrency=1 on GTX 1660 Ti 6GB
+two_sections_parallel_c2,V7.1,llm,ollama,qwen3:4b,8081.4,93.4,2758,Parallel concurrency=2 vs seq (8085.1 ms) — validates single-GPU scheduling
+full_17_section_live_en,V7.1,hybrid_llm_deterministic,ollama,qwen3:4b,38422.1,93.4,2758,"llm=5, det=12, fallback=0, failed=0"
+full_17_section_cached_en,V7.1,cached_llm_deterministic,ollama+cache,qwen3:4b,1748.6,93.4,2758,"cached_sections=5 (vs V7.0 ~50,000-124,000ms uncached)"
+full_17_section_deterministic_en,V7.1,deterministic_only,deterministic,none,2050.5,93.4,2758,Zero LLM latency deterministic generation
+full_17_section_live_km,V7.1,hybrid_llm_deterministic,ollama,qwen3:4b,32543.9,93.4,2758,"structured_json_km: llm=5, det=12, fallback=0, failed=0"
+full_17_section_cached_km,V7.1,cached_llm_deterministic,ollama+cache,qwen3:4b,1611.8,93.4,2758,cached_sections=5 (structured_json_km)
+full_17_section_deterministic_km,V7.1,deterministic_only,deterministic,none,1722.4,93.4,2758,Zero LLM latency deterministic generation

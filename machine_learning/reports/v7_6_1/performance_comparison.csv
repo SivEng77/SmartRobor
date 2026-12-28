@@ -1,0 +1,11 @@
+﻿component,metric,value,unit,note
+hardware,cpu_ram_gpu,16 cores | RAM 15.84 GB (96.3% used) | NVIDIA GeForce GTX 1660 Ti (2771/6144 MB VRAM),spec,live measured
+nlu_v761,735_cases_mean_ms,0.413,ms,deterministic rules + range/negation parser
+nlu_v761,735_cases_p95_ms,0.6,ms,P95 across 735 unique cases
+rag_rrf_filtered,260_queries_uncached_mean_ms,9.76,ms,uncached E5+BM25+RRF
+rag_rrf_filtered,260_queries_uncached_p95_ms,11.47,ms,P95 uncached
+rag_readonly_cache,uncached_vs_cached_ms,12.924 -> 0.001 (12924.0x speedup),ms,read-only KB only; zero private session caching
+recommend_v75_510,510_profiles_mean_ms,44.31,ms,510-profile regression check
+ollama_qwen3:4b_100q,ttft_mean_p50_p95_ms,641.2 / 619.19 / 884.54,ms,n=99 live LLM_GENERATED
+ollama_qwen3:4b_100q,total_mean_p50_p95_ms,2276.22 / 2267.83 / 2556.05,ms,streaming think=False keep_alive=15m
+ollama_qwen3:4b_100q,tokens_per_sec_mean,58.85,tok/s,NVIDIA GeForce GTX 1660 Ti 6GB

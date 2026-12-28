@@ -1,0 +1,5 @@
+﻿check,passed,detail
+zero_localstorage_credentials,True,localStorage keys=[]
+default_db_real_participants_zero,True,Default .workbook/v7_7/evaluation.sqlite untouched in TEST mode with REAL=0
+exports_zero_withdrawal_or_resume_secrets,True,"Verified across CSV, XLSX, SPSS ZIP, JSON, PDF"
+profitability_prediction_disabled,True,PROFITABILITY_PREDICTION_ENABLED=False

@@ -1,0 +1,251 @@
+profile_id,dataset_label,scenario_tag,province,urban_rural_context,nominal_budget_usd,available_capital_usd,eligible_count,conditional_count,returned_count,distinct_sectors_returned,top_1_business_id,top_1_score,top_1_evidence_level,budget_compliant,hard_constraint_compliant,duplicate_free,financial_consistent,missing_evidence_handled,explanation_consistent,source_attributed,geo_fallback_valid,deterministic_stable,latency_ms
+SYN75-001,SYNTHETIC_EVALUATION,standard_urban,Banteay Meanchey,major_urban_province,100,90.0,0,0,0,0,,,,True,True,True,True,True,True,True,True,True,1152.55
+SYN75-002,SYNTHETIC_EVALUATION,standard_urban,Banteay Meanchey,major_urban_province,300,300.0,0,0,0,0,,,,True,True,True,True,True,True,True,True,True,287.64
+SYN75-003,SYNTHETIC_EVALUATION,standard_urban,Banteay Meanchey,major_urban_province,500,400.0,1,1,1,1,home_based_online_business,89.17,MODERATE,True,True,True,True,True,True,True,True,True,288.99
+SYN75-004,SYNTHETIC_EVALUATION,standard_urban,Banteay Meanchey,major_urban_province,1000,900.0,0,4,0,0,,,,True,True,True,True,True,True,True,True,True,289.34
+SYN75-005,SYNTHETIC_EVALUATION,standard_urban,Banteay Meanchey,major_urban_province,2000,2000.0,5,10,5,3,phone_repair_service,85.5,MODERATE,True,True,True,True,True,True,True,True,True,284.9
+SYN75-006,SYNTHETIC_EVALUATION,standard_urban,Banteay Meanchey,major_urban_province,3000,2400.0,4,15,4,3,online_clothing_shop,84.14,MODERATE,True,True,True,True,True,True,True,True,True,285.84
+SYN75-007,SYNTHETIC_EVALUATION,standard_urban,Banteay Meanchey,major_urban_province,5000,4500.0,12,3,5,3,graphic_design_service,88.35,MODERATE,True,True,True,True,True,True,True,True,True,286.91
+SYN75-008,SYNTHETIC_EVALUATION,standard_urban,Banteay Meanchey,major_urban_province,10000,10000.0,7,7,5,4,home_based_online_business,84.06,MODERATE,True,True,True,True,True,True,True,True,True,287.98
+SYN75-009,SYNTHETIC_EVALUATION,standard_urban,Banteay Meanchey,major_urban_province,20000,16000.0,18,3,5,5,online_clothing_shop,91.79,MODERATE,True,True,True,True,True,True,True,True,True,284.56
+SYN75-010,SYNTHETIC_EVALUATION,standard_urban,Banteay Meanchey,major_urban_province,50000,45000.0,10,12,5,4,clothes,90.32,MODERATE,True,True,True,True,True,True,True,True,True,283.99
+SYN75-011,SYNTHETIC_EVALUATION,standard_urban,Battambang,major_urban_province,100,100.0,0,0,0,0,,,,True,True,True,True,True,True,True,True,True,526.51
+SYN75-012,SYNTHETIC_EVALUATION,standard_urban,Battambang,major_urban_province,300,240.0,0,1,0,0,,,,True,True,True,True,True,True,True,True,True,290.31
+SYN75-013,SYNTHETIC_EVALUATION,standard_urban,Battambang,major_urban_province,500,450.0,0,0,0,0,,,,True,True,True,True,True,True,True,True,True,284.27
+SYN75-014,SYNTHETIC_EVALUATION,standard_urban,Battambang,major_urban_province,1000,1000.0,0,5,0,0,,,,True,True,True,True,True,True,True,True,True,286.1
+SYN75-015,SYNTHETIC_EVALUATION,standard_urban,Battambang,major_urban_province,2000,1600.0,3,14,3,2,home_based_online_business,84.67,MODERATE,True,True,True,True,True,True,True,True,True,287.1
+SYN75-016,SYNTHETIC_EVALUATION,standard_urban,Battambang,major_urban_province,3000,2700.0,9,2,5,3,graphic_design_service,87.14,MODERATE,True,True,True,True,True,True,True,True,True,284.49
+SYN75-017,SYNTHETIC_EVALUATION,standard_urban,Battambang,major_urban_province,5000,5000.0,10,13,5,4,online_clothing_shop,83.92,MODERATE,True,True,True,True,True,True,True,True,True,287.38
+SYN75-018,SYNTHETIC_EVALUATION,standard_urban,Battambang,major_urban_province,10000,8000.0,16,4,5,5,online_clothing_shop,91.12,MODERATE,True,True,True,True,True,True,True,True,True,294.69
+SYN75-019,SYNTHETIC_EVALUATION,standard_urban,Battambang,major_urban_province,20000,18000.0,9,11,5,3,clothes,88.2,MODERATE,True,True,True,True,True,True,True,True,True,293.97
+SYN75-020,SYNTHETIC_EVALUATION,standard_urban,Battambang,major_urban_province,50000,50000.0,9,2,5,4,it_support_service,87.66,MODERATE,True,True,True,True,True,True,True,True,True,284.37
+SYN75-021,SYNTHETIC_EVALUATION,missing_info_partial,Kampong Cham,major_urban_province,100,100.0,0,0,0,0,,,,True,True,True,True,True,True,True,True,True,417.67
+SYN75-022,SYNTHETIC_EVALUATION,missing_currency,Kampong Cham,major_urban_province,300,,0,0,0,0,,,,True,True,True,True,True,True,True,True,True,285.18
+SYN75-023,SYNTHETIC_EVALUATION,contradictory_constraints,Kampong Cham,major_urban_province,500,500.0,0,0,0,0,,,,True,True,True,True,True,True,True,True,True,286.8
+SYN75-024,SYNTHETIC_EVALUATION,khr_currency,Kampong Cham,major_urban_province,1000,850.0,1,9,1,1,home_based_online_business,83.6,MODERATE,True,True,True,True,True,True,True,True,True,284.13
+SYN75-025,SYNTHETIC_EVALUATION,missing_budget,Kampong Cham,major_urban_province,2000,,0,0,0,0,,,,True,True,True,True,True,True,True,True,True,280.12
+SYN75-026,SYNTHETIC_EVALUATION,standard_urban,Kampong Cham,major_urban_province,3000,3000.0,6,15,5,4,online_clothing_shop,84.49,MODERATE,True,True,True,True,True,True,True,True,True,278.99
+SYN75-027,SYNTHETIC_EVALUATION,standard_urban,Kampong Cham,major_urban_province,5000,4000.0,14,5,5,4,online_clothing_shop,91.71,MODERATE,True,True,True,True,True,True,True,True,True,282.46
+SYN75-028,SYNTHETIC_EVALUATION,standard_urban,Kampong Cham,major_urban_province,10000,9000.0,3,5,3,3,clothes,87.61,MODERATE,True,True,True,True,True,True,True,True,True,284.41
+SYN75-029,SYNTHETIC_EVALUATION,standard_urban,Kampong Cham,major_urban_province,20000,20000.0,13,2,5,4,it_support_service,88.75,MODERATE,True,True,True,True,True,True,True,True,True,288.63
+SYN75-030,SYNTHETIC_EVALUATION,standard_urban,Kampong Cham,major_urban_province,50000,40000.0,14,9,5,4,mobile_coffee_cart,91.58,MODERATE,True,True,True,True,True,True,True,True,True,285.51
+SYN75-031,SYNTHETIC_EVALUATION,standard_urban,Kampong Chhnang,major_urban_province,100,90.0,0,0,0,0,,,,True,True,True,True,True,True,True,True,True,424.43
+SYN75-032,SYNTHETIC_EVALUATION,standard_urban,Kampong Chhnang,major_urban_province,300,300.0,0,0,0,0,,,,True,True,True,True,True,True,True,True,True,346.3
+SYN75-033,SYNTHETIC_EVALUATION,standard_urban,Kampong Chhnang,major_urban_province,500,400.0,1,1,1,1,home_based_online_business,81.18,MODERATE,True,True,True,True,True,True,True,True,True,441.26
+SYN75-034,SYNTHETIC_EVALUATION,standard_urban,Kampong Chhnang,major_urban_province,1000,900.0,4,5,4,2,digital_marketing,85.18,MODERATE,True,True,True,True,True,True,True,True,True,337.77
+SYN75-035,SYNTHETIC_EVALUATION,standard_urban,Kampong Chhnang,major_urban_province,2000,2000.0,5,15,5,4,online_clothing_shop,85.97,MODERATE,True,True,True,True,True,True,True,True,True,329.21
+SYN75-036,SYNTHETIC_EVALUATION,standard_urban,Kampong Chhnang,major_urban_province,3000,2400.0,8,3,5,4,home_based_online_business,91.25,MODERATE,True,True,True,True,True,True,True,True,True,336.82
+SYN75-037,SYNTHETIC_EVALUATION,standard_urban,Kampong Chhnang,major_urban_province,5000,4500.0,7,11,5,4,clothes,86.77,MODERATE,True,True,True,True,True,True,True,True,True,322.12
+SYN75-038,SYNTHETIC_EVALUATION,standard_urban,Kampong Chhnang,major_urban_province,10000,10000.0,13,2,5,4,it_support_service,87.59,MODERATE,True,True,True,True,True,True,True,True,True,342.06
+SYN75-039,SYNTHETIC_EVALUATION,standard_urban,Kampong Chhnang,major_urban_province,20000,16000.0,13,8,5,4,mobile_coffee_cart,90.66,MODERATE,True,True,True,True,True,True,True,True,True,326.73
+SYN75-040,SYNTHETIC_EVALUATION,standard_urban,Kampong Chhnang,major_urban_province,50000,45000.0,9,2,5,3,home_based_online_business,89.43,MODERATE,True,True,True,True,True,True,True,True,True,384.93
+SYN75-041,SYNTHETIC_EVALUATION,standard_urban,Kampong Speu,major_urban_province,100,100.0,0,0,0,0,,,,True,True,True,True,True,True,True,True,True,1291.3
+SYN75-042,SYNTHETIC_EVALUATION,standard_urban,Kampong Speu,major_urban_province,300,240.0,0,1,0,0,,,,True,True,True,True,True,True,True,True,True,312.26
+SYN75-043,SYNTHETIC_EVALUATION,standard_urban,Kampong Speu,major_urban_province,500,450.0,1,1,1,1,home_based_online_business,81.67,MODERATE,True,True,True,True,True,True,True,True,True,340.33
+SYN75-044,SYNTHETIC_EVALUATION,standard_urban,Kampong Speu,major_urban_province,1000,1000.0,3,7,3,2,home_based_online_business,83.98,MODERATE,True,True,True,True,True,True,True,True,True,339.21
+SYN75-045,SYNTHETIC_EVALUATION,standard_urban,Kampong Speu,major_urban_province,2000,1600.0,7,8,5,3,home_based_online_business,91.22,MODERATE,True,True,True,True,True,True,True,True,True,329.45
+SYN75-046,SYNTHETIC_EVALUATION,missing_info_partial,Kampong Speu,major_urban_province,3000,3000.0,14,7,5,5,graphic_design_service,87.26,LIMITED,True,True,True,True,True,True,True,True,True,313.96
+SYN75-047,SYNTHETIC_EVALUATION,missing_currency,Kampong Speu,major_urban_province,5000,,0,0,0,0,,,,True,True,True,True,True,True,True,True,True,322.31
+SYN75-048,SYNTHETIC_EVALUATION,contradictory_constraints,Kampong Speu,major_urban_province,10000,8000.0,0,0,0,0,,,,True,True,True,True,True,True,True,True,True,307.0
+SYN75-049,SYNTHETIC_EVALUATION,khr_currency,Kampong Speu,major_urban_province,20000,17000.0,12,3,5,4,online_clothing_shop,90.92,MODERATE,True,True,True,True,True,True,True,True,True,308.22
+SYN75-050,SYNTHETIC_EVALUATION,missing_budget,Kampong Speu,major_urban_province,50000,,0,0,0,0,,,,True,True,True,True,True,True,True,True,True,303.02
+SYN75-051,SYNTHETIC_EVALUATION,standard_urban,Kampong Thom,major_urban_province,100,80.0,0,0,0,0,,,,True,True,True,True,True,True,True,True,True,432.61
+SYN75-052,SYNTHETIC_EVALUATION,standard_urban,Kampong Thom,major_urban_province,300,270.0,0,1,0,0,,,,True,True,True,True,True,True,True,True,True,302.19
+SYN75-053,SYNTHETIC_EVALUATION,standard_urban,Kampong Thom,major_urban_province,500,500.0,1,4,1,1,home_based_online_business,82.65,MODERATE,True,True,True,True,True,True,True,True,True,298.76
+SYN75-054,SYNTHETIC_EVALUATION,standard_urban,Kampong Thom,major_urban_province,1000,800.0,1,8,1,1,home_based_online_business,91.07,MODERATE,True,True,True,True,True,True,True,True,True,304.63
+SYN75-055,SYNTHETIC_EVALUATION,standard_urban,Kampong Thom,major_urban_province,2000,1800.0,1,14,1,1,mobile_coffee_cart,81.69,MODERATE,True,True,True,True,True,True,True,True,True,304.66
+SYN75-056,SYNTHETIC_EVALUATION,standard_urban,Kampong Thom,major_urban_province,3000,3000.0,9,2,5,4,it_support_service,86.35,MODERATE,True,True,True,True,True,True,True,True,True,305.43
+SYN75-057,SYNTHETIC_EVALUATION,standard_urban,Kampong Thom,major_urban_province,5000,4000.0,9,9,5,4,khmer_food_stall,90.06,MODERATE,True,True,True,True,True,True,True,True,True,314.78
+SYN75-058,SYNTHETIC_EVALUATION,standard_urban,Kampong Thom,major_urban_province,10000,9000.0,12,3,5,4,online_clothing_shop,89.92,MODERATE,True,True,True,True,True,True,True,True,True,303.84
+SYN75-059,SYNTHETIC_EVALUATION,standard_urban,Kampong Thom,major_urban_province,20000,20000.0,11,9,5,4,agri_product_trading,84.56,MODERATE,True,True,True,True,True,True,True,True,True,292.83
+SYN75-060,SYNTHETIC_EVALUATION,standard_urban,Kampong Thom,major_urban_province,50000,40000.0,7,2,5,3,phone_repair_service,87.93,MODERATE,True,True,True,True,True,True,True,True,True,297.89
+SYN75-061,SYNTHETIC_EVALUATION,standard_urban,Kampot,major_urban_province,100,90.0,0,0,0,0,,,,True,True,True,True,True,True,True,True,True,473.5
+SYN75-062,SYNTHETIC_EVALUATION,standard_urban,Kampot,major_urban_province,300,300.0,0,1,0,0,,,,True,True,True,True,True,True,True,True,True,293.77
+SYN75-063,SYNTHETIC_EVALUATION,standard_urban,Kampot,major_urban_province,500,400.0,1,1,1,1,home_based_online_business,88.47,MODERATE,True,True,True,True,True,True,True,True,True,290.05
+SYN75-064,SYNTHETIC_EVALUATION,standard_urban,Kampot,major_urban_province,1000,900.0,0,4,0,0,,,,True,True,True,True,True,True,True,True,True,294.74
+SYN75-065,SYNTHETIC_EVALUATION,standard_urban,Kampot,major_urban_province,2000,2000.0,8,7,5,4,it_support_service,86.64,MODERATE,True,True,True,True,True,True,True,True,True,295.84
+SYN75-066,SYNTHETIC_EVALUATION,standard_urban,Kampot,major_urban_province,3000,2400.0,4,12,4,3,mobile_coffee_cart,89.29,MODERATE,True,True,True,True,True,True,True,True,True,292.54
+SYN75-067,SYNTHETIC_EVALUATION,standard_urban,Kampot,major_urban_province,5000,4500.0,12,3,5,4,online_clothing_shop,89.99,MODERATE,True,True,True,True,True,True,True,True,True,294.74
+SYN75-068,SYNTHETIC_EVALUATION,standard_urban,Kampot,major_urban_province,10000,10000.0,5,4,5,3,vegetable_production,83.27,MODERATE,True,True,True,True,True,True,True,True,True,317.64
+SYN75-069,SYNTHETIC_EVALUATION,standard_urban,Kampot,major_urban_province,20000,16000.0,14,6,5,4,phone_repair_service,87.55,MODERATE,True,True,True,True,True,True,True,True,True,315.62
+SYN75-070,SYNTHETIC_EVALUATION,standard_urban,Kampot,major_urban_province,50000,45000.0,12,13,5,4,laundry_service,90.27,MODERATE,True,True,True,True,True,True,True,True,True,297.77
+SYN75-071,SYNTHETIC_EVALUATION,missing_info_partial,Kandal,major_urban_province,100,100.0,0,0,0,0,,,,True,True,True,True,True,True,True,True,True,1347.39
+SYN75-072,SYNTHETIC_EVALUATION,missing_currency,Kandal,major_urban_province,300,,0,0,0,0,,,,True,True,True,True,True,True,True,True,True,317.54
+SYN75-073,SYNTHETIC_EVALUATION,contradictory_constraints,Kandal,major_urban_province,500,450.0,0,0,0,0,,,,True,True,True,True,True,True,True,True,True,292.74
+SYN75-074,SYNTHETIC_EVALUATION,khr_currency,Kandal,major_urban_province,1000,850.0,2,7,2,2,home_based_online_business,83.67,MODERATE,True,True,True,True,True,True,True,True,True,288.45
+SYN75-075,SYNTHETIC_EVALUATION,missing_budget,Kandal,major_urban_province,2000,,0,0,0,0,,,,True,True,True,True,True,True,True,True,True,284.55
+SYN75-076,SYNTHETIC_EVALUATION,standard_urban,Kandal,major_urban_province,3000,2700.0,9,2,5,3,home_based_online_business,89.26,MODERATE,True,True,True,True,True,True,True,True,True,286.45
+SYN75-077,SYNTHETIC_EVALUATION,standard_urban,Kandal,major_urban_province,5000,5000.0,8,10,5,4,vegetable_production,84.08,MODERATE,True,True,True,True,True,True,True,True,True,284.98
+SYN75-078,SYNTHETIC_EVALUATION,standard_urban,Kandal,major_urban_province,10000,8000.0,13,6,5,4,phone_repair_service,87.71,MODERATE,True,True,True,True,True,True,True,True,True,285.25
+SYN75-079,SYNTHETIC_EVALUATION,standard_urban,Kandal,major_urban_province,20000,18000.0,12,12,5,4,printing_photocopy_shop,88.45,MODERATE,True,True,True,True,True,True,True,True,True,284.72
+SYN75-080,SYNTHETIC_EVALUATION,standard_urban,Kandal,major_urban_province,50000,50000.0,9,2,5,3,graphic_design_service,86.48,MODERATE,True,True,True,True,True,True,True,True,True,283.02
+SYN75-081,SYNTHETIC_EVALUATION,standard_rural,Kep,rural_or_smaller_province,100,80.0,0,0,0,0,,,,True,True,True,True,True,True,True,True,True,368.15
+SYN75-082,SYNTHETIC_EVALUATION,standard_rural,Kep,rural_or_smaller_province,300,270.0,0,0,0,0,,,,True,True,True,True,True,True,True,True,True,287.17
+SYN75-083,SYNTHETIC_EVALUATION,standard_rural,Kep,rural_or_smaller_province,500,500.0,1,3,1,1,home_based_online_business,80.41,MODERATE,True,True,True,True,True,True,True,True,True,286.29
+SYN75-084,SYNTHETIC_EVALUATION,standard_rural,Kep,rural_or_smaller_province,1000,800.0,1,4,1,1,local_delivery_service,78.81,MODERATE,True,True,True,True,True,True,True,True,True,287.23
+SYN75-085,SYNTHETIC_EVALUATION,standard_rural,Kep,rural_or_smaller_province,2000,1800.0,7,8,5,2,home_based_online_business,89.64,MODERATE,True,True,True,True,True,True,True,True,True,286.26
+SYN75-086,SYNTHETIC_EVALUATION,standard_rural,Kep,rural_or_smaller_province,3000,3000.0,4,12,4,2,vegetable_production,84.24,MODERATE,True,True,True,True,True,True,True,True,True,285.55
+SYN75-087,SYNTHETIC_EVALUATION,standard_rural,Kep,rural_or_smaller_province,5000,4000.0,10,7,5,4,phone_repair_service,87.67,MODERATE,True,True,True,True,True,True,True,True,True,288.48
+SYN75-088,SYNTHETIC_EVALUATION,standard_rural,Kep,rural_or_smaller_province,10000,9000.0,5,8,5,3,home_based_online_business,82.34,MODERATE,True,True,True,True,True,True,True,True,True,285.26
+SYN75-089,SYNTHETIC_EVALUATION,standard_rural,Kep,rural_or_smaller_province,20000,20000.0,12,3,5,3,graphic_design_service,87.75,MODERATE,True,True,True,True,True,True,True,True,True,282.71
+SYN75-090,SYNTHETIC_EVALUATION,standard_rural,Kep,rural_or_smaller_province,50000,40000.0,13,14,5,4,online_clothing_shop,91.06,MODERATE,True,True,True,True,True,True,True,True,True,282.6
+SYN75-091,SYNTHETIC_EVALUATION,standard_rural,Koh Kong,rural_or_smaller_province,100,90.0,0,0,0,0,,,,True,True,True,True,True,True,True,True,True,471.6
+SYN75-092,SYNTHETIC_EVALUATION,standard_rural,Koh Kong,rural_or_smaller_province,300,300.0,0,1,0,0,,,,True,True,True,True,True,True,True,True,True,286.41
+SYN75-093,SYNTHETIC_EVALUATION,standard_rural,Koh Kong,rural_or_smaller_province,500,400.0,0,0,0,0,,,,True,True,True,True,True,True,True,True,True,285.22
+SYN75-094,SYNTHETIC_EVALUATION,standard_rural,Koh Kong,rural_or_smaller_province,1000,900.0,4,5,4,2,home_based_online_business,88.48,MODERATE,True,True,True,True,True,True,True,True,True,283.98
+SYN75-095,SYNTHETIC_EVALUATION,standard_rural,Koh Kong,rural_or_smaller_province,2000,2000.0,3,12,3,2,vegetable_production,85.18,MODERATE,True,True,True,True,True,True,True,True,True,285.42
+SYN75-096,SYNTHETIC_EVALUATION,missing_info_partial,Koh Kong,rural_or_smaller_province,3000,3000.0,14,7,5,5,local_delivery_service,86.71,LIMITED,True,True,True,True,True,True,True,True,True,278.55
+SYN75-097,SYNTHETIC_EVALUATION,missing_currency,Koh Kong,rural_or_smaller_province,5000,,0,0,0,0,,,,True,True,True,True,True,True,True,True,True,284.1
+SYN75-098,SYNTHETIC_EVALUATION,contradictory_constraints,Koh Kong,rural_or_smaller_province,10000,10000.0,0,0,0,0,,,,True,True,True,True,True,True,True,True,True,283.4
+SYN75-099,SYNTHETIC_EVALUATION,khr_currency,Koh Kong,rural_or_smaller_province,20000,17000.0,12,13,5,4,local_delivery_service,89.22,MODERATE,True,True,True,True,True,True,True,True,True,282.44
+SYN75-100,SYNTHETIC_EVALUATION,missing_budget,Koh Kong,rural_or_smaller_province,50000,,0,0,0,0,,,,True,True,True,True,True,True,True,True,True,281.81
+SYN75-101,SYNTHETIC_EVALUATION,standard_rural,Kratie,rural_or_smaller_province,100,100.0,0,0,0,0,,,,True,True,True,True,True,True,True,True,True,405.41
+SYN75-102,SYNTHETIC_EVALUATION,standard_rural,Kratie,rural_or_smaller_province,300,240.0,0,0,0,0,,,,True,True,True,True,True,True,True,True,True,291.41
+SYN75-103,SYNTHETIC_EVALUATION,standard_rural,Kratie,rural_or_smaller_province,500,450.0,1,1,1,1,home_based_online_business,87.45,MODERATE,True,True,True,True,True,True,True,True,True,289.23
+SYN75-104,SYNTHETIC_EVALUATION,standard_rural,Kratie,rural_or_smaller_province,1000,1000.0,0,5,0,0,,,,True,True,True,True,True,True,True,True,True,291.3
+SYN75-105,SYNTHETIC_EVALUATION,standard_rural,Kratie,rural_or_smaller_province,2000,1600.0,4,9,4,2,phone_repair_service,84.51,MODERATE,True,True,True,True,True,True,True,True,True,285.68
+SYN75-106,SYNTHETIC_EVALUATION,standard_rural,Kratie,rural_or_smaller_province,3000,2700.0,5,14,5,4,beauty_salon,82.52,MODERATE,True,True,True,True,True,True,True,True,True,282.09
+SYN75-107,SYNTHETIC_EVALUATION,standard_rural,Kratie,rural_or_smaller_province,5000,5000.0,12,3,5,3,graphic_design_service,87.83,MODERATE,True,True,True,True,True,True,True,True,True,284.69
+SYN75-108,SYNTHETIC_EVALUATION,standard_rural,Kratie,rural_or_smaller_province,10000,8000.0,6,8,5,4,home_based_online_business,88.29,MODERATE,True,True,True,True,True,True,True,True,True,289.15
+SYN75-109,SYNTHETIC_EVALUATION,standard_rural,Kratie,rural_or_smaller_province,20000,18000.0,18,3,5,5,online_clothing_shop,89.02,MODERATE,True,True,True,True,True,True,True,True,True,281.65
+SYN75-110,SYNTHETIC_EVALUATION,standard_rural,Kratie,rural_or_smaller_province,50000,50000.0,10,12,5,4,clothes,87.54,MODERATE,True,True,True,True,True,True,True,True,True,286.75
+SYN75-111,SYNTHETIC_EVALUATION,standard_rural,Mondul Kiri,rural_or_smaller_province,100,80.0,0,0,0,0,,,,True,True,True,True,True,True,True,True,True,371.35
+SYN75-112,SYNTHETIC_EVALUATION,standard_rural,Mondul Kiri,rural_or_smaller_province,300,270.0,0,1,0,0,,,,True,True,True,True,True,True,True,True,True,285.72
+SYN75-113,SYNTHETIC_EVALUATION,standard_rural,Mondul Kiri,rural_or_smaller_province,500,500.0,0,0,0,0,,,,True,True,True,True,True,True,True,True,True,285.32
+SYN75-114,SYNTHETIC_EVALUATION,standard_rural,Mondul Kiri,rural_or_smaller_province,1000,800.0,0,4,0,0,,,,True,True,True,True,True,True,True,True,True,302.54
+SYN75-115,SYNTHETIC_EVALUATION,standard_rural,Mondul Kiri,rural_or_smaller_province,2000,1800.0,3,16,3,2,mobile_coffee_cart,83.35,MODERATE,True,True,True,True,True,True,True,True,True,293.11
+SYN75-116,SYNTHETIC_EVALUATION,standard_rural,Mondul Kiri,rural_or_smaller_province,3000,3000.0,9,2,5,3,it_support_service,87.19,MODERATE,True,True,True,True,True,True,True,True,True,290.95
+SYN75-117,SYNTHETIC_EVALUATION,standard_rural,Mondul Kiri,rural_or_smaller_province,5000,4000.0,9,13,5,4,mobile_coffee_cart,89.4,MODERATE,True,True,True,True,True,True,True,True,True,287.49
+SYN75-118,SYNTHETIC_EVALUATION,standard_rural,Mondul Kiri,rural_or_smaller_province,10000,9000.0,17,3,5,5,mobile_coffee_cart,88.89,MODERATE,True,True,True,True,True,True,True,True,True,294.64
+SYN75-119,SYNTHETIC_EVALUATION,standard_rural,Mondul Kiri,rural_or_smaller_province,20000,20000.0,9,10,5,3,convenience,85.31,MODERATE,True,True,True,True,True,True,True,True,True,292.71
+SYN75-120,SYNTHETIC_EVALUATION,standard_rural,Mondul Kiri,rural_or_smaller_province,50000,40000.0,9,2,5,4,graphic_design_service,90.08,MODERATE,True,True,True,True,True,True,True,True,True,288.63
+SYN75-121,SYNTHETIC_EVALUATION,missing_info_partial,Oddar Meanchey,rural_or_smaller_province,100,100.0,0,0,0,0,,,,True,True,True,True,True,True,True,True,True,369.14
+SYN75-122,SYNTHETIC_EVALUATION,missing_currency,Oddar Meanchey,rural_or_smaller_province,300,,0,0,0,0,,,,True,True,True,True,True,True,True,True,True,290.76
+SYN75-123,SYNTHETIC_EVALUATION,contradictory_constraints,Oddar Meanchey,rural_or_smaller_province,500,400.0,0,0,0,0,,,,True,True,True,True,True,True,True,True,True,293.81
+SYN75-124,SYNTHETIC_EVALUATION,khr_currency,Oddar Meanchey,rural_or_smaller_province,1000,850.0,1,9,1,1,home_based_online_business,81.69,MODERATE,True,True,True,True,True,True,True,True,True,291.45
+SYN75-125,SYNTHETIC_EVALUATION,missing_budget,Oddar Meanchey,rural_or_smaller_province,2000,,0,0,0,0,,,,True,True,True,True,True,True,True,True,True,283.79
+SYN75-126,SYNTHETIC_EVALUATION,standard_rural,Oddar Meanchey,rural_or_smaller_province,3000,2400.0,5,15,5,4,mobile_coffee_cart,88.22,MODERATE,True,True,True,True,True,True,True,True,True,286.28
+SYN75-127,SYNTHETIC_EVALUATION,standard_rural,Oddar Meanchey,rural_or_smaller_province,5000,4500.0,15,5,5,5,mobile_coffee_cart,88.64,MODERATE,True,True,True,True,True,True,True,True,True,288.02
+SYN75-128,SYNTHETIC_EVALUATION,standard_rural,Oddar Meanchey,rural_or_smaller_province,10000,10000.0,4,5,4,3,clothes,83.79,MODERATE,True,True,True,True,True,True,True,True,True,289.36
+SYN75-129,SYNTHETIC_EVALUATION,standard_rural,Oddar Meanchey,rural_or_smaller_province,20000,16000.0,13,2,5,4,graphic_design_service,91.14,MODERATE,True,True,True,True,True,True,True,True,True,287.96
+SYN75-130,SYNTHETIC_EVALUATION,standard_rural,Oddar Meanchey,rural_or_smaller_province,50000,45000.0,14,9,5,4,mobile_coffee_cart,90.8,MODERATE,True,True,True,True,True,True,True,True,True,291.24
+SYN75-131,SYNTHETIC_EVALUATION,standard_rural,Pailin,rural_or_smaller_province,100,100.0,0,0,0,0,,,,True,True,True,True,True,True,True,True,True,378.46
+SYN75-132,SYNTHETIC_EVALUATION,standard_rural,Pailin,rural_or_smaller_province,300,240.0,0,0,0,0,,,,True,True,True,True,True,True,True,True,True,304.47
+SYN75-133,SYNTHETIC_EVALUATION,standard_rural,Pailin,rural_or_smaller_province,500,450.0,1,1,1,1,home_based_online_business,80.84,MODERATE,True,True,True,True,True,True,True,True,True,296.71
+SYN75-134,SYNTHETIC_EVALUATION,standard_rural,Pailin,rural_or_smaller_province,1000,1000.0,4,5,4,2,digital_marketing,85.73,MODERATE,True,True,True,True,True,True,True,True,True,289.58
+SYN75-135,SYNTHETIC_EVALUATION,standard_rural,Pailin,rural_or_smaller_province,2000,1600.0,4,14,4,3,home_based_online_business,90.81,MODERATE,True,True,True,True,True,True,True,True,True,289.5
+SYN75-136,SYNTHETIC_EVALUATION,standard_rural,Pailin,rural_or_smaller_province,3000,2700.0,9,2,5,4,home_based_online_business,89.2,MODERATE,True,True,True,True,True,True,True,True,True,289.88
+SYN75-137,SYNTHETIC_EVALUATION,standard_rural,Pailin,rural_or_smaller_province,5000,5000.0,7,11,5,4,clothes,85.12,MODERATE,True,True,True,True,True,True,True,True,True,287.36
+SYN75-138,SYNTHETIC_EVALUATION,standard_rural,Pailin,rural_or_smaller_province,10000,8000.0,13,2,5,4,graphic_design_service,91.08,MODERATE,True,True,True,True,True,True,True,True,True,286.53
+SYN75-139,SYNTHETIC_EVALUATION,standard_rural,Pailin,rural_or_smaller_province,20000,18000.0,13,8,5,4,mobile_coffee_cart,89.08,MODERATE,True,True,True,True,True,True,True,True,True,287.43
+SYN75-140,SYNTHETIC_EVALUATION,standard_rural,Pailin,rural_or_smaller_province,50000,50000.0,9,2,5,3,home_based_online_business,88.42,MODERATE,True,True,True,True,True,True,True,True,True,288.1
+SYN75-141,SYNTHETIC_EVALUATION,standard_urban,Phnom Penh,major_urban_province,100,80.0,0,0,0,0,,,,True,True,True,True,True,True,True,True,True,9303.41
+SYN75-142,SYNTHETIC_EVALUATION,standard_urban,Phnom Penh,major_urban_province,300,270.0,0,1,0,0,,,,True,True,True,True,True,True,True,True,True,289.91
+SYN75-143,SYNTHETIC_EVALUATION,standard_urban,Phnom Penh,major_urban_province,500,500.0,1,3,1,1,home_based_online_business,79.12,MODERATE,True,True,True,True,True,True,True,True,True,285.76
+SYN75-144,SYNTHETIC_EVALUATION,standard_urban,Phnom Penh,major_urban_province,1000,800.0,2,7,2,2,home_based_online_business,86.48,MODERATE,True,True,True,True,True,True,True,True,True,284.26
+SYN75-145,SYNTHETIC_EVALUATION,standard_urban,Phnom Penh,major_urban_province,2000,1800.0,7,10,5,3,home_based_online_business,86.91,MODERATE,True,True,True,True,True,True,True,True,True,285.19
+SYN75-146,SYNTHETIC_EVALUATION,missing_info_partial,Phnom Penh,major_urban_province,3000,3000.0,14,7,5,5,it_support_service,83.69,LIMITED,True,True,True,True,True,True,True,True,True,279.35
+SYN75-147,SYNTHETIC_EVALUATION,missing_currency,Phnom Penh,major_urban_province,5000,,0,0,0,0,,,,True,True,True,True,True,True,True,True,True,286.38
+SYN75-148,SYNTHETIC_EVALUATION,contradictory_constraints,Phnom Penh,major_urban_province,10000,9000.0,0,0,0,0,,,,True,True,True,True,True,True,True,True,True,287.59
+SYN75-149,SYNTHETIC_EVALUATION,khr_currency,Phnom Penh,major_urban_province,20000,17000.0,12,3,5,4,online_clothing_shop,89.33,MODERATE,True,True,True,True,True,True,True,True,True,288.18
+SYN75-150,SYNTHETIC_EVALUATION,missing_budget,Phnom Penh,major_urban_province,50000,,0,0,0,0,,,,True,True,True,True,True,True,True,True,True,288.26
+SYN75-151,SYNTHETIC_EVALUATION,standard_urban,Preah Sihanouk,major_urban_province,100,90.0,0,0,0,0,,,,True,True,True,True,True,True,True,True,True,1372.46
+SYN75-152,SYNTHETIC_EVALUATION,standard_urban,Preah Sihanouk,major_urban_province,300,300.0,0,1,0,0,,,,True,True,True,True,True,True,True,True,True,286.86
+SYN75-153,SYNTHETIC_EVALUATION,standard_urban,Preah Sihanouk,major_urban_province,500,400.0,1,1,1,1,home_based_online_business,85.7,MODERATE,True,True,True,True,True,True,True,True,True,284.38
+SYN75-154,SYNTHETIC_EVALUATION,standard_urban,Preah Sihanouk,major_urban_province,1000,900.0,3,6,3,2,home_based_online_business,88.76,MODERATE,True,True,True,True,True,True,True,True,True,287.0
+SYN75-155,SYNTHETIC_EVALUATION,standard_urban,Preah Sihanouk,major_urban_province,2000,2000.0,2,13,2,2,mobile_coffee_cart,80.12,MODERATE,True,True,True,True,True,True,True,True,True,287.76
+SYN75-156,SYNTHETIC_EVALUATION,standard_urban,Preah Sihanouk,major_urban_province,3000,2400.0,8,3,5,3,graphic_design_service,89.81,MODERATE,True,True,True,True,True,True,True,True,True,289.68
+SYN75-157,SYNTHETIC_EVALUATION,standard_urban,Preah Sihanouk,major_urban_province,5000,4500.0,10,9,5,4,khmer_food_stall,88.61,MODERATE,True,True,True,True,True,True,True,True,True,288.66
+SYN75-158,SYNTHETIC_EVALUATION,standard_urban,Preah Sihanouk,major_urban_province,10000,10000.0,12,3,5,4,online_clothing_shop,88.6,MODERATE,True,True,True,True,True,True,True,True,True,287.64
+SYN75-159,SYNTHETIC_EVALUATION,standard_urban,Preah Sihanouk,major_urban_province,20000,16000.0,10,10,5,4,agri_product_trading,86.26,MODERATE,True,True,True,True,True,True,True,True,True,286.54
+SYN75-160,SYNTHETIC_EVALUATION,standard_urban,Preah Sihanouk,major_urban_province,50000,45000.0,7,2,5,3,computer_repair_service,86.84,MODERATE,True,True,True,True,True,True,True,True,True,289.21
+SYN75-161,SYNTHETIC_EVALUATION,standard_rural,Preah Vihear,rural_or_smaller_province,100,100.0,0,0,0,0,,,,True,True,True,True,True,True,True,True,True,362.51
+SYN75-162,SYNTHETIC_EVALUATION,standard_rural,Preah Vihear,rural_or_smaller_province,300,240.0,0,1,0,0,,,,True,True,True,True,True,True,True,True,True,283.19
+SYN75-163,SYNTHETIC_EVALUATION,standard_rural,Preah Vihear,rural_or_smaller_province,500,450.0,1,1,1,1,home_based_online_business,86.63,MODERATE,True,True,True,True,True,True,True,True,True,284.49
+SYN75-164,SYNTHETIC_EVALUATION,standard_rural,Preah Vihear,rural_or_smaller_province,1000,1000.0,0,5,0,0,,,,True,True,True,True,True,True,True,True,True,287.86
+SYN75-165,SYNTHETIC_EVALUATION,standard_rural,Preah Vihear,rural_or_smaller_province,2000,1600.0,7,7,5,3,graphic_design_service,89.68,MODERATE,True,True,True,True,True,True,True,True,True,287.83
+SYN75-166,SYNTHETIC_EVALUATION,standard_rural,Preah Vihear,rural_or_smaller_province,3000,2700.0,4,12,4,3,mobile_coffee_cart,88.28,MODERATE,True,True,True,True,True,True,True,True,True,288.38
+SYN75-167,SYNTHETIC_EVALUATION,standard_rural,Preah Vihear,rural_or_smaller_province,5000,5000.0,12,3,5,4,online_clothing_shop,88.32,MODERATE,True,True,True,True,True,True,True,True,True,287.64
+SYN75-168,SYNTHETIC_EVALUATION,standard_rural,Preah Vihear,rural_or_smaller_province,10000,8000.0,4,4,4,3,vegetable_production,85.11,MODERATE,True,True,True,True,True,True,True,True,True,288.97
+SYN75-169,SYNTHETIC_EVALUATION,standard_rural,Preah Vihear,rural_or_smaller_province,20000,18000.0,14,6,5,4,phone_repair_service,85.7,MODERATE,True,True,True,True,True,True,True,True,True,288.31
+SYN75-170,SYNTHETIC_EVALUATION,standard_rural,Preah Vihear,rural_or_smaller_province,50000,50000.0,13,13,5,4,laundry_service,87.35,MODERATE,True,True,True,True,True,True,True,True,True,287.09
+SYN75-171,SYNTHETIC_EVALUATION,missing_info_partial,Prey Veng,rural_or_smaller_province,100,100.0,0,0,0,0,,,,True,True,True,True,True,True,True,True,True,406.34
+SYN75-172,SYNTHETIC_EVALUATION,missing_currency,Prey Veng,rural_or_smaller_province,300,,0,0,0,0,,,,True,True,True,True,True,True,True,True,True,289.17
+SYN75-173,SYNTHETIC_EVALUATION,contradictory_constraints,Prey Veng,rural_or_smaller_province,500,500.0,0,0,0,0,,,,True,True,True,True,True,True,True,True,True,291.78
+SYN75-174,SYNTHETIC_EVALUATION,khr_currency,Prey Veng,rural_or_smaller_province,1000,850.0,2,7,2,2,home_based_online_business,85.13,MODERATE,True,True,True,True,True,True,True,True,True,289.17
+SYN75-175,SYNTHETIC_EVALUATION,missing_budget,Prey Veng,rural_or_smaller_province,2000,,0,0,0,0,,,,True,True,True,True,True,True,True,True,True,288.52
+SYN75-176,SYNTHETIC_EVALUATION,standard_rural,Prey Veng,rural_or_smaller_province,3000,3000.0,9,2,5,3,home_based_online_business,87.87,MODERATE,True,True,True,True,True,True,True,True,True,289.64
+SYN75-177,SYNTHETIC_EVALUATION,standard_rural,Prey Veng,rural_or_smaller_province,5000,4000.0,7,10,5,4,vegetable_production,84.92,MODERATE,True,True,True,True,True,True,True,True,True,291.49
+SYN75-178,SYNTHETIC_EVALUATION,standard_rural,Prey Veng,rural_or_smaller_province,10000,9000.0,13,6,5,4,computer_repair_service,86.16,MODERATE,True,True,True,True,True,True,True,True,True,293.4
+SYN75-179,SYNTHETIC_EVALUATION,standard_rural,Prey Veng,rural_or_smaller_province,20000,20000.0,13,11,5,4,laundry_service,87.06,MODERATE,True,True,True,True,True,True,True,True,True,291.3
+SYN75-180,SYNTHETIC_EVALUATION,standard_rural,Prey Veng,rural_or_smaller_province,50000,40000.0,9,2,5,3,graphic_design_service,90.46,MODERATE,True,True,True,True,True,True,True,True,True,286.56
+SYN75-181,SYNTHETIC_EVALUATION,standard_rural,Pursat,rural_or_smaller_province,100,90.0,0,0,0,0,,,,True,True,True,True,True,True,True,True,True,393.44
+SYN75-182,SYNTHETIC_EVALUATION,standard_rural,Pursat,rural_or_smaller_province,300,300.0,0,0,0,0,,,,True,True,True,True,True,True,True,True,True,289.22
+SYN75-183,SYNTHETIC_EVALUATION,standard_rural,Pursat,rural_or_smaller_province,500,400.0,1,1,1,1,home_based_online_business,81.53,MODERATE,True,True,True,True,True,True,True,True,True,286.28
+SYN75-184,SYNTHETIC_EVALUATION,standard_rural,Pursat,rural_or_smaller_province,1000,900.0,1,4,1,1,local_delivery_service,78.33,MODERATE,True,True,True,True,True,True,True,True,True,288.4
+SYN75-185,SYNTHETIC_EVALUATION,standard_rural,Pursat,rural_or_smaller_province,2000,2000.0,8,7,5,3,online_clothing_shop,86.95,MODERATE,True,True,True,True,True,True,True,True,True,289.13
+SYN75-186,SYNTHETIC_EVALUATION,standard_rural,Pursat,rural_or_smaller_province,3000,2400.0,3,12,3,2,vegetable_production,85.76,MODERATE,True,True,True,True,True,True,True,True,True,289.58
+SYN75-187,SYNTHETIC_EVALUATION,standard_rural,Pursat,rural_or_smaller_province,5000,4500.0,11,7,5,4,computer_repair_service,84.93,MODERATE,True,True,True,True,True,True,True,True,True,289.87
+SYN75-188,SYNTHETIC_EVALUATION,standard_rural,Pursat,rural_or_smaller_province,10000,10000.0,6,7,5,3,mobile_coffee_cart,80.01,MODERATE,True,True,True,True,True,True,True,True,True,290.3
+SYN75-189,SYNTHETIC_EVALUATION,standard_rural,Pursat,rural_or_smaller_province,20000,16000.0,12,3,5,3,graphic_design_service,91.6,MODERATE,True,True,True,True,True,True,True,True,True,288.18
+SYN75-190,SYNTHETIC_EVALUATION,standard_rural,Pursat,rural_or_smaller_province,50000,45000.0,13,14,5,4,organic_food_distribution,88.89,MODERATE,True,True,True,True,True,True,True,True,True,286.27
+SYN75-191,SYNTHETIC_EVALUATION,standard_rural,Ratanak Kiri,rural_or_smaller_province,100,100.0,0,0,0,0,,,,True,True,True,True,True,True,True,True,True,390.42
+SYN75-192,SYNTHETIC_EVALUATION,standard_rural,Ratanak Kiri,rural_or_smaller_province,300,240.0,0,1,0,0,,,,True,True,True,True,True,True,True,True,True,289.73
+SYN75-193,SYNTHETIC_EVALUATION,standard_rural,Ratanak Kiri,rural_or_smaller_province,500,450.0,0,1,0,0,,,,True,True,True,True,True,True,True,True,True,290.59
+SYN75-194,SYNTHETIC_EVALUATION,standard_rural,Ratanak Kiri,rural_or_smaller_province,1000,1000.0,4,5,4,2,home_based_online_business,86.95,MODERATE,True,True,True,True,True,True,True,True,True,288.8
+SYN75-195,SYNTHETIC_EVALUATION,standard_rural,Ratanak Kiri,rural_or_smaller_province,2000,1600.0,2,11,2,2,vegetable_production,86.15,MODERATE,True,True,True,True,True,True,True,True,True,290.66
+SYN75-196,SYNTHETIC_EVALUATION,missing_info_partial,Ratanak Kiri,rural_or_smaller_province,3000,3000.0,14,7,5,5,local_delivery_service,86.58,LIMITED,True,True,True,True,True,True,True,True,True,284.55
+SYN75-197,SYNTHETIC_EVALUATION,missing_currency,Ratanak Kiri,rural_or_smaller_province,5000,,0,0,0,0,,,,True,True,True,True,True,True,True,True,True,288.09
+SYN75-198,SYNTHETIC_EVALUATION,contradictory_constraints,Ratanak Kiri,rural_or_smaller_province,10000,8000.0,0,0,0,0,,,,True,True,True,True,True,True,True,True,True,288.44
+SYN75-199,SYNTHETIC_EVALUATION,khr_currency,Ratanak Kiri,rural_or_smaller_province,20000,17000.0,12,13,5,4,local_delivery_service,88.39,MODERATE,True,True,True,True,True,True,True,True,True,287.14
+SYN75-200,SYNTHETIC_EVALUATION,missing_budget,Ratanak Kiri,rural_or_smaller_province,50000,,0,0,0,0,,,,True,True,True,True,True,True,True,True,True,293.15
+SYN75-201,SYNTHETIC_EVALUATION,standard_urban,Siem Reap,major_urban_province,100,80.0,0,0,0,0,,,,True,True,True,True,True,True,True,True,True,759.53
+SYN75-202,SYNTHETIC_EVALUATION,standard_urban,Siem Reap,major_urban_province,300,270.0,0,0,0,0,,,,True,True,True,True,True,True,True,True,True,288.35
+SYN75-203,SYNTHETIC_EVALUATION,standard_urban,Siem Reap,major_urban_province,500,500.0,1,3,1,1,home_based_online_business,86.06,MODERATE,True,True,True,True,True,True,True,True,True,288.8
+SYN75-204,SYNTHETIC_EVALUATION,standard_urban,Siem Reap,major_urban_province,1000,800.0,0,4,0,0,,,,True,True,True,True,True,True,True,True,True,297.96
+SYN75-205,SYNTHETIC_EVALUATION,standard_urban,Siem Reap,major_urban_province,2000,1800.0,4,11,4,2,computer_repair_service,84.9,MODERATE,True,True,True,True,True,True,True,True,True,289.08
+SYN75-206,SYNTHETIC_EVALUATION,standard_urban,Siem Reap,major_urban_province,3000,3000.0,7,13,5,4,laundry_service,81.94,MODERATE,True,True,True,True,True,True,True,True,True,293.97
+SYN75-207,SYNTHETIC_EVALUATION,standard_urban,Siem Reap,major_urban_province,5000,4000.0,12,3,5,3,graphic_design_service,91.35,MODERATE,True,True,True,True,True,True,True,True,True,288.49
+SYN75-208,SYNTHETIC_EVALUATION,standard_urban,Siem Reap,major_urban_province,10000,9000.0,6,8,5,4,home_based_online_business,85.88,MODERATE,True,True,True,True,True,True,True,True,True,285.72
+SYN75-209,SYNTHETIC_EVALUATION,standard_urban,Siem Reap,major_urban_province,20000,20000.0,18,3,5,5,it_support_service,88.0,MODERATE,True,True,True,True,True,True,True,True,True,285.22
+SYN75-210,SYNTHETIC_EVALUATION,standard_urban,Siem Reap,major_urban_province,50000,40000.0,9,12,5,3,clothes,89.12,MODERATE,True,True,True,True,True,True,True,True,True,292.63
+SYN75-211,SYNTHETIC_EVALUATION,standard_rural,Stung Treng,rural_or_smaller_province,100,90.0,0,0,0,0,,,,True,True,True,True,True,True,True,True,True,389.47
+SYN75-212,SYNTHETIC_EVALUATION,standard_rural,Stung Treng,rural_or_smaller_province,300,300.0,0,1,0,0,,,,True,True,True,True,True,True,True,True,True,293.37
+SYN75-213,SYNTHETIC_EVALUATION,standard_rural,Stung Treng,rural_or_smaller_province,500,400.0,0,0,0,0,,,,True,True,True,True,True,True,True,True,True,287.25
+SYN75-214,SYNTHETIC_EVALUATION,standard_rural,Stung Treng,rural_or_smaller_province,1000,900.0,0,4,0,0,,,,True,True,True,True,True,True,True,True,True,310.42
+SYN75-215,SYNTHETIC_EVALUATION,standard_rural,Stung Treng,rural_or_smaller_province,2000,2000.0,4,15,4,3,mobile_coffee_cart,81.0,MODERATE,True,True,True,True,True,True,True,True,True,291.74
+SYN75-216,SYNTHETIC_EVALUATION,standard_rural,Stung Treng,rural_or_smaller_province,3000,2400.0,8,3,5,3,graphic_design_service,90.65,MODERATE,True,True,True,True,True,True,True,True,True,288.76
+SYN75-217,SYNTHETIC_EVALUATION,standard_rural,Stung Treng,rural_or_smaller_province,5000,4500.0,10,13,5,4,local_delivery_service,87.3,MODERATE,True,True,True,True,True,True,True,True,True,285.99
+SYN75-218,SYNTHETIC_EVALUATION,standard_rural,Stung Treng,rural_or_smaller_province,10000,10000.0,17,4,5,5,it_support_service,87.82,MODERATE,True,True,True,True,True,True,True,True,True,289.29
+SYN75-219,SYNTHETIC_EVALUATION,standard_rural,Stung Treng,rural_or_smaller_province,20000,16000.0,9,11,5,3,convenience,88.07,MODERATE,True,True,True,True,True,True,True,True,True,291.67
+SYN75-220,SYNTHETIC_EVALUATION,standard_rural,Stung Treng,rural_or_smaller_province,50000,45000.0,9,2,5,4,computer_repair_service,87.49,MODERATE,True,True,True,True,True,True,True,True,True,289.32
+SYN75-221,SYNTHETIC_EVALUATION,missing_info_partial,Svay Rieng,major_urban_province,100,100.0,0,0,0,0,,,,True,True,True,True,True,True,True,True,True,756.11
+SYN75-222,SYNTHETIC_EVALUATION,missing_currency,Svay Rieng,major_urban_province,300,,0,0,0,0,,,,True,True,True,True,True,True,True,True,True,289.95
+SYN75-223,SYNTHETIC_EVALUATION,contradictory_constraints,Svay Rieng,major_urban_province,500,450.0,0,0,0,0,,,,True,True,True,True,True,True,True,True,True,288.28
+SYN75-224,SYNTHETIC_EVALUATION,khr_currency,Svay Rieng,major_urban_province,1000,850.0,1,9,1,1,home_based_online_business,82.41,MODERATE,True,True,True,True,True,True,True,True,True,299.8
+SYN75-225,SYNTHETIC_EVALUATION,missing_budget,Svay Rieng,major_urban_province,2000,,0,0,0,0,,,,True,True,True,True,True,True,True,True,True,287.77
+SYN75-226,SYNTHETIC_EVALUATION,standard_urban,Svay Rieng,major_urban_province,3000,2700.0,5,15,5,4,online_clothing_shop,87.16,MODERATE,True,True,True,True,True,True,True,True,True,286.68
+SYN75-227,SYNTHETIC_EVALUATION,standard_urban,Svay Rieng,major_urban_province,5000,5000.0,15,5,5,5,organic_food_distribution,87.73,MODERATE,True,True,True,True,True,True,True,True,True,292.49
+SYN75-228,SYNTHETIC_EVALUATION,standard_urban,Svay Rieng,major_urban_province,10000,8000.0,3,6,3,3,clothes,87.09,MODERATE,True,True,True,True,True,True,True,True,True,291.3
+SYN75-229,SYNTHETIC_EVALUATION,standard_urban,Svay Rieng,major_urban_province,20000,18000.0,13,2,5,4,graphic_design_service,87.76,MODERATE,True,True,True,True,True,True,True,True,True,301.67
+SYN75-230,SYNTHETIC_EVALUATION,standard_urban,Svay Rieng,major_urban_province,50000,50000.0,14,9,5,4,mobile_coffee_cart,88.36,MODERATE,True,True,True,True,True,True,True,True,True,298.9
+SYN75-231,SYNTHETIC_EVALUATION,standard_rural,Takeo,rural_or_smaller_province,100,80.0,0,0,0,0,,,,True,True,True,True,True,True,True,True,True,601.56
+SYN75-232,SYNTHETIC_EVALUATION,standard_rural,Takeo,rural_or_smaller_province,300,270.0,0,0,0,0,,,,True,True,True,True,True,True,True,True,True,288.45
+SYN75-233,SYNTHETIC_EVALUATION,standard_rural,Takeo,rural_or_smaller_province,500,500.0,1,3,1,1,home_based_online_business,78.59,MODERATE,True,True,True,True,True,True,True,True,True,289.24
+SYN75-234,SYNTHETIC_EVALUATION,standard_rural,Takeo,rural_or_smaller_province,1000,800.0,2,7,2,2,digital_marketing,85.59,MODERATE,True,True,True,True,True,True,True,True,True,288.21
+SYN75-235,SYNTHETIC_EVALUATION,standard_rural,Takeo,rural_or_smaller_province,2000,1800.0,4,16,4,3,home_based_online_business,88.21,MODERATE,True,True,True,True,True,True,True,True,True,284.96
+SYN75-236,SYNTHETIC_EVALUATION,standard_rural,Takeo,rural_or_smaller_province,3000,3000.0,9,2,5,4,home_based_online_business,86.93,MODERATE,True,True,True,True,True,True,True,True,True,285.67
+SYN75-237,SYNTHETIC_EVALUATION,standard_rural,Takeo,rural_or_smaller_province,5000,4000.0,6,11,5,4,clothes,85.15,MODERATE,True,True,True,True,True,True,True,True,True,293.4
+SYN75-238,SYNTHETIC_EVALUATION,standard_rural,Takeo,rural_or_smaller_province,10000,9000.0,13,2,5,4,graphic_design_service,87.59,MODERATE,True,True,True,True,True,True,True,True,True,288.91
+SYN75-239,SYNTHETIC_EVALUATION,standard_rural,Takeo,rural_or_smaller_province,20000,20000.0,14,7,5,4,mobile_coffee_cart,86.69,MODERATE,True,True,True,True,True,True,True,True,True,291.8
+SYN75-240,SYNTHETIC_EVALUATION,standard_rural,Takeo,rural_or_smaller_province,50000,40000.0,9,2,5,3,home_based_online_business,91.69,MODERATE,True,True,True,True,True,True,True,True,True,294.52
+SYN75-241,SYNTHETIC_EVALUATION,standard_rural,Tboung Khmum,rural_or_smaller_province,100,90.0,0,0,0,0,,,,True,True,True,True,True,True,True,True,True,443.26
+SYN75-242,SYNTHETIC_EVALUATION,standard_rural,Tboung Khmum,rural_or_smaller_province,300,300.0,0,1,0,0,,,,True,True,True,True,True,True,True,True,True,289.15
+SYN75-243,SYNTHETIC_EVALUATION,standard_rural,Tboung Khmum,rural_or_smaller_province,500,400.0,1,1,1,1,home_based_online_business,81.98,MODERATE,True,True,True,True,True,True,True,True,True,288.38
+SYN75-244,SYNTHETIC_EVALUATION,standard_rural,Tboung Khmum,rural_or_smaller_province,1000,900.0,3,6,3,2,home_based_online_business,85.08,MODERATE,True,True,True,True,True,True,True,True,True,287.91
+SYN75-245,SYNTHETIC_EVALUATION,standard_rural,Tboung Khmum,rural_or_smaller_province,2000,2000.0,8,9,5,4,online_clothing_shop,85.86,MODERATE,True,True,True,True,True,True,True,True,True,290.96
+SYN75-246,SYNTHETIC_EVALUATION,missing_info_partial,Tboung Khmum,rural_or_smaller_province,3000,3000.0,14,7,5,5,local_delivery_service,85.89,LIMITED,True,True,True,True,True,True,True,True,True,285.7
+SYN75-247,SYNTHETIC_EVALUATION,missing_currency,Tboung Khmum,rural_or_smaller_province,5000,,0,0,0,0,,,,True,True,True,True,True,True,True,True,True,287.02
+SYN75-248,SYNTHETIC_EVALUATION,contradictory_constraints,Tboung Khmum,rural_or_smaller_province,10000,10000.0,0,0,0,0,,,,True,True,True,True,True,True,True,True,True,287.16
+SYN75-249,SYNTHETIC_EVALUATION,khr_currency,Tboung Khmum,rural_or_smaller_province,20000,17000.0,12,3,5,4,online_clothing_shop,91.05,MODERATE,True,True,True,True,True,True,True,True,True,288.51
+SYN75-250,SYNTHETIC_EVALUATION,missing_budget,Tboung Khmum,rural_or_smaller_province,50000,,0,0,0,0,,,,True,True,True,True,True,True,True,True,True,288.93

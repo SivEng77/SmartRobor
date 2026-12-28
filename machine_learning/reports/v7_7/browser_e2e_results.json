@@ -1,0 +1,72 @@
+{
+  "version": "7.7.0",
+  "base_url": "http://127.0.0.1:62971",
+  "isolated_e2e_db": "C:\\Users\\NAMCHH~1\\AppData\\Local\\Temp\\smartrobor_v77_e2e_i68gndbc\\e2e_eval.sqlite",
+  "viewports": [
+    {
+      "viewport": "desktop_1440x900",
+      "width": 1440,
+      "height": 900,
+      "overflow_eval_px": 0,
+      "overflow_admin_px": 0,
+      "console_errors": [],
+      "page_errors": [],
+      "steps": [
+        "session_started",
+        "consent_accepted",
+        "chat_and_task_recorded",
+        "submitted:P-57C0BC958C",
+        "admin_verified_real_0_test_1"
+      ],
+      "passed": true
+    },
+    {
+      "viewport": "desktop_1920x1080",
+      "width": 1920,
+      "height": 1080,
+      "overflow_eval_px": 0,
+      "overflow_admin_px": 0,
+      "console_errors": [],
+      "page_errors": [],
+      "steps": [],
+      "passed": true
+    },
+    {
+      "viewport": "mobile_375x812",
+      "width": 375,
+      "height": 812,
+      "overflow_eval_px": 0,
+      "overflow_admin_px": 0,
+      "console_errors": [],
+      "page_errors": [],
+      "steps": [],
+      "passed": true
+    },
+    {
+      "viewport": "mobile_390x844",
+      "width": 390,
+      "height": 844,
+      "overflow_eval_px": 0,
+      "overflow_admin_px": 0,
+      "console_errors": [],
+      "page_errors": [],
+      "steps": [],
+      "passed": true
+    },
+    {
+      "viewport": "mobile_412x915",
+      "width": 412,
+      "height": 915,
+      "overflow_eval_px": 0,
+      "overflow_admin_px": 0,
+      "console_errors": [],
+      "page_errors": [],
+      "steps": [],
+      "passed": true
+    }
+  ],
+  "participant_workflow_passed": true,
+  "admin_workflow_passed": true,
+  "all_viewports_zero_overflow": true,
+  "all_viewports_zero_errors": true
+}

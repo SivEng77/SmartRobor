@@ -1,0 +1,4 @@
+# Pre-change baseline
+Inspected README and progress, parsed 46 Python files under api, src and scripts plus 12 test files, inventoried 46 docs, 18 web files, 28 model files, 131 reports and 68 dataset files. Parsed 48 active notebooks. The registry snapshot has 30,776 registered records, 96 archived, two dissolved and zero coordinates. Directory SQL returned 18,134 OSM rows, 137 review and 29 priority links. No verified link. 226 pytest cases passed with a pandas warning. No V5 implementation found. Backup in backups/pre-v5-20261224.
+
+Preserve the V4 eligibility and financial gates, 25 census polygons and geographic validation. Operating features and owner-level survey answers are inappropriate as startup predictors. Contact and employee fields, duplicate exports, original PBF geometries, survey microdata and raw collection logs are excluded from prompt context. The V4 score is an exploratory ordering.

@@ -1,0 +1,342 @@
+{
+  "status": "success",
+  "engine_version": "2.0.0",
+  "dataset_version": "v2-20261222",
+  "excluded": {
+    "restaurant": [
+      "budget",
+      "rent"
+    ],
+    "hotel": [
+      "budget",
+      "rent",
+      "space"
+    ],
+    "pharmacy": [
+      "budget",
+      "rent"
+    ],
+    "convenience": [
+      "budget"
+    ],
+    "supermarket": [
+      "budget",
+      "rent",
+      "space"
+    ],
+    "car_repair": [
+      "budget",
+      "space"
+    ],
+    "guest_house": [
+      "budget",
+      "rent",
+      "space"
+    ],
+    "clinic": [
+      "budget",
+      "rent",
+      "space"
+    ],
+    "bar": [
+      "budget",
+      "rent",
+      "space"
+    ]
+  },
+  "province": "Phnom Penh",
+  "prediction": {
+    "available": false,
+    "model_version": null,
+    "profitability_probability": null,
+    "reason": "No validated pre-launch outcome model"
+  },
+  "reason": null,
+  "attribution": "? OpenStreetMap contributors",
+  "recommendations": [
+    {
+      "rank": 1,
+      "category": "cafe",
+      "business_name": "Coffee Shop",
+      "business_name_km": "ហាងកាហ្វេ",
+      "suitability_score": 21.25,
+      "evidence_coverage_pct": 30.0,
+      "effective_weights": {
+        "budget": 0.8333333333333334,
+        "preference": 0.16666666666666666
+      },
+      "score_breakdown": {
+        "budget": 5.5,
+        "profitability": null,
+        "demand": null,
+        "competition": null,
+        "income": null,
+        "experience": null,
+        "preference": 100.0
+      },
+      "financial": {
+        "currency": "USD",
+        "startup_cost": 2100.0,
+        "monthly_fixed_cost": 560.0,
+        "working_capital": 1680.0,
+        "total_required": 3780.0,
+        "funding_gap": 0.0,
+        "break_even_revenue": 1018.18,
+        "remaining_available_budget": 220.0,
+        "net_profit": null,
+        "operating_profit": null,
+        "closing_cash_12m": null,
+        "available_budget": 4000.0,
+        "emergency_reserve": 1000.0,
+        "contribution_margin": 0.55,
+        "monthly_revenue": null,
+        "variable_expenses": null,
+        "gross_profit": null,
+        "break_even_units": null,
+        "roi_annual_pct": null,
+        "payback_months": null,
+        "runway_months": null,
+        "income_compatible": null,
+        "monthly_cash_flow": null,
+        "cash_flow_basis": "operating"
+      },
+      "risk": {
+        "level": "INSUFFICIENT_DATA",
+        "factors": [],
+        "uncertainty": [
+          "DEMAND_UNKNOWN",
+          "FINANCES_UNVERIFIED",
+          "POI_COMPLETENESS_UNKNOWN"
+        ]
+      },
+      "prediction": {
+        "available": false,
+        "model_version": null,
+        "profitability_probability": null,
+        "reason": "No validated pre-launch outcome model"
+      },
+      "market": {
+        "nearby_competitors": 111,
+        "radius_m": 1000,
+        "counts_by_radius": {
+          "500": 30,
+          "1000": 111,
+          "3000": 373,
+          "5000": 499
+        },
+        "coverage": "UNVERIFIED",
+        "nearby_pois": 1112,
+        "co_located_extra_records": 0,
+        "nearest_recorded_m": 113.32556564031958,
+        "density_per_km2": 35.332,
+        "local_share": 0.09982014388489209,
+        "market_demand_score": null
+      },
+      "data_quality": {
+        "financial_source": "SIMULATED",
+        "market_verification_required": true
+      },
+      "reasons": [
+        "USD 220.00 remains after startup and working capital.",
+        "111 competitors recorded within 1000 m.",
+        "Matches a preferred category."
+      ],
+      "limitations": [
+        "Simulated costs assume zero deposit. Map coverage is uncertain. Demand and income compatibility are unknown."
+      ],
+      "recommended_actions": [
+        "Check rent and deposits, count customers and verify competitors on site."
+      ]
+    },
+    {
+      "rank": 2,
+      "category": "fast_food",
+      "business_name": "Fast Food",
+      "business_name_km": "ហាងអាហាររហ័ស",
+      "suitability_score": 16.04,
+      "evidence_coverage_pct": 30.0,
+      "effective_weights": {
+        "budget": 0.8333333333333334,
+        "preference": 0.16666666666666666
+      },
+      "score_breakdown": {
+        "budget": 19.25,
+        "profitability": null,
+        "demand": null,
+        "competition": null,
+        "income": null,
+        "experience": null,
+        "preference": 0.0
+      },
+      "financial": {
+        "currency": "USD",
+        "startup_cost": 1700.0,
+        "monthly_fixed_cost": 510.0,
+        "working_capital": 1530.0,
+        "total_required": 3230.0,
+        "funding_gap": 0.0,
+        "break_even_revenue": 1020.0,
+        "remaining_available_budget": 770.0,
+        "net_profit": null,
+        "operating_profit": null,
+        "closing_cash_12m": null,
+        "available_budget": 4000.0,
+        "emergency_reserve": 1000.0,
+        "contribution_margin": 0.5,
+        "monthly_revenue": null,
+        "variable_expenses": null,
+        "gross_profit": null,
+        "break_even_units": null,
+        "roi_annual_pct": null,
+        "payback_months": null,
+        "runway_months": null,
+        "income_compatible": null,
+        "monthly_cash_flow": null,
+        "cash_flow_basis": "operating"
+      },
+      "risk": {
+        "level": "INSUFFICIENT_DATA",
+        "factors": [],
+        "uncertainty": [
+          "DEMAND_UNKNOWN",
+          "FINANCES_UNVERIFIED",
+          "POI_COMPLETENESS_UNKNOWN"
+        ]
+      },
+      "prediction": {
+        "available": false,
+        "model_version": null,
+        "profitability_probability": null,
+        "reason": "No validated pre-launch outcome model"
+      },
+      "market": {
+        "nearby_competitors": 27,
+        "radius_m": 1000,
+        "counts_by_radius": {
+          "500": 11,
+          "1000": 27,
+          "3000": 85,
+          "5000": 115
+        },
+        "coverage": "UNVERIFIED",
+        "nearby_pois": 1112,
+        "co_located_extra_records": 0,
+        "nearest_recorded_m": 237.41470269302965,
+        "density_per_km2": 8.594,
+        "local_share": 0.024280575539568347,
+        "market_demand_score": null
+      },
+      "data_quality": {
+        "financial_source": "SIMULATED",
+        "market_verification_required": true
+      },
+      "reasons": [
+        "USD 770.00 remains after startup and working capital.",
+        "27 competitors recorded within 1000 m."
+      ],
+      "limitations": [
+        "Simulated costs assume zero deposit. Map coverage is uncertain. Demand and income compatibility are unknown."
+      ],
+      "recommended_actions": [
+        "Check rent and deposits, count customers and verify competitors on site."
+      ]
+    },
+    {
+      "rank": 3,
+      "category": "clothes",
+      "business_name": "Clothing Shop",
+      "business_name_km": "ហាងសម្លៀកបំពាក់",
+      "suitability_score": 15.42,
+      "evidence_coverage_pct": 30.0,
+      "effective_weights": {
+        "budget": 0.8333333333333334,
+        "preference": 0.16666666666666666
+      },
+      "score_breakdown": {
+        "budget": 18.5,
+        "profitability": null,
+        "demand": null,
+        "competition": null,
+        "income": null,
+        "experience": null,
+        "preference": 0.0
+      },
+      "financial": {
+        "currency": "USD",
+        "startup_cost": 2000.0,
+        "monthly_fixed_cost": 420.0,
+        "working_capital": 1260.0,
+        "total_required": 3260.0,
+        "funding_gap": 0.0,
+        "break_even_revenue": 1050.0,
+        "remaining_available_budget": 740.0,
+        "net_profit": null,
+        "operating_profit": null,
+        "closing_cash_12m": null,
+        "available_budget": 4000.0,
+        "emergency_reserve": 1000.0,
+        "contribution_margin": 0.4,
+        "monthly_revenue": null,
+        "variable_expenses": null,
+        "gross_profit": null,
+        "break_even_units": null,
+        "roi_annual_pct": null,
+        "payback_months": null,
+        "runway_months": null,
+        "income_compatible": null,
+        "monthly_cash_flow": null,
+        "cash_flow_basis": "operating"
+      },
+      "risk": {
+        "level": "INSUFFICIENT_DATA",
+        "factors": [],
+        "uncertainty": [
+          "DEMAND_UNKNOWN",
+          "FINANCES_UNVERIFIED",
+          "POI_COMPLETENESS_UNKNOWN"
+        ]
+      },
+      "prediction": {
+        "available": false,
+        "model_version": null,
+        "profitability_probability": null,
+        "reason": "No validated pre-launch outcome model"
+      },
+      "market": {
+        "nearby_competitors": 45,
+        "radius_m": 1000,
+        "counts_by_radius": {
+          "500": 18,
+          "1000": 45,
+          "3000": 182,
+          "5000": 209
+        },
+        "coverage": "UNVERIFIED",
+        "nearby_pois": 1112,
+        "co_located_extra_records": 0,
+        "nearest_recorded_m": 317.25260113438753,
+        "density_per_km2": 14.324,
+        "local_share": 0.040467625899280574,
+        "market_demand_score": null
+      },
+      "data_quality": {
+        "financial_source": "SIMULATED",
+        "market_verification_required": true
+      },
+      "reasons": [
+        "USD 740.00 remains after startup and working capital.",
+        "45 competitors recorded within 1000 m."
+      ],
+      "limitations": [
+        "Simulated costs assume zero deposit. Map coverage is uncertain. Demand and income compatibility are unknown."
+      ],
+      "recommended_actions": [
+        "Check rent and deposits, count customers and verify competitors on site."
+      ]
+    }
+  ],
+  "total_recommendations": 3,
+  "currency": "USD",
+  "available_budget": 4000.0,
+  "mode": "SIMULATION"
+}

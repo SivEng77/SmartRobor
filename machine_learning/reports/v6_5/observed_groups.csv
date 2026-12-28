@@ -1,0 +1,26 @@
+business_type,rows,cities,revenue,salary,electricity,net_amount
+Baker (manufacturing of baked food),2,2,2,2,0,1
+Cleaning and washing services,58,4,44,41,41,26
+Construction,1,1,1,1,1,0
+Hairdressers and barber shops,65,4,45,42,46,18
+Manufacturing of clothes or shoes,3,2,2,2,2,1
+"Manufacturing of coffee, sugar, oil, dry fruits and other processed foods (exclude restaurants, street food-sellers)",9,3,7,7,7,1
+Manufacturing of furniture,3,3,2,2,2,1
+Manufacturing of handicrafts,2,2,1,0,1,0
+Manufacturing of household items,1,1,0,0,0,0
+Manufacturing of metal products,2,1,2,1,2,2
+Manufacturing of tools and instruments,1,1,0,0,0,0
+Other manufacturing,4,2,4,2,3,1
+Other services,104,4,80,60,67,33
+"Renting out of vehicles, equipment, household items, and space",35,3,19,19,16,7
+"Repair of computers, personal and household goods",3,2,2,2,1,0
+Repair of machinery and equipment,12,3,9,9,11,4
+Repair of motor vehicles and motorcycles,63,4,43,39,43,19
+Reselling of finished food products or groceries,535,4,387,350,326,187
+Selling of agricultural products,52,4,40,37,27,8
+Selling of animals or raw meat,19,4,13,10,9,10
+Selling of business/computer/phone services,2,2,1,1,1,1
+Selling of clothes or household items,60,4,35,35,29,17
+"Selling of food products for immediate consumption (street food seller, restaurants, catering, tea stall, juice center)",495,4,350,310,296,157
+Selling of other goods,70,4,52,44,47,18
+Transport services,158,4,136,129,79,79

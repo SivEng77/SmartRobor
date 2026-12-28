@@ -1,0 +1,6 @@
+﻿format,passed,secret_leak,detail
+csv,True,False,"bytes=661, filename=attachment; filename=""smartrobor_v772_test_EXP-4B45B3DC09.csv"""
+xlsx,True,False,"bytes=27456, filename=attachment; filename=""smartrobor_v772_test_EXP-0B7D0B8ED1.xlsx"", sheets=14"
+spss,True,False,"bytes=7798, filename=attachment; filename=""smartrobor_v772_test_spss_EXP-58FF788995.zip"", files=4"
+json,True,False,"bytes=83002, filename=attachment; filename=""smartrobor_v772_test_EXP-CDE2A7951B.json"""
+pdf,True,False,"bytes=521794, filename=attachment; filename=""smartrobor_v772_test_EXP-61B7349755.pdf"""

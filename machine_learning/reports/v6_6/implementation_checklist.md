@@ -1,0 +1,64 @@
+# SmartRobor AI V6.6 — Implementation Checklist (Completed)
+
+**Target:** V6.6 — Recommendation Accuracy, Data Intelligence and AI Quality Optimization  
+**Completed:** 2026-12-24  
+
+- [x] **Phase 1 — Project Understanding & Handover**
+  - [x] Inspect V1–V6.5 codebase, datasets, models, notebooks, docs, and reports
+  - [x] Independently verify counts, hardware, Ollama, ports, and baseline tests (352 passed, 1 skipped, 1 warning)
+  - [x] Create recoverable backup under `backups/pre-v6_6/`
+  - [x] Create `AGENT_HANDOVER.md`, `reports/v6_6/project_audit.md`, `reports/v6_6/implementation_checklist.md`
+- [x] **Phase 2 — Fix Recommendation Count Bug**
+  - [x] Fix `rows[:2]` truncation in `src/v6/advisor.py`
+  - [x] Support Top 1, 2, 3, 5, 10 with Khmer & English numerals/phrases
+  - [x] Ensure consistency across API, AI explanation, cards, tables, financial summaries, and reports
+  - [x] Preserve intentional 2-item comparison & add regression tests
+- [x] **Phase 3 — Redesign Recommendation Scoring**
+  - [x] Build `src/v6_6/scoring.py` and `config/v66.json` multi-factor explainable scoring
+  - [x] Separate hard eligibility, suitability score, evidence coverage, data confidence, and risk assessment
+  - [x] Show individual factor contributions, available vs unavailable factors, no double-counting
+  - [x] Run V6.5 vs V6.6 comparison on held-out profiles + weight sensitivity analysis
+- [x] **Phase 4 — Financial Validation & Accuracy**
+  - [x] Build strict `src/v6_6/finance.py` returning HTTP 422 on invalid financial inputs (incl. reserve > budget)
+  - [x] Handle zero available capital gracefully; support USD, KHR, Khmer numerals, symbols, separators
+  - [x] Keep all financial math deterministic (`Decimal`); preserve legacy API contracts
+- [x] **Phase 5 — Business Activity Classification**
+  - [x] Audit all 1,007 distinct MoC codes / 120,009 records
+  - [x] Build hierarchical pipeline (`VERIFIED`, `EXACT_CODE`, `RULE_BASED`, `SEMANTIC_CANDIDATE`, `MANUAL_REVIEW`, `UNCLASSIFIED`)
+  - [x] Build researcher review workflow (approve/reject/correct/inspect) preserving original records
+  - [x] Measure distinct code & record coverage before vs after (`reports/v6_6/classification_coverage.csv`)
+- [x] **Phase 6 — Financial Data Expansion**
+  - [x] Audit all 1,448 ISBS monetary interviews & codebook variables
+  - [x] Separate observed, verified, user-provided, derived, simulated, and missing financial evidence
+  - [x] Build interactive financial assumption builder for all 115 categories (including 103 without templates)
+- [x] **Phase 7 — Improve Real Machine Learning Usage**
+  - [x] Audit all 26 serialized models and create `reports/v6_6/model_usage_matrix.csv`
+  - [x] Run leakage-free grouped CV & geographic holdout evaluation (`reports/v6_6/ml_geographic_audit.csv`)
+  - [x] Clearly distinguish rules vs statistical vs ML; keep profitability prediction disabled
+- [x] **Phase 8 — Improve Khmer AI Assistant**
+  - [x] Build `src/v6_6/khmer_nlu.py` & `src/v6_6/advisor.py` supporting natural Khmer expressions, skills, schedules, exclusions, currency, budget updates, context memory
+  - [x] Prevent repeated questions, echoes, irrelevant results, empty tables, and internal path leaks
+- [x] **Phase 9 — Local LLM Benchmark & Optimization**
+  - [x] Optimize `qwen3:4b` prompts/config without downloading unapproved models
+  - [x] Benchmark 20 paired prompts (`reports/v6_6/llm_benchmark_v66.csv`), separate LLM vs deterministic fallback, expose actual provider/model on every response
+- [x] **Phase 10 — RAG & Knowledge Retrieval**
+  - [x] Audit E5, Qdrant, BM25, hybrid, reranking, citation validation
+  - [x] Build `src/v6_6/rag.py` with relevance thresholds, deduplication, provenance, MoC/OSM separation, insufficient-evidence notice
+- [x] **Phase 11 — Redesign Dashboard UI/UX**
+  - [x] Build `web/index66.html`, `web/css/v66.css`, `web/js/v66.js` (clean white + deep teal fintech design, simplified 5-group sidebar, modern AI Assistant, Previous Versions menu)
+  - [x] Verify desktop (1440px) and mobile (390px) layouts in real Chrome/Playwright (24/24 passed, 0 errors)
+- [x] **Phase 12 — System Diagnostics**
+  - [x] Implement `/api/v6_6/system/status` and System Status dashboard screen with honest status tags & sensitive diagnostic protection
+- [x] **Phase 13 — New API & Backward Compatibility**
+  - [x] Implement 19 `/api/v6_6/*` routes in `api/v66.py`, mount in `api/main.py`, export OpenAPI & Postman updates
+  - [x] Preserve all V1–V6.5 API contracts
+- [x] **Phase 14 — Research & Automated Testing**
+  - [x] Resolve baseline warning (`test_collection.py`) & run complete suite with `V5_LIVE=1` (375 passed, 0 failed, 0 skipped, 0 warnings)
+  - [x] Generate 525 synthetic evaluation profiles (strictly separate from real data)
+  - [x] Implement and pass all 10 mandatory test scenarios + full regression + Playwright browser tests
+- [x] **Phase 15 — Research Notebooks**
+  - [x] Create and execute notebooks `96` through `105` using `smartrobor-ai-research` kernel with 300 DPI figures (10/10 OK)
+- [x] **Phase 16 — Final Documentation & Delivery**
+  - [x] Create all `docs/v6_6/*.md`, `docs/v6_6/openapi.json`, and `reports/v6_6/*` deliverables
+  - [x] Update `README.md`, `PROJECT_PROGRESS.md`, `AGENT_HANDOVER.md`, Postman collection
+  - [x] Launch V6.6 on port 8168 (preserving V6.5 on 8167) and verify live endpoints & dashboard

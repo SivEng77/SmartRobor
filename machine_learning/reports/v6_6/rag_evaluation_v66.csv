@@ -1,0 +1,51 @@
+query,expect_relevant,requested_mode,actual_provider,returned,insufficient_evidence,top_score,latency_ms
+coffee shop startup costs,True,keyword,keyword,5,False,0.4,13.7
+coffee shop startup costs,True,bm25,bm25,5,False,12.91761,4.28
+coffee shop startup costs,True,vector,vector,5,False,0.85694,6701.99
+coffee shop startup costs,True,hybrid,hybrid,5,False,0.75429,4.53
+coffee shop startup costs,True,reranked,reranked,5,False,0.69223,4.68
+ប្រាក់បម្រុង emergency reserve,True,keyword,keyword,5,False,0.83333,5.1
+ប្រាក់បម្រុង emergency reserve,True,bm25,bm25,5,False,24.37126,4.91
+ប្រាក់បម្រុង emergency reserve,True,vector,vector,5,False,0.87103,199.68
+ប្រាក់បម្រុង emergency reserve,True,hybrid,hybrid,5,False,0.7952,5.08
+ប្រាក់បម្រុង emergency reserve,True,reranked,reranked,5,False,0.8068,4.86
+ដើមទុនចាប់ផ្តើមអាជីវកម្ម,True,keyword,keyword,5,False,0.46154,5.15
+ដើមទុនចាប់ផ្តើមអាជីវកម្ម,True,bm25,bm25,5,False,21.91718,5.47
+ដើមទុនចាប់ផ្តើមអាជីវកម្ម,True,vector,vector,5,False,0.8538,779.74
+ដើមទុនចាប់ផ្តើមអាជីវកម្ម,True,hybrid,hybrid,5,False,0.77049,5.64
+ដើមទុនចាប់ផ្តើមអាជីវកម្ម,True,reranked,reranked,5,False,0.71256,5.95
+break even revenue calculation,True,keyword,keyword,5,False,0.75,4.33
+break even revenue calculation,True,bm25,bm25,5,False,15.71892,4.47
+break even revenue calculation,True,vector,vector,5,False,0.90185,305.87
+break even revenue calculation,True,hybrid,hybrid,5,False,0.80011,4.67
+break even revenue calculation,True,reranked,reranked,5,False,0.79881,4.54
+supplier verification MoC OSM,True,keyword,keyword,5,False,0.5,4.24
+supplier verification MoC OSM,True,bm25,bm25,5,False,9.76314,5.31
+supplier verification MoC OSM,True,vector,vector,5,False,0.83662,149.8
+supplier verification MoC OSM,True,hybrid,hybrid,5,False,0.70376,4.3
+supplier verification MoC OSM,True,reranked,reranked,5,False,0.67268,4.68
+Economic Census 2022 Battambang,True,keyword,keyword,5,False,1.0,4.56
+Economic Census 2022 Battambang,True,bm25,bm25,5,False,16.35615,4.21
+Economic Census 2022 Battambang,True,vector,vector,5,False,0.90933,195.95
+Economic Census 2022 Battambang,True,hybrid,hybrid,5,False,0.80827,4.77
+Economic Census 2022 Battambang,True,reranked,reranked,5,False,0.85528,4.58
+ការគណនាប្រាក់ចំណេញ,True,keyword,keyword,5,False,0.72222,5.1
+ការគណនាប្រាក់ចំណេញ,True,bm25,bm25,5,False,33.96344,4.72
+ការគណនាប្រាក់ចំណេញ,True,vector,vector,5,False,0.87692,86.85
+ការគណនាប្រាក់ចំណេញ,True,hybrid,hybrid,5,False,0.84038,5.33
+ការគណនាប្រាក់ចំណេញ,True,reranked,reranked,5,False,0.81988,4.96
+rent and working capital,True,keyword,keyword,5,False,1.0,4.45
+rent and working capital,True,bm25,bm25,5,False,10.81361,4.68
+rent and working capital,True,vector,vector,5,False,0.85535,24.21
+rent and working capital,True,hybrid,hybrid,5,False,0.73165,4.68
+rent and working capital,True,reranked,reranked,5,False,0.79511,4.9
+computer IT repair services,True,keyword,keyword,3,False,0.5,4.35
+computer IT repair services,True,bm25,bm25,3,False,8.07697,4.35
+computer IT repair services,True,vector,vector,1,False,0.81117,20.72
+computer IT repair services,True,hybrid,hybrid,3,False,0.6739,4.68
+computer IT repair services,True,reranked,reranked,3,False,0.63598,4.87
+quantum entanglement astrophysics mars rover,False,keyword,keyword,0,True,,4.38
+quantum entanglement astrophysics mars rover,False,bm25,bm25,0,True,,4.17
+quantum entanglement astrophysics mars rover,False,vector,vector,0,True,,24.03
+quantum entanglement astrophysics mars rover,False,hybrid,hybrid,0,True,,4.56
+quantum entanglement astrophysics mars rover,False,reranked,reranked,0,True,,4.42

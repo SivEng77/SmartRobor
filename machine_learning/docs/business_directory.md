@@ -1,0 +1,9 @@
+# Directory guide
+
+Open /ui#directory. Try registration ID 1000000083, “coffee” or “ខ្មែរ”. Search matches names in both scripts and available OSM aliases. Clear resets filters. Choose a province before a district, then a commune. District and commune values use source spelling, usually Khmer. Use the dropdown values, since transliteration is incomplete. V4 maps the registry spellings កណ្ដាល and ឧត្ដរមានជ័យ to Kandal and Oddar Meanchey. Province identifiers come from the 2022 census.
+
+The directory shows independent records. A legal company can have several verified branch links. A match verifies only the link. Operating status remains unverified. Source IDs identify unnamed features. Possible duplicates remain inspectable through possible_duplicate_of. The table, map and cards use the current page of 12 results. Nearby defaults to a Phnom Penh example point. Edit the coordinates and radius to analyze another site.
+
+Names keep their original text. NFKC, case folding, punctuation and spacing cleanup, decimal conversion, zero-width removal and selected English and Khmer company markers produce lookup keys. Search covers supplied alternatives and the Intl abbreviation. No automatic transliteration. Trigram FTS5 is used for normalized terms of three or more characters where supported. Short terms and optional fuzzy queries use a scan. The two-character term កា matched 1,223 name rows by substring and zero by trigram. See reports/v4/fts_evaluation.csv.
+
+Only MAPPED_LOCATION and VERIFIED_GPS qualify for markers and radius filtering. The registry supplies administrative areas and four unknown locations. REGISTERED_ADDRESS, GEOCODED_ADDRESS, DISTRICT_ONLY and PROVINCE_ONLY are reserved or supported where evidence permits. Unverified geocodes are excluded. Distances use a 6,371 km spherical Earth. A point on an OSM polygon or way represents a mapped feature, not an entrance.

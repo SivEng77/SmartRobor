@@ -1,0 +1,15 @@
+metric,v7_5_0,v7_5_1,notes
+Documented Business Opportunities (115 taxonomy preserved),29,52,12 V6 SIMULATED + 40 ILLUSTRATIVE_ASSUMPTION (0 fabricated prices)
+Original 250-Profile Overall Coverage (%),64.8,88.0,162/250 -> 220/250
+Original 250-Profile Zero-Result Rate (%),35.2,12.0,Remaining 30/250 are 20 missing-info + 10 contradictory (100% correct rejection/clarification)
+"Feasible-Profile Coverage (Independent Ground Truth, %)",Not separately measured,100.0,220/220 independently feasible profiles
+"Correct Rejection Rate (Infeasible Profiles, %)",Not separately measured,100.0,10/10
+Total Recommendations Returned (250 profiles),671,1042,Avg 2.68 -> 4.17 per profile
+Profiles Receiving Full Top-5 Recommendations,110,198,44.0% -> 79.2%
+Budget Violations (Eligible Recs),0,0,0.0% violation rate preserved
+Empty-Result Evaluation Handling,Counted as PASS,Explicit NOT_APPLICABLE,100% separated; never inflates pass rates
+Stability Sample Size (Original 250),50 (idx%5: $100 & $3k only),250/250 (all 10 budgets & 25 provinces),100.0% non-empty stability & 100.0% empty consistency
+Legacy 3 Items Top-1 Concentration (%),50.0,14.55,home_based_online + online_clothing + graphic_design
+Unique Businesses Recommended (Catalog Coverage %),29-item pool,45/52 (86.54%),MMR lambda=0.85 diversity-aware reranking
+Mean Recommendation Latency (ms),358.33,92.83,P95: 441.26 ms -> 176.46 ms
+Independent Holdout Profiles Evaluated (Frozen),0,260,SHA-256=bc0e2e0f76b841cb... | Total eval profiles=510

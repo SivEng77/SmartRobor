@@ -1,0 +1,6 @@
+﻿method,relevant_queries_evaluated,abstention_queries_evaluated,keyword_hit_at_5_legacy,doc_hit_at_1,doc_hit_at_3,doc_hit_at_5,precision_at_5_fixed_k,true_recall_at_5,mrr,graded_ndcg_at_5,citation_hygiene_rate,correct_abstention_rate,latency_mean_ms,latency_p95_ms
+bm25_only,220,40,0.9818,0.8818,0.9455,0.9682,0.2245,0.8545,0.9179,0.844,1.0,0.15,1.28,2.7
+dense_only,220,40,0.8773,0.7364,0.8455,0.8727,0.1982,0.7712,0.791,0.7424,1.0,0.075,16.36,18.99
+existing_hybrid,220,40,0.9864,0.9227,0.9591,0.9864,0.2309,0.8773,0.9468,0.8717,1.0,0.15,1.32,2.71
+rrf_hybrid,220,40,0.9273,0.7955,0.9,0.9318,0.2036,0.7864,0.847,0.7635,1.0,0.9,20.47,33.07
+rrf_filtered,220,40,0.9273,0.8045,0.9045,0.9318,0.2445,0.8886,0.8534,0.8456,1.0,0.9,9.76,11.47

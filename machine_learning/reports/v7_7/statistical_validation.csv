@@ -1,0 +1,6 @@
+﻿metric,expected,actual,abs_diff,status
+cronbach_alpha_reference,0.972549,0.9725,4.9e-05,PASS
+ndcg_at_5_reference,0.698534,0.698534,0.0,PASS
+quadratic_weighted_kappa_perfect,1.0,1.0,0.0,PASS
+krippendorff_alpha_perfect,1.0,1.0,0.0,PASS
+descriptive_mean_median_iqr,3.0/3.0/2.0,3.0/3.0/2.0,0.0,PASS

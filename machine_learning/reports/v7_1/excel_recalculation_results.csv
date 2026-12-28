@@ -1,0 +1,13 @@
+case,engine,formula_errors,checks_total,mismatches,max_abs_diff,passed
+00_baseline,Microsoft Excel COM 16.0,0,31,0,0.0,True
+01_change_investment_capital,Microsoft Excel COM 16.0,0,31,0,0.0,True
+02_increase_emergency_reserve,Microsoft Excel COM 16.0,0,31,0,0.0,True
+03_increase_rent,Microsoft Excel COM 16.0,0,31,0,0.0,True
+04_change_employee_salary,Microsoft Excel COM 16.0,0,31,0,0.0,True
+05_reduce_daily_sales,Microsoft Excel COM 16.0,0,31,0,0.0,True
+06_increase_selling_price,Microsoft Excel COM 16.0,0,31,0,0.0,True
+07_change_product_unit_cost,Microsoft Excel COM 16.0,0,31,0,0.0,True
+08_change_operating_days,Microsoft Excel COM 16.0,0,31,0,0.0,True
+09_add_additional_product,Microsoft Excel COM 16.0,0,31,0,0.0,True
+10_simulate_zero_sales,Microsoft Excel COM 16.0,0,31,0,0.0,True
+11_simulate_negative_operating_profit,Microsoft Excel COM 16.0,0,31,0,0.0,True

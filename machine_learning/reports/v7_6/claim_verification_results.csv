@@ -1,0 +1,13 @@
+﻿test_id,source_id,expected_class,predicted_class,content_verified,numeric_verified,conclusion_supported,reasons,status
+CLM_01,economic_census_2022,VERIFIED_FACT,VERIFIED_FACT,True,True,True,,PASS
+CLM_02,moc_company_registry,VERIFIED_FACT,VERIFIED_FACT,True,True,True,,PASS
+CLM_03,user_profile,USER_PROVIDED,USER_PROVIDED,True,True,True,,PASS
+CLM_04,deterministic_decimal_engine,SUPPORTED_DERIVATION,SUPPORTED_DERIVATION,True,True,True,,PASS
+CLM_05,catalog_template_simulated,DOCUMENTED_ASSUMPTION,DOCUMENTED_ASSUMPTION,True,True,True,,PASS
+CLM_06,osm_mapped_poi,INSUFFICIENT_EVIDENCE,INSUFFICIENT_EVIDENCE,True,True,True,,PASS
+CLM_07,moc_company_registry,UNSUPPORTED,UNSUPPORTED,False,True,False,overclaim_by_moc_company_registry,PASS
+CLM_08,osm_mapped_poi,UNSUPPORTED,UNSUPPORTED,False,True,False,overclaim_by_osm_mapped_poi,PASS
+CLM_09,economic_census_2022,UNSUPPORTED,UNSUPPORTED,False,False,True,"census_count_mismatch (expected 149888, saw [999999])",PASS
+CLM_10,deterministic_decimal_engine,UNSUPPORTED,UNSUPPORTED,False,True,False,overclaim_by_deterministic_decimal_engine,PASS
+CLM_11,deterministic_decimal_engine,UNSUPPORTED,UNSUPPORTED,False,False,True,formula_value_mismatch (expected 6500000.0),PASS
+CLM_12,user_profile,UNSUPPORTED,UNSUPPORTED,False,False,True,user_capital_mismatch (expected 4000.0),PASS

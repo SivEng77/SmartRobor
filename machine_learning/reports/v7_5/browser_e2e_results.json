@@ -1,0 +1,63 @@
+{
+  "viewports": [
+    {
+      "viewport": "desktop_1440x900",
+      "width": 1440,
+      "height": 900,
+      "default_lang": "km",
+      "max_horizontal_overflow_px": 0,
+      "console_errors": [],
+      "page_errors": [],
+      "passed": true
+    },
+    {
+      "viewport": "desktop_1920x1080",
+      "width": 1920,
+      "height": 1080,
+      "default_lang": "km",
+      "max_horizontal_overflow_px": 0,
+      "console_errors": [],
+      "page_errors": [],
+      "passed": true
+    },
+    {
+      "viewport": "mobile_375x812",
+      "width": 375,
+      "height": 812,
+      "default_lang": "km",
+      "max_horizontal_overflow_px": 0,
+      "console_errors": [],
+      "page_errors": [],
+      "passed": true
+    },
+    {
+      "viewport": "mobile_390x844",
+      "width": 390,
+      "height": 844,
+      "default_lang": "km",
+      "max_horizontal_overflow_px": 0,
+      "console_errors": [],
+      "page_errors": [],
+      "passed": true
+    },
+    {
+      "viewport": "mobile_412x915",
+      "width": 412,
+      "height": 915,
+      "default_lang": "km",
+      "max_horizontal_overflow_px": 0,
+      "console_errors": [],
+      "page_errors": [],
+      "passed": true
+    }
+  ],
+  "workflows": {
+    "compare_rows": 3,
+    "moc_rows": 15,
+    "scenario_rows": 3,
+    "what_if_rendered": true,
+    "risk_rows": 12,
+    "chat_ai_replies": 3,
+    "lang_switched_to": "en"
+  }
+}

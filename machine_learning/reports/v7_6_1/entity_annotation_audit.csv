@@ -1,0 +1,26 @@
+﻿case_id,entity_field,original_message,v760_expected_label,v760_extracted_value,present_in_original_text,audit_classification,corrected_annotation_status,corrected_expected_value,annotation_rule
+CONV_0079,province,ស្វែងរកក្រុមហ៊ុនចុះបញ្ជីក្រសួងពាណិជ្ជកម្មនៅភ្នំពេញ,NOT_ANNOTATED,Phnom Penh,True,CORRECT_EXTRACTION_MISSING_ANNOTATION,PRESENT,Phnom Penh,Verified directly against province mention in raw user message.
+CONV_0080,province,តើមានបញ្ជីក្រុមហ៊ុន MoC ប៉ុន្មាននៅបាត់ដំបង?,NOT_ANNOTATED,Battambang,True,CORRECT_EXTRACTION_MISSING_ANNOTATION,PRESENT,Battambang,Verified directly against province mention in raw user message.
+CONV_0081,province,ស្វែងរកក្រុមហ៊ុនចុះបញ្ជីផ្នែកកាហ្វេនៅសៀមរាប,NOT_ANNOTATED,Siem Reap,True,CORRECT_EXTRACTION_MISSING_ANNOTATION,PRESENT,Siem Reap,Verified directly against province mention in raw user message.
+CONV_0082,province,នៅបាត់ដំបងមានគូប្រកួតហាងកាហ្វេប៉ុន្មាន?,NOT_ANNOTATED,Battambang,True,CORRECT_EXTRACTION_MISSING_ANNOTATION,PRESENT,Battambang,Verified directly against province mention in raw user message.
+CONV_0083,province,ជួយស្វែងរកគូប្រកួតនៅក្បែរភ្នំពេញ,NOT_ANNOTATED,Phnom Penh,True,CORRECT_EXTRACTION_MISSING_ANNOTATION,PRESENT,Phnom Penh,Verified directly against province mention in raw user message.
+CONV_0084,province,មានហាងប៉ុន្មាននៅក្បែរតំបន់សៀមរាប?,NOT_ANNOTATED,Siem Reap,True,CORRECT_EXTRACTION_MISSING_ANNOTATION,PRESENT,Siem Reap,Verified directly against province mention in raw user message.
+CONV_0088,province,វិភាគទីផ្សារនៅខេត្តកំពតតាមជំរឿនសេដ្ឋកិច្ច,NOT_ANNOTATED,Kampot,True,CORRECT_EXTRACTION_MISSING_ANNOTATION,PRESENT,Kampot,Verified directly against province mention in raw user message.
+CONV_0089,province,ស្ថានភាពទីផ្សារនៅខេត្តតាកែវយ៉ាងដូចម្តេច?,NOT_ANNOTATED,Takeo,True,CORRECT_EXTRACTION_MISSING_ANNOTATION,PRESENT,Takeo,Verified directly against province mention in raw user message.
+CONV_0090,province,វិភាគទីតាំងនៅភ្នំពេញក្នុងកាំ 1000m,NOT_ANNOTATED,Phnom Penh,True,CORRECT_EXTRACTION_MISSING_ANNOTATION,PRESENT,Phnom Penh,Verified directly against province mention in raw user message.
+CONV_0105,currency,អត់ទេ ខ្ញុំសរសេរខុស ដើមទុនពិតគឺ ២០០០ ដុល្លារ,NOT_ANNOTATED,USD,True,CORRECT_EXTRACTION_MISSING_ANNOTATION,PRESENT,USD,Verified explicit currency symbol/word in raw user message.
+CONV_0106,province,តាមពិតខ្ញុំនៅខេត្តសៀមរាបទេ,NOT_ANNOTATED,Siem Reap,True,CORRECT_EXTRACTION_MISSING_ANNOTATION,PRESENT,Siem Reap,Verified directly against province mention in raw user message.
+CONV_0107,province,សូមកែប្រែដើមទុនទៅ ៤០០០ ដុល្លារវិញ,NOT_ANNOTATED,Kep,False,INCORRECT_EXTRACTION,ABSENT,,Verified directly against province mention in raw user message.
+CONV_0107,currency,សូមកែប្រែដើមទុនទៅ ៤០០០ ដុល្លារវិញ,NOT_ANNOTATED,USD,True,CORRECT_EXTRACTION_MISSING_ANNOTATION,PRESENT,USD,Verified explicit currency symbol/word in raw user message.
+CONV_0128,province,ខ្ញុំមានផ្ទះផ្ទាល់ខ្លួននៅកំពត,NOT_ANNOTATED,Kampot,True,CORRECT_EXTRACTION_MISSING_ANNOTATION,PRESENT,Kampot,Verified directly against province mention in raw user message.
+CONV_0278,emergency_reserve,Reserve 1000 USD សម្រាប់បន្ទាន់,NOT_ANNOTATED,1000.0,True,CORRECT_EXTRACTION_MISSING_ANNOTATION,PRESENT,1000.0,Verified explicit reserve/emergency keyword + numeric amount in raw user message.
+CONV_0349,emergency_reserve,Reserve $1000 for emergencies,NOT_ANNOTATED,1000.0,True,CORRECT_EXTRACTION_MISSING_ANNOTATION,PRESENT,1000.0,Verified explicit reserve/emergency keyword + numeric amount in raw user message.
+CONV_0400,province,បើនៅសៀមរាបវិញ?,NOT_ANNOTATED,Siem Reap,True,CORRECT_EXTRACTION_MISSING_ANNOTATION,PRESENT,Siem Reap,Verified directly against province mention in raw user message.
+CONV_0401,currency,បើខ្ញុំមានតែ 500 ដុល្លារវិញ?,NOT_ANNOTATED,USD,True,CORRECT_EXTRACTION_MISSING_ANNOTATION,PRESENT,USD,Verified explicit currency symbol/word in raw user message.
+CONV_0410,province,បើនៅកំពតវិញ?,NOT_ANNOTATED,Kampot,True,CORRECT_EXTRACTION_MISSING_ANNOTATION,PRESENT,Kampot,Verified directly against province mention in raw user message.
+CONV_0411,province,បើនៅបាត់ដំបងវិញ?,NOT_ANNOTATED,Battambang,True,CORRECT_EXTRACTION_MISSING_ANNOTATION,PRESENT,Battambang,Verified directly against province mention in raw user message.
+CONV_0412,currency,ចុះបើមានដើមទុន ១០០០ ដុល្លារវិញ?,NOT_ANNOTATED,USD,True,CORRECT_EXTRACTION_MISSING_ANNOTATION,PRESENT,USD,Verified explicit currency symbol/word in raw user message.
+CONV_0417,province,What about Siem Reap?,NOT_ANNOTATED,Siem Reap,True,CORRECT_EXTRACTION_MISSING_ANNOTATION,PRESENT,Siem Reap,Verified directly against province mention in raw user message.
+CONV_0447,province,ខ្ញុំមានដើមទុន 2000 នៅភ្នំពេញ,NOT_ANNOTATED,Phnom Penh,True,CORRECT_EXTRACTION_MISSING_ANNOTATION,PRESENT,Phnom Penh,Verified directly against province mention in raw user message.
+CONV_0448,province,I have 3000 in Battambang,NOT_ANNOTATED,Battambang,True,CORRECT_EXTRACTION_MISSING_ANNOTATION,PRESENT,Battambang,Verified directly against province mention in raw user message.
+CONV_0449,province,ខ្ញុំមានលុយ 10000 នៅកំពត,NOT_ANNOTATED,Kampot,True,CORRECT_EXTRACTION_MISSING_ANNOTATION,PRESENT,Kampot,Verified directly against province mention in raw user message.

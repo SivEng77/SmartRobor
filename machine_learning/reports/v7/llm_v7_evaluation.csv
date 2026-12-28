@@ -1,0 +1,11 @@
+language,section,provider,model,generation_mode,fallback_reason,latency_ms,chars
+en,executive_summary,ollama,qwen3:4b,llm,,19679.0,1035
+en,business_description,ollama,qwen3:4b,llm,,9736.1,1335
+en,problem_solution,ollama,qwen3:4b,llm,,9208.4,1274
+en,marketing_strategy,ollama,qwen3:4b,llm,,9257.6,1138
+en,conclusion,ollama,qwen3:4b,llm,,9287.0,1286
+km,executive_summary,ollama,qwen3:4b,llm,,7175.7,944
+km,business_description,ollama,qwen3:4b,llm,,5199.6,998
+km,problem_solution,ollama,qwen3:4b,llm,,5335.0,653
+km,marketing_strategy,ollama,qwen3:4b,llm,,5172.6,977
+km,conclusion,ollama,qwen3:4b,llm,,5201.9,767
