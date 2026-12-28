@@ -102,6 +102,19 @@ public class BusinessProjectRepositoryImpl implements BusinessProjectRepositoryC
     }
 
     @Override
+    public boolean lockOwnedProjectRowForUpdate(UUID projectId, UUID entrepreneurId) {
+        // The entrepreneur_id predicate filters out non-owned rows before PostgreSQL acquires FOR UPDATE,
+        // so a non-owner can never hold or wait on a lock for another owner's project.
+        List<?> locked = entityManager
+                .createNativeQuery("SELECT id FROM public.business_projects "
+                        + "WHERE id = :projectId AND entrepreneur_id = :entrepreneurId FOR UPDATE")
+                .setParameter("projectId", projectId)
+                .setParameter("entrepreneurId", entrepreneurId)
+                .getResultList();
+        return !locked.isEmpty();
+    }
+
+    @Override
     public boolean hasProtectedDependentRecords(UUID projectId) {
         // Check each approved downstream table only if it exists in the target database so Sprint 1
         // remains compatible with both full 14-table schemas and minimal Sprint 1 schemas.

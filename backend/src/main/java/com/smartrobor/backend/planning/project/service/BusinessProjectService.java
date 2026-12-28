@@ -2,8 +2,6 @@ package com.smartrobor.backend.planning.project.service;
 
 import com.smartrobor.backend.common.exception.BadRequestException;
 import com.smartrobor.backend.common.exception.ConflictException;
-import com.smartrobor.backend.common.exception.ForbiddenException;
-import com.smartrobor.backend.common.exception.ResourceNotFoundException;
 import com.smartrobor.backend.planning.project.dto.BusinessProjectResponse;
 import com.smartrobor.backend.planning.project.dto.CreateProjectRequest;
 import com.smartrobor.backend.planning.project.dto.UpdateProjectRequest;
@@ -97,7 +95,7 @@ public class BusinessProjectService {
 
     @Transactional(readOnly = true)
     public BusinessProjectResponse getMyProject(UUID entrepreneurId, UUID projectId) {
-        BusinessProject project = loadOwnedProject(entrepreneurId, projectId);
+        BusinessProject project = OwnedProjectLoader.loadOwnedProject(projectRepository, entrepreneurId, projectId);
         ProjectCoordinatesProjection coords = projectRepository.findCoordinatesByProjectId(projectId).orElse(null);
         return BusinessProjectResponse.from(
                 project,
@@ -112,7 +110,12 @@ public class BusinessProjectService {
             UUID projectId,
             UpdateProjectRequest request
     ) {
-        BusinessProject project = loadOwnedProject(entrepreneurId, projectId);
+        // Lock the caller-owned project row BEFORE loading the JPA entity so a concurrent PATCH
+        // serializes with selectIdea()/clearSelectedIdea()/other PATCHes and never flushes stale
+        // selected_idea_id or status values over a committed idea selection.
+        BusinessProject project = OwnedProjectLoader.loadOwnedProjectForUpdate(
+                projectRepository, entrepreneurId, projectId
+        );
 
         if (Boolean.TRUE.equals(request.clearLocation())
                 && (request.latitude() != null || request.longitude() != null)) {
@@ -177,10 +180,12 @@ public class BusinessProjectService {
 
     @Transactional
     public void deleteMyProject(UUID entrepreneurId, UUID projectId) {
-        // Lock the project row (SELECT ... FOR UPDATE) before inspecting dependent records so a
-        // concurrent financial_entries/report insert (which takes a PostgreSQL FOR KEY SHARE FK lock)
-        // cannot race between the check and DELETE and be silently wiped by ON DELETE CASCADE.
-        BusinessProject project = loadOwnedProjectForUpdate(entrepreneurId, projectId);
+        // Lock only caller-owned project rows (WHERE id = ? AND entrepreneur_id = ? FOR UPDATE)
+        // before inspecting dependent records so a non-owner fails immediately with 403 without
+        // waiting on the owner's lock, while concurrent child FK inserts still serialize cleanly.
+        BusinessProject project = OwnedProjectLoader.loadOwnedProjectForUpdate(
+                projectRepository, entrepreneurId, projectId
+        );
 
         // Guard against destructive cascade deletion of financial history, reports, scenarios, quotes, or tasks.
         if (projectRepository.hasProtectedDependentRecords(projectId)) {
@@ -196,26 +201,6 @@ public class BusinessProjectService {
         } catch (DataIntegrityViolationException ex) {
             throw new ConflictException("Cannot delete business project because it is referenced by related records");
         }
-    }
-
-    /**
-     * Enforces strict owner-only access on every read and write of a business project.
-     */
-    private BusinessProject loadOwnedProject(UUID entrepreneurId, UUID projectId) {
-        BusinessProject project = projectRepository.findById(projectId)
-                .orElseThrow(() -> new ResourceNotFoundException("Business project not found"));
-
-        if (!project.getEntrepreneurId().equals(entrepreneurId)) {
-            throw new ForbiddenException("You do not have access to this business project");
-        }
-        return project;
-    }
-
-    private BusinessProject loadOwnedProjectForUpdate(UUID entrepreneurId, UUID projectId) {
-        if (!projectRepository.lockProjectRowForUpdate(projectId)) {
-            throw new ResourceNotFoundException("Business project not found");
-        }
-        return loadOwnedProject(entrepreneurId, projectId);
     }
 
     private ProjectStatus resolveInitialStatus(EntryMode entryMode, ProjectStatus requestedStatus) {

@@ -32,7 +32,7 @@ public class BusinessProject {
     @Column(name = "entrepreneur_id", nullable = false, updatable = false)
     private UUID entrepreneurId;
 
-    // Nullable until the owner selects an AI-generated business idea in Sprint 2.
+    // Nullable when skipped by EXISTING businesses or before a NEW owner selects an idea (SP1-05).
     @Column(name = "selected_idea_id", unique = true)
     private UUID selectedIdeaId;
 

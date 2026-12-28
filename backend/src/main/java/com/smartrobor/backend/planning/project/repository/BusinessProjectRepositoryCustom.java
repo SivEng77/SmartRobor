@@ -19,5 +19,8 @@ public interface BusinessProjectRepositoryCustom {
 
     boolean lockProjectRowForUpdate(UUID projectId);
 
+    // Locks the project row only when it belongs to the given entrepreneur; returns false otherwise (no lock taken).
+    boolean lockOwnedProjectRowForUpdate(UUID projectId, UUID entrepreneurId);
+
     boolean hasProtectedDependentRecords(UUID projectId);
 }
