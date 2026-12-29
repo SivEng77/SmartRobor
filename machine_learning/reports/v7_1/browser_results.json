@@ -1,0 +1,360 @@
+{
+  "base_url": "http://127.0.0.1:8170",
+  "viewports_total": 5,
+  "viewports_passed": 5,
+  "total_checks": 40,
+  "total_passed": 40,
+  "all_passed": true,
+  "viewports": [
+    {
+      "viewport": "desktop_1440x900",
+      "width": 1440,
+      "height": 900,
+      "routes_checked": 7,
+      "routes_passed": 7,
+      "preview_toggle_passed": true,
+      "console_errors": [],
+      "page_errors": [],
+      "api_4xx_5xx": [],
+      "passed": true,
+      "details": [
+        {
+          "viewport": "desktop_1440x900",
+          "route": "projects7",
+          "selector_found": true,
+          "horizontal_overflow": false,
+          "summary_panel_ok": true,
+          "passed": true
+        },
+        {
+          "viewport": "desktop_1440x900",
+          "route": "wizard7",
+          "selector_found": true,
+          "horizontal_overflow": false,
+          "summary_panel_ok": true,
+          "passed": true
+        },
+        {
+          "viewport": "desktop_1440x900",
+          "route": "editor7",
+          "selector_found": true,
+          "horizontal_overflow": false,
+          "summary_panel_ok": true,
+          "passed": true
+        },
+        {
+          "viewport": "desktop_1440x900",
+          "route": "canvas7",
+          "selector_found": true,
+          "horizontal_overflow": false,
+          "summary_panel_ok": true,
+          "passed": true
+        },
+        {
+          "viewport": "desktop_1440x900",
+          "route": "swot7",
+          "selector_found": true,
+          "horizontal_overflow": false,
+          "summary_panel_ok": true,
+          "passed": true
+        },
+        {
+          "viewport": "desktop_1440x900",
+          "route": "financial7",
+          "selector_found": true,
+          "horizontal_overflow": false,
+          "summary_panel_ok": true,
+          "passed": true
+        },
+        {
+          "viewport": "desktop_1440x900",
+          "route": "exports7",
+          "selector_found": true,
+          "horizontal_overflow": false,
+          "summary_panel_ok": true,
+          "passed": true
+        }
+      ]
+    },
+    {
+      "viewport": "laptop_1366x768",
+      "width": 1366,
+      "height": 768,
+      "routes_checked": 7,
+      "routes_passed": 7,
+      "preview_toggle_passed": true,
+      "console_errors": [],
+      "page_errors": [],
+      "api_4xx_5xx": [],
+      "passed": true,
+      "details": [
+        {
+          "viewport": "laptop_1366x768",
+          "route": "projects7",
+          "selector_found": true,
+          "horizontal_overflow": false,
+          "summary_panel_ok": true,
+          "passed": true
+        },
+        {
+          "viewport": "laptop_1366x768",
+          "route": "wizard7",
+          "selector_found": true,
+          "horizontal_overflow": false,
+          "summary_panel_ok": true,
+          "passed": true
+        },
+        {
+          "viewport": "laptop_1366x768",
+          "route": "editor7",
+          "selector_found": true,
+          "horizontal_overflow": false,
+          "summary_panel_ok": true,
+          "passed": true
+        },
+        {
+          "viewport": "laptop_1366x768",
+          "route": "canvas7",
+          "selector_found": true,
+          "horizontal_overflow": false,
+          "summary_panel_ok": true,
+          "passed": true
+        },
+        {
+          "viewport": "laptop_1366x768",
+          "route": "swot7",
+          "selector_found": true,
+          "horizontal_overflow": false,
+          "summary_panel_ok": true,
+          "passed": true
+        },
+        {
+          "viewport": "laptop_1366x768",
+          "route": "financial7",
+          "selector_found": true,
+          "horizontal_overflow": false,
+          "summary_panel_ok": true,
+          "passed": true
+        },
+        {
+          "viewport": "laptop_1366x768",
+          "route": "exports7",
+          "selector_found": true,
+          "horizontal_overflow": false,
+          "summary_panel_ok": true,
+          "passed": true
+        }
+      ]
+    },
+    {
+      "viewport": "tablet_768x1024",
+      "width": 768,
+      "height": 1024,
+      "routes_checked": 7,
+      "routes_passed": 7,
+      "preview_toggle_passed": true,
+      "console_errors": [],
+      "page_errors": [],
+      "api_4xx_5xx": [],
+      "passed": true,
+      "details": [
+        {
+          "viewport": "tablet_768x1024",
+          "route": "projects7",
+          "selector_found": true,
+          "horizontal_overflow": false,
+          "summary_panel_ok": true,
+          "passed": true
+        },
+        {
+          "viewport": "tablet_768x1024",
+          "route": "wizard7",
+          "selector_found": true,
+          "horizontal_overflow": false,
+          "summary_panel_ok": true,
+          "passed": true
+        },
+        {
+          "viewport": "tablet_768x1024",
+          "route": "editor7",
+          "selector_found": true,
+          "horizontal_overflow": false,
+          "summary_panel_ok": true,
+          "passed": true
+        },
+        {
+          "viewport": "tablet_768x1024",
+          "route": "canvas7",
+          "selector_found": true,
+          "horizontal_overflow": false,
+          "summary_panel_ok": true,
+          "passed": true
+        },
+        {
+          "viewport": "tablet_768x1024",
+          "route": "swot7",
+          "selector_found": true,
+          "horizontal_overflow": false,
+          "summary_panel_ok": true,
+          "passed": true
+        },
+        {
+          "viewport": "tablet_768x1024",
+          "route": "financial7",
+          "selector_found": true,
+          "horizontal_overflow": false,
+          "summary_panel_ok": true,
+          "passed": true
+        },
+        {
+          "viewport": "tablet_768x1024",
+          "route": "exports7",
+          "selector_found": true,
+          "horizontal_overflow": false,
+          "summary_panel_ok": true,
+          "passed": true
+        }
+      ]
+    },
+    {
+      "viewport": "mobile_390x844",
+      "width": 390,
+      "height": 844,
+      "routes_checked": 7,
+      "routes_passed": 7,
+      "preview_toggle_passed": true,
+      "console_errors": [],
+      "page_errors": [],
+      "api_4xx_5xx": [],
+      "passed": true,
+      "details": [
+        {
+          "viewport": "mobile_390x844",
+          "route": "projects7",
+          "selector_found": true,
+          "horizontal_overflow": false,
+          "summary_panel_ok": true,
+          "passed": true
+        },
+        {
+          "viewport": "mobile_390x844",
+          "route": "wizard7",
+          "selector_found": true,
+          "horizontal_overflow": false,
+          "summary_panel_ok": true,
+          "passed": true
+        },
+        {
+          "viewport": "mobile_390x844",
+          "route": "editor7",
+          "selector_found": true,
+          "horizontal_overflow": false,
+          "summary_panel_ok": true,
+          "passed": true
+        },
+        {
+          "viewport": "mobile_390x844",
+          "route": "canvas7",
+          "selector_found": true,
+          "horizontal_overflow": false,
+          "summary_panel_ok": true,
+          "passed": true
+        },
+        {
+          "viewport": "mobile_390x844",
+          "route": "swot7",
+          "selector_found": true,
+          "horizontal_overflow": false,
+          "summary_panel_ok": true,
+          "passed": true
+        },
+        {
+          "viewport": "mobile_390x844",
+          "route": "financial7",
+          "selector_found": true,
+          "horizontal_overflow": false,
+          "summary_panel_ok": true,
+          "passed": true
+        },
+        {
+          "viewport": "mobile_390x844",
+          "route": "exports7",
+          "selector_found": true,
+          "horizontal_overflow": false,
+          "summary_panel_ok": true,
+          "passed": true
+        }
+      ]
+    },
+    {
+      "viewport": "mobile_360x800",
+      "width": 360,
+      "height": 800,
+      "routes_checked": 7,
+      "routes_passed": 7,
+      "preview_toggle_passed": true,
+      "console_errors": [],
+      "page_errors": [],
+      "api_4xx_5xx": [],
+      "passed": true,
+      "details": [
+        {
+          "viewport": "mobile_360x800",
+          "route": "projects7",
+          "selector_found": true,
+          "horizontal_overflow": false,
+          "summary_panel_ok": true,
+          "passed": true
+        },
+        {
+          "viewport": "mobile_360x800",
+          "route": "wizard7",
+          "selector_found": true,
+          "horizontal_overflow": false,
+          "summary_panel_ok": true,
+          "passed": true
+        },
+        {
+          "viewport": "mobile_360x800",
+          "route": "editor7",
+          "selector_found": true,
+          "horizontal_overflow": false,
+          "summary_panel_ok": true,
+          "passed": true
+        },
+        {
+          "viewport": "mobile_360x800",
+          "route": "canvas7",
+          "selector_found": true,
+          "horizontal_overflow": false,
+          "summary_panel_ok": true,
+          "passed": true
+        },
+        {
+          "viewport": "mobile_360x800",
+          "route": "swot7",
+          "selector_found": true,
+          "horizontal_overflow": false,
+          "summary_panel_ok": true,
+          "passed": true
+        },
+        {
+          "viewport": "mobile_360x800",
+          "route": "financial7",
+          "selector_found": true,
+          "horizontal_overflow": false,
+          "summary_panel_ok": true,
+          "passed": true
+        },
+        {
+          "viewport": "mobile_360x800",
+          "route": "exports7",
+          "selector_found": true,
+          "horizontal_overflow": false,
+          "summary_panel_ok": true,
+          "passed": true
+        }
+      ]
+    }
+  ]
+}

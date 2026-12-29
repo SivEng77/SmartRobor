@@ -1,0 +1,5 @@
+# Laravel client
+
+See SmartRobor.php for PHP 8.2 DTOs and service. Map services.smartrobor.url and token to private environment settings. Reject an empty production token. Use TLS with a private allowlist and rotate credentials together. Put a gateway in front of documentation when authentication is enabled. Laravel owns authentication, projects, history, finance records, saved options, feedback and administration.
+
+Validate project access before requesting screening. Map invalid input to 422, timeouts to 503 and other upstream failures to a generic gateway error. Log the request ID without raw coordinates or finances. Retry only transient read-only analysis calls within a bounded deadline. Persist complete successful snapshots once per client idempotency key. A 200 unavailable response must remain visible.

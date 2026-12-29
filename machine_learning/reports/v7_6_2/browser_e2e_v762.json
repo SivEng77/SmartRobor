@@ -1,0 +1,88 @@
+{
+  "port": 8178,
+  "engine": "7.6.2",
+  "viewports": [
+    {
+      "viewport": "desktop_1440x900",
+      "width": 1440,
+      "height": 900,
+      "scroll_width": 1440,
+      "client_width": 1440,
+      "horizontal_overflow": false,
+      "page_errors": [],
+      "passed": true
+    },
+    {
+      "viewport": "desktop_1920x1080",
+      "width": 1920,
+      "height": 1080,
+      "scroll_width": 1920,
+      "client_width": 1920,
+      "horizontal_overflow": false,
+      "page_errors": [],
+      "passed": true
+    },
+    {
+      "viewport": "mobile_375x812",
+      "width": 375,
+      "height": 812,
+      "scroll_width": 375,
+      "client_width": 375,
+      "horizontal_overflow": false,
+      "page_errors": [],
+      "passed": true
+    },
+    {
+      "viewport": "mobile_390x844",
+      "width": 390,
+      "height": 844,
+      "scroll_width": 390,
+      "client_width": 390,
+      "horizontal_overflow": false,
+      "page_errors": [],
+      "passed": true
+    },
+    {
+      "viewport": "mobile_412x915",
+      "width": 412,
+      "height": 915,
+      "scroll_width": 412,
+      "client_width": 412,
+      "horizontal_overflow": false,
+      "page_errors": [],
+      "passed": true
+    }
+  ],
+  "interactive_ux_checks": {
+    "shift_enter_newline_works": true,
+    "enter_key_sends_message": true,
+    "no_duplicate_api_request": true,
+    "no_duplicate_ai_response": true,
+    "range_reserve_available_displayed": true,
+    "excluded_category_pill_displayed": true,
+    "clickable_business_cards_count": 5,
+    "inline_decimal_financial_box_rendered": true,
+    "expandable_citations_details_rendered": true,
+    "reset_cleared_chat": true,
+    "console_errors": [],
+    "page_errors": []
+  },
+  "export_checks": {
+    "pdf": {
+      "status": 200,
+      "bytes": 466813,
+      "ok": true
+    },
+    "docx": {
+      "status": 200,
+      "bytes": 42098,
+      "ok": true
+    },
+    "xlsx": {
+      "status": 200,
+      "bytes": 34612,
+      "ok": true
+    }
+  },
+  "all_passed": true
+}

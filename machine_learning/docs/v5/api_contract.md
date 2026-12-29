@@ -1,0 +1,10 @@
+# V5 HTTP interface
+See [OpenAPI](openapi.json) for request schemas and [Postman](postman_collection.json) for examples. Base URL http://127.0.0.1:8000/api/v5. The service returns X-Request-ID. Use a bearer token if configured.
+
+POST /chat accepts message, optional language en or km, prior context, use_llm, use_rag, allow_external and an optional structured finance scenario. A response contains answer, intent, context, missing, provider, model, tokens, tools, citations and latency_ms. Data is tool dependent. Send the returned context with the next message for that conversation. POST /chat/stream yields start, JSON string delta events and a final result or error. Generation completes before text is released.
+
+POST /recommend and /explain use a profile and top_n of 3, 5 or 10. /business/compare adds categories_to_compare. /business-report returns 17 section pairs or an HTML or PDF attachment. Finance is a separate scenario with its own inputs. /business/search and /suppliers/search return total and items. /knowledge/search returns items and enabled. /intent/extract returns recognized fields. GET health, models/status, providers, knowledge/status, system/info and evaluation are diagnostic. Admin operations require the review header.
+
+Treat 401 or 403 as access failures, 422 as invalid input, 429 as backoff, and 503 or 504 as dependency failures. Handle an SSE error even after HTTP 200. A successful clarification can contain missing fields and no tool result.
+## V5.1 additions
+The /api/v5 prefix remains stable. Chat accepts auto, en or km and returns primary_intent, secondary_intents and context.recommendation_count. Ranking supports 1–10. PRELIMINARY responses may have both recommendations and missing fields. Ask for those fields to refine the site analysis. A null mapped_in_radius means no site count was calculated. Use mapped_in_province for the province-wide count. See reports/v5_1/after_1440.json for examples. SSE delivers validated chunks and supports local request cancellation.

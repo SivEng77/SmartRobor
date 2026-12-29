@@ -1,0 +1,9 @@
+﻿area,v7_7_0_before,v7_7_1_after
+Researcher Configuration,Bracketed [CONFIGURE] placeholders; no admin editor; REAL mode unblocked,Draft Namchheav / ACLEDA University of Business; protected GET/PUT /admin/config + UI; REAL mode blocked until complete & approved
+Session Recovery,"Backend endpoint only; no frontend resume UI, no expiry, no conflict lock","Full landing Resume panel (ID + RSM token), auto-refresh recovery via sessionStorage, 72h expiry (410), draft_version optimistic lock (409), debounced autosave, Shared-Device Exit"
+Withdrawal Code Access,Withdrawal code only shown at final Step 15 confirmation,"Dedicated Screen 04 Private Receipt immediately after consent (Show/Hide, Copy, .txt Download, Clear), plus confirmation modal & transparent limitation notice"
+Participant Workflow & UI,15 generic steps; single chat bubble box; limited Khmer labels,"Clean white academic 14-screen workflow with live recommendation cards, 5-dim Khmer evaluation, Unable/Report Problem buttons, polite Cambodian Khmer labels"
+Questionnaire Quality,37 questions with several double-barreled items; unversioned responses,"All 37 IDs preserved; single-focused V7.7.1-Q2 wording, explicit NA prompts, questionnaire_version column, 37-row review matrix workbook"
+Researcher Admin Dashboard,Single page with basic KPIs and exports,"7-tab workspace (Overview, Participants, Questionnaire Analysis, AI Quality, Searchable/Codable Feedback, Export Center, Study Settings)"
+Exports (Excel & PDF),13-sheet Excel without AutoFilters/Data Dictionary; single-banner PDF without page numbers,"14-sheet Excel with Data_Dictionary & AutoFilters; A4 PDF with Title Page, collection period, real-data-only charts & page numbers; SPSS measurement levels"
+5-Viewport Browser E2E,Full workflow ran on 1440x900 only; 4 other viewports layout-only,Full 9-stage workflow + refresh/resume + withdrawal + admin + exports executed separately on ALL 5 viewports with screenshots

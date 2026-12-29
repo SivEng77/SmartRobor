@@ -1,0 +1,14 @@
+﻿item,category,status
+"FIN_10 multi-turn regression fixed (100/100 MT, 0 leaks)",AI Quality,COMPLETE
+17-table normalized SQLite database initialized in TEST mode,Storage,COMPLETE
+23 additive /api/v7_7 endpoints mounted; 221 prior paths preserved,Backend API,COMPLETE
+Bilingual (Khmer + English) 15-step /evaluation portal (CSP strict),Frontend UX,COMPLETE
+Protected /evaluation/admin dashboard & 5 export formats (CSV/XLSX/JSON/SPSS/PDF),Admin & Exports,COMPLETE
+Blinded expert evaluation (0-3) + Khmer 9-criterion specialist review,Expert & NLP Review,COMPLETE
+12 Markdown thesis docs + 5 editable Word (.docx) documents generated,Thesis Docs,COMPLETE
+"5-viewport real Chrome Playwright E2E (0px overflow, 0 errors)",QA Verification,COMPLETE
+"Default DB verified REAL participants = 0, REAL submissions = 0",Integrity,COMPLETE
+Supervisor review & university ethics clearance,Human Governance,PENDING_SUPERVISOR_APPROVAL
+Khmer linguistic & academic review of adapted questionnaire,Human Governance,PENDING_LANGUAGE_REVIEW
+Pilot study execution (5-10 participants in PILOT mode),Fieldwork,NOT_STARTED
+Real thesis human evaluation (REAL mode),Fieldwork,NOT_STARTED

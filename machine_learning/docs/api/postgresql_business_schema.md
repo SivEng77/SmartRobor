@@ -1,0 +1,7 @@
+# PostgreSQL and PostGIS migration path
+
+The local schema is scripts/v4_business_directory/business_directory_schema.sql. The proposed PostgreSQL migration in docs/api/postgis_v4.sql defines the deployment core. It has not been run on PostgreSQL. Preserve string registration numbers and source keys exactly. Import raw WGS84 longitude first in ST_MakePoint. Use ST_DWithin on geography for radius queries in metres. Keep census polygons separate from business points. Never turn an administrative centroid into a branch.
+
+Migrate source records before names, activities, mappings and review history. Verify row counts, duplicate keys, branch cardinality, geometry and Unicode behavior before cutover. Use pg_trgm for normalized substring queries and explicit locale tests for Khmer. Refresh derived statistics after transactional imports. Restrict writes to the importer and review roles. For Spring Boot Java 21, use immutable IDs, OffsetDateTime for collection timestamps and DTOs that exclude private ownership references.
+
+Supplier discovery is a read-only shortlist. Require a verified claim and branch before publishing products. Keep claims in a restricted schema, money in integer minor units with ISO currency, minimum quantities positive and quote validity explicit. Compare only commensurate quotes. No transaction workflow is implemented.

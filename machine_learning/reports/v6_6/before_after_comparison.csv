@@ -1,0 +1,526 @@
+profile_id,split,province,budget,reserve,top_n,v65_count,v66_count,v65_top1,v66_top1,top1_changed,v65_top1_score,v66_top1_score,v65_coverage_pct,v66_coverage_pct,v65_pref_hit,v66_pref_hit,v66_discoverable_count,v66_budget_violations,v65_ms,v66_ms
+SYN-V66-0001,development,Banteay Meanchey,1000.0,200.0,3,0,0,,,0,,,,,0.0,0.0,1,0,4.317,0.795
+SYN-V66-0002,development,Battambang,1000.0,1000.0,5,0,0,,,0,,,,,0.0,0.0,4,0,4.608,0.22
+SYN-V66-0003,development,Kampong Cham,10000.0,1000.0,2,0,0,,,0,,,,,0.0,0.0,4,0,2.978,0.205
+SYN-V66-0004,development,Kampong Chhnang,5000.0,500.0,3,3,3,fast_food,fast_food,0,16.62,62.69,50.0,88.0,0.0,0.0,1,0,2.799,1.392
+SYN-V66-0005,development,Kampong Speu,10000.0,2000.0,3,0,0,,,0,,,,,,,5,0,4.951,0.192
+SYN-V66-0006,development,Kampong Thom,60000.0,18000.0,3,3,3,clothes,clothes,0,97.47,89.44,50.0,94.0,1.0,1.0,0,0,3.362,1.988
+SYN-V66-0007,development,Kampot,0.0,0.0,10,0,0,,,0,,,,,0.0,0.0,4,0,3.555,0.192
+SYN-V66-0008,development,Kandal,5000.0,1000.0,1,1,1,cafe,cafe,0,46.0,72.7,35.0,80.0,,,0,0,7.036,1.201
+SYN-V66-0009,development,Kep,2500.0,1250.0,1,0,0,,,0,,,,,0.0,0.0,5,0,2.414,0.712
+SYN-V66-0010,development,Koh Kong,10000.0,5000.0,1,1,1,fast_food,clothes,1,27.09,79.81,35.0,82.0,0.0,0.0,1,0,3.225,1.168
+SYN-V66-0011,development,Kratie,7500.0,750.0,5,5,5,clothes,fast_food,1,54.24,82.9,50.0,94.0,1.0,1.0,0,0,2.881,1.413
+SYN-V66-0012,development,Mondul Kiri,2500.0,750.0,2,0,0,,,0,,,,,0.0,0.0,0,0,2.538,0.876
+SYN-V66-0013,development,Oddar Meanchey,1000.0,500.0,3,0,0,,,0,,,,,0.0,0.0,5,0,2.217,0.576
+SYN-V66-0014,development,Pailin,7500.0,1500.0,1,0,0,,,0,,,,,0.0,0.0,1,0,1.216,0.202
+SYN-V66-0015,development,Phnom Penh,25000.0,25000.0,2,0,0,,,0,,,,,0.0,0.0,5,0,46.808,0.759
+SYN-V66-0016,development,Preah Sihanouk,25000.0,7500.0,5,5,4,restaurant,clothes,1,53.09,65.41,50.0,86.0,1.0,0.0,5,0,8.21,1.39
+SYN-V66-0017,development,Preah Vihear,25000.0,5000.0,3,0,3,,restaurant,1,,79.31,,86.0,0.0,1.0,4,0,2.011,1.678
+SYN-V66-0018,development,Prey Veng,7500.0,3750.0,10,1,1,fast_food,fast_food,0,5.55,66.35,50.0,94.0,0.0,0.0,5,0,2.602,0.837
+SYN-V66-0019,development,Pursat,25000.0,12500.0,1,1,1,fast_food,clothes,1,61.58,79.11,50.0,94.0,0.0,1.0,0,0,2.66,1.557
+SYN-V66-0020,development,Ratanak Kiri,5000.0,5000.0,1,0,0,,,0,,,,,0.0,0.0,0,0,3.173,0.782
+SYN-V66-0021,development,Siem Reap,1000.0,0.0,10,0,0,,,0,,,,,0.0,0.0,0,0,9.412,0.632
+SYN-V66-0022,development,Stung Treng,0.0,0.0,10,0,0,,,0,,,,,0.0,0.0,5,0,3.594,0.704
+SYN-V66-0023,development,Svay Rieng,2500.0,250.0,10,0,0,,,0,,,,,0.0,0.0,0,0,4.293,0.841
+SYN-V66-0024,development,Takeo,7500.0,7500.0,2,0,0,,,0,,,,,0.0,0.0,5,0,3.877,0.833
+SYN-V66-0025,development,Tboung Khmum,7500.0,2250.0,10,4,4,cafe,cafe,0,41.2,68.57,50.0,78.0,0.0,0.0,1,0,3.396,1.7
+SYN-V66-0026,development,Banteay Meanchey,5000.0,5000.0,10,0,0,,,0,,,,,0.0,0.0,4,0,0.062,0.073
+SYN-V66-0027,development,Battambang,10000.0,1000.0,2,2,2,clothes,clothes,0,55.51,78.08,50.0,86.0,1.0,1.0,0,0,0.852,1.789
+SYN-V66-0028,development,Kampong Cham,15000.0,7500.0,5,0,0,,,0,,,,,0.0,0.0,4,0,0.073,0.177
+SYN-V66-0029,development,Kampong Chhnang,1000.0,1000.0,5,0,0,,,0,,,,,,,5,0,0.615,0.87
+SYN-V66-0030,development,Kampong Speu,60000.0,6000.0,5,5,5,car_repair,clothes,1,64.85,70.58,50.0,88.0,0.0,0.0,1,0,0.994,2.031
+SYN-V66-0031,development,Kampong Thom,15000.0,1500.0,5,0,0,,,0,,,,,,,4,0,0.047,0.19
+SYN-V66-0032,development,Kampot,60000.0,30000.0,5,5,5,convenience,convenience,0,64.28,73.21,50.0,94.0,1.0,1.0,0,0,1.248,1.128
+SYN-V66-0033,development,Kandal,5000.0,500.0,3,3,3,clothes,clothes,0,46.36,76.5,50.0,94.0,1.0,1.0,5,0,0.751,1.137
+SYN-V66-0034,development,Kep,5000.0,5000.0,2,0,0,,,0,,,,,0.0,0.0,0,0,0.59,0.713
+SYN-V66-0035,development,Koh Kong,60000.0,60000.0,10,0,0,,,0,,,,,0.0,0.0,0,0,0.58,0.703
+SYN-V66-0036,development,Kratie,10000.0,10000.0,10,0,0,,,0,,,,,0.0,0.0,1,0,0.819,0.763
+SYN-V66-0037,development,Mondul Kiri,15000.0,3000.0,1,0,0,,,0,,,,,0.0,0.0,1,0,0.053,0.173
+SYN-V66-0038,development,Oddar Meanchey,60000.0,60000.0,5,0,0,,,0,,,,,,,0,0,0.743,0.787
+SYN-V66-0039,development,Pailin,1000.0,200.0,5,0,0,,,0,,,,,0.0,0.0,5,0,0.044,0.154
+SYN-V66-0040,development,Phnom Penh,1000.0,0.0,5,0,0,,,0,,,,,0.0,0.0,4,0,0.04,0.872
+SYN-V66-0041,development,Preah Sihanouk,60000.0,6000.0,2,0,0,,,0,,,,,0.0,0.0,1,0,0.049,0.167
+SYN-V66-0042,development,Preah Vihear,25000.0,0.0,1,1,1,convenience,convenience,0,61.94,76.55,50.0,86.0,1.0,1.0,0,0,0.789,1.504
+SYN-V66-0043,development,Prey Veng,3500.0,3500.0,2,0,0,,,0,,,,,0.0,0.0,5,0,0.858,0.746
+SYN-V66-0044,development,Pursat,7500.0,7500.0,5,0,0,,,0,,,,,0.0,0.0,1,0,0.059,0.718
+SYN-V66-0045,development,Ratanak Kiri,2500.0,500.0,1,0,0,,,0,,,,,0.0,0.0,0,0,0.747,0.969
+SYN-V66-0046,development,Siem Reap,1000.0,0.0,3,0,0,,,0,,,,,0.0,0.0,5,0,0.593,0.935
+SYN-V66-0047,development,Stung Treng,7500.0,7500.0,5,0,0,,,0,,,,,0.0,0.0,0,0,0.674,0.964
+SYN-V66-0048,development,Svay Rieng,5000.0,1000.0,3,3,3,fast_food,fast_food,0,62.43,83.44,35.0,80.0,,,0,0,0.814,1.243
+SYN-V66-0049,development,Takeo,1000.0,1000.0,3,0,0,,,0,,,,,0.0,0.0,0,0,0.888,1.033
+SYN-V66-0050,development,Tboung Khmum,7500.0,3750.0,1,1,1,fast_food,cafe,1,11.95,69.08,50.0,94.0,0.0,0.0,5,0,0.89,1.237
+SYN-V66-0051,development,Banteay Meanchey,3500.0,0.0,3,2,2,clothes,clothes,0,32.74,73.23,50.0,78.0,0.0,0.0,0,0,1.176,1.515
+SYN-V66-0052,development,Battambang,7500.0,1500.0,1,1,1,clothes,clothes,0,48.27,79.34,50.0,94.0,0.0,0.0,1,0,1.202,1.596
+SYN-V66-0053,development,Kampong Cham,3500.0,1750.0,3,0,0,,,0,,,,,0.0,0.0,0,0,0.708,0.893
+SYN-V66-0054,development,Kampong Chhnang,7500.0,750.0,1,1,1,fast_food,fast_food,0,50.86,72.19,50.0,88.0,0.0,0.0,1,0,0.872,1.212
+SYN-V66-0055,development,Kampong Speu,7500.0,7500.0,3,0,0,,,0,,,,,0.0,0.0,0,0,0.611,0.777
+SYN-V66-0056,development,Kampong Thom,1000.0,0.0,3,0,0,,,0,,,,,0.0,0.0,4,0,0.096,0.827
+SYN-V66-0057,development,Kampot,5000.0,1000.0,1,0,1,,clothes,1,,73.8,,94.0,0.0,0.0,1,0,0.05,1.258
+SYN-V66-0058,development,Kandal,15000.0,7500.0,1,1,1,restaurant,cafe,1,30.53,79.71,50.0,86.0,1.0,0.0,5,0,1.004,1.664
+SYN-V66-0059,development,Kep,10000.0,3000.0,3,0,3,,fast_food,1,,84.77,,86.0,0.0,1.0,4,0,0.16,1.557
+SYN-V66-0060,development,Koh Kong,3500.0,3500.0,3,0,0,,,0,,,,,0.0,0.0,4,0,0.047,0.615
+SYN-V66-0061,development,Kratie,60000.0,18000.0,3,0,3,,bar,1,,85.59,,80.0,,,5,0,0.042,1.57
+SYN-V66-0062,development,Mondul Kiri,15000.0,0.0,3,3,3,fast_food,clothes,1,61.39,73.63,50.0,86.0,1.0,1.0,0,0,1.009,1.659
+SYN-V66-0063,development,Oddar Meanchey,5000.0,2500.0,2,0,0,,,0,,,,,0.0,0.0,0,0,0.585,0.727
+SYN-V66-0064,development,Pailin,3500.0,3500.0,5,0,0,,,0,,,,,0.0,0.0,1,0,0.055,0.173
+SYN-V66-0065,development,Phnom Penh,10000.0,5000.0,2,0,0,,,0,,,,,0.0,0.0,4,0,0.038,0.171
+SYN-V66-0066,development,Preah Sihanouk,15000.0,1500.0,2,0,0,,,0,,,,,0.0,0.0,1,0,0.048,0.171
+SYN-V66-0067,development,Preah Vihear,15000.0,1500.0,1,0,1,,clothes,1,,88.05,,94.0,0.0,1.0,4,0,0.039,1.136
+SYN-V66-0068,development,Prey Veng,5000.0,0.0,10,3,3,cafe,cafe,0,39.76,72.47,50.0,78.0,1.0,1.0,0,0,0.923,1.377
+SYN-V66-0069,development,Pursat,10000.0,10000.0,1,0,0,,,0,,,,,0.0,0.0,1,0,0.612,0.733
+SYN-V66-0070,development,Ratanak Kiri,7500.0,3750.0,1,1,1,fast_food,fast_food,0,35.55,69.57,50.0,86.0,1.0,1.0,0,0,0.622,0.811
+SYN-V66-0071,development,Siem Reap,5000.0,500.0,2,2,1,clothes,clothes,0,41.02,75.94,50.0,86.0,0.0,0.0,0,0,0.721,0.789
+SYN-V66-0072,development,Stung Treng,10000.0,10000.0,1,0,0,,,0,,,,,0.0,0.0,4,0,0.04,0.7
+SYN-V66-0073,development,Svay Rieng,15000.0,4500.0,10,7,7,fast_food,fast_food,0,57.7,78.92,50.0,88.0,1.0,1.0,0,0,0.887,1.525
+SYN-V66-0074,development,Takeo,15000.0,7500.0,10,5,5,car_repair,fast_food,1,47.05,73.35,35.0,72.0,,,0,0,0.733,1.195
+SYN-V66-0075,development,Tboung Khmum,3500.0,1750.0,2,0,0,,,0,,,,,0.0,0.0,0,0,0.64,0.753
+SYN-V66-0076,development,Banteay Meanchey,60000.0,0.0,1,1,1,pharmacy,pharmacy,0,90.39,79.11,35.0,80.0,,,0,0,0.925,2.084
+SYN-V66-0077,development,Battambang,7500.0,7500.0,10,0,0,,,0,,,,,0.0,0.0,5,0,0.045,0.248
+SYN-V66-0078,development,Kampong Cham,10000.0,3000.0,10,0,0,,,0,,,,,0.0,0.0,4,0,0.051,0.064
+SYN-V66-0079,development,Kampong Chhnang,60000.0,18000.0,10,0,0,,,0,,,,,0.0,0.0,4,0,0.038,0.179
+SYN-V66-0080,development,Kampong Speu,7500.0,750.0,3,0,3,,cafe,1,,78.42,,94.0,0.0,1.0,4,0,0.039,1.355
+SYN-V66-0081,development,Kampong Thom,1000.0,0.0,3,0,0,,,0,,,,,0.0,0.0,5,0,0.604,0.71
+SYN-V66-0082,development,Kampot,2500.0,1250.0,3,0,0,,,0,,,,,0.0,0.0,4,0,0.042,0.179
+SYN-V66-0083,development,Kandal,2500.0,750.0,3,0,0,,,0,,,,,0.0,0.0,1,0,0.043,0.166
+SYN-V66-0084,development,Kep,25000.0,25000.0,3,0,0,,,0,,,,,0.0,0.0,0,0,0.596,0.595
+SYN-V66-0085,development,Koh Kong,5000.0,500.0,5,0,3,,fast_food,1,,75.13,,78.0,0.0,0.0,4,0,0.042,1.291
+SYN-V66-0086,development,Kratie,25000.0,2500.0,3,3,3,fast_food,convenience,1,65.32,79.66,50.0,80.0,1.0,1.0,0,0,0.785,1.456
+SYN-V66-0087,development,Mondul Kiri,2500.0,500.0,1,0,0,,,0,,,,,0.0,0.0,0,0,0.726,0.596
+SYN-V66-0088,development,Oddar Meanchey,1000.0,500.0,2,0,0,,,0,,,,,0.0,0.0,5,0,0.052,0.163
+SYN-V66-0089,development,Pailin,60000.0,12000.0,1,1,1,restaurant,restaurant,0,63.83,85.18,50.0,86.0,1.0,1.0,5,0,0.845,1.954
+SYN-V66-0090,development,Phnom Penh,60000.0,12000.0,3,0,3,,clothes,1,,80.12,,94.0,0.0,0.0,1,0,0.049,2.252
+SYN-V66-0091,development,Preah Sihanouk,0.0,0.0,10,0,0,,,0,,,,,0.0,0.0,4,0,0.048,0.206
+SYN-V66-0092,development,Preah Vihear,1000.0,200.0,5,0,0,,,0,,,,,0.0,0.0,4,0,0.04,0.061
+SYN-V66-0093,development,Prey Veng,10000.0,2000.0,3,3,3,clothes,clothes,0,53.7,75.38,50.0,94.0,1.0,0.0,0,0,0.84,1.015
+SYN-V66-0094,development,Pursat,10000.0,3000.0,3,0,0,,,0,,,,,0.0,0.0,4,0,0.047,0.279
+SYN-V66-0095,development,Ratanak Kiri,3500.0,0.0,5,0,0,,,0,,,,,0.0,0.0,4,0,0.04,0.062
+SYN-V66-0096,development,Siem Reap,60000.0,60000.0,3,0,0,,,0,,,,,0.0,0.0,0,0,0.729,0.894
+SYN-V66-0097,development,Stung Treng,25000.0,2500.0,10,9,9,fast_food,fast_food,0,65.32,87.76,50.0,94.0,1.0,1.0,5,0,0.876,1.834
+SYN-V66-0098,development,Svay Rieng,60000.0,60000.0,10,0,0,,,0,,,,,0.0,0.0,0,0,0.683,0.611
+SYN-V66-0099,development,Takeo,10000.0,3000.0,1,1,1,fast_food,fast_food,0,51.54,72.03,50.0,94.0,0.0,0.0,1,0,0.817,1.458
+SYN-V66-0100,development,Tboung Khmum,15000.0,7500.0,5,0,0,,,0,,,,,0.0,0.0,4,0,0.043,0.062
+SYN-V66-0101,development,Banteay Meanchey,15000.0,15000.0,2,0,0,,,0,,,,,0.0,0.0,1,0,0.64,0.786
+SYN-V66-0102,development,Battambang,1000.0,300.0,3,0,0,,,0,,,,,0.0,0.0,0,0,0.607,0.627
+SYN-V66-0103,development,Kampong Cham,0.0,0.0,5,0,0,,,0,,,,,0.0,0.0,6,0,0.049,0.255
+SYN-V66-0104,development,Kampong Chhnang,7500.0,750.0,5,0,0,,,0,,,,,0.0,0.0,4,0,0.075,0.064
+SYN-V66-0105,development,Kampong Speu,5000.0,0.0,5,3,3,clothes,clothes,0,43.92,72.8,50.0,94.0,1.0,1.0,0,0,0.712,1.075
+SYN-V66-0106,development,Kampong Thom,2500.0,500.0,3,0,0,,,0,,,,,0.0,0.0,0,0,0.609,0.876
+SYN-V66-0107,development,Kampot,1000.0,1000.0,1,0,0,,,0,,,,,0.0,0.0,1,0,0.679,0.819
+SYN-V66-0108,development,Kandal,60000.0,6000.0,1,1,1,fast_food,fast_food,0,67.61,84.66,50.0,94.0,1.0,1.0,0,0,0.868,1.913
+SYN-V66-0109,development,Kep,1000.0,500.0,10,0,0,,,0,,,,,0.0,0.0,4,0,0.044,0.059
+SYN-V66-0110,development,Koh Kong,3500.0,3500.0,5,0,0,,,0,,,,,0.0,0.0,0,0,0.651,0.739
+SYN-V66-0111,development,Kratie,2500.0,1250.0,2,0,0,,,0,,,,,0.0,0.0,5,0,0.702,0.955
+SYN-V66-0112,development,Mondul Kiri,1000.0,1000.0,2,0,0,,,0,,,,,0.0,0.0,4,0,0.045,0.818
+SYN-V66-0113,development,Oddar Meanchey,60000.0,0.0,3,0,0,,,0,,,,,0.0,0.0,4,0,0.045,0.174
+SYN-V66-0114,development,Pailin,25000.0,25000.0,5,0,0,,,0,,,,,0.0,0.0,5,0,0.672,0.88
+SYN-V66-0115,development,Phnom Penh,15000.0,7500.0,10,0,0,,,0,,,,,0.0,0.0,4,0,0.043,0.18
+SYN-V66-0116,development,Preah Sihanouk,15000.0,15000.0,3,0,0,,,0,,,,,0.0,0.0,4,0,0.042,0.583
+SYN-V66-0117,development,Preah Vihear,15000.0,3000.0,1,1,1,cafe,cafe,0,57.4,89.22,50.0,86.0,1.0,1.0,5,0,0.92,1.715
+SYN-V66-0118,development,Prey Veng,1000.0,100.0,1,0,0,,,0,,,,,0.0,0.0,4,0,0.056,0.927
+SYN-V66-0119,development,Pursat,25000.0,0.0,5,5,5,fast_food,fast_food,0,64.83,84.71,50.0,94.0,1.0,1.0,5,0,0.855,1.717
+SYN-V66-0120,development,Ratanak Kiri,10000.0,10000.0,10,0,0,,,0,,,,,0.0,0.0,0,0,0.597,0.738
+SYN-V66-0121,development,Siem Reap,60000.0,30000.0,5,0,5,,car_repair,1,,74.83,,86.0,0.0,1.0,4,0,0.045,1.883
+SYN-V66-0122,development,Stung Treng,3500.0,1750.0,5,0,0,,,0,,,,,0.0,0.0,0,0,0.619,0.609
+SYN-V66-0123,development,Svay Rieng,7500.0,2250.0,10,0,2,,clothes,1,,71.52,,86.0,0.0,1.0,4,0,0.045,0.803
+SYN-V66-0124,development,Takeo,15000.0,4500.0,10,7,7,fast_food,fast_food,0,39.56,81.92,35.0,80.0,,,5,0,0.759,1.468
+SYN-V66-0125,development,Tboung Khmum,0.0,0.0,10,0,0,,,0,,,,,,,0,0,0.609,0.72
+SYN-V66-0126,development,Banteay Meanchey,2500.0,0.0,10,0,0,,,0,,,,,,,4,0,0.038,0.304
+SYN-V66-0127,development,Battambang,7500.0,3750.0,10,0,0,,,0,,,,,0.0,0.0,1,0,0.095,0.299
+SYN-V66-0128,development,Kampong Cham,5000.0,500.0,2,2,2,fast_food,fast_food,0,11.29,75.46,50.0,94.0,0.0,0.0,5,0,0.701,1.125
+SYN-V66-0129,development,Kampong Chhnang,10000.0,3000.0,5,5,5,cafe,cafe,0,52.69,88.52,50.0,94.0,1.0,1.0,5,0,0.751,1.202
+SYN-V66-0130,development,Kampong Speu,25000.0,25000.0,5,0,0,,,0,,,,,0.0,0.0,4,0,0.046,0.167
+SYN-V66-0131,development,Kampong Thom,60000.0,18000.0,1,0,1,,car_repair,1,,79.11,,82.0,0.0,1.0,4,0,0.041,1.452
+SYN-V66-0132,development,Kampot,25000.0,5000.0,5,0,5,,car_repair,1,,81.88,,86.0,0.0,1.0,4,0,0.056,1.544
+SYN-V66-0133,development,Kandal,3500.0,700.0,5,0,2,,clothes,1,,66.59,,88.0,0.0,0.0,5,0,0.042,0.991
+SYN-V66-0134,development,Kep,7500.0,2250.0,10,0,3,,cafe,1,,79.18,,88.0,0.0,0.0,5,0,0.044,1.02
+SYN-V66-0135,development,Koh Kong,2500.0,1250.0,2,0,0,,,0,,,,,,,5,0,0.045,0.59
+SYN-V66-0136,development,Kratie,10000.0,3000.0,10,5,5,cafe,cafe,0,78.4,87.11,50.0,86.0,1.0,1.0,0,0,0.778,1.249
+SYN-V66-0137,development,Mondul Kiri,25000.0,2500.0,5,5,5,convenience,cafe,1,62.37,76.68,50.0,88.0,1.0,1.0,5,0,0.791,1.827
+SYN-V66-0138,development,Oddar Meanchey,3500.0,350.0,3,0,0,,,0,,,,,0.0,0.0,0,0,0.667,0.599
+SYN-V66-0139,development,Pailin,15000.0,7500.0,2,2,2,cafe,cafe,0,53.84,87.41,50.0,94.0,1.0,1.0,5,0,0.798,1.456
+SYN-V66-0140,development,Phnom Penh,60000.0,12000.0,10,10,8,convenience,convenience,0,94.89,83.52,35.0,82.0,1.0,1.0,0,0,0.905,1.394
+SYN-V66-0141,development,Preah Sihanouk,2500.0,0.0,3,0,0,,,0,,,,,0.0,0.0,4,0,0.047,0.751
+SYN-V66-0142,development,Preah Vihear,15000.0,1500.0,3,3,3,car_repair,cafe,1,70.58,76.77,35.0,72.0,,,0,0,0.852,1.524
+SYN-V66-0143,development,Prey Veng,25000.0,25000.0,1,0,0,,,0,,,,,0.0,0.0,4,0,0.046,0.171
+SYN-V66-0144,development,Pursat,15000.0,15000.0,3,0,0,,,0,,,,,0.0,0.0,4,0,0.04,0.272
+SYN-V66-0145,development,Ratanak Kiri,25000.0,12500.0,1,1,1,car_repair,car_repair,0,50.64,71.12,50.0,94.0,1.0,1.0,5,0,0.858,0.974
+SYN-V66-0146,development,Siem Reap,2500.0,1250.0,1,0,0,,,0,,,,,0.0,0.0,4,0,0.046,0.676
+SYN-V66-0147,development,Stung Treng,25000.0,7500.0,3,3,3,cafe,cafe,0,61.36,76.96,50.0,94.0,1.0,1.0,0,0,0.786,1.498
+SYN-V66-0148,development,Svay Rieng,7500.0,1500.0,5,3,3,cafe,cafe,0,44.8,86.17,50.0,86.0,1.0,1.0,5,0,0.709,1.147
+SYN-V66-0149,development,Takeo,60000.0,0.0,2,0,2,,clothes,1,,80.93,,94.0,0.0,0.0,1,0,0.052,2.144
+SYN-V66-0150,development,Tboung Khmum,10000.0,2000.0,5,0,3,,clothes,1,,64.14,,94.0,0.0,0.0,1,0,0.108,0.898
+SYN-V66-0151,development,Banteay Meanchey,1000.0,500.0,1,0,0,,,0,,,,,0.0,0.0,0,0,0.611,0.727
+SYN-V66-0152,development,Battambang,15000.0,4500.0,10,8,8,clothes,cafe,1,59.87,86.44,50.0,86.0,1.0,1.0,0,0,0.795,1.621
+SYN-V66-0153,development,Kampong Cham,15000.0,7500.0,2,0,0,,,0,,,,,0.0,0.0,4,0,0.046,0.177
+SYN-V66-0154,development,Kampong Chhnang,60000.0,60000.0,3,0,0,,,0,,,,,0.0,0.0,4,0,0.041,0.058
+SYN-V66-0155,development,Kampong Speu,7500.0,7500.0,1,0,0,,,0,,,,,0.0,0.0,4,0,0.038,0.185
+SYN-V66-0156,development,Kampong Thom,1000.0,0.0,5,0,0,,,0,,,,,0.0,0.0,4,0,0.04,0.163
+SYN-V66-0157,development,Kampot,10000.0,5000.0,5,0,0,,,0,,,,,0.0,0.0,1,0,0.048,0.168
+SYN-V66-0158,development,Kandal,0.0,0.0,5,0,0,,,0,,,,,0.0,0.0,4,0,0.04,0.787
+SYN-V66-0159,development,Kep,25000.0,5000.0,3,3,3,fast_food,clothes,1,47.91,80.73,35.0,82.0,0.0,0.0,1,0,0.851,1.497
+SYN-V66-0160,development,Koh Kong,0.0,0.0,1,0,0,,,0,,,,,,,0,0,0.655,0.59
+SYN-V66-0161,development,Kratie,0.0,0.0,1,0,0,,,0,,,,,0.0,0.0,4,0,0.041,0.163
+SYN-V66-0162,development,Mondul Kiri,10000.0,3000.0,10,0,6,,cafe,1,,75.72,,94.0,0.0,0.0,5,0,0.047,1.495
+SYN-V66-0163,development,Oddar Meanchey,3500.0,700.0,2,2,2,fast_food,fast_food,0,2.43,56.43,50.0,80.0,0.0,0.0,1,0,0.679,0.996
+SYN-V66-0164,development,Pailin,10000.0,2000.0,1,1,1,fast_food,cafe,1,26.85,77.14,50.0,94.0,0.0,0.0,5,0,0.815,1.405
+SYN-V66-0165,development,Phnom Penh,2500.0,2500.0,1,0,0,,,0,,,,,0.0,0.0,4,0,0.045,0.791
+SYN-V66-0166,development,Preah Sihanouk,3500.0,1050.0,2,0,0,,,0,,,,,0.0,0.0,5,0,0.044,0.251
+SYN-V66-0167,development,Preah Vihear,60000.0,18000.0,10,10,10,car_repair,car_repair,0,93.38,78.33,50.0,86.0,1.0,1.0,0,0,0.829,1.626
+SYN-V66-0168,development,Prey Veng,3500.0,350.0,2,2,2,fast_food,fast_food,0,9.43,70.22,35.0,74.0,,,0,0,0.795,1.003
+SYN-V66-0169,development,Pursat,60000.0,0.0,1,0,1,,pharmacy,1,,65.82,,86.0,0.0,0.0,1,0,0.054,1.89
+SYN-V66-0170,development,Ratanak Kiri,0.0,0.0,5,0,0,,,0,,,,,0.0,0.0,0,0,0.612,0.858
+SYN-V66-0171,development,Siem Reap,25000.0,5000.0,3,0,3,,clothes,1,,60.13,,80.0,0.0,0.0,4,0,0.046,1.06
+SYN-V66-0172,development,Stung Treng,15000.0,15000.0,10,0,0,,,0,,,,,0.0,0.0,0,0,0.702,0.727
+SYN-V66-0173,development,Svay Rieng,60000.0,18000.0,2,0,0,,,0,,,,,0.0,0.0,4,0,0.045,0.186
+SYN-V66-0174,development,Takeo,5000.0,0.0,3,0,3,,clothes,1,,75.45,,88.0,0.0,1.0,5,0,0.042,1.12
+SYN-V66-0175,development,Tboung Khmum,1000.0,500.0,3,0,0,,,0,,,,,0.0,0.0,5,0,0.043,0.811
+SYN-V66-0176,development,Banteay Meanchey,2500.0,1250.0,3,0,0,,,0,,,,,0.0,0.0,0,0,0.631,0.473
+SYN-V66-0177,development,Battambang,3500.0,3500.0,1,0,0,,,0,,,,,0.0,0.0,5,0,0.574,0.853
+SYN-V66-0178,development,Kampong Cham,2500.0,500.0,2,0,0,,,0,,,,,0.0,0.0,4,0,0.042,0.732
+SYN-V66-0179,development,Kampong Chhnang,3500.0,3500.0,5,0,0,,,0,,,,,0.0,0.0,0,0,0.721,0.721
+SYN-V66-0180,development,Kampong Speu,2500.0,1250.0,10,0,0,,,0,,,,,0.0,0.0,5,0,0.04,0.239
+SYN-V66-0181,development,Kampong Thom,15000.0,15000.0,10,0,0,,,0,,,,,0.0,0.0,0,0,0.648,0.872
+SYN-V66-0182,development,Kampot,60000.0,0.0,1,0,0,,,0,,,,,0.0,0.0,1,0,0.049,0.176
+SYN-V66-0183,development,Kandal,7500.0,0.0,1,1,1,fast_food,fast_food,0,55.97,81.79,50.0,94.0,0.0,0.0,0,0,0.814,1.371
+SYN-V66-0184,development,Kep,2500.0,500.0,1,0,0,,,0,,,,,0.0,0.0,0,0,0.599,0.623
+SYN-V66-0185,development,Koh Kong,0.0,0.0,3,0,0,,,0,,,,,0.0,0.0,5,0,0.04,0.574
+SYN-V66-0186,development,Kratie,2500.0,250.0,3,0,0,,,0,,,,,0.0,0.0,5,0,0.593,0.697
+SYN-V66-0187,development,Mondul Kiri,0.0,0.0,2,0,0,,,0,,,,,0.0,0.0,0,0,0.679,0.601
+SYN-V66-0188,development,Oddar Meanchey,1000.0,1000.0,1,0,0,,,0,,,,,0.0,0.0,0,0,0.574,0.827
+SYN-V66-0189,development,Pailin,2500.0,750.0,2,0,0,,,0,,,,,,,4,0,0.042,0.17
+SYN-V66-0190,development,Phnom Penh,25000.0,25000.0,1,0,0,,,0,,,,,0.0,0.0,5,0,0.605,0.72
+SYN-V66-0191,development,Preah Sihanouk,25000.0,25000.0,5,0,0,,,0,,,,,0.0,0.0,1,0,0.636,0.846
+SYN-V66-0192,development,Preah Vihear,3500.0,700.0,5,2,2,fast_food,clothes,1,2.43,67.3,50.0,94.0,0.0,0.0,1,0,0.709,0.988
+SYN-V66-0193,development,Prey Veng,25000.0,7500.0,3,0,3,,car_repair,1,,70.28,,94.0,0.0,1.0,4,0,0.045,1.396
+SYN-V66-0194,development,Pursat,3500.0,3500.0,3,0,0,,,0,,,,,0.0,0.0,4,0,0.046,0.17
+SYN-V66-0195,development,Ratanak Kiri,60000.0,6000.0,5,5,5,pharmacy,pharmacy,0,89.32,77.3,35.0,72.0,,,0,0,0.918,1.873
+SYN-V66-0196,development,Siem Reap,5000.0,2500.0,3,0,0,,,0,,,,,0.0,0.0,5,0,0.043,0.719
+SYN-V66-0197,development,Stung Treng,25000.0,2500.0,2,2,2,cafe,cafe,0,63.28,79.24,50.0,86.0,1.0,1.0,0,0,0.782,1.501
+SYN-V66-0198,development,Svay Rieng,7500.0,2250.0,2,2,2,fast_food,clothes,1,49.96,79.68,50.0,94.0,1.0,1.0,0,0,0.9,1.186
+SYN-V66-0199,development,Takeo,1000.0,300.0,1,0,0,,,0,,,,,0.0,0.0,4,0,0.045,0.749
+SYN-V66-0200,development,Tboung Khmum,25000.0,5000.0,10,9,5,fast_food,convenience,1,33.54,71.92,50.0,94.0,0.0,0.0,6,0,0.899,1.177
+SYN-V66-0201,development,Banteay Meanchey,60000.0,6000.0,1,1,1,fast_food,clothes,1,97.22,77.04,35.0,80.0,,,0,0,0.915,1.326
+SYN-V66-0202,development,Battambang,7500.0,0.0,2,0,0,,,0,,,,,0.0,0.0,4,0,0.044,0.185
+SYN-V66-0203,development,Kampong Cham,0.0,0.0,2,0,0,,,0,,,,,0.0,0.0,5,0,0.639,0.853
+SYN-V66-0204,development,Kampong Chhnang,1000.0,1000.0,10,0,0,,,0,,,,,0.0,0.0,5,0,0.6,0.9
+SYN-V66-0205,development,Kampong Speu,10000.0,3000.0,5,0,5,,clothes,1,,87.3,,74.0,0.0,1.0,4,0,0.041,1.149
+SYN-V66-0206,development,Kampong Thom,10000.0,0.0,2,2,2,fast_food,fast_food,0,59.48,78.25,50.0,94.0,1.0,1.0,0,0,0.837,1.541
+SYN-V66-0207,development,Kampot,0.0,0.0,10,0,0,,,0,,,,,,,0,0,0.65,0.578
+SYN-V66-0208,development,Kandal,1000.0,100.0,3,0,0,,,0,,,,,0.0,0.0,0,0,0.579,0.866
+SYN-V66-0209,development,Kep,25000.0,12500.0,3,0,0,,,0,,,,,0.0,0.0,1,0,0.058,0.364
+SYN-V66-0210,development,Koh Kong,3500.0,1050.0,10,0,0,,,0,,,,,0.0,0.0,4,0,0.043,0.839
+SYN-V66-0211,development,Kratie,1000.0,200.0,10,0,0,,,0,,,,,0.0,0.0,1,0,0.053,0.694
+SYN-V66-0212,development,Mondul Kiri,5000.0,0.0,5,3,1,cafe,clothes,1,39.76,58.13,50.0,86.0,1.0,0.0,0,0,0.746,0.725
+SYN-V66-0213,development,Oddar Meanchey,1000.0,500.0,5,0,0,,,0,,,,,0.0,0.0,0,0,0.593,0.603
+SYN-V66-0214,development,Pailin,60000.0,60000.0,3,0,0,,,0,,,,,0.0,0.0,0,0,0.639,0.763
+SYN-V66-0215,development,Phnom Penh,15000.0,0.0,3,3,3,fast_food,clothes,1,61.39,63.03,50.0,94.0,1.0,0.0,0,0,1.011,0.985
+SYN-V66-0216,development,Preah Sihanouk,3500.0,3500.0,2,0,0,,,0,,,,,0.0,0.0,5,0,0.044,1.09
+SYN-V66-0217,development,Preah Vihear,0.0,0.0,1,0,0,,,0,,,,,0.0,0.0,1,0,0.595,0.834
+SYN-V66-0218,development,Prey Veng,2500.0,250.0,5,0,0,,,0,,,,,0.0,0.0,1,0,0.649,0.661
+SYN-V66-0219,development,Pursat,60000.0,30000.0,5,5,5,cafe,cafe,0,64.96,72.76,50.0,86.0,0.0,0.0,1,0,0.88,1.864
+SYN-V66-0220,development,Ratanak Kiri,15000.0,15000.0,2,0,0,,,0,,,,,0.0,0.0,1,0,0.093,0.287
+SYN-V66-0221,development,Siem Reap,5000.0,2500.0,3,0,0,,,0,,,,,0.0,0.0,4,0,0.043,0.751
+SYN-V66-0222,development,Stung Treng,60000.0,0.0,1,0,1,,cafe,1,,76.22,,94.0,0.0,0.0,5,0,0.042,1.777
+SYN-V66-0223,development,Svay Rieng,10000.0,0.0,10,7,3,cafe,clothes,1,54.88,63.55,50.0,86.0,1.0,0.0,5,0,0.825,0.854
+SYN-V66-0224,development,Takeo,0.0,0.0,1,0,0,,,0,,,,,0.0,0.0,4,0,0.046,0.918
+SYN-V66-0225,development,Tboung Khmum,25000.0,25000.0,5,0,0,,,0,,,,,0.0,0.0,4,0,0.042,0.612
+SYN-V66-0226,development,Banteay Meanchey,60000.0,12000.0,3,3,3,car_repair,cafe,1,64.21,73.28,50.0,94.0,1.0,1.0,5,0,0.83,1.666
+SYN-V66-0227,development,Battambang,0.0,0.0,3,0,0,,,0,,,,,0.0,0.0,6,0,0.583,0.852
+SYN-V66-0228,development,Kampong Cham,10000.0,5000.0,1,1,1,fast_food,fast_food,0,44.16,74.12,50.0,88.0,1.0,1.0,0,0,0.664,1.095
+SYN-V66-0229,development,Kampong Chhnang,5000.0,1000.0,10,0,0,,,0,,,,,0.0,0.0,5,0,0.059,0.158
+SYN-V66-0230,development,Kampong Speu,3500.0,3500.0,2,0,0,,,0,,,,,,,0,0,0.583,0.702
+SYN-V66-0231,development,Kampong Thom,5000.0,0.0,10,3,1,fast_food,clothes,1,35.4,77.78,20.0,68.0,,,0,0,0.688,0.564
+SYN-V66-0232,development,Kampot,15000.0,1500.0,2,2,2,cafe,cafe,0,58.8,75.63,50.0,86.0,1.0,1.0,0,0,0.879,1.358
+SYN-V66-0233,development,Kandal,7500.0,3750.0,3,3,1,fast_food,clothes,1,17.07,75.51,35.0,82.0,0.0,0.0,1,0,0.723,0.562
+SYN-V66-0234,development,Kep,25000.0,0.0,1,1,1,car_repair,clothes,1,58.88,72.31,50.0,78.0,0.0,0.0,1,0,1.161,1.155
+SYN-V66-0235,development,Koh Kong,7500.0,1500.0,10,3,3,fast_food,fast_food,0,52.47,88.72,50.0,94.0,1.0,1.0,5,0,0.727,1.107
+SYN-V66-0236,development,Kratie,10000.0,2000.0,1,1,1,clothes,clothes,0,53.7,74.98,50.0,94.0,1.0,1.0,0,0,0.782,1.324
+SYN-V66-0237,development,Mondul Kiri,10000.0,2000.0,5,0,0,,,0,,,,,0.0,0.0,4,0,0.046,0.173
+SYN-V66-0238,development,Oddar Meanchey,3500.0,700.0,2,0,0,,,0,,,,,0.0,0.0,0,0,0.702,0.799
+SYN-V66-0239,development,Pailin,3500.0,350.0,2,0,0,,,0,,,,,0.0,0.0,4,0,0.041,0.264
+SYN-V66-0240,development,Phnom Penh,25000.0,2500.0,5,5,5,fast_food,fast_food,0,65.32,73.06,50.0,94.0,1.0,1.0,0,0,0.845,1.578
+SYN-V66-0241,development,Preah Sihanouk,15000.0,1500.0,3,3,3,cafe,cafe,0,58.8,84.67,50.0,94.0,1.0,1.0,5,0,0.754,1.623
+SYN-V66-0242,development,Preah Vihear,5000.0,1500.0,1,0,1,,fast_food,1,,72.49,,80.0,,,4,0,0.044,1.268
+SYN-V66-0243,development,Prey Veng,2500.0,750.0,10,0,0,,,0,,,,,0.0,0.0,4,0,0.043,0.167
+SYN-V66-0244,development,Pursat,5000.0,0.0,3,0,3,,clothes,1,,84.36,,74.0,,,4,0,0.037,1.203
+SYN-V66-0245,development,Ratanak Kiri,5000.0,500.0,2,0,2,,clothes,1,,64.23,,94.0,0.0,0.0,5,0,0.051,0.769
+SYN-V66-0246,development,Siem Reap,3500.0,1750.0,1,0,0,,,0,,,,,0.0,0.0,0,0,0.634,0.744
+SYN-V66-0247,development,Stung Treng,7500.0,3750.0,3,2,2,fast_food,fast_food,0,5.55,67.25,50.0,94.0,0.0,0.0,5,0,0.637,0.993
+SYN-V66-0248,development,Svay Rieng,60000.0,18000.0,2,2,2,convenience,convenience,0,65.91,78.17,50.0,88.0,1.0,1.0,0,0,1.12,1.086
+SYN-V66-0249,development,Takeo,60000.0,0.0,1,1,1,fast_food,clothes,1,68.25,67.7,50.0,88.0,0.0,0.0,0,0,0.898,1.306
+SYN-V66-0250,development,Tboung Khmum,15000.0,15000.0,1,0,0,,,0,,,,,0.0,0.0,0,0,0.586,0.714
+SYN-V66-0251,development,Banteay Meanchey,0.0,0.0,1,0,0,,,0,,,,,0.0,0.0,6,0,0.587,0.693
+SYN-V66-0252,development,Battambang,7500.0,7500.0,2,0,0,,,0,,,,,0.0,0.0,5,0,0.855,0.75
+SYN-V66-0253,development,Kampong Cham,1000.0,0.0,10,0,0,,,0,,,,,0.0,0.0,0,0,0.578,0.583
+SYN-V66-0254,development,Kampong Chhnang,60000.0,18000.0,5,0,5,,pharmacy,1,,77.25,,88.0,0.0,0.0,1,0,0.045,1.502
+SYN-V66-0255,development,Kampong Speu,5000.0,0.0,5,4,2,fast_food,clothes,1,69.94,70.74,35.0,74.0,1.0,0.0,0,0,0.752,0.642
+SYN-V66-0256,development,Kampong Thom,25000.0,25000.0,3,0,0,,,0,,,,,,,5,0,0.591,0.85
+SYN-V66-0257,development,Kampot,3500.0,350.0,2,0,0,,,0,,,,,0.0,0.0,0,0,0.571,0.708
+SYN-V66-0258,development,Kandal,15000.0,15000.0,5,0,0,,,0,,,,,0.0,0.0,5,0,0.582,0.686
+SYN-V66-0259,development,Kep,3500.0,1050.0,1,0,0,,,0,,,,,,,0,0,0.577,0.699
+SYN-V66-0260,development,Koh Kong,2500.0,500.0,3,0,0,,,0,,,,,0.0,0.0,4,0,0.043,0.566
+SYN-V66-0261,development,Kratie,3500.0,700.0,5,0,0,,,0,,,,,,,5,0,0.042,0.917
+SYN-V66-0262,development,Mondul Kiri,25000.0,2500.0,5,0,5,,cafe,1,,75.41,,94.0,0.0,1.0,5,0,0.041,2.157
+SYN-V66-0263,development,Oddar Meanchey,60000.0,30000.0,2,2,2,fast_food,clothes,1,66.49,71.17,50.0,88.0,0.0,0.0,1,0,1.073,1.164
+SYN-V66-0264,development,Pailin,10000.0,2000.0,10,6,6,convenience,convenience,0,44.8,74.12,50.0,86.0,1.0,1.0,5,0,1.034,1.307
+SYN-V66-0265,development,Phnom Penh,60000.0,12000.0,3,0,0,,,0,,,,,0.0,0.0,6,0,0.053,0.265
+SYN-V66-0266,development,Preah Sihanouk,10000.0,5000.0,3,3,3,cafe,cafe,0,45.76,73.05,50.0,94.0,0.0,0.0,0,0,0.803,1.125
+SYN-V66-0267,development,Preah Vihear,10000.0,0.0,3,3,3,clothes,clothes,0,59.36,79.26,50.0,88.0,1.0,0.0,0,0,0.764,1.504
+SYN-V66-0268,development,Prey Veng,5000.0,500.0,2,0,1,,clothes,1,,67.78,,80.0,0.0,0.0,4,0,0.045,0.688
+SYN-V66-0269,development,Pursat,0.0,0.0,5,0,0,,,0,,,,,0.0,0.0,0,0,0.574,0.812
+SYN-V66-0270,development,Ratanak Kiri,2500.0,0.0,10,0,0,,,0,,,,,,,4,0,0.039,0.056
+SYN-V66-0271,development,Siem Reap,60000.0,12000.0,1,0,1,,fast_food,1,,74.84,,94.0,0.0,0.0,1,0,0.055,1.964
+SYN-V66-0272,development,Stung Treng,1000.0,500.0,3,0,0,,,0,,,,,0.0,0.0,5,0,0.624,0.574
+SYN-V66-0273,development,Svay Rieng,0.0,0.0,10,0,0,,,0,,,,,0.0,0.0,0,0,0.614,0.747
+SYN-V66-0274,development,Takeo,15000.0,7500.0,2,2,2,restaurant,fast_food,1,30.53,71.99,50.0,86.0,1.0,0.0,0,0,0.905,1.324
+SYN-V66-0275,development,Tboung Khmum,1000.0,500.0,2,0,0,,,0,,,,,0.0,0.0,5,0,0.588,0.909
+SYN-V66-0276,development,Banteay Meanchey,1000.0,0.0,3,0,0,,,0,,,,,0.0,0.0,0,0,0.63,0.559
+SYN-V66-0277,development,Battambang,1000.0,200.0,2,0,0,,,0,,,,,0.0,0.0,0,0,0.586,0.7
+SYN-V66-0278,development,Kampong Cham,0.0,0.0,10,0,0,,,0,,,,,0.0,0.0,0,0,0.566,0.71
+SYN-V66-0279,development,Kampong Chhnang,5000.0,5000.0,10,0,0,,,0,,,,,0.0,0.0,4,0,0.039,0.054
+SYN-V66-0280,development,Kampong Speu,3500.0,700.0,1,0,1,,fast_food,1,,65.99,,88.0,0.0,0.0,5,0,0.045,0.994
+SYN-V66-0281,development,Kampong Thom,60000.0,60000.0,10,0,0,,,0,,,,,0.0,0.0,5,0,0.595,0.88
+SYN-V66-0282,development,Kampot,7500.0,0.0,3,3,3,convenience,convenience,0,43.12,68.02,50.0,94.0,1.0,1.0,0,0,0.705,1.202
+SYN-V66-0283,development,Kandal,15000.0,1500.0,1,1,1,convenience,fast_food,1,57.29,75.93,50.0,94.0,0.0,0.0,1,0,0.753,1.527
+SYN-V66-0284,development,Kep,1000.0,300.0,10,0,0,,,0,,,,,0.0,0.0,5,0,0.587,0.779
+SYN-V66-0285,development,Koh Kong,7500.0,1500.0,1,0,1,,fast_food,1,,82.44,,60.0,,,4,0,0.042,1.425
+SYN-V66-0286,development,Kratie,10000.0,0.0,2,2,2,fast_food,fast_food,0,81.54,84.81,35.0,74.0,1.0,1.0,0,0,0.751,1.218
+SYN-V66-0287,development,Mondul Kiri,10000.0,2000.0,1,1,1,fast_food,fast_food,0,53.85,71.56,50.0,80.0,0.0,0.0,0,0,0.729,1.171
+SYN-V66-0288,development,Oddar Meanchey,15000.0,3000.0,3,3,3,convenience,convenience,0,83.2,82.34,50.0,86.0,1.0,1.0,0,0,0.83,1.05
+SYN-V66-0289,development,Pailin,3500.0,350.0,10,0,0,,,0,,,,,0.0,0.0,0,0,0.776,0.592
+SYN-V66-0290,development,Phnom Penh,3500.0,700.0,2,0,0,,,0,,,,,0.0,0.0,0,0,0.579,0.71
+SYN-V66-0291,development,Preah Sihanouk,2500.0,0.0,5,0,0,,,0,,,,,0.0,0.0,1,0,0.048,0.172
+SYN-V66-0292,development,Preah Vihear,0.0,0.0,10,0,0,,,0,,,,,0.0,0.0,5,0,0.038,0.238
+SYN-V66-0293,development,Prey Veng,2500.0,250.0,1,0,0,,,0,,,,,0.0,0.0,4,0,0.04,0.164
+SYN-V66-0294,development,Pursat,10000.0,0.0,5,0,0,,,0,,,,,0.0,0.0,4,0,0.037,0.171
+SYN-V66-0295,development,Ratanak Kiri,60000.0,12000.0,1,1,1,clothes,clothes,0,97.28,86.91,50.0,86.0,1.0,1.0,0,0,0.873,1.217
+SYN-V66-0296,development,Siem Reap,7500.0,750.0,5,0,0,,,0,,,,,0.0,0.0,1,0,0.051,0.275
+SYN-V66-0297,development,Stung Treng,25000.0,25000.0,5,0,0,,,0,,,,,,,0,0,0.586,0.921
+SYN-V66-0298,development,Svay Rieng,5000.0,500.0,2,0,0,,,0,,,,,0.0,0.0,4,0,0.04,0.267
+SYN-V66-0299,development,Takeo,0.0,0.0,2,0,0,,,0,,,,,0.0,0.0,4,0,0.057,0.27
+SYN-V66-0300,development,Tboung Khmum,10000.0,1000.0,2,2,2,clothes,clothes,0,58.18,77.92,50.0,88.0,1.0,1.0,0,0,0.74,1.261
+SYN-V66-0301,development,Banteay Meanchey,25000.0,12500.0,5,0,0,,,0,,,,,0.0,0.0,5,0,0.043,0.151
+SYN-V66-0302,development,Battambang,15000.0,1500.0,5,5,4,clothes,clothes,0,60.34,76.73,50.0,94.0,1.0,1.0,5,0,0.823,0.954
+SYN-V66-0303,development,Kampong Cham,60000.0,60000.0,10,0,0,,,0,,,,,0.0,0.0,0,0,0.621,0.919
+SYN-V66-0304,development,Kampong Chhnang,1000.0,300.0,10,0,0,,,0,,,,,0.0,0.0,0,0,0.625,0.744
+SYN-V66-0305,development,Kampong Speu,10000.0,0.0,5,0,5,,clothes,1,,78.04,,94.0,0.0,1.0,4,0,0.042,1.364
+SYN-V66-0306,development,Kampong Thom,2500.0,250.0,5,0,0,,,0,,,,,0.0,0.0,0,0,0.641,0.858
+SYN-V66-0307,development,Kampot,10000.0,0.0,2,0,2,,cafe,1,,70.62,,86.0,0.0,0.0,5,0,0.042,1.381
+SYN-V66-0308,development,Kandal,1000.0,200.0,2,0,0,,,0,,,,,0.0,0.0,0,0,0.717,0.674
+SYN-V66-0309,development,Kep,2500.0,500.0,1,0,0,,,0,,,,,0.0,0.0,4,0,0.042,0.164
+SYN-V66-0310,development,Koh Kong,7500.0,750.0,2,2,2,fast_food,clothes,1,29.8,70.8,35.0,74.0,0.0,0.0,0,0,0.738,0.641
+SYN-V66-0311,development,Kratie,15000.0,0.0,1,1,1,clothes,clothes,0,87.58,87.48,35.0,76.0,1.0,1.0,0,0,0.818,2.261
+SYN-V66-0312,development,Mondul Kiri,10000.0,5000.0,5,0,0,,,0,,,,,0.0,0.0,4,0,0.049,0.173
+SYN-V66-0313,development,Oddar Meanchey,1000.0,500.0,5,0,0,,,0,,,,,,,5,0,0.616,0.827
+SYN-V66-0314,development,Pailin,7500.0,0.0,2,2,2,fast_food,clothes,1,52.77,73.21,50.0,86.0,1.0,0.0,0,0,0.745,1.277
+SYN-V66-0315,development,Phnom Penh,25000.0,0.0,10,0,0,,,0,,,,,0.0,0.0,1,0,0.047,0.183
+SYN-V66-0316,development,Preah Sihanouk,10000.0,5000.0,5,4,2,fast_food,clothes,1,27.09,74.14,35.0,80.0,,,5,0,0.725,0.846
+SYN-V66-0317,development,Preah Vihear,7500.0,2250.0,3,3,3,fast_food,fast_food,0,45.39,86.47,50.0,86.0,1.0,1.0,0,0,0.7,1.211
+SYN-V66-0318,development,Prey Veng,3500.0,3500.0,1,0,0,,,0,,,,,0.0,0.0,0,0,0.906,0.629
+SYN-V66-0319,development,Pursat,5000.0,5000.0,1,0,0,,,0,,,,,0.0,0.0,0,0,0.572,0.755
+SYN-V66-0320,development,Ratanak Kiri,15000.0,1500.0,10,8,8,clothes,cafe,1,60.34,74.61,50.0,86.0,1.0,1.0,0,0,0.869,1.625
+SYN-V66-0321,development,Siem Reap,25000.0,2500.0,1,1,1,clothes,fast_food,1,64.2,78.78,50.0,78.0,0.0,0.0,0,0,0.966,1.986
+SYN-V66-0322,development,Stung Treng,60000.0,60000.0,3,0,0,,,0,,,,,0.0,0.0,0,0,0.643,0.665
+SYN-V66-0323,development,Svay Rieng,60000.0,18000.0,2,2,2,restaurant,clothes,1,89.93,67.99,35.0,74.0,1.0,0.0,0,0,0.853,1.0
+SYN-V66-0324,development,Takeo,60000.0,6000.0,3,0,3,,clothes,1,,70.41,,82.0,0.0,0.0,4,0,0.044,1.168
+SYN-V66-0325,development,Tboung Khmum,7500.0,0.0,5,5,5,cafe,cafe,0,53.84,89.95,50.0,88.0,1.0,1.0,5,0,0.772,1.634
+SYN-V66-0326,development,Banteay Meanchey,0.0,0.0,5,0,0,,,0,,,,,0.0,0.0,5,0,0.586,0.691
+SYN-V66-0327,development,Battambang,7500.0,3750.0,5,3,1,fast_food,clothes,1,41.95,64.34,50.0,94.0,1.0,0.0,0,0,0.703,0.679
+SYN-V66-0328,development,Kampong Cham,3500.0,350.0,1,0,0,,,0,,,,,0.0,0.0,0,0,0.62,0.557
+SYN-V66-0329,development,Kampong Chhnang,10000.0,10000.0,10,0,0,,,0,,,,,0.0,0.0,5,0,0.58,0.689
+SYN-V66-0330,development,Kampong Speu,0.0,0.0,10,0,0,,,0,,,,,0.0,0.0,5,0,0.049,0.934
+SYN-V66-0331,development,Kampong Thom,1000.0,1000.0,10,0,0,,,0,,,,,0.0,0.0,5,0,0.571,0.694
+SYN-V66-0332,development,Kampot,3500.0,3500.0,3,0,0,,,0,,,,,0.0,0.0,0,0,0.619,0.551
+SYN-V66-0333,development,Kandal,15000.0,4500.0,10,0,7,,fast_food,1,,71.33,,76.0,0.0,0.0,1,0,0.05,1.225
+SYN-V66-0334,development,Kep,60000.0,0.0,2,2,2,pharmacy,clothes,1,63.27,74.88,50.0,86.0,0.0,0.0,1,0,0.886,1.32
+SYN-V66-0335,development,Koh Kong,10000.0,2000.0,1,0,0,,,0,,,,,0.0,0.0,5,0,0.046,0.275
+SYN-V66-0336,development,Kratie,15000.0,3000.0,10,0,0,,,0,,,,,0.0,0.0,1,0,0.142,0.171
+SYN-V66-0337,development,Mondul Kiri,15000.0,1500.0,10,7,7,car_repair,car_repair,0,79.41,78.18,50.0,86.0,1.0,1.0,0,0,0.751,1.342
+SYN-V66-0338,development,Oddar Meanchey,7500.0,7500.0,5,0,0,,,0,,,,,0.0,0.0,5,0,0.576,0.697
+SYN-V66-0339,development,Pailin,0.0,0.0,3,0,0,,,0,,,,,0.0,0.0,0,0,0.577,0.69
+SYN-V66-0340,development,Phnom Penh,5000.0,0.0,5,4,2,fast_food,clothes,1,18.96,63.95,50.0,94.0,0.0,0.0,5,0,0.749,1.072
+SYN-V66-0341,development,Preah Sihanouk,2500.0,500.0,10,0,0,,,0,,,,,0.0,0.0,0,0,0.667,0.683
+SYN-V66-0342,development,Preah Vihear,0.0,0.0,5,0,0,,,0,,,,,0.0,0.0,4,0,0.053,0.177
+SYN-V66-0343,development,Prey Veng,0.0,0.0,2,0,0,,,0,,,,,0.0,0.0,1,0,0.737,0.834
+SYN-V66-0344,development,Pursat,0.0,0.0,10,0,0,,,0,,,,,0.0,0.0,1,0,0.051,0.708
+SYN-V66-0345,development,Ratanak Kiri,2500.0,250.0,10,0,0,,,0,,,,,0.0,0.0,4,0,0.042,0.171
+SYN-V66-0346,development,Siem Reap,15000.0,4500.0,10,7,7,clothes,clothes,0,85.52,84.45,35.0,74.0,1.0,1.0,0,0,0.748,1.196
+SYN-V66-0347,development,Stung Treng,60000.0,30000.0,3,3,3,fast_food,convenience,1,66.49,77.98,50.0,94.0,1.0,1.0,0,0,1.024,1.589
+SYN-V66-0348,development,Svay Rieng,3500.0,700.0,2,2,2,fast_food,fast_food,0,3.47,66.09,35.0,80.0,,,0,0,0.671,0.906
+SYN-V66-0349,development,Takeo,5000.0,5000.0,1,0,0,,,0,,,,,0.0,0.0,5,0,0.594,0.789
+SYN-V66-0350,development,Tboung Khmum,2500.0,2500.0,5,0,0,,,0,,,,,0.0,0.0,1,0,0.633,0.574
+SYN-V66-0351,development,Banteay Meanchey,0.0,0.0,2,0,0,,,0,,,,,0.0,0.0,0,0,0.801,0.452
+SYN-V66-0352,development,Battambang,0.0,0.0,5,0,0,,,0,,,,,0.0,0.0,1,0,0.636,0.564
+SYN-V66-0353,development,Kampong Cham,60000.0,60000.0,1,0,0,,,0,,,,,0.0,0.0,0,0,0.632,0.563
+SYN-V66-0354,development,Kampong Chhnang,2500.0,500.0,5,0,0,,,0,,,,,,,0,0,0.574,0.929
+SYN-V66-0355,development,Kampong Speu,10000.0,2000.0,1,0,0,,,0,,,,,0.0,0.0,5,0,0.043,0.151
+SYN-V66-0356,development,Kampong Thom,3500.0,1050.0,3,0,0,,,0,,,,,0.0,0.0,5,0,0.04,0.252
+SYN-V66-0357,development,Kampot,0.0,0.0,1,0,0,,,0,,,,,0.0,0.0,0,0,0.617,0.97
+SYN-V66-0358,development,Kandal,15000.0,3000.0,2,0,0,,,0,,,,,0.0,0.0,5,0,0.041,0.151
+SYN-V66-0359,development,Kep,60000.0,6000.0,10,10,10,fast_food,fast_food,0,68.05,89.36,50.0,94.0,1.0,1.0,5,0,0.876,1.776
+SYN-V66-0360,development,Koh Kong,10000.0,2000.0,3,0,0,,,0,,,,,0.0,0.0,4,0,0.043,0.059
+SYN-V66-0361,development,Kratie,3500.0,1050.0,2,0,0,,,0,,,,,,,5,0,0.633,0.556
+SYN-V66-0362,development,Mondul Kiri,2500.0,1250.0,2,0,0,,,0,,,,,0.0,0.0,0,0,0.566,0.595
+SYN-V66-0363,development,Oddar Meanchey,60000.0,60000.0,5,0,0,,,0,,,,,0.0,0.0,0,0,0.612,0.683
+SYN-V66-0364,development,Pailin,60000.0,30000.0,5,5,5,fast_food,fast_food,0,93.85,84.21,35.0,66.0,,,0,0,0.8,1.514
+SYN-V66-0365,development,Phnom Penh,3500.0,1050.0,3,0,0,,,0,,,,,0.0,0.0,1,0,0.646,0.581
+SYN-V66-0366,development,Preah Sihanouk,60000.0,18000.0,5,0,0,,,0,,,,,0.0,0.0,4,0,0.041,0.165
+SYN-V66-0367,development,Preah Vihear,5000.0,5000.0,3,0,0,,,0,,,,,0.0,0.0,0,0,0.634,0.561
+SYN-V66-0368,development,Prey Veng,15000.0,15000.0,1,0,0,,,0,,,,,0.0,0.0,4,0,0.042,0.583
+SYN-V66-0369,development,Pursat,10000.0,1000.0,3,3,3,fast_food,fast_food,0,79.49,83.12,35.0,82.0,1.0,1.0,0,0,1.115,1.926
+SYN-V66-0370,development,Ratanak Kiri,0.0,0.0,1,0,0,,,0,,,,,0.0,0.0,0,0,1.168,1.398
+SYN-V66-0371,development,Siem Reap,2500.0,0.0,2,0,0,,,0,,,,,0.0,0.0,0,0,1.04,1.681
+SYN-V66-0372,development,Stung Treng,15000.0,4500.0,2,2,2,fast_food,fast_food,0,57.7,73.52,50.0,86.0,0.0,0.0,1,0,1.322,2.276
+SYN-V66-0373,development,Svay Rieng,10000.0,5000.0,3,3,3,cafe,cafe,0,56.8,81.04,35.0,82.0,1.0,1.0,0,0,1.16,1.555
+SYN-V66-0374,development,Takeo,15000.0,7500.0,2,0,2,,fast_food,1,,74.13,,86.0,0.0,0.0,1,0,0.074,2.267
+SYN-V66-0375,development,Tboung Khmum,7500.0,7500.0,1,0,0,,,0,,,,,0.0,0.0,5,0,1.118,1.52
+SYN-V66-0376,held_out,Banteay Meanchey,10000.0,10000.0,5,0,0,,,0,,,,,0.0,0.0,0,0,1.126,1.459
+SYN-V66-0377,held_out,Battambang,3500.0,3500.0,2,0,0,,,0,,,,,0.0,0.0,5,0,0.063,1.271
+SYN-V66-0378,held_out,Kampong Cham,10000.0,0.0,1,0,0,,,0,,,,,0.0,0.0,1,0,0.074,0.306
+SYN-V66-0379,held_out,Kampong Chhnang,2500.0,500.0,2,0,0,,,0,,,,,0.0,0.0,5,0,1.126,1.005
+SYN-V66-0380,held_out,Kampong Speu,25000.0,2500.0,5,0,0,,,0,,,,,0.0,0.0,4,0,0.059,0.312
+SYN-V66-0381,held_out,Kampong Thom,15000.0,7500.0,10,6,6,cafe,cafe,0,49.84,74.9,50.0,88.0,1.0,1.0,0,0,1.345,2.093
+SYN-V66-0382,held_out,Kampot,2500.0,500.0,1,0,0,,,0,,,,,0.0,0.0,1,0,1.056,0.783
+SYN-V66-0383,held_out,Kandal,60000.0,12000.0,3,3,3,convenience,convenience,0,65.8,72.1,50.0,94.0,1.0,1.0,0,0,0.849,1.678
+SYN-V66-0384,held_out,Kep,7500.0,2250.0,5,4,4,fast_food,fast_food,0,49.96,78.48,50.0,86.0,1.0,1.0,0,0,0.803,1.12
+SYN-V66-0385,held_out,Koh Kong,60000.0,60000.0,5,0,0,,,0,,,,,0.0,0.0,4,0,0.044,0.267
+SYN-V66-0386,held_out,Kratie,15000.0,7500.0,1,0,0,,,0,,,,,0.0,0.0,1,0,0.046,0.064
+SYN-V66-0387,held_out,Mondul Kiri,60000.0,60000.0,3,0,0,,,0,,,,,,,5,0,0.034,0.145
+SYN-V66-0388,held_out,Oddar Meanchey,2500.0,1250.0,3,0,0,,,0,,,,,,,0,0,0.566,0.695
+SYN-V66-0389,held_out,Pailin,60000.0,30000.0,1,1,1,cafe,clothes,1,65.96,66.49,50.0,86.0,0.0,0.0,1,0,0.843,1.093
+SYN-V66-0390,held_out,Phnom Penh,2500.0,0.0,2,0,0,,,0,,,,,0.0,0.0,4,0,0.042,0.163
+SYN-V66-0391,held_out,Preah Sihanouk,7500.0,0.0,3,3,3,convenience,clothes,1,77.12,85.09,50.0,94.0,1.0,1.0,0,0,1.009,1.416
+SYN-V66-0392,held_out,Preah Vihear,10000.0,10000.0,5,0,0,,,0,,,,,0.0,0.0,0,0,0.618,0.761
+SYN-V66-0393,held_out,Prey Veng,0.0,0.0,5,0,0,,,0,,,,,0.0,0.0,1,0,0.572,0.695
+SYN-V66-0394,held_out,Pursat,25000.0,7500.0,2,0,0,,,0,,,,,,,5,0,0.041,0.15
+SYN-V66-0395,held_out,Ratanak Kiri,2500.0,500.0,10,0,0,,,0,,,,,,,5,0,0.042,0.686
+SYN-V66-0396,held_out,Siem Reap,5000.0,0.0,10,3,3,fast_food,fast_food,0,44.16,69.37,50.0,86.0,0.0,0.0,1,0,0.775,1.293
+SYN-V66-0397,held_out,Stung Treng,5000.0,5000.0,10,0,0,,,0,,,,,0.0,0.0,0,0,0.617,0.741
+SYN-V66-0398,held_out,Svay Rieng,10000.0,10000.0,5,0,0,,,0,,,,,0.0,0.0,0,0,0.564,0.69
+SYN-V66-0399,held_out,Takeo,60000.0,30000.0,3,3,3,car_repair,cafe,1,61.93,74.2,50.0,94.0,1.0,1.0,5,0,0.774,1.497
+SYN-V66-0400,held_out,Tboung Khmum,10000.0,2000.0,10,6,6,fast_food,fast_food,0,53.85,87.44,50.0,86.0,1.0,1.0,0,0,0.719,1.476
+SYN-V66-0401,held_out,Banteay Meanchey,5000.0,2500.0,5,0,0,,,0,,,,,0.0,0.0,0,0,0.61,0.619
+SYN-V66-0402,held_out,Battambang,2500.0,500.0,5,0,0,,,0,,,,,0.0,0.0,0,0,0.56,0.691
+SYN-V66-0403,held_out,Kampong Cham,10000.0,1000.0,2,2,2,fast_food,car_repair,1,55.64,69.28,50.0,88.0,1.0,1.0,0,0,0.757,0.853
+SYN-V66-0404,held_out,Kampong Chhnang,25000.0,5000.0,5,0,5,,bar,1,,73.11,,94.0,0.0,0.0,6,0,0.047,1.85
+SYN-V66-0405,held_out,Kampong Speu,5000.0,0.0,3,0,0,,,0,,,,,0.0,0.0,1,0,0.049,0.067
+SYN-V66-0406,held_out,Kampong Thom,25000.0,2500.0,10,9,9,restaurant,restaurant,0,56.84,80.27,50.0,94.0,1.0,1.0,5,0,0.932,1.642
+SYN-V66-0407,held_out,Kampot,10000.0,2000.0,5,5,5,car_repair,fast_food,1,39.75,73.03,50.0,94.0,1.0,1.0,0,0,0.715,1.349
+SYN-V66-0408,held_out,Kandal,5000.0,1000.0,5,3,1,fast_food,clothes,1,7.7,57.69,50.0,86.0,0.0,0.0,5,0,0.697,0.753
+SYN-V66-0409,held_out,Kep,2500.0,0.0,3,0,0,,,0,,,,,0.0,0.0,0,0,0.657,0.815
+SYN-V66-0410,held_out,Koh Kong,15000.0,4500.0,10,0,0,,,0,,,,,0.0,0.0,5,0,0.042,0.152
+SYN-V66-0411,held_out,Kratie,15000.0,3000.0,1,1,1,fast_food,fast_food,0,59.23,74.61,50.0,94.0,0.0,0.0,1,0,0.744,1.36
+SYN-V66-0412,held_out,Mondul Kiri,15000.0,15000.0,2,0,0,,,0,,,,,0.0,0.0,4,0,0.044,0.708
+SYN-V66-0413,held_out,Oddar Meanchey,3500.0,0.0,2,1,1,fast_food,fast_food,0,4.41,73.69,35.0,64.0,,,0,0,0.614,0.905
+SYN-V66-0414,held_out,Pailin,2500.0,750.0,10,0,0,,,0,,,,,0.0,0.0,5,0,0.729,0.861
+SYN-V66-0415,held_out,Phnom Penh,25000.0,25000.0,5,0,0,,,0,,,,,0.0,0.0,5,0,0.042,0.238
+SYN-V66-0416,held_out,Preah Sihanouk,2500.0,500.0,5,0,0,,,0,,,,,0.0,0.0,0,0,0.613,0.74
+SYN-V66-0417,held_out,Preah Vihear,60000.0,60000.0,5,0,0,,,0,,,,,0.0,0.0,0,0,1.08,0.93
+SYN-V66-0418,held_out,Prey Veng,3500.0,350.0,10,0,0,,,0,,,,,0.0,0.0,1,0,0.723,0.763
+SYN-V66-0419,held_out,Pursat,10000.0,0.0,5,5,5,fast_food,fast_food,0,57.08,83.13,50.0,94.0,1.0,1.0,0,0,1.424,1.898
+SYN-V66-0420,held_out,Ratanak Kiri,25000.0,7500.0,5,5,5,fast_food,cafe,1,32.62,74.64,50.0,86.0,0.0,0.0,5,0,0.857,1.507
+SYN-V66-0421,held_out,Siem Reap,5000.0,2500.0,3,0,0,,,0,,,,,0.0,0.0,1,0,0.586,0.625
+SYN-V66-0422,held_out,Stung Treng,5000.0,1500.0,5,0,0,,,0,,,,,0.0,0.0,4,0,0.04,0.185
+SYN-V66-0423,held_out,Svay Rieng,60000.0,60000.0,2,0,0,,,0,,,,,0.0,0.0,1,0,0.073,0.923
+SYN-V66-0424,held_out,Takeo,15000.0,15000.0,10,0,0,,,0,,,,,0.0,0.0,0,0,0.61,0.613
+SYN-V66-0425,held_out,Tboung Khmum,60000.0,12000.0,3,3,3,cafe,cafe,0,66.85,79.31,50.0,86.0,1.0,1.0,0,0,0.798,1.572
+SYN-V66-0426,held_out,Banteay Meanchey,60000.0,12000.0,1,0,1,,clothes,1,,86.63,,94.0,0.0,1.0,4,0,0.044,1.275
+SYN-V66-0427,held_out,Battambang,60000.0,60000.0,5,0,0,,,0,,,,,0.0,0.0,5,0,0.681,0.922
+SYN-V66-0428,held_out,Kampong Cham,60000.0,6000.0,10,10,10,restaurant,cafe,1,64.52,80.83,50.0,80.0,1.0,1.0,5,0,0.811,1.572
+SYN-V66-0429,held_out,Kampong Chhnang,25000.0,0.0,3,0,3,,fast_food,1,,87.84,,86.0,0.0,1.0,4,0,0.043,1.742
+SYN-V66-0430,held_out,Kampong Speu,3500.0,700.0,2,0,0,,,0,,,,,0.0,0.0,0,0,0.58,0.694
+SYN-V66-0431,held_out,Kampong Thom,5000.0,5000.0,5,0,0,,,0,,,,,0.0,0.0,1,0,0.639,0.693
+SYN-V66-0432,held_out,Kampot,2500.0,250.0,10,0,0,,,0,,,,,0.0,0.0,0,0,0.557,0.687
+SYN-V66-0433,held_out,Kandal,5000.0,2500.0,1,0,0,,,0,,,,,0.0,0.0,0,0,0.571,0.687
+SYN-V66-0434,held_out,Kep,3500.0,0.0,3,0,1,,fast_food,1,,56.21,,80.0,0.0,0.0,4,0,0.042,0.803
+SYN-V66-0435,held_out,Koh Kong,10000.0,0.0,1,1,1,fast_food,fast_food,0,57.08,88.0,50.0,78.0,1.0,1.0,5,0,0.758,1.391
+SYN-V66-0436,held_out,Kratie,1000.0,500.0,1,0,0,,,0,,,,,0.0,0.0,5,0,0.839,1.381
+SYN-V66-0437,held_out,Mondul Kiri,10000.0,3000.0,5,5,5,fast_food,fast_food,0,51.54,77.66,50.0,94.0,1.0,1.0,0,0,0.741,1.158
+SYN-V66-0438,held_out,Oddar Meanchey,25000.0,2500.0,2,0,2,,cafe,1,,71.89,,94.0,0.0,0.0,5,0,0.044,1.574
+SYN-V66-0439,held_out,Pailin,15000.0,3000.0,10,0,7,,fast_food,1,,85.95,,82.0,0.0,1.0,4,0,0.041,1.193
+SYN-V66-0440,held_out,Phnom Penh,25000.0,0.0,10,0,9,,clothes,1,,77.28,,88.0,0.0,1.0,5,0,0.042,1.8
+SYN-V66-0441,held_out,Preah Sihanouk,1000.0,1000.0,1,0,0,,,0,,,,,0.0,0.0,1,0,0.634,0.748
+SYN-V66-0442,held_out,Preah Vihear,1000.0,300.0,1,0,0,,,0,,,,,,,0,0,0.565,0.688
+SYN-V66-0443,held_out,Prey Veng,1000.0,0.0,2,0,0,,,0,,,,,0.0,0.0,1,0,0.048,0.28
+SYN-V66-0444,held_out,Pursat,25000.0,2500.0,3,0,0,,,0,,,,,0.0,0.0,1,0,0.046,0.059
+SYN-V66-0445,held_out,Ratanak Kiri,1000.0,0.0,5,0,0,,,0,,,,,0.0,0.0,1,0,0.577,0.702
+SYN-V66-0446,held_out,Siem Reap,1000.0,500.0,10,0,0,,,0,,,,,0.0,0.0,5,0,0.691,0.79
+SYN-V66-0447,held_out,Stung Treng,25000.0,5000.0,2,2,2,fast_food,fast_food,0,83.85,81.72,20.0,60.0,,,0,0,0.737,1.346
+SYN-V66-0448,held_out,Svay Rieng,7500.0,1500.0,10,4,4,fast_food,fast_food,0,26.38,76.84,35.0,82.0,0.0,0.0,0,0,0.715,0.994
+SYN-V66-0449,held_out,Takeo,7500.0,3750.0,3,0,1,,clothes,1,,66.36,,86.0,0.0,0.0,1,0,0.053,0.785
+SYN-V66-0450,held_out,Tboung Khmum,15000.0,3000.0,5,5,5,pharmacy,clothes,1,39.87,70.14,50.0,86.0,0.0,0.0,1,0,0.765,1.618
+SYN-V66-0451,held_out,Banteay Meanchey,25000.0,7500.0,10,0,7,,fast_food,1,,85.53,,78.0,0.0,1.0,4,0,0.044,1.401
+SYN-V66-0452,held_out,Battambang,25000.0,5000.0,5,0,0,,,0,,,,,0.0,0.0,1,0,0.051,0.177
+SYN-V66-0453,held_out,Kampong Cham,0.0,0.0,5,0,0,,,0,,,,,,,4,0,0.04,0.567
+SYN-V66-0454,held_out,Kampong Chhnang,7500.0,3750.0,1,1,1,fast_food,fast_food,0,5.55,64.99,50.0,80.0,0.0,0.0,0,0,0.602,0.814
+SYN-V66-0455,held_out,Kampong Speu,3500.0,700.0,1,0,0,,,0,,,,,0.0,0.0,1,0,0.049,0.17
+SYN-V66-0456,held_out,Kampong Thom,7500.0,2250.0,2,2,2,fast_food,cafe,1,15.39,67.28,50.0,86.0,0.0,0.0,5,0,0.679,1.243
+SYN-V66-0457,held_out,Kampot,60000.0,6000.0,5,5,5,cafe,convenience,1,67.2,71.77,50.0,80.0,1.0,1.0,0,0,0.803,1.625
+SYN-V66-0458,held_out,Kandal,7500.0,3750.0,10,0,2,,clothes,1,,70.52,,86.0,0.0,1.0,5,0,0.044,0.986
+SYN-V66-0459,held_out,Kep,0.0,0.0,3,0,0,,,0,,,,,0.0,0.0,1,0,0.626,0.781
+SYN-V66-0460,held_out,Koh Kong,25000.0,7500.0,2,0,0,,,0,,,,,0.0,0.0,4,0,0.041,0.171
+SYN-V66-0461,held_out,Kratie,0.0,0.0,1,0,0,,,0,,,,,0.0,0.0,4,0,0.041,0.574
+SYN-V66-0462,held_out,Mondul Kiri,15000.0,1500.0,5,0,5,,fast_food,1,,77.12,,72.0,0.0,1.0,4,0,0.041,1.599
+SYN-V66-0463,held_out,Oddar Meanchey,15000.0,0.0,2,2,2,convenience,convenience,0,80.8,84.01,35.0,82.0,1.0,1.0,0,0,0.737,1.191
+SYN-V66-0464,held_out,Pailin,10000.0,10000.0,1,0,0,,,0,,,,,0.0,0.0,0,0,0.625,0.665
+SYN-V66-0465,held_out,Phnom Penh,0.0,0.0,5,0,0,,,0,,,,,0.0,0.0,0,0,0.618,0.556
+SYN-V66-0466,held_out,Preah Sihanouk,10000.0,10000.0,10,0,0,,,0,,,,,0.0,0.0,0,0,0.609,0.555
+SYN-V66-0467,held_out,Preah Vihear,25000.0,12500.0,5,5,5,clothes,clothes,0,59.57,77.62,50.0,86.0,1.0,1.0,0,0,0.904,1.559
+SYN-V66-0468,held_out,Prey Veng,3500.0,3500.0,3,0,0,,,0,,,,,0.0,0.0,6,0,0.05,0.571
+SYN-V66-0469,held_out,Pursat,15000.0,3000.0,5,5,5,convenience,cafe,1,53.2,74.93,50.0,88.0,1.0,1.0,5,0,0.803,1.435
+SYN-V66-0470,held_out,Ratanak Kiri,7500.0,7500.0,1,0,0,,,0,,,,,,,0,0,0.58,0.832
+SYN-V66-0471,held_out,Siem Reap,0.0,0.0,1,0,0,,,0,,,,,0.0,0.0,0,0,0.656,0.678
+SYN-V66-0472,held_out,Stung Treng,0.0,0.0,2,0,0,,,0,,,,,0.0,0.0,5,0,0.051,0.795
+SYN-V66-0473,held_out,Svay Rieng,3500.0,350.0,10,2,2,fast_food,fast_food,0,6.6,68.13,50.0,86.0,0.0,0.0,5,0,0.631,0.973
+SYN-V66-0474,held_out,Takeo,2500.0,2500.0,5,0,0,,,0,,,,,0.0,0.0,0,0,0.573,0.701
+SYN-V66-0475,held_out,Tboung Khmum,5000.0,1000.0,5,2,2,cafe,cafe,0,39.7,82.07,50.0,80.0,1.0,1.0,5,0,0.632,0.867
+SYN-V66-0476,held_out,Banteay Meanchey,5000.0,500.0,3,3,3,convenience,clothes,1,61.87,81.78,50.0,88.0,1.0,1.0,0,0,1.095,1.163
+SYN-V66-0477,held_out,Battambang,15000.0,4500.0,3,3,3,cafe,clothes,1,83.51,73.0,35.0,76.0,1.0,0.0,0,0,0.799,0.789
+SYN-V66-0478,held_out,Kampong Cham,7500.0,7500.0,1,0,0,,,0,,,,,0.0,0.0,4,0,0.043,0.169
+SYN-V66-0479,held_out,Kampong Chhnang,7500.0,7500.0,10,0,0,,,0,,,,,0.0,0.0,1,0,0.051,0.75
+SYN-V66-0480,held_out,Kampong Speu,5000.0,0.0,10,3,1,fast_food,clothes,1,44.16,60.29,50.0,80.0,1.0,0.0,0,0,0.697,0.67
+SYN-V66-0481,held_out,Kampong Thom,5000.0,500.0,2,0,0,,,0,,,,,0.0,0.0,1,0,0.048,0.166
+SYN-V66-0482,held_out,Kampot,60000.0,12000.0,10,10,10,fast_food,clothes,1,53.3,80.07,35.0,66.0,0.0,0.0,1,0,1.082,1.428
+SYN-V66-0483,held_out,Kandal,7500.0,2250.0,5,4,4,clothes,clothes,0,64.52,84.49,35.0,74.0,1.0,1.0,0,0,0.715,1.22
+SYN-V66-0484,held_out,Kep,0.0,0.0,2,0,0,,,0,,,,,0.0,0.0,1,0,0.621,0.577
+SYN-V66-0485,held_out,Koh Kong,7500.0,0.0,1,1,1,convenience,fast_food,1,47.12,76.36,50.0,94.0,1.0,0.0,5,0,0.771,1.651
+SYN-V66-0486,held_out,Kratie,10000.0,3000.0,5,0,5,,fast_food,1,,72.03,,80.0,0.0,0.0,6,0,0.049,1.239
+SYN-V66-0487,held_out,Mondul Kiri,3500.0,700.0,5,0,2,,fast_food,1,,58.65,,94.0,0.0,0.0,1,0,0.05,0.91
+SYN-V66-0488,held_out,Oddar Meanchey,25000.0,0.0,2,2,2,cafe,cafe,0,65.15,75.93,50.0,94.0,1.0,1.0,0,0,0.764,1.424
+SYN-V66-0489,held_out,Pailin,1000.0,500.0,3,0,0,,,0,,,,,0.0,0.0,5,0,0.574,0.872
+SYN-V66-0490,held_out,Phnom Penh,10000.0,2000.0,10,6,6,fast_food,clothes,1,23.85,68.03,50.0,72.0,0.0,0.0,1,0,0.726,1.226
+SYN-V66-0491,held_out,Preah Sihanouk,10000.0,10000.0,1,0,0,,,0,,,,,0.0,0.0,1,0,0.046,0.598
+SYN-V66-0492,held_out,Preah Vihear,0.0,0.0,1,0,0,,,0,,,,,0.0,0.0,0,0,0.659,0.578
+SYN-V66-0493,held_out,Prey Veng,1000.0,500.0,10,0,0,,,0,,,,,,,0,0,0.6,0.436
+SYN-V66-0494,held_out,Pursat,2500.0,1250.0,10,0,0,,,0,,,,,0.0,0.0,5,0,0.564,0.767
+SYN-V66-0495,held_out,Ratanak Kiri,15000.0,7500.0,5,5,5,cafe,cafe,0,53.84,75.57,50.0,94.0,0.0,0.0,1,0,0.892,1.156
+SYN-V66-0496,held_out,Siem Reap,5000.0,500.0,5,0,2,,fast_food,1,,65.22,,74.0,,,4,0,0.042,0.903
+SYN-V66-0497,held_out,Stung Treng,0.0,0.0,5,0,0,,,0,,,,,0.0,0.0,0,0,0.572,0.691
+SYN-V66-0498,held_out,Svay Rieng,15000.0,15000.0,2,0,0,,,0,,,,,0.0,0.0,4,0,0.039,0.756
+SYN-V66-0499,held_out,Takeo,1000.0,100.0,10,0,0,,,0,,,,,0.0,0.0,0,0,0.607,0.731
+SYN-V66-0500,held_out,Tboung Khmum,2500.0,0.0,1,0,0,,,0,,,,,0.0,0.0,4,0,0.047,0.804
+SYN-V66-0501,held_out,Banteay Meanchey,15000.0,4500.0,5,0,0,,,0,,,,,0.0,0.0,4,0,0.039,0.164
+SYN-V66-0502,held_out,Battambang,10000.0,2000.0,1,1,1,car_repair,car_repair,0,65.25,71.77,50.0,88.0,1.0,1.0,0,0,0.759,1.282
+SYN-V66-0503,held_out,Kampong Cham,25000.0,2500.0,2,0,0,,,0,,,,,0.0,0.0,6,0,0.047,0.248
+SYN-V66-0504,held_out,Kampong Chhnang,1000.0,0.0,5,0,0,,,0,,,,,0.0,0.0,1,0,0.586,0.699
+SYN-V66-0505,held_out,Kampong Speu,5000.0,500.0,5,4,2,clothes,clothes,0,66.22,86.44,35.0,82.0,1.0,1.0,0,0,0.717,0.701
+SYN-V66-0506,held_out,Kampong Thom,60000.0,60000.0,2,0,0,,,0,,,,,0.0,0.0,4,0,0.043,0.703
+SYN-V66-0507,held_out,Kampot,7500.0,750.0,3,0,0,,,0,,,,,0.0,0.0,5,0,0.041,0.259
+SYN-V66-0508,held_out,Kandal,5000.0,500.0,2,0,0,,,0,,,,,0.0,0.0,4,0,0.094,0.092
+SYN-V66-0509,held_out,Kep,60000.0,60000.0,10,0,0,,,0,,,,,0.0,0.0,4,0,0.034,0.054
+SYN-V66-0510,held_out,Koh Kong,5000.0,5000.0,10,0,0,,,0,,,,,0.0,0.0,1,0,0.669,0.749
+SYN-V66-0511,held_out,Kratie,25000.0,12500.0,1,0,0,,,0,,,,,,,4,0,0.04,0.162
+SYN-V66-0512,held_out,Mondul Kiri,3500.0,0.0,1,0,1,,clothes,1,,74.76,,94.0,0.0,1.0,5,0,0.037,0.75
+SYN-V66-0513,held_out,Oddar Meanchey,60000.0,12000.0,3,3,3,convenience,clothes,1,66.42,72.63,50.0,94.0,1.0,1.0,0,0,0.873,1.831
+SYN-V66-0514,held_out,Pailin,5000.0,0.0,3,0,0,,,0,,,,,0.0,0.0,5,0,0.043,0.244
+SYN-V66-0515,held_out,Phnom Penh,25000.0,25000.0,5,0,0,,,0,,,,,,,0,0,0.595,0.916
+SYN-V66-0516,held_out,Preah Sihanouk,15000.0,1500.0,10,0,4,,clothes,1,,79.41,,94.0,0.0,1.0,4,0,0.039,0.944
+SYN-V66-0517,held_out,Preah Vihear,15000.0,4500.0,2,0,0,,,0,,,,,0.0,0.0,5,0,0.041,0.239
+SYN-V66-0518,held_out,Prey Veng,5000.0,1500.0,5,0,0,,,0,,,,,0.0,0.0,1,0,0.049,0.174
+SYN-V66-0519,held_out,Pursat,5000.0,0.0,2,2,1,fast_food,clothes,1,14.16,59.01,50.0,86.0,0.0,0.0,5,0,0.714,0.762
+SYN-V66-0520,held_out,Ratanak Kiri,60000.0,60000.0,10,0,0,,,0,,,,,0.0,0.0,0,0,0.575,0.703
+SYN-V66-0521,held_out,Siem Reap,1000.0,0.0,10,0,0,,,0,,,,,0.0,0.0,5,0,0.629,0.558
+SYN-V66-0522,held_out,Stung Treng,2500.0,250.0,3,0,0,,,0,,,,,0.0,0.0,0,0,0.771,0.839
+SYN-V66-0523,held_out,Svay Rieng,5000.0,1500.0,3,0,0,,,0,,,,,0.0,0.0,4,0,0.043,0.166
+SYN-V66-0524,held_out,Takeo,3500.0,0.0,2,2,1,fast_food,clothes,1,3.09,56.14,50.0,86.0,0.0,0.0,0,0,0.684,0.677
+SYN-V66-0525,held_out,Tboung Khmum,7500.0,750.0,2,2,2,fast_food,fast_food,0,29.8,72.53,35.0,80.0,,,0,0,0.648,0.984

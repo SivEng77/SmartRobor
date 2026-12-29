@@ -1,0 +1,8 @@
+﻿issue_id,area,v771_defect,v772_fix,status
+QI-01,Screen 08 Recommendation Ratings,4 selects preselected to 4/5,All 4 start unselected ('') with explicit NA option,FIXED_AND_VERIFIED
+QI-02,Screen 09 Financial Ratings,3 selects preselected to 4/5; disclaimer checkbox prechecked,All 3 start unselected (''); replaced checkbox with neutral Yes/No/Unsure select; added financial concept guide,FIXED_AND_VERIFIED
+QI-03,Screen 10 Khmer Ratings,6 selects preselected to 4/5,All 6 start unselected ('') with explicit NA option,FIXED_AND_VERIFIED
+QI-04,Screen 07 Task Dropdowns,task-outcome & task-understood preselected positively,Both start unselected (''); outcome required before saving,FIXED_AND_VERIFIED
+QI-05,Tab 2 Blinded Expert Review,All candidates preselected to 2/3; Number('') risk,All candidates start unselected (''); explicit 0=Irrelevant preserved separately from NULL=Unjudged,FIXED_AND_VERIFIED
+QI-06,Tab 3 Khmer Specialist Review,KR1-KR9 preselected to 4/5,All KR1-KR9 start unselected ('') with explicit NA option,FIXED_AND_VERIFIED
+QI-07,Screen 11/13 Auto-NA Conversion,Unanswered Likert items auto-converted to 'NA' on submit,"5-state response_status separation (ANSWERED, NOT_APPLICABLE, UNANSWERED, SKIPPED_BY_PARTICIPANT, NOT_PRESENTED) + Clear button + bilingual confirmation modal",FIXED_AND_VERIFIED

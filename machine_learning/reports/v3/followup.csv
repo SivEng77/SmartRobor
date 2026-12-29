@@ -1,0 +1,20 @@
+year,eligibility2023,0
+2013.0,,472
+2016.0,1. Eligible establishment (Correct name and address),112
+2016.0,12. Wrong address/ moved away and could not get the new references,2
+2016.0,13. Refuses to answer the screener,14
+2016.0,151. Out of target - outside the covered regions,1
+2016.0,155. Out of target - establishment was not in operation for the entirety of last fiscal year,1
+2016.0,16. Eligible establishment (Panel Firm - now less than five employees; this code applies only to panel firms.),1
+2016.0,2. Eligible establishment (Different name but same address - the new firm/establishment bought the original firm/establishment),2
+2016.0,3. Eligible establishment (Different name but same address - the firm/establishment changed its name),7
+2016.0,4. Eligible establishment (Moved and traced),1
+2016.0,5. The establishment has less than 5 permanent full time employees,86
+2016.0,616. The firm discontinued businesses - (Establishment went bankrupt),19
+2016.0,"72. Ineligible legal status: cooperatives, non-profit organizations, etc.",2
+2016.0,"8. Ineligible activity: Education, Agriculture, Finances, Government, etc.",3
+2016.0,91. No reply after having called in different days of the week and in different business hours,57
+2016.0,92. Line out of order,11
+2016.0,93. No tone,14
+2016.0,94. Phone number does not exist,40
+2023.0,,519

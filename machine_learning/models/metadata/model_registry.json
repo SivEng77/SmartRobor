@@ -1,0 +1,81 @@
+{
+  "version": "7.3.1",
+  "verified_count": 5,
+  "models": [
+    {
+      "model_name": "Qwen3 4B (qwen3:4b)",
+      "status": "ACTIVE",
+      "algorithm": "4B Parameter Quantized LLM (Q4_K_M)",
+      "file_path": "models/v5/ollama",
+      "training_dataset": "Pretrained multilingual corpus (Alibaba Qwen)",
+      "training_features": "Text prompt + structured JSON schema",
+      "target_variable": "Grounded EN/KM explanation JSON",
+      "evaluation_methodology": "Live GTX 1660 Ti structured JSON latency & 9-rule Self-Checker",
+      "actual_performance_metrics": "EN warm 0.95s, KM warm 3.31s, 2.77/6.14 GB VRAM, 0% CoT leak, 0% unsupported claims",
+      "model_version": "qwen3:4b",
+      "runtime_usage": "ACTIVE (FastAPI /api/v7_3/chat when use_llm=true; deterministic fallback offline)",
+      "deployment_eligibility": "ACTIVE for grounded language synthesis only (NEVER financial math)",
+      "known_limitations": "Human fluency & user satisfaction NOT EVALUATED yet."
+    },
+    {
+      "model_name": "Multilingual E5-Small",
+      "status": "ACTIVE",
+      "algorithm": "Bi-Encoder Transformer (384-dim, CPU PyTorch)",
+      "file_path": "models/v5/e5",
+      "training_dataset": "Pretrained multilingual retrieval pairs (intfloat)",
+      "training_features": "Khmer/English text query or passage",
+      "target_variable": "384-dim L2-normalized embedding vector",
+      "evaluation_methodology": "Traceable bilingual corpus benchmark (k=5)",
+      "actual_performance_metrics": "Recall@5=1.000, Precision@5=0.3767, MRR=0.8700, NDCG@5=0.8821, warm P50 18.77ms",
+      "model_version": "intfloat/multilingual-e5-small",
+      "runtime_usage": "ACTIVE (Hybrid RAG in /api/v7_3/rag/search and /chat)",
+      "deployment_eligibility": "ACTIVE",
+      "known_limitations": "Independent human relevance labels NOT EVALUATED yet."
+    },
+    {
+      "model_name": "MoC Activity Sector Classifier",
+      "status": "RESEARCH ONLY",
+      "algorithm": "TF-IDF + RandomForest / LightGBM",
+      "file_path": "src/v7_2/ml_audit.py",
+      "training_dataset": "120,009 MoC activity descriptions",
+      "training_features": "Bilingual activity text TF-IDF",
+      "target_variable": "CSIC/ISIC activity sector",
+      "evaluation_methodology": "5-Fold GroupKFold grouped by activity_code",
+      "actual_performance_metrics": "RF 92.20% Acc / 0.9189 Weighted-F1; LGBM 91.08% Acc",
+      "model_version": "v7.2-research",
+      "runtime_usage": "RESEARCH ONLY (not auto-executed in live chat; 265 codes pending human review)",
+      "deployment_eligibility": "EXPERIMENTAL decision-support after researcher review",
+      "known_limitations": "Never auto-assigns uncertain categories."
+    },
+    {
+      "model_name": "ISBS 2024 Profitability Classifiers (LR, DT, RF, XGBoost)",
+      "status": "DISABLED",
+      "algorithm": "LogisticRegression, DecisionTree, RandomForest, XGBoost",
+      "file_path": "models/v2",
+      "training_dataset": "datasets/v2/analytic.csv (1,515 raw / 1,237 unique, 4 cities)",
+      "training_features": "age, ir4, k11e, d10, l2, a41a1, b10, b1",
+      "target_variable": "target (self-reported operating profit proxy)",
+      "evaluation_methodology": "Stratified 5-Fold CV vs GroupKFold vs Leave-One-City-Out (LOCO) + 500-boot 95% CI",
+      "actual_performance_metrics": "XGBoost Raw-SKF+city AUC 0.9048 -> Dedup-SKF 0.8064 -> LOCO Pooled AUC 0.4041 [0.3746, 0.4359], Brier 0.3405 (worse than Dummy 0.5000)",
+      "model_version": "v2-v7.2-disabled",
+      "runtime_usage": "DISABLED (never invoked during live inference)",
+      "deployment_eligibility": "DISABLED — FAILED geographic generalization",
+      "known_limitations": "278 exact duplicates, extreme city base-rate shift (9.27%-93.63%), post-launch features."
+    },
+    {
+      "model_name": "Legacy V1/V2 Serialized Artifacts (*.pkl)",
+      "status": "LEGACY",
+      "algorithm": "RandomForest, XGBoost, LogisticRegression, K-Means",
+      "file_path": "models/v2",
+      "training_dataset": "Historical V1/V2 ISBS & OSM extracts",
+      "training_features": "Legacy feature vectors",
+      "target_variable": "Legacy profit / cluster ID",
+      "evaluation_methodology": "Preserved read-only for reproducibility",
+      "actual_performance_metrics": "Preserved intact (44/44 SHA-256 verified)",
+      "model_version": "v1-v2-legacy",
+      "runtime_usage": "LEGACY (profitability disabled; K-Means descriptive V2 route only)",
+      "deployment_eligibility": "LEGACY / NOT FOR PRODUCTION PROFITABILITY",
+      "known_limitations": "Superseded by transparent 15-factor rule-based screening & Decimal financial engine."
+    }
+  ]
+}

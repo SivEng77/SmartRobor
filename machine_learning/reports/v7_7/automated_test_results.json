@@ -1,0 +1,57 @@
+{
+  "version": "7.7.0",
+  "command": "V5_LIVE=1 V7_LIVE_OLLAMA=1 pytest -q",
+  "passed": 535,
+  "failed": 0,
+  "skipped": 0,
+  "warnings": 0,
+  "duration_seconds": 304.69,
+  "v77_unit_integration_tests": 9,
+  "fin10_multi_turn_verification": {
+    "passed": 100,
+    "total": 100,
+    "leaks": 0
+  },
+  "negation_verification": {
+    "passed": 25,
+    "total": 25
+  },
+  "financial_edge_and_oracle": {
+    "edge_passed": 22,
+    "edge_total": 22,
+    "oracle_passed": 22,
+    "oracle_total": 22
+  },
+  "default_db_active_mode": "TEST",
+  "real_participants_in_default_db": 0,
+  "real_submissions_in_default_db": 0,
+  "mode_counts_default_db": {
+    "TEST": {
+      "total_participants": 0,
+      "active_in_progress": 0,
+      "submitted": 0,
+      "declined": 0,
+      "withdrawn": 0,
+      "consents_accepted": 0,
+      "consents_declined": 0
+    },
+    "PILOT": {
+      "total_participants": 0,
+      "active_in_progress": 0,
+      "submitted": 0,
+      "declined": 0,
+      "withdrawn": 0,
+      "consents_accepted": 0,
+      "consents_declined": 0
+    },
+    "REAL": {
+      "total_participants": 0,
+      "active_in_progress": 0,
+      "submitted": 0,
+      "declined": 0,
+      "withdrawn": 0,
+      "consents_accepted": 0,
+      "consents_declined": 0
+    }
+  }
+}

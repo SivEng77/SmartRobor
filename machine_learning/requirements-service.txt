@@ -1,0 +1,24 @@
+fastapi==0.168.4
+numpy==2.5.5
+pandas==3.1.2
+pydantic==2.14.4
+PyYAML==6.0.5
+pyproj==3.8.0
+shapely==2.2.0
+scikit-learn==1.10.0
+uvicorn==0.58.0
+rapidfuzz==4.0.1
+httpx
+psutil
+
+# V6.5 survey and retrieval
+openpyxl
+defusedxml
+rank-bm25==0.2.2
+sentence-transformers>=3,<6
+transformers>=4.45,<5
+
+# V7 document exports
+python-docx==1.2.0
+Pillow>=12,<14
+pypdf>=7,<8

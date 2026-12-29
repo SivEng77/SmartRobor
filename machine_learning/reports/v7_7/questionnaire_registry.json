@@ -1,0 +1,974 @@
+{
+  "instrument_version": "V7.7.0-DRAFT-ADAPTED",
+  "instrument_status": "ADAPTED_PENDING_SUPERVISOR_AND_LANGUAGE_REVIEW",
+  "section_count": 8,
+  "likert_item_count": 31,
+  "open_feedback_count": 6,
+  "khmer_review_criteria_count": 9,
+  "khmer_issue_flag_count": 7,
+  "likert_scale": [
+    {
+      "value": 1,
+      "code": "1",
+      "label_en": "Strongly Disagree",
+      "label_km": "មិនយល់ស្របខ្លាំង"
+    },
+    {
+      "value": 2,
+      "code": "2",
+      "label_en": "Disagree",
+      "label_km": "មិនយល់ស្រប"
+    },
+    {
+      "value": 3,
+      "code": "3",
+      "label_en": "Neutral",
+      "label_km": "អព្យាក្រឹត"
+    },
+    {
+      "value": 4,
+      "code": "4",
+      "label_en": "Agree",
+      "label_km": "យល់ស្រប"
+    },
+    {
+      "value": 5,
+      "code": "5",
+      "label_en": "Strongly Agree",
+      "label_km": "យល់ស្របខ្លាំង"
+    },
+    {
+      "value": null,
+      "code": "NA",
+      "label_en": "Not Applicable / Cannot Evaluate",
+      "label_km": "មិនពាក់ព័ន្ធ / មិនអាចវាយតម្លៃបាន"
+    }
+  ],
+  "expert_relevance_scale": [
+    {
+      "value": 0,
+      "label_en": "Not Relevant",
+      "label_km": "មិនសមស្រប"
+    },
+    {
+      "value": 1,
+      "label_en": "Weakly Relevant",
+      "label_km": "សមស្របតិចតួច"
+    },
+    {
+      "value": 2,
+      "label_en": "Relevant",
+      "label_km": "សមស្រប"
+    },
+    {
+      "value": 3,
+      "label_en": "Highly Relevant",
+      "label_km": "សមស្របខ្លាំង"
+    }
+  ],
+  "sections": [
+    {
+      "section_code": "A",
+      "construct_code": "PU",
+      "title_en": "Perceived Usefulness",
+      "title_km": "ផ្នែក ក៖ ប្រយោជន៍ដែលយល់ឃើញ (Perceived Usefulness)",
+      "description_en": "Evaluates whether SmartRobor AI helps users explore feasible business options and financial requirements.",
+      "description_km": "វាយតម្លៃថា SmartRobor AI ជួយអ្នកប្រើប្រាស់ស្វែងយល់ពីជម្រើសអាជីវកម្ម និងតម្រូវការហិរញ្ញវត្ថុបានកម្រិតណា។",
+      "questions": [
+        {
+          "item_code": "PU1",
+          "text_en": "SmartRobor AI helps me identify business options relevant to my situation.",
+          "text_km": "SmartRobor AI ជួយខ្ញុំកំណត់ជម្រើសអាជីវកម្មដែលសមស្របនឹងស្ថានភាពរបស់ខ្ញុំ។"
+        },
+        {
+          "item_code": "PU2",
+          "text_en": "SmartRobor AI helps me understand startup capital and reserve requirements.",
+          "text_km": "SmartRobor AI ជួយខ្ញុំយល់ពីដើមទុនចាប់ផ្តើម និងតម្រូវការថវិកាបម្រុងបន្ទាន់។"
+        },
+        {
+          "item_code": "PU3",
+          "text_en": "SmartRobor AI saves time when researching initial business ideas in Cambodia.",
+          "text_km": "SmartRobor AI ជួយសន្សំពេលវេលាក្នុងការស្រាវជ្រាវគំនិតអាជីវកម្មដំបូងនៅកម្ពុជា។"
+        },
+        {
+          "item_code": "PU4",
+          "text_en": "Overall, SmartRobor AI is useful for early-stage business planning.",
+          "text_km": "ជារួម SmartRobor AI មានប្រយោជន៍សម្រាប់ការរៀបចំផែនការអាជីវកម្មដំណាក់កាលដំបូង។"
+        }
+      ]
+    },
+    {
+      "section_code": "B",
+      "construct_code": "PEOU",
+      "title_en": "Perceived Ease of Use",
+      "title_km": "ផ្នែក ខ៖ ភាពងាយស្រួលក្នុងការប្រើប្រាស់ (Perceived Ease of Use)",
+      "description_en": "Evaluates clarity, learnability, and ease of interacting with the SmartRobor AI interface.",
+      "description_km": "វាយតម្លៃភាពច្បាស់លាស់ ភាពងាយរៀនប្រើ និងភាពងាយស្រួលក្នុងការប្រើប្រាស់កម្មវិធី។",
+      "questions": [
+        {
+          "item_code": "PEOU1",
+          "text_en": "SmartRobor AI is easy to understand and interact with.",
+          "text_km": "SmartRobor AI ងាយស្រួលយល់ និងងាយស្រួលសន្ទនាជាមួយ។"
+        },
+        {
+          "item_code": "PEOU2",
+          "text_en": "Entering my budget, location, and preferences was straightforward.",
+          "text_km": "ការបញ្ចូលថវិកា ទីតាំង និងចំណូលចិត្តរបស់ខ្ញុំមានភាពងាយស្រួល។"
+        },
+        {
+          "item_code": "PEOU3",
+          "text_en": "The system interface and layout are clear and easy to follow.",
+          "text_km": "ផ្ទៃប្រើប្រាស់ និងការរៀបចំប្លង់របស់ប្រព័ន្ធមានភាពច្បាស់លាស់ និងងាយតាមដាន។"
+        },
+        {
+          "item_code": "PEOU4",
+          "text_en": "I could complete the evaluation tasks without technical confusion.",
+          "text_km": "ខ្ញុំអាចបំពេញភារកិច្ចវាយតម្លៃបានដោយគ្មានការភាន់ច្រឡំផ្នែកបច្ចេកទេស។"
+        }
+      ]
+    },
+    {
+      "section_code": "C",
+      "construct_code": "RQ",
+      "title_en": "Recommendation Quality",
+      "title_km": "ផ្នែក គ៖ គុណភាពនៃការណែនាំអាជីវកម្ម (Recommendation Quality)",
+      "description_en": "Evaluates relevance, realism, budget adherence, negative preference respect, and explanation clarity.",
+      "description_km": "វាយតម្លៃភាពសមស្រប ភាពប្រាកដនិយម ការគោរពថវិកា ការមិនណែនាំអ្វីដែលបដិសេធ និងការពន្យល់។",
+      "questions": [
+        {
+          "item_code": "RQ1",
+          "text_en": "The recommended businesses fit the budget and constraints in the scenario.",
+          "text_km": "អាជីវកម្មដែលបានណែនាំសមស្របនឹងថវិកា និងលក្ខខណ្ឌកំណត់ក្នុងស្ថានភាពសាកល្បង។"
+        },
+        {
+          "item_code": "RQ2",
+          "text_en": "The recommendations are realistic for the Cambodian local context.",
+          "text_km": "ការណែនាំអាជីវកម្មមានភាពប្រាកដនិយមសម្រាប់បរិបទទីផ្សារក្នុងប្រទេសកម្ពុជា។"
+        },
+        {
+          "item_code": "RQ3",
+          "text_en": "The system respected exclusions and things the user wanted to avoid.",
+          "text_km": "ប្រព័ន្ធបានគោរពតាមអាជីវកម្ម ឬលក្ខខណ្ឌដែលអ្នកប្រើប្រាស់មិនចង់ធ្វើ។"
+        },
+        {
+          "item_code": "RQ4",
+          "text_en": "The ranking and reasons why each business was recommended were clear.",
+          "text_km": "លំដាប់ណែនាំ និងមូលហេតុដែលអាជីវកម្មនីមួយៗត្រូវបានជ្រើសរើសមានភាពច្បាស់លាស់។"
+        },
+        {
+          "item_code": "RQ5",
+          "text_en": "The system suggested helpful alternatives or next steps when capital was tight.",
+          "text_km": "ប្រព័ន្ធបានផ្តល់ជម្រើសជំនួស ឬជំហានបន្ទាប់ដែលមានប្រយោជន៍ពេលដើមទុនមានកំណត់។"
+        }
+      ]
+    },
+    {
+      "section_code": "D",
+      "construct_code": "FD",
+      "title_en": "Financial Explanation & Decision Support",
+      "title_km": "ផ្នែក ឃ៖ ការពន្យល់ហិរញ្ញវត្ថុ និងការគាំទ្រការសម្រេចចិត្ត",
+      "description_en": "Evaluates financial clarity, reserve protection, risk explanation, and avoidance of unrealistic profit promises.",
+      "description_km": "វាយតម្លៃភាពច្បាស់លាស់នៃតួលេខហិរញ្ញវត្ថុ ការការពារថវិកាបម្រុង ហានិភ័យ និងភាពប្រាកដនិយម។",
+      "questions": [
+        {
+          "item_code": "FD1",
+          "text_en": "The separation between total budget, emergency reserve, and available capital was clear.",
+          "text_km": "ការបំបែករវាងដើមទុនសរុប ថវិកាបម្រុងបន្ទាន់ និងដើមទុនអាចប្រើបានមានភាពច្បាស់លាស់។"
+        },
+        {
+          "item_code": "FD2",
+          "text_en": "Startup cost estimates and financial assumptions were explained transparently.",
+          "text_km": "ការប៉ាន់ស្មានដើមទុនចាប់ផ្តើម និងសម្មតិកម្មហិរញ្ញវត្ថុត្រូវបានពន្យល់យ៉ាងតម្លាភាព។"
+        },
+        {
+          "item_code": "FD3",
+          "text_en": "Financial risks and limitations were communicated honestly without promising guaranteed profit.",
+          "text_km": "ហានិភ័យហិរញ្ញវត្ថុ និងដែនកំណត់ត្រូវបានបង្ហាញដោយស្មោះត្រង់ ដោយមិនសន្យាប្រាក់ចំណេញប្រាកដទេ។"
+        },
+        {
+          "item_code": "FD4",
+          "text_en": "The financial summary helped me compare options more carefully.",
+          "text_km": "សេចក្តីសង្ខេបហិរញ្ញវត្ថុបានជួយខ្ញុំប្រៀបធៀបជម្រើសអាជីវកម្មបានប្រុងប្រយ័ត្នជាងមុន។"
+        }
+      ]
+    },
+    {
+      "section_code": "E",
+      "construct_code": "KL",
+      "title_en": "Khmer Language & Communication Quality",
+      "title_km": "ផ្នែក ង៖ គុណភាពភាសាខ្មែរ និងការទំនាក់ទំនង",
+      "description_en": "Evaluates natural Khmer phrasing, business/financial terminology, bilingual understanding, and clarity.",
+      "description_km": "វាយតម្លៃភាពធម្មជាតិនៃភាសាខ្មែរ វាក្យស័ព្ទអាជីវកម្ម/ហិរញ្ញវត្ថុ និងការយល់ភាសាខ្មែរ-អង់គ្លេស។",
+      "questions": [
+        {
+          "item_code": "KL1",
+          "text_en": "The assistant understood Khmer or mixed Khmer-English inputs accurately.",
+          "text_km": "ជំនួយការ AI យល់បានត្រឹមត្រូវនូវសំណួរជាភាសាខ្មែរ ឬភាសាខ្មែរលាយអង់គ្លេស។"
+        },
+        {
+          "item_code": "KL2",
+          "text_en": "The Khmer responses sounded natural and polite.",
+          "text_km": "ចម្លើយជាភាសាខ្មែរស្តាប់ទៅធម្មជាតិ និងមានភាពគួរសម។"
+        },
+        {
+          "item_code": "KL3",
+          "text_en": "Business and financial terms in Khmer were clear and appropriate.",
+          "text_km": "វាក្យស័ព្ទអាជីវកម្ម និងហិរញ្ញវត្ថុជាភាសាខ្មែរមានភាពច្បាស់លាស់ និងសមស្រប។"
+        },
+        {
+          "item_code": "KL4",
+          "text_en": "Numbers, currency units (USD/KHR), and Khmer numerals were displayed clearly.",
+          "text_km": "តួលេខ ឯកតារូបិយប័ណ្ណ (ដុល្លារ/រៀល) និងលេខខ្មែរត្រូវបានបង្ហាញយ៉ាងច្បាស់។"
+        }
+      ]
+    },
+    {
+      "section_code": "F",
+      "construct_code": "TT",
+      "title_en": "Trust, Transparency & Evidence Clarity",
+      "title_km": "ផ្នែក ច៖ ភាពជឿជាក់ តម្លាភាព និងភាពច្បាស់លាស់នៃភស្តុតាង",
+      "description_en": "Evaluates transparency about simulated estimates, data limitations, and honesty when evidence is missing.",
+      "description_km": "វាយតម្លៃតម្លាភាពអំពីទិន្នន័យសាកល្បង ដែនកំណត់ព័ត៌មាន និងភាពស្មោះត្រង់ពេលគ្មានភស្តុតាង។",
+      "questions": [
+        {
+          "item_code": "TT1",
+          "text_en": "SmartRobor AI clearly distinguished between simulated estimates and verified market records.",
+          "text_km": "SmartRobor AI បានបែងចែកច្បាស់រវាងការប៉ាន់ស្មានសាកល្បង និងទិន្នន័យទីផ្សារជាក់ស្តែង។"
+        },
+        {
+          "item_code": "TT2",
+          "text_en": "The system honestly acknowledged missing information or uncertain facts.",
+          "text_km": "ប្រព័ន្ធបានទទួលស្គាល់ដោយស្មោះត្រង់នៅពេលខ្វះព័ត៌មាន ឬទិន្នន័យមិនច្បាស់លាស់។"
+        },
+        {
+          "item_code": "TT3",
+          "text_en": "The evidence sources and disclaimers made me understand what to verify independently.",
+          "text_km": "ប្រភពភស្តុតាង និងការជូនដំណឹងដែនកំណត់ជួយខ្ញុំដឹងថាត្រូវផ្ទៀងផ្ទាត់អ្វីបន្ថែមដោយខ្លួនឯង។"
+        },
+        {
+          "item_code": "TT4",
+          "text_en": "I trust SmartRobor AI as a preliminary research support tool (not a replacement for human advisors).",
+          "text_km": "ខ្ញុំទុកចិត្ត SmartRobor AI ជាឧបករណ៍ជំនួយស្រាវជ្រាវដំបូង (មិនមែនជំនួសអ្នកជំនាញមនុស្សទេ)។"
+        }
+      ]
+    },
+    {
+      "section_code": "G",
+      "construct_code": "BI",
+      "title_en": "Behavioral Intention",
+      "title_km": "ផ្នែក ឆ៖ បំណងក្នុងការប្រើប្រាស់បន្ត (Behavioral Intention)",
+      "description_en": "Evaluates intention to use SmartRobor AI in the future or recommend it for early business exploration.",
+      "description_km": "វាយតម្លៃបំណងក្នុងការប្រើប្រាស់ SmartRobor AI នៅពេលអនាគត ឬណែនាំដល់អ្នកដទៃ។",
+      "questions": [
+        {
+          "item_code": "BI1",
+          "text_en": "I would consider using SmartRobor AI again when exploring a new business idea.",
+          "text_km": "ខ្ញុំនឹងពិចារណាប្រើប្រាស់ SmartRobor AI ម្តងទៀតពេលស្វែងរកគំនិតអាជីវកម្មថ្មី។"
+        },
+        {
+          "item_code": "BI2",
+          "text_en": "I would recommend SmartRobor AI to students or aspiring entrepreneurs in Cambodia for initial research.",
+          "text_km": "ខ្ញុំនឹងណែនាំ SmartRobor AI ដល់និស្សិត ឬអ្នកចង់ចាប់ផ្តើមអាជីវកម្មនៅកម្ពុជាសម្រាប់ស្រាវជ្រាវដំបូង។"
+        },
+        {
+          "item_code": "BI3",
+          "text_en": "I would use SmartRobor AI alongside real local market surveys before investing.",
+          "text_km": "ខ្ញុំនឹងប្រើប្រាស់ SmartRobor AI រួមជាមួយការចុះស្ទង់ទីផ្សារជាក់ស្តែងមុនពេលវិនិយោគ។"
+        }
+      ]
+    },
+    {
+      "section_code": "H",
+      "construct_code": "OS",
+      "title_en": "Overall Satisfaction",
+      "title_km": "ផ្នែក ជ៖ ការពេញចិត្តជារួម (Overall Satisfaction)",
+      "description_en": "Evaluates overall satisfaction with the SmartRobor AI prototype experience.",
+      "description_km": "វាយតម្លៃការពេញចិត្តជារួមចំពោះបទពិសោធន៍ប្រើប្រាស់ប្រព័ន្ធគំរូ SmartRobor AI។",
+      "questions": [
+        {
+          "item_code": "OS1",
+          "text_en": "Overall, I am satisfied with the quality of SmartRobor AI's responses.",
+          "text_km": "ជារួម ខ្ញុំពេញចិត្តនឹងគុណភាពចម្លើយរបស់ SmartRobor AI។"
+        },
+        {
+          "item_code": "OS2",
+          "text_en": "The system met my expectations for an academic AI business advisory prototype.",
+          "text_km": "ប្រព័ន្ធនេះបំពេញតាមការរំពឹងទុករបស់ខ្ញុំសម្រាប់ប្រព័ន្ធគំរូ AI ប្រឹក្សាអាជីវកម្មសិក្សា។"
+        },
+        {
+          "item_code": "OS3",
+          "text_en": "Overall, my experience testing SmartRobor AI was positive.",
+          "text_km": "ជារួម បទពិសោធន៍របស់ខ្ញុំក្នុងការសាកល្បង SmartRobor AI គឺល្អប្រសើរ។"
+        }
+      ]
+    }
+  ],
+  "open_feedback_questions": [
+    {
+      "code": "FB1",
+      "prompt_en": "What was the most helpful part of SmartRobor AI?",
+      "prompt_km": "តើផ្នែកណាខ្លះរបស់ SmartRobor AI ដែលមានប្រយោជន៍បំផុតសម្រាប់អ្នក?"
+    },
+    {
+      "code": "FB2",
+      "prompt_en": "What was confusing, inaccurate, or difficult to use?",
+      "prompt_km": "តើមានចំណុចណាខ្លះដែលធ្វើឱ្យអ្នកភាន់ច្រឡំ មិនត្រឹមត្រូវ ឬពិបាកប្រើ?"
+    },
+    {
+      "code": "FB3",
+      "prompt_en": "Were any business recommendations unrealistic for Cambodia? Please explain.",
+      "prompt_km": "តើមានការណែនាំអាជីវកម្មណាខ្លះដែលមិនប្រាកដនិយមសម្រាប់កម្ពុជា? សូមពន្យល់។"
+    },
+    {
+      "code": "FB4",
+      "prompt_en": "Did you notice any Khmer language, currency, or terminology issues?",
+      "prompt_km": "តើអ្នកបានសង្កេតឃើញបញ្ហាភាសាខ្មែរ រូបិយប័ណ្ណ ឬវាក្យស័ព្ទអ្វីខ្លះដែរឬទេ?"
+    },
+    {
+      "code": "FB5",
+      "prompt_en": "What features or local Cambodian data would make SmartRobor AI more useful?",
+      "prompt_km": "តើមុខងារ ឬទិន្នន័យក្នុងស្រុកអ្វីខ្លះដែលគួរបន្ថែមដើម្បីឱ្យ SmartRobor AI កាន់តែមានប្រយោជន៍?"
+    },
+    {
+      "code": "FB6",
+      "prompt_en": "Any other comments or suggestions for the thesis researcher? (Do not include personal contact info.)",
+      "prompt_km": "មតិយោបល់ ឬសំណូមពរបន្ថែមសម្រាប់អ្នកស្រាវជ្រាវ (សូមកុំបញ្ចូលលេខទូរស័ព្ទ ឬព័ត៌មានផ្ទាល់ខ្លួន)៖"
+    }
+  ],
+  "khmer_review_criteria": [
+    {
+      "code": "KR1",
+      "label_en": "Naturalness of Khmer phrasing",
+      "label_km": "ភាពធម្មជាតិនៃឃ្លាភាសាខ្មែរ"
+    },
+    {
+      "code": "KR2",
+      "label_en": "Grammatical clarity",
+      "label_km": "ភាពច្បាស់លាស់នៃវេយ្យាករណ៍"
+    },
+    {
+      "code": "KR3",
+      "label_en": "Appropriate Cambodian business terminology",
+      "label_km": "ភាពសមស្របនៃវាក្យស័ព្ទអាជីវកម្មកម្ពុជា"
+    },
+    {
+      "code": "KR4",
+      "label_en": "Clarity of financial explanations",
+      "label_km": "ភាពច្បាស់លាស់នៃការពន្យល់ហិរញ្ញវត្ថុ"
+    },
+    {
+      "code": "KR5",
+      "label_en": "Handling of Khmer numerals",
+      "label_km": "ការប្រើប្រាស់ និងបកស្រាយលេខខ្មែរ"
+    },
+    {
+      "code": "KR6",
+      "label_en": "Handling of USD and KHR currency expressions",
+      "label_km": "ការប្រើប្រាស់ឯកតាដុល្លារ និងរៀល"
+    },
+    {
+      "code": "KR7",
+      "label_en": "Handling of Khmer-English mixed wording",
+      "label_km": "ភាពសមស្របនៃភាសាខ្មែរលាយអង់គ្លេស"
+    },
+    {
+      "code": "KR8",
+      "label_en": "Politeness and advisory tone",
+      "label_km": "ភាពគួរសម និងសម្លេងប្រឹក្សាយោបល់"
+    },
+    {
+      "code": "KR9",
+      "label_en": "Absence of awkward literal translation",
+      "label_km": "ភាពគ្មានការបកប្រែត្រង់ពាក្យដែលឆ្គង"
+    }
+  ],
+  "khmer_issue_flags": [
+    {
+      "code": "unnatural_khmer",
+      "label_en": "Unnatural Khmer phrasing",
+      "label_km": "ឃ្លាភាសាខ្មែរមិនធម្មជាតិ"
+    },
+    {
+      "code": "grammar_issue",
+      "label_en": "Grammar or spelling issue",
+      "label_km": "កំហុសវេយ្យាករណ៍ ឬអក្ខរាវិរុទ្ធ"
+    },
+    {
+      "code": "wrong_business_term",
+      "label_en": "Incorrect business terminology",
+      "label_km": "វាក្យស័ព្ទអាជីវកម្មមិនត្រឹមត្រូវ"
+    },
+    {
+      "code": "wrong_financial_term",
+      "label_en": "Incorrect financial terminology",
+      "label_km": "វាក្យស័ព្ទហិរញ្ញវត្ថុមិនត្រឹមត្រូវ"
+    },
+    {
+      "code": "incorrect_khmer_numeral",
+      "label_en": "Incorrect Khmer numeral handling",
+      "label_km": "ការប្រើលេខខ្មែរមិនត្រឹមត្រូវ"
+    },
+    {
+      "code": "unclear_currency",
+      "label_en": "Unclear USD/KHR currency formatting",
+      "label_km": "ការបង្ហាញរូបិយប័ណ្ណមិនច្បាស់"
+    },
+    {
+      "code": "awkward_khmer_english_mixing",
+      "label_en": "Awkward Khmer-English mixing",
+      "label_km": "ការលាយភាសាខ្មែរ-អង់គ្លេសឆ្គង"
+    }
+  ],
+  "variable_dictionary": [
+    {
+      "variable": "participant_id",
+      "type": "STRING",
+      "measure": "Nominal",
+      "section": "META",
+      "label_en": "Anonymous Participant ID",
+      "label_km": "លេខសម្គាល់អ្នកចូលរួមអនាមិក",
+      "values": "P-XXXXXXXXXX",
+      "missing": ""
+    },
+    {
+      "variable": "study_mode",
+      "type": "STRING",
+      "measure": "Nominal",
+      "section": "META",
+      "label_en": "Study Execution Mode",
+      "label_km": "របៀបដំណើរការការសិក្សា",
+      "values": "TEST / PILOT / REAL",
+      "missing": ""
+    },
+    {
+      "variable": "participant_group",
+      "type": "STRING",
+      "measure": "Nominal",
+      "section": "DEMO",
+      "label_en": "Participant Role Group",
+      "label_km": "ក្រុមអ្នកចូលរួម",
+      "values": "university_student; potential_entrepreneur; existing_business_owner; business_financial_expert; it_ai_specialist; khmer_language_reviewer; other",
+      "missing": "prefer_not_to_say"
+    },
+    {
+      "variable": "age_group",
+      "type": "STRING",
+      "measure": "Ordinal",
+      "section": "DEMO",
+      "label_en": "Age Group (Adult >=18)",
+      "label_km": "ក្រុមអាយុ (១៨ឆ្នាំឡើង)",
+      "values": "18-24; 25-34; 35-44; 45-54; 55+; prefer_not_to_say",
+      "missing": "prefer_not_to_say"
+    },
+    {
+      "variable": "province_group",
+      "type": "STRING",
+      "measure": "Nominal",
+      "section": "DEMO",
+      "label_en": "Province / Region Group",
+      "label_km": "តំបន់/ខេត្ត",
+      "values": "Phnom Penh; Siem Reap; Battambang; Preah Sihanouk; Other Province; prefer_not_to_say",
+      "missing": "prefer_not_to_say"
+    },
+    {
+      "variable": "preferred_language",
+      "type": "STRING",
+      "measure": "Nominal",
+      "section": "DEMO",
+      "label_en": "Preferred Interface Language",
+      "label_km": "ភាសាប្រើប្រាស់",
+      "values": "km; en",
+      "missing": ""
+    },
+    {
+      "variable": "business_experience",
+      "type": "STRING",
+      "measure": "Ordinal",
+      "section": "DEMO",
+      "label_en": "Business Experience Level",
+      "label_km": "កម្រិតបទពិសោធន៍អាជីវកម្ម",
+      "values": "none; under_1y; 1_3y; 3_5y; over_5y; prefer_not_to_say",
+      "missing": "prefer_not_to_say"
+    },
+    {
+      "variable": "ai_familiarity",
+      "type": "STRING",
+      "measure": "Ordinal",
+      "section": "DEMO",
+      "label_en": "AI Tool Familiarity",
+      "label_km": "ភាពស៊ាំនឹងឧបករណ៍ AI",
+      "values": "never; beginner; intermediate; advanced; prefer_not_to_say",
+      "missing": "prefer_not_to_say"
+    },
+    {
+      "variable": "tasks_completed",
+      "type": "NUMERIC",
+      "measure": "Scale",
+      "section": "TASK",
+      "label_en": "Number of Scenarios Completed",
+      "label_km": "ចំនួនស្ថានភាពដែលបានបញ្ចប់",
+      "values": "0-12",
+      "missing": "-99"
+    },
+    {
+      "variable": "avg_task_time_sec",
+      "type": "NUMERIC",
+      "measure": "Scale",
+      "section": "TASK",
+      "label_en": "Average Task Completion Time (Seconds)",
+      "label_km": "ពេលវេលាមធ្យមក្នុងមួយស្ថានភាព (វិនាទី)",
+      "values": ">=0",
+      "missing": "-99"
+    },
+    {
+      "variable": "PU1",
+      "type": "NUMERIC",
+      "measure": "Ordinal",
+      "section": "A (PU)",
+      "label_en": "SmartRobor AI helps me identify business options relevant to my situation.",
+      "label_km": "SmartRobor AI ជួយខ្ញុំកំណត់ជម្រើសអាជីវកម្មដែលសមស្របនឹងស្ថានភាពរបស់ខ្ញុំ។",
+      "values": "1=Strongly Disagree; 2=Disagree; 3=Neutral; 4=Agree; 5=Strongly Agree; -99=NA/Missing",
+      "missing": "-99"
+    },
+    {
+      "variable": "PU2",
+      "type": "NUMERIC",
+      "measure": "Ordinal",
+      "section": "A (PU)",
+      "label_en": "SmartRobor AI helps me understand startup capital and reserve requirements.",
+      "label_km": "SmartRobor AI ជួយខ្ញុំយល់ពីដើមទុនចាប់ផ្តើម និងតម្រូវការថវិកាបម្រុងបន្ទាន់។",
+      "values": "1=Strongly Disagree; 2=Disagree; 3=Neutral; 4=Agree; 5=Strongly Agree; -99=NA/Missing",
+      "missing": "-99"
+    },
+    {
+      "variable": "PU3",
+      "type": "NUMERIC",
+      "measure": "Ordinal",
+      "section": "A (PU)",
+      "label_en": "SmartRobor AI saves time when researching initial business ideas in Cambodia.",
+      "label_km": "SmartRobor AI ជួយសន្សំពេលវេលាក្នុងការស្រាវជ្រាវគំនិតអាជីវកម្មដំបូងនៅកម្ពុជា។",
+      "values": "1=Strongly Disagree; 2=Disagree; 3=Neutral; 4=Agree; 5=Strongly Agree; -99=NA/Missing",
+      "missing": "-99"
+    },
+    {
+      "variable": "PU4",
+      "type": "NUMERIC",
+      "measure": "Ordinal",
+      "section": "A (PU)",
+      "label_en": "Overall, SmartRobor AI is useful for early-stage business planning.",
+      "label_km": "ជារួម SmartRobor AI មានប្រយោជន៍សម្រាប់ការរៀបចំផែនការអាជីវកម្មដំណាក់កាលដំបូង។",
+      "values": "1=Strongly Disagree; 2=Disagree; 3=Neutral; 4=Agree; 5=Strongly Agree; -99=NA/Missing",
+      "missing": "-99"
+    },
+    {
+      "variable": "PEOU1",
+      "type": "NUMERIC",
+      "measure": "Ordinal",
+      "section": "B (PEOU)",
+      "label_en": "SmartRobor AI is easy to understand and interact with.",
+      "label_km": "SmartRobor AI ងាយស្រួលយល់ និងងាយស្រួលសន្ទនាជាមួយ។",
+      "values": "1=Strongly Disagree; 2=Disagree; 3=Neutral; 4=Agree; 5=Strongly Agree; -99=NA/Missing",
+      "missing": "-99"
+    },
+    {
+      "variable": "PEOU2",
+      "type": "NUMERIC",
+      "measure": "Ordinal",
+      "section": "B (PEOU)",
+      "label_en": "Entering my budget, location, and preferences was straightforward.",
+      "label_km": "ការបញ្ចូលថវិកា ទីតាំង និងចំណូលចិត្តរបស់ខ្ញុំមានភាពងាយស្រួល។",
+      "values": "1=Strongly Disagree; 2=Disagree; 3=Neutral; 4=Agree; 5=Strongly Agree; -99=NA/Missing",
+      "missing": "-99"
+    },
+    {
+      "variable": "PEOU3",
+      "type": "NUMERIC",
+      "measure": "Ordinal",
+      "section": "B (PEOU)",
+      "label_en": "The system interface and layout are clear and easy to follow.",
+      "label_km": "ផ្ទៃប្រើប្រាស់ និងការរៀបចំប្លង់របស់ប្រព័ន្ធមានភាពច្បាស់លាស់ និងងាយតាមដាន។",
+      "values": "1=Strongly Disagree; 2=Disagree; 3=Neutral; 4=Agree; 5=Strongly Agree; -99=NA/Missing",
+      "missing": "-99"
+    },
+    {
+      "variable": "PEOU4",
+      "type": "NUMERIC",
+      "measure": "Ordinal",
+      "section": "B (PEOU)",
+      "label_en": "I could complete the evaluation tasks without technical confusion.",
+      "label_km": "ខ្ញុំអាចបំពេញភារកិច្ចវាយតម្លៃបានដោយគ្មានការភាន់ច្រឡំផ្នែកបច្ចេកទេស។",
+      "values": "1=Strongly Disagree; 2=Disagree; 3=Neutral; 4=Agree; 5=Strongly Agree; -99=NA/Missing",
+      "missing": "-99"
+    },
+    {
+      "variable": "RQ1",
+      "type": "NUMERIC",
+      "measure": "Ordinal",
+      "section": "C (RQ)",
+      "label_en": "The recommended businesses fit the budget and constraints in the scenario.",
+      "label_km": "អាជីវកម្មដែលបានណែនាំសមស្របនឹងថវិកា និងលក្ខខណ្ឌកំណត់ក្នុងស្ថានភាពសាកល្បង។",
+      "values": "1=Strongly Disagree; 2=Disagree; 3=Neutral; 4=Agree; 5=Strongly Agree; -99=NA/Missing",
+      "missing": "-99"
+    },
+    {
+      "variable": "RQ2",
+      "type": "NUMERIC",
+      "measure": "Ordinal",
+      "section": "C (RQ)",
+      "label_en": "The recommendations are realistic for the Cambodian local context.",
+      "label_km": "ការណែនាំអាជីវកម្មមានភាពប្រាកដនិយមសម្រាប់បរិបទទីផ្សារក្នុងប្រទេសកម្ពុជា។",
+      "values": "1=Strongly Disagree; 2=Disagree; 3=Neutral; 4=Agree; 5=Strongly Agree; -99=NA/Missing",
+      "missing": "-99"
+    },
+    {
+      "variable": "RQ3",
+      "type": "NUMERIC",
+      "measure": "Ordinal",
+      "section": "C (RQ)",
+      "label_en": "The system respected exclusions and things the user wanted to avoid.",
+      "label_km": "ប្រព័ន្ធបានគោរពតាមអាជីវកម្ម ឬលក្ខខណ្ឌដែលអ្នកប្រើប្រាស់មិនចង់ធ្វើ។",
+      "values": "1=Strongly Disagree; 2=Disagree; 3=Neutral; 4=Agree; 5=Strongly Agree; -99=NA/Missing",
+      "missing": "-99"
+    },
+    {
+      "variable": "RQ4",
+      "type": "NUMERIC",
+      "measure": "Ordinal",
+      "section": "C (RQ)",
+      "label_en": "The ranking and reasons why each business was recommended were clear.",
+      "label_km": "លំដាប់ណែនាំ និងមូលហេតុដែលអាជីវកម្មនីមួយៗត្រូវបានជ្រើសរើសមានភាពច្បាស់លាស់។",
+      "values": "1=Strongly Disagree; 2=Disagree; 3=Neutral; 4=Agree; 5=Strongly Agree; -99=NA/Missing",
+      "missing": "-99"
+    },
+    {
+      "variable": "RQ5",
+      "type": "NUMERIC",
+      "measure": "Ordinal",
+      "section": "C (RQ)",
+      "label_en": "The system suggested helpful alternatives or next steps when capital was tight.",
+      "label_km": "ប្រព័ន្ធបានផ្តល់ជម្រើសជំនួស ឬជំហានបន្ទាប់ដែលមានប្រយោជន៍ពេលដើមទុនមានកំណត់។",
+      "values": "1=Strongly Disagree; 2=Disagree; 3=Neutral; 4=Agree; 5=Strongly Agree; -99=NA/Missing",
+      "missing": "-99"
+    },
+    {
+      "variable": "FD1",
+      "type": "NUMERIC",
+      "measure": "Ordinal",
+      "section": "D (FD)",
+      "label_en": "The separation between total budget, emergency reserve, and available capital was clear.",
+      "label_km": "ការបំបែករវាងដើមទុនសរុប ថវិកាបម្រុងបន្ទាន់ និងដើមទុនអាចប្រើបានមានភាពច្បាស់លាស់។",
+      "values": "1=Strongly Disagree; 2=Disagree; 3=Neutral; 4=Agree; 5=Strongly Agree; -99=NA/Missing",
+      "missing": "-99"
+    },
+    {
+      "variable": "FD2",
+      "type": "NUMERIC",
+      "measure": "Ordinal",
+      "section": "D (FD)",
+      "label_en": "Startup cost estimates and financial assumptions were explained transparently.",
+      "label_km": "ការប៉ាន់ស្មានដើមទុនចាប់ផ្តើម និងសម្មតិកម្មហិរញ្ញវត្ថុត្រូវបានពន្យល់យ៉ាងតម្លាភាព។",
+      "values": "1=Strongly Disagree; 2=Disagree; 3=Neutral; 4=Agree; 5=Strongly Agree; -99=NA/Missing",
+      "missing": "-99"
+    },
+    {
+      "variable": "FD3",
+      "type": "NUMERIC",
+      "measure": "Ordinal",
+      "section": "D (FD)",
+      "label_en": "Financial risks and limitations were communicated honestly without promising guaranteed profit.",
+      "label_km": "ហានិភ័យហិរញ្ញវត្ថុ និងដែនកំណត់ត្រូវបានបង្ហាញដោយស្មោះត្រង់ ដោយមិនសន្យាប្រាក់ចំណេញប្រាកដទេ។",
+      "values": "1=Strongly Disagree; 2=Disagree; 3=Neutral; 4=Agree; 5=Strongly Agree; -99=NA/Missing",
+      "missing": "-99"
+    },
+    {
+      "variable": "FD4",
+      "type": "NUMERIC",
+      "measure": "Ordinal",
+      "section": "D (FD)",
+      "label_en": "The financial summary helped me compare options more carefully.",
+      "label_km": "សេចក្តីសង្ខេបហិរញ្ញវត្ថុបានជួយខ្ញុំប្រៀបធៀបជម្រើសអាជីវកម្មបានប្រុងប្រយ័ត្នជាងមុន។",
+      "values": "1=Strongly Disagree; 2=Disagree; 3=Neutral; 4=Agree; 5=Strongly Agree; -99=NA/Missing",
+      "missing": "-99"
+    },
+    {
+      "variable": "KL1",
+      "type": "NUMERIC",
+      "measure": "Ordinal",
+      "section": "E (KL)",
+      "label_en": "The assistant understood Khmer or mixed Khmer-English inputs accurately.",
+      "label_km": "ជំនួយការ AI យល់បានត្រឹមត្រូវនូវសំណួរជាភាសាខ្មែរ ឬភាសាខ្មែរលាយអង់គ្លេស។",
+      "values": "1=Strongly Disagree; 2=Disagree; 3=Neutral; 4=Agree; 5=Strongly Agree; -99=NA/Missing",
+      "missing": "-99"
+    },
+    {
+      "variable": "KL2",
+      "type": "NUMERIC",
+      "measure": "Ordinal",
+      "section": "E (KL)",
+      "label_en": "The Khmer responses sounded natural and polite.",
+      "label_km": "ចម្លើយជាភាសាខ្មែរស្តាប់ទៅធម្មជាតិ និងមានភាពគួរសម។",
+      "values": "1=Strongly Disagree; 2=Disagree; 3=Neutral; 4=Agree; 5=Strongly Agree; -99=NA/Missing",
+      "missing": "-99"
+    },
+    {
+      "variable": "KL3",
+      "type": "NUMERIC",
+      "measure": "Ordinal",
+      "section": "E (KL)",
+      "label_en": "Business and financial terms in Khmer were clear and appropriate.",
+      "label_km": "វាក្យស័ព្ទអាជីវកម្ម និងហិរញ្ញវត្ថុជាភាសាខ្មែរមានភាពច្បាស់លាស់ និងសមស្រប។",
+      "values": "1=Strongly Disagree; 2=Disagree; 3=Neutral; 4=Agree; 5=Strongly Agree; -99=NA/Missing",
+      "missing": "-99"
+    },
+    {
+      "variable": "KL4",
+      "type": "NUMERIC",
+      "measure": "Ordinal",
+      "section": "E (KL)",
+      "label_en": "Numbers, currency units (USD/KHR), and Khmer numerals were displayed clearly.",
+      "label_km": "តួលេខ ឯកតារូបិយប័ណ្ណ (ដុល្លារ/រៀល) និងលេខខ្មែរត្រូវបានបង្ហាញយ៉ាងច្បាស់។",
+      "values": "1=Strongly Disagree; 2=Disagree; 3=Neutral; 4=Agree; 5=Strongly Agree; -99=NA/Missing",
+      "missing": "-99"
+    },
+    {
+      "variable": "TT1",
+      "type": "NUMERIC",
+      "measure": "Ordinal",
+      "section": "F (TT)",
+      "label_en": "SmartRobor AI clearly distinguished between simulated estimates and verified market records.",
+      "label_km": "SmartRobor AI បានបែងចែកច្បាស់រវាងការប៉ាន់ស្មានសាកល្បង និងទិន្នន័យទីផ្សារជាក់ស្តែង។",
+      "values": "1=Strongly Disagree; 2=Disagree; 3=Neutral; 4=Agree; 5=Strongly Agree; -99=NA/Missing",
+      "missing": "-99"
+    },
+    {
+      "variable": "TT2",
+      "type": "NUMERIC",
+      "measure": "Ordinal",
+      "section": "F (TT)",
+      "label_en": "The system honestly acknowledged missing information or uncertain facts.",
+      "label_km": "ប្រព័ន្ធបានទទួលស្គាល់ដោយស្មោះត្រង់នៅពេលខ្វះព័ត៌មាន ឬទិន្នន័យមិនច្បាស់លាស់។",
+      "values": "1=Strongly Disagree; 2=Disagree; 3=Neutral; 4=Agree; 5=Strongly Agree; -99=NA/Missing",
+      "missing": "-99"
+    },
+    {
+      "variable": "TT3",
+      "type": "NUMERIC",
+      "measure": "Ordinal",
+      "section": "F (TT)",
+      "label_en": "The evidence sources and disclaimers made me understand what to verify independently.",
+      "label_km": "ប្រភពភស្តុតាង និងការជូនដំណឹងដែនកំណត់ជួយខ្ញុំដឹងថាត្រូវផ្ទៀងផ្ទាត់អ្វីបន្ថែមដោយខ្លួនឯង។",
+      "values": "1=Strongly Disagree; 2=Disagree; 3=Neutral; 4=Agree; 5=Strongly Agree; -99=NA/Missing",
+      "missing": "-99"
+    },
+    {
+      "variable": "TT4",
+      "type": "NUMERIC",
+      "measure": "Ordinal",
+      "section": "F (TT)",
+      "label_en": "I trust SmartRobor AI as a preliminary research support tool (not a replacement for human advisors).",
+      "label_km": "ខ្ញុំទុកចិត្ត SmartRobor AI ជាឧបករណ៍ជំនួយស្រាវជ្រាវដំបូង (មិនមែនជំនួសអ្នកជំនាញមនុស្សទេ)។",
+      "values": "1=Strongly Disagree; 2=Disagree; 3=Neutral; 4=Agree; 5=Strongly Agree; -99=NA/Missing",
+      "missing": "-99"
+    },
+    {
+      "variable": "BI1",
+      "type": "NUMERIC",
+      "measure": "Ordinal",
+      "section": "G (BI)",
+      "label_en": "I would consider using SmartRobor AI again when exploring a new business idea.",
+      "label_km": "ខ្ញុំនឹងពិចារណាប្រើប្រាស់ SmartRobor AI ម្តងទៀតពេលស្វែងរកគំនិតអាជីវកម្មថ្មី។",
+      "values": "1=Strongly Disagree; 2=Disagree; 3=Neutral; 4=Agree; 5=Strongly Agree; -99=NA/Missing",
+      "missing": "-99"
+    },
+    {
+      "variable": "BI2",
+      "type": "NUMERIC",
+      "measure": "Ordinal",
+      "section": "G (BI)",
+      "label_en": "I would recommend SmartRobor AI to students or aspiring entrepreneurs in Cambodia for initial research.",
+      "label_km": "ខ្ញុំនឹងណែនាំ SmartRobor AI ដល់និស្សិត ឬអ្នកចង់ចាប់ផ្តើមអាជីវកម្មនៅកម្ពុជាសម្រាប់ស្រាវជ្រាវដំបូង។",
+      "values": "1=Strongly Disagree; 2=Disagree; 3=Neutral; 4=Agree; 5=Strongly Agree; -99=NA/Missing",
+      "missing": "-99"
+    },
+    {
+      "variable": "BI3",
+      "type": "NUMERIC",
+      "measure": "Ordinal",
+      "section": "G (BI)",
+      "label_en": "I would use SmartRobor AI alongside real local market surveys before investing.",
+      "label_km": "ខ្ញុំនឹងប្រើប្រាស់ SmartRobor AI រួមជាមួយការចុះស្ទង់ទីផ្សារជាក់ស្តែងមុនពេលវិនិយោគ។",
+      "values": "1=Strongly Disagree; 2=Disagree; 3=Neutral; 4=Agree; 5=Strongly Agree; -99=NA/Missing",
+      "missing": "-99"
+    },
+    {
+      "variable": "OS1",
+      "type": "NUMERIC",
+      "measure": "Ordinal",
+      "section": "H (OS)",
+      "label_en": "Overall, I am satisfied with the quality of SmartRobor AI's responses.",
+      "label_km": "ជារួម ខ្ញុំពេញចិត្តនឹងគុណភាពចម្លើយរបស់ SmartRobor AI។",
+      "values": "1=Strongly Disagree; 2=Disagree; 3=Neutral; 4=Agree; 5=Strongly Agree; -99=NA/Missing",
+      "missing": "-99"
+    },
+    {
+      "variable": "OS2",
+      "type": "NUMERIC",
+      "measure": "Ordinal",
+      "section": "H (OS)",
+      "label_en": "The system met my expectations for an academic AI business advisory prototype.",
+      "label_km": "ប្រព័ន្ធនេះបំពេញតាមការរំពឹងទុករបស់ខ្ញុំសម្រាប់ប្រព័ន្ធគំរូ AI ប្រឹក្សាអាជីវកម្មសិក្សា។",
+      "values": "1=Strongly Disagree; 2=Disagree; 3=Neutral; 4=Agree; 5=Strongly Agree; -99=NA/Missing",
+      "missing": "-99"
+    },
+    {
+      "variable": "OS3",
+      "type": "NUMERIC",
+      "measure": "Ordinal",
+      "section": "H (OS)",
+      "label_en": "Overall, my experience testing SmartRobor AI was positive.",
+      "label_km": "ជារួម បទពិសោធន៍របស់ខ្ញុំក្នុងការសាកល្បង SmartRobor AI គឺល្អប្រសើរ។",
+      "values": "1=Strongly Disagree; 2=Disagree; 3=Neutral; 4=Agree; 5=Strongly Agree; -99=NA/Missing",
+      "missing": "-99"
+    },
+    {
+      "variable": "MEAN_PU",
+      "type": "NUMERIC",
+      "measure": "Scale",
+      "section": "DERIVED_A",
+      "label_en": "Derived Mean Score — Perceived Usefulness (NA excluded)",
+      "label_km": "ពិន្ទុមធ្យម — ផ្នែក ក៖ ប្រយោជន៍ដែលយល់ឃើញ (Perceived Usefulness)",
+      "values": "1.00-5.00",
+      "missing": "-99"
+    },
+    {
+      "variable": "MEAN_PEOU",
+      "type": "NUMERIC",
+      "measure": "Scale",
+      "section": "DERIVED_B",
+      "label_en": "Derived Mean Score — Perceived Ease of Use (NA excluded)",
+      "label_km": "ពិន្ទុមធ្យម — ផ្នែក ខ៖ ភាពងាយស្រួលក្នុងការប្រើប្រាស់ (Perceived Ease of Use)",
+      "values": "1.00-5.00",
+      "missing": "-99"
+    },
+    {
+      "variable": "MEAN_RQ",
+      "type": "NUMERIC",
+      "measure": "Scale",
+      "section": "DERIVED_C",
+      "label_en": "Derived Mean Score — Recommendation Quality (NA excluded)",
+      "label_km": "ពិន្ទុមធ្យម — ផ្នែក គ៖ គុណភាពនៃការណែនាំអាជីវកម្ម (Recommendation Quality)",
+      "values": "1.00-5.00",
+      "missing": "-99"
+    },
+    {
+      "variable": "MEAN_FD",
+      "type": "NUMERIC",
+      "measure": "Scale",
+      "section": "DERIVED_D",
+      "label_en": "Derived Mean Score — Financial Explanation & Decision Support (NA excluded)",
+      "label_km": "ពិន្ទុមធ្យម — ផ្នែក ឃ៖ ការពន្យល់ហិរញ្ញវត្ថុ និងការគាំទ្រការសម្រេចចិត្ត",
+      "values": "1.00-5.00",
+      "missing": "-99"
+    },
+    {
+      "variable": "MEAN_KL",
+      "type": "NUMERIC",
+      "measure": "Scale",
+      "section": "DERIVED_E",
+      "label_en": "Derived Mean Score — Khmer Language & Communication Quality (NA excluded)",
+      "label_km": "ពិន្ទុមធ្យម — ផ្នែក ង៖ គុណភាពភាសាខ្មែរ និងការទំនាក់ទំនង",
+      "values": "1.00-5.00",
+      "missing": "-99"
+    },
+    {
+      "variable": "MEAN_TT",
+      "type": "NUMERIC",
+      "measure": "Scale",
+      "section": "DERIVED_F",
+      "label_en": "Derived Mean Score — Trust, Transparency & Evidence Clarity (NA excluded)",
+      "label_km": "ពិន្ទុមធ្យម — ផ្នែក ច៖ ភាពជឿជាក់ តម្លាភាព និងភាពច្បាស់លាស់នៃភស្តុតាង",
+      "values": "1.00-5.00",
+      "missing": "-99"
+    },
+    {
+      "variable": "MEAN_BI",
+      "type": "NUMERIC",
+      "measure": "Scale",
+      "section": "DERIVED_G",
+      "label_en": "Derived Mean Score — Behavioral Intention (NA excluded)",
+      "label_km": "ពិន្ទុមធ្យម — ផ្នែក ឆ៖ បំណងក្នុងការប្រើប្រាស់បន្ត (Behavioral Intention)",
+      "values": "1.00-5.00",
+      "missing": "-99"
+    },
+    {
+      "variable": "MEAN_OS",
+      "type": "NUMERIC",
+      "measure": "Scale",
+      "section": "DERIVED_H",
+      "label_en": "Derived Mean Score — Overall Satisfaction (NA excluded)",
+      "label_km": "ពិន្ទុមធ្យម — ផ្នែក ជ៖ ការពេញចិត្តជារួម (Overall Satisfaction)",
+      "values": "1.00-5.00",
+      "missing": "-99"
+    },
+    {
+      "variable": "FB1",
+      "type": "STRING",
+      "measure": "Nominal",
+      "section": "FEEDBACK",
+      "label_en": "What was the most helpful part of SmartRobor AI?",
+      "label_km": "តើផ្នែកណាខ្លះរបស់ SmartRobor AI ដែលមានប្រយោជន៍បំផុតសម្រាប់អ្នក?",
+      "values": "Free text (PII scrubbed on export)",
+      "missing": ""
+    },
+    {
+      "variable": "FB2",
+      "type": "STRING",
+      "measure": "Nominal",
+      "section": "FEEDBACK",
+      "label_en": "What was confusing, inaccurate, or difficult to use?",
+      "label_km": "តើមានចំណុចណាខ្លះដែលធ្វើឱ្យអ្នកភាន់ច្រឡំ មិនត្រឹមត្រូវ ឬពិបាកប្រើ?",
+      "values": "Free text (PII scrubbed on export)",
+      "missing": ""
+    },
+    {
+      "variable": "FB3",
+      "type": "STRING",
+      "measure": "Nominal",
+      "section": "FEEDBACK",
+      "label_en": "Were any business recommendations unrealistic for Cambodia? Please explain.",
+      "label_km": "តើមានការណែនាំអាជីវកម្មណាខ្លះដែលមិនប្រាកដនិយមសម្រាប់កម្ពុជា? សូមពន្យល់។",
+      "values": "Free text (PII scrubbed on export)",
+      "missing": ""
+    },
+    {
+      "variable": "FB4",
+      "type": "STRING",
+      "measure": "Nominal",
+      "section": "FEEDBACK",
+      "label_en": "Did you notice any Khmer language, currency, or terminology issues?",
+      "label_km": "តើអ្នកបានសង្កេតឃើញបញ្ហាភាសាខ្មែរ រូបិយប័ណ្ណ ឬវាក្យស័ព្ទអ្វីខ្លះដែរឬទេ?",
+      "values": "Free text (PII scrubbed on export)",
+      "missing": ""
+    },
+    {
+      "variable": "FB5",
+      "type": "STRING",
+      "measure": "Nominal",
+      "section": "FEEDBACK",
+      "label_en": "What features or local Cambodian data would make SmartRobor AI more useful?",
+      "label_km": "តើមុខងារ ឬទិន្នន័យក្នុងស្រុកអ្វីខ្លះដែលគួរបន្ថែមដើម្បីឱ្យ SmartRobor AI កាន់តែមានប្រយោជន៍?",
+      "values": "Free text (PII scrubbed on export)",
+      "missing": ""
+    },
+    {
+      "variable": "FB6",
+      "type": "STRING",
+      "measure": "Nominal",
+      "section": "FEEDBACK",
+      "label_en": "Any other comments or suggestions for the thesis researcher? (Do not include personal contact info.)",
+      "label_km": "មតិយោបល់ ឬសំណូមពរបន្ថែមសម្រាប់អ្នកស្រាវជ្រាវ (សូមកុំបញ្ចូលលេខទូរស័ព្ទ ឬព័ត៌មានផ្ទាល់ខ្លួន)៖",
+      "values": "Free text (PII scrubbed on export)",
+      "missing": ""
+    }
+  ]
+}

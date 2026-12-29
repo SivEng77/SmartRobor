@@ -1,0 +1,10 @@
+Input,Status
+{'investment_budget': -1000},PASS
+{'investment_budget': 0},PASS
+{'emergency_reserve': 999999},PASS
+{'latitude': 200},PASS
+{'longitude': 300},PASS
+{'radius_m': -100},PASS
+{'available_space': -20},PASS
+{'max_rent': -100},PASS
+{'top_n': 0},PASS

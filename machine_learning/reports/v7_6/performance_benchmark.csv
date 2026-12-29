@@ -1,0 +1,14 @@
+﻿component,metric,value,unit,status
+hardware_profile,cpu_ram_gpu,16 cores | RAM 15.84 GB | NVIDIA GeForce GTX 1660 Ti (6144 MB VRAM),spec,MEASURED
+ollama_qwen3:4b,ollama_khmer_concise_ttft_ms,6062.3,ms,MEASURED
+ollama_qwen3:4b,ollama_khmer_concise_total_ms,8414.03,ms,MEASURED
+ollama_qwen3:4b,ollama_khmer_concise_tokens_per_sec,51.06,tok/s,MEASURED
+ollama_qwen3:4b,ollama_english_concise_ttft_ms,355.88,ms,MEASURED
+ollama_qwen3:4b,ollama_english_concise_total_ms,2271.67,ms,MEASURED
+ollama_qwen3:4b,ollama_english_concise_tokens_per_sec,62.69,tok/s,MEASURED
+nlu_v76,520_cases_mean_ms,0.27,ms,MEASURED
+nlu_v76,520_cases_p95_ms,0.38,ms,MEASURED
+rag_rrf_filtered,150_queries_mean_ms,9.88,ms,MEASURED
+rag_rrf_filtered,150_queries_p95_ms,11.6,ms,MEASURED
+recommend_v75_510,510_profiles_mean_ms,35.68,ms,MEASURED
+recommend_v75_510,510_profiles_p95_ms,39.6,ms,MEASURED

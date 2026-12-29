@@ -1,0 +1,23 @@
+survey,field,valid,median_native_units,mode
+Cambodia _2013_2016_2023_.dta,l1,1364,23.0,5.0
+Cambodia _2013_2016_2023_.dta,k30,1337,1.0,0.0
+Cambodia _2013_2016_2023_.dta,m1a,1268,,14.0
+Cambodia _2013_2016_2023_.dta,b5,1361,2006.0,2000.0
+Cambodia-2007--full-data-1.dta,s4_16,502,2.0,1.0
+Cambodia-2013-full-data.dta,q2_6,470,15.0,5.0
+Cambodia-2016-full-data.dta,l1,373,16.0,5.0
+Cambodia-2016-full-data.dta,k30,351,1.0,0.0
+Cambodia-2016-full-data.dta,m1a,364,,12.0
+Cambodia-2016-full-data.dta,d2,373,800000000.0,960000000.0
+Cambodia-2016-full-data.dta,b5,370,2003.0,2000.0
+Cambodia-2023-full-data.dta,l1,519,21.0,5.0
+Cambodia-2023-full-data.dta,k30,519,0.0,0.0
+Cambodia-2023-full-data.dta,m1a,515,,14.0
+Cambodia-2023-full-data.dta,d2,519,640584000.0,180000000.0
+Cambodia-2023-full-data.dta,b5,519,2015.0,2018.0
+Cambodia-2024-ISBS-full-data.dta,d4,1277,600000.0,2000000.0
+Cambodia-Informal-2013-full-data.dta,q2_6,303,6.0,5.0
+Cambodia_2013_2016.dta,l1,845,25.0,5.0
+Cambodia_2013_2016.dta,k30,818,1.0,1.0
+Cambodia_2013_2016.dta,m1a,753,,8.0
+Cambodia_2013_2016.dta,b5,842,2003.0,2000.0

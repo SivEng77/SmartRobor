@@ -1,0 +1,11 @@
+﻿check,mechanism,status
+no_pii_columns_in_schema,"17-table SQLite schema omits name, email, phone, national_id, ip_address",VERIFIED
+consent_required_before_storage,"HTTP 403 enforced on profile, draft, tasks, chat, submit prior to ACCEPT consent",VERIFIED
+adult_18_plus_gate,HTTP 422 enforced if is_adult_18_plus=false on ACCEPT,VERIFIED
+raw_chat_logging_off_by_default,consent_conversation_logging defaults to 0; raw text omitted unless opted in,VERIFIED
+withdrawal_code_salted_sha256,WDR-* stored only as salted SHA-256; verified deletion of all participant responses,VERIFIED
+small_cell_suppression,Demographic counts 0 < n < 5 suppressed as '<5',VERIFIED
+spreadsheet_formula_injection_escape,"Leading =,+,-,@,tab,CR escaped with leading apostrophe across CSV/XLSX/SPSS",VERIFIED
+export_pii_redaction_and_zero_secrets,Regex redacts accidental email/phone/ID; withdrawal & resume tokens never exported,VERIFIED
+admin_auth_fail_closed,Requires SMARTROBOR_EVAL_ADMIN_TOKEN via hmac.compare_digest; 401 when unset/invalid,VERIFIED
+test_pilot_real_isolation,Default mode TEST; REAL requires 'ACTIVATE REAL'; REAL N=0 verified,VERIFIED

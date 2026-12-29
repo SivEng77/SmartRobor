@@ -1,0 +1,8 @@
+﻿source,case_id,bucket,input_text,expected,actual,error_type
+conversation_520,CONV_0402,contextual_followup,ចុះបើធ្វើនៅផ្ទះវិញ?,CONTEXTUAL_FOLLOW_UP,FINANCIAL_WHAT_IF,intent_misclassification
+rag_150_rrf_filtered,RAG_042,business_catalog,ព័ត៌មានអាជីវកម្ម បារ ជំនាញ និងឧបករណ៍,បារ|bar,a99185cf-2bc1-50ec-8573-c8f7f045408e,rag_recall_miss
+rag_150_rrf_filtered,RAG_051,business_catalog,ព័ត៌មានអាជីវកម្ម សេវាកម្មបោកអ៊ុតសម្លៀកបំពាក់ ជំនាញ និងឧបករណ៍,សេវាកម្មបោកអ៊ុតសម្លៀកបំពាក់|laundry service,381b4d77-bbc7-5a60-aa7a-324d245bc247,rag_recall_miss
+rag_150_rrf_filtered,RAG_057,business_catalog,ព័ត៌មានអាជីវកម្ម សេវាកម្មដឹកជញ្ជូនទំនិញក្នុងតំបន់ ជំនាញ និងឧបករណ៍,សេវាកម្មដឹកជញ្ជូនទំនិញក្នុងតំបន់|local delivery & errand service,72eb807f-13f6-55a2-bf5b-2fca76900d17,rag_recall_miss
+rag_150_rrf_filtered,RAG_075,business_catalog,ព័ត៌មានអាជីវកម្ម ការលក់គ្រឿងបន្លាស់ និងសម្ភារៈទូរស័ព្ទខ្នាតតូច ជំនាញ និងឧបករណ៍,ការលក់គ្រឿងបន្លាស់ និងសម្ភារៈទូរស័ព្ទខ្នាតតូច|phone accessories micro-trading,b948e60a-c65d-5e38-aa00-40e1221efb7d,rag_recall_miss
+rag_150_rrf_filtered,RAG_078,business_catalog,ព័ត៌មានអាជីវកម្ម ការបណ្តុះផ្សិតអំបោះខ្នាតតូច ជំនាញ និងឧបករណ៍,ការបណ្តុះផ្សិតអំបោះខ្នាតតូច|small-scale oyster mushroom cultivation,a99185cf-2bc1-50ec-8573-c8f7f045408e,rag_recall_miss
+rag_150_rrf_filtered,RAG_122,methodology,តើពិន្ទុភាពសមស្របជាប្រូបាប៊ីលីតេនៃភាពជោគជ័យឬទេ?,suitability|ប្រូបាប៊ីលីតេ,EMPTY,rag_recall_miss

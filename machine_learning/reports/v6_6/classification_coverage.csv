@@ -1,0 +1,9 @@
+version,status,distinct_codes,distinct_code_pct,activity_records,activity_record_pct
+V6.5 (Before),suggested,72,7.15,18884,15.74
+V6.5 (Before),unclassified,935,92.85,101125,84.26
+V6.6 (After),VERIFIED,0,0.0,0,0.0
+V6.6 (After),EXACT_CODE,721,71.6,94482,78.73
+V6.6 (After),RULE_BASED,20,1.99,294,0.24
+V6.6 (After),SEMANTIC_CANDIDATE,157,15.59,4761,3.97
+V6.6 (After),MANUAL_REVIEW,108,10.72,20436,17.03
+V6.6 (After),UNCLASSIFIED,1,0.1,36,0.03

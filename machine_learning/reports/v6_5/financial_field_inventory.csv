@@ -1,0 +1,646 @@
+path,field,label
+datasets/raw/Cambodia-2024-ISBS-full-data.dta,b6b,Reason Started: Opportunity to Start and Develop a Profitable Business
+datasets/raw/Cambodia-2024-ISBS-full-data.dta,CMBb1,If offered a comparable wage owner would leave the business and takea  full time
+datasets/raw/Cambodia-2024-ISBS-full-data.dta,c1a1,Reason Located within HH: Costs Less to Run a Business from Home
+datasets/raw/Cambodia-2024-ISBS-full-data.dta,c5,Business or activity Pays any Rent for the Location It Occupies
+datasets/raw/Cambodia-2024-ISBS-full-data.dta,c31,Business or activity Requires Electricity to Produce Goods or Provide Services
+datasets/raw/Cambodia-2024-ISBS-full-data.dta,c31a,Business or activity Connected to the Electricity Grid
+datasets/raw/Cambodia-2024-ISBS-full-data.dta,c31b,Business or activity Pays for Electricity
+datasets/raw/Cambodia-2024-ISBS-full-data.dta,d4,Total Sales: Last Month
+datasets/raw/Cambodia-2024-ISBS-full-data.dta,d6,Total Sales: Regular Month
+datasets/raw/Cambodia-2024-ISBS-full-data.dta,d7,Total Sales: Lowest Month
+datasets/raw/Cambodia-2024-ISBS-full-data.dta,d8,Total Sales: Highest Month
+datasets/raw/Cambodia-2024-ISBS-full-data.dta,ir6,Has a Written Budget for Monthly Costs
+datasets/raw/Cambodia-2024-ISBS-full-data.dta,ir7,Has a Target for Sales Over the Next Year
+datasets/raw/Cambodia-2024-ISBS-full-data.dta,ir8,Frequency this Business or activity Compares actual Sales to Target
+datasets/raw/Cambodia-2024-ISBS-full-data.dta,ir9,Made a Budget of the Costs for Next Year
+datasets/raw/Cambodia-2024-ISBS-full-data.dta,ir10,Prepares a Profit and Loss State at Least once a Year
+datasets/raw/Cambodia-2024-ISBS-full-data.dta,r2a,Reason not registered: Cost and time
+datasets/raw/Cambodia-2024-ISBS-full-data.dta,n2a,Total Cost of Labor in the Last Month
+datasets/raw/Cambodia-2024-ISBS-full-data.dta,n2c,Total cost of electricity
+datasets/raw/Cambodia-2024-ISBS-full-data.dta,CMBn2a,Total cost of raw material
+datasets/raw/Cambodia-2024-ISBS-full-data.dta,CMBn2b,Total cost to purchase inventory of gods to resell in the same condition as rece
+datasets/raw/Cambodia-2024-ISBS-full-data.dta,n7,Profitability of the Business in the Last Month
+datasets/raw/Cambodia-2024-ISBS-full-data.dta,n7a,Net profit
+datasets/v3/source/Cambodia _2013_2016_2023_.dta,_2023_a7c,Does This Headquarters Location Engage In Production or Sales At This Location?
+datasets/v3/source/Cambodia _2013_2016_2023_.dta,_2023_c31,Cost to obtain electrical connection
+datasets/v3/source/Cambodia _2013_2016_2023_.dta,_2023_c32,Electricity consumption in a typical month (kWh)
+datasets/v3/source/Cambodia _2013_2016_2023_.dta,c9a,"In Last FY, Losses As % of Annual Sales Due To Power Outages"
+datasets/v3/source/Cambodia _2013_2016_2023_.dta,c11,% Electricity From Generator Owned/Shared By The Establishment In Last FY
+datasets/v3/source/Cambodia _2013_2016_2023_.dta,_2023_c33,Cost to obtain water connection
+datasets/v3/source/Cambodia _2013_2016_2023_.dta,_2023_c35a,"In Last FY, Losses As % of Annual Sales Due To Water Shortages"
+datasets/v3/source/Cambodia _2013_2016_2023_.dta,_2023_c38,Cost to obtain Internet connection
+datasets/v3/source/Cambodia _2013_2016_2023_.dta,_2023_c41a,"In Last FY, Losses As % of Annual Sales Due To Internet Disruptions"
+datasets/v3/source/Cambodia _2013_2016_2023_.dta,c30a,How Much of An Obstacle: Electricity To Operations of This Establishment?
+datasets/v3/source/Cambodia _2013_2016_2023_.dta,_2016_2023_d1a3,Main Product/Service: Percent of Total Annual Sales
+datasets/v3/source/Cambodia _2013_2016_2023_.dta,_2016_2023_d2,"In Last Fiscal Year, What Were This Establishment’S Total Annual Sales?"
+datasets/v3/source/Cambodia _2013_2016_2023_.dta,_2023_d2a1,What were the establishment's sales 2 years ago?
+datasets/v3/source/Cambodia _2013_2016_2023_.dta,_2016_2023_n3,What were the establishment's sales 3 years ago?
+datasets/v3/source/Cambodia _2013_2016_2023_.dta,d3a,% of Sales: National Sales
+datasets/v3/source/Cambodia _2013_2016_2023_.dta,d3b,% O Sales: Indirect Exports
+datasets/v3/source/Cambodia _2013_2016_2023_.dta,d3c,% of Sales: Direct Exports
+datasets/v3/source/Cambodia _2013_2016_2023_.dta,_2023_d34,FCA costs to comply with all export requirements (% of value of goods exported)
+datasets/v3/source/Cambodia _2013_2016_2023_.dta,_2023_d37,Average cost of digital exports (% of value of goods)
+datasets/v3/source/Cambodia _2013_2016_2023_.dta,_2023_d41,DAP costs to comply with all import requirements (% of value of goods imported)
+datasets/v3/source/Cambodia _2013_2016_2023_.dta,_2023_e34,SOEs operating in the establishment's main market?
+datasets/v3/source/Cambodia _2013_2016_2023_.dta,_2023_g33,Cost of occupancy permit
+datasets/v3/source/Cambodia _2013_2016_2023_.dta,k3a,% of Working Capital Financed From Internal Funds/Retained Earnings
+datasets/v3/source/Cambodia _2013_2016_2023_.dta,k3bc,% of Working Capital Borrowed From Banks
+datasets/v3/source/Cambodia _2013_2016_2023_.dta,k3e,% of Working Capital Borrowed From Non-Bank Financial Institutions
+datasets/v3/source/Cambodia _2013_2016_2023_.dta,k3f,% of Working Capital Purchased On Credit/Advances From Suppliers /Customers
+datasets/v3/source/Cambodia _2013_2016_2023_.dta,k3hd,"% of Working Capital Financed By Other (Money Lenders, Friends, Relatives, Etc)"
+datasets/v3/source/Cambodia _2013_2016_2023_.dta,_2023_k31,Total cost to apply for most recent loan
+datasets/v3/source/Cambodia _2013_2016_2023_.dta,_2023_k36,Cost per transaction (% of transaction) to receive main type of e-payment
+datasets/v3/source/Cambodia _2013_2016_2023_.dta,_2023_k37,Monthly fees and subscription costs to receive main type of e-payment
+datasets/v3/source/Cambodia _2013_2016_2023_.dta,_2023_k40,Cost per transaction (% of transaction) to make main type of e-payment
+datasets/v3/source/Cambodia _2013_2016_2023_.dta,j7a,Percent of Total Annual Sales Paid In Informal Payments
+datasets/v3/source/Cambodia _2013_2016_2023_.dta,_2016_2023_j13,Application To Obtain An Operating License Submitted Over Last 2 Years?
+datasets/v3/source/Cambodia _2013_2016_2023_.dta,_2016_2023_j14,How Many Days Did It Take To Obtain Your Operating License?
+datasets/v3/source/Cambodia _2013_2016_2023_.dta,_2016_2023_j15,When You Applied For Operating License Was An Informal Gift/Payment Requested?
+datasets/v3/source/Cambodia _2013_2016_2023_.dta,_2023_l39,Cost to resolve labor dispute
+datasets/v3/source/Cambodia _2013_2016_2023_.dta,_2023_m1a_electricity_pos,m1a: Position  of Electricity
+datasets/v3/source/Cambodia _2013_2016_2023_.dta,n2a,"Total Labor Cost (Incl. Wages, Salaries, Bonuses, Etc) In Last Fiscal Year"
+datasets/v3/source/Cambodia _2013_2016_2023_.dta,n2b,Total Annual Costs of Electricity In Last Fiscal Year
+datasets/v3/source/Cambodia _2013_2016_2023_.dta,_2023_n2k,Total Annual Cost of Water
+datasets/v3/source/Cambodia _2013_2016_2023_.dta,_2023_n2l,"Total Annual Cost of high-speed, fixed broadband internet"
+datasets/v3/source/Cambodia _2013_2016_2023_.dta,_2016_2023_n2e,Cost of Raw Materials And Intermediate Goods Used In Prod. In Last Fiscal Year
+datasets/v3/source/Cambodia _2013_2016_2023_.dta,_2016_2023_n2i,Total Annual Cost of Finished Goods/Materials Bought To Resell In Last FY
+datasets/v3/source/Cambodia _2013_2016_2023_.dta,_2023_n2a1,"Total Labor Cost (Incl. Wages, Salaries, Bonuses, Etc) 2 fiscal years ago"
+datasets/v3/source/Cambodia _2013_2016_2023_.dta,_2023_n2e1,Total Cost of Raw Materials And Intermediate Goods Used In Production
+datasets/v3/source/Cambodia _2013_2016_2023_.dta,n7a,Cost For Establishment To Re-Purchase All of Its Machinery
+datasets/v3/source/Cambodia _2013_2016_2023_.dta,_2016_2023_a3b,official Capital City?
+datasets/v3/source/Cambodia _2013_2016_2023_.dta,_2016_eaa3a3x,The current month
+datasets/v3/source/Cambodia _2013_2016_2023_.dta,_2016_d1a1x,Main Product/Service (By The Largest % Of Annual Sales) In Last Fiscal Year
+datasets/v3/source/Cambodia _2013_2016_2023_.dta,d16,Avg. days of inventory of most important input kept by establishment
+datasets/v3/source/Cambodia _2013_2016_2023_.dta,_2016_d17,Avg. days of inventory of main sales item kept by establishment
+datasets/v3/source/Cambodia _2013_2016_2023_.dta,_2016_eah2a,% of sales from the main new or significantly improved product or service
+datasets/v3/source/Cambodia _2013_2016_2023_.dta,_2016_i2a,Percentage Of Total Annual Sales Paid For Security In Last Fiscal Year
+datasets/v3/source/Cambodia _2013_2016_2023_.dta,_2016_i2b,"In Last Fiscal Year, What Is The Total Annual Cost Of Security?"
+datasets/v3/source/Cambodia _2013_2016_2023_.dta,_2016_i4a,"Losses Due To Theft, Robbery, Vandalism Or Arson In Last Fiscal Yr (% Of Sales)"
+datasets/v3/source/Cambodia _2013_2016_2023_.dta,k2c,"In last FY, % Of Total Annual Sales Paid For After Delivery"
+datasets/v3/source/Cambodia _2013_2016_2023_.dta,n2f,Total Annual Costs Of Fuel In Last Fiscal Year
+datasets/v3/source/Cambodia _2013_2016_2023_.dta,_2016_n2p,Total costs of production
+datasets/v3/source/Cambodia _2013_2016_2023_.dta,n7b,Cost For Establishment To Re-Purchase All Of Its Land And Buildings
+datasets/v3/source/Cambodia _2013_2016_2023_.dta,_2013_q26_16,"q26_16. what is your prospect for investment for the next 3 years (land, equipme"
+datasets/v3/source/Cambodia _2013_2016_2023_.dta,_2013_q34a_9,q34a_9. what is the average cost of a kilowatt-hour (kwh) of electricity from th
+datasets/v3/source/Cambodia _2013_2016_2023_.dta,_2013_q45a_10,q45a_10. what % of your sales to private customers involve overdue payments?
+datasets/v3/source/Cambodia _2013_2016_2023_.dta,_2013_q62_12,q62_12. have you ever decided not to make a major investment because of problems
+datasets/v3/source/Cambodia _2013_2016_2023_.dta,_2013_q78_10,"q78_10. for your two main products, please indicate the annual value of sales, t"
+datasets/v3/source/Cambodia _2013_2016_2023_.dta,_2013_q78_11,"q78_11. for your two main products, please indicate the annual value of sales, t"
+datasets/v3/source/Cambodia _2013_2016_2023_.dta,_2013_q78_12,"q78_12. for your two main products, please indicate the annual value of sales, t"
+datasets/v3/source/Cambodia _2013_2016_2023_.dta,_2013_q78_13,"q78_13. for your two main products, please indicate the annual value of sales, t"
+datasets/v3/source/Cambodia _2013_2016_2023_.dta,_2013_q78_14,"q78_14. for your two main products, please indicate the annual value of sales, t"
+datasets/v3/source/Cambodia _2013_2016_2023_.dta,_2013_q78_15,"q78_15. for your two main products, please indicate the annual value of sales, t"
+datasets/v3/source/Cambodia _2013_2016_2023_.dta,_2013_q78_16,"q78_16. for your two main products, please indicate the annual value of sales, t"
+datasets/v3/source/Cambodia _2013_2016_2023_.dta,_2013_q78_17,"q78_17. for your two main products, please indicate the annual value of sales, t"
+datasets/v3/source/Cambodia _2013_2016_2023_.dta,_2013_q84_41,"q84_41. for your leading product, please give the total cost for transporting a "
+datasets/v3/source/Cambodia _2013_2016_2023_.dta,_2013_q84_42,"q84_42. for your leading product, please give the total cost for transporting a "
+datasets/v3/source/Cambodia _2013_2016_2023_.dta,_2013_q87_61,"q87_61. in 2011, what percentage of sales (estimated) have you lost (including d"
+datasets/v3/source/Cambodia _2013_2016_2023_.dta,_2013_q87_62,"q87_62. in 2011, what percentage of sales (estimated) have you lost (including d"
+datasets/v3/source/Cambodia _2013_2016_2023_.dta,_2013_q92_74,q92_74. what % of sales in 2011 were lost due to delivery delays from suplliers?
+datasets/v3/source/Cambodia _2013_2016_2023_.dta,_2013_q104_11,q104_11. would your company consider raising capital through the sale of equity 
+datasets/v3/source/Cambodia _2013_2016_2023_.dta,_2013_q106_13,"q106_13. in your own view, how costly do you consider the process of complying w"
+datasets/v3/source/Cambodia _2013_2016_2023_.dta,_2013_q106_14,"q106_14. in your own view, how costly do you consider the process of complying w"
+datasets/v3/source/Cambodia _2013_2016_2023_.dta,_2013_q106_15,"q106_15. in your own view, how costly do you consider the process of complying w"
+datasets/v3/source/Cambodia _2013_2016_2023_.dta,_2013_q106_16,"q106_16. in your own view, how costly do you consider the process of complying w"
+datasets/v3/source/Cambodia _2013_2016_2023_.dta,_2013_q106_17,"q106_17. in your own view, how costly do you consider the process of complying w"
+datasets/v3/source/Cambodia _2013_2016_2023_.dta,_2013_q113d_9,q113d_9. how much did it cost? ($)
+datasets/v3/source/Cambodia _2013_2016_2023_.dta,_2013_q113d_16,q113d_16. how much did it cost? ($)
+datasets/v3/source/Cambodia _2013_2016_2023_.dta,_2013_q113d_23,q113d_23. how much did it cost? ($)
+datasets/v3/source/Cambodia _2013_2016_2023_.dta,_2013_q113d_30,q113d_30. how much did it cost? ($)
+datasets/v3/source/Cambodia _2013_2016_2023_.dta,_2013_q113d_37,q113d_37. how much did it cost? ($)
+datasets/v3/source/Cambodia _2013_2016_2023_.dta,_2013_q113d_44,q113d_44. how much did it cost? ($)
+datasets/v3/source/Cambodia _2013_2016_2023_.dta,_2013_q113d_51,q113d_51. how much did it cost? ($)
+datasets/v3/source/Cambodia _2013_2016_2023_.dta,_2013_q131_5,q131_5. what  is the best time period for you to use in discussing the costs and
+datasets/v3/source/Cambodia _2013_2016_2023_.dta,_2013_q133b_9,q133b_9. can this period be considered as average in terms of sales compared to 
+datasets/v3/source/Cambodia _2013_2016_2023_.dta,_2013_q134a_10,q134a_10. were sales below or above the average period in 2011?
+datasets/v3/source/Cambodia _2013_2016_2023_.dta,_2013_q134b_11,q134b_11. how much (in percent) were the sales below or above the average sales?
+datasets/v3/source/Cambodia _2013_2016_2023_.dta,_2013_q135_15,q135_15. total revenue from each product was
+datasets/v3/source/Cambodia _2013_2016_2023_.dta,_2013_q135_16,q135_16. total revenue from each product was
+datasets/v3/source/Cambodia _2013_2016_2023_.dta,_2013_q135_17,q135_17. total revenue from each product was
+datasets/v3/source/Cambodia _2013_2016_2023_.dta,_2013_q135_18,q135_18. total revenue from each product was
+datasets/v3/source/Cambodia _2013_2016_2023_.dta,_2013_q135_19,q135_19. percent of total revenue
+datasets/v3/source/Cambodia _2013_2016_2023_.dta,_2013_q135_20,q135_20. percent of total revenue
+datasets/v3/source/Cambodia _2013_2016_2023_.dta,_2013_q135_21,q135_21. percent of total revenue
+datasets/v3/source/Cambodia _2013_2016_2023_.dta,_2013_q135_22,q135_22. percent of total revenue
+datasets/v3/source/Cambodia _2013_2016_2023_.dta,_2013_q135_23,q135_23. total cost of raw materials for each product sold is
+datasets/v3/source/Cambodia _2013_2016_2023_.dta,_2013_q135_24,q135_24. total cost of raw materials for each product sold is
+datasets/v3/source/Cambodia _2013_2016_2023_.dta,_2013_q135_25,q135_25. total cost of raw materials for each product sold is
+datasets/v3/source/Cambodia _2013_2016_2023_.dta,_2013_q135_26,q135_26. total cost of raw materials for each product sold is
+datasets/v3/source/Cambodia _2013_2016_2023_.dta,_2013_q135_30,q135_30. total profit from each product was
+datasets/v3/source/Cambodia _2013_2016_2023_.dta,_2013_q135_31,q135_31. total profit from each product was
+datasets/v3/source/Cambodia _2013_2016_2023_.dta,_2013_q135_32,q135_32. total profit from each product was
+datasets/v3/source/Cambodia _2013_2016_2023_.dta,_2013_q135_33,q135_33. total profit from each product was
+datasets/v3/source/Cambodia _2013_2016_2023_.dta,_2013_q135_34,q135_34. percent of total profit from each product was
+datasets/v3/source/Cambodia _2013_2016_2023_.dta,_2013_q135_35,q135_35. percent of total profit from each product was
+datasets/v3/source/Cambodia _2013_2016_2023_.dta,_2013_q135_36,q135_36. percent of total profit from each product was
+datasets/v3/source/Cambodia _2013_2016_2023_.dta,_2013_q135_37,q135_37. percent of total profit from each product was
+datasets/v3/source/Cambodia _2013_2016_2023_.dta,_2013_q135a_38,q135a_38. calculate value of sales of manufactured products / services (tot1/tot
+datasets/v3/source/Cambodia _2013_2016_2023_.dta,_2013_q135c_40,q135c_40. calculate the value of profit from trading (tot4/tot5*100)
+datasets/v3/source/Cambodia _2013_2016_2023_.dta,_2013_q135g_44,q135g_44. cost of communications services
+datasets/v3/source/Cambodia _2013_2016_2023_.dta,_2013_q135h_45,q135h_45. other cost of production/trading not included above (exclude investmen
+datasets/v3/source/Cambodia _2013_2016_2023_.dta,_2013_q140c_86,"q140c_86. for how much would it cost to replace each piece of your machinery, eq"
+datasets/v3/source/Cambodia _2013_2016_2023_.dta,_2013_q140c_87,"q140c_87. for how much would it cost to replace each piece of your machinery, eq"
+datasets/v3/source/Cambodia _2013_2016_2023_.dta,_2013_q140c_88,"q140c_88. for how much would it cost to replace each piece of your machinery, eq"
+datasets/v3/source/Cambodia _2013_2016_2023_.dta,_2013_q140c_89,"q140c_89. for how much would it cost to replace each piece of your machinery, eq"
+datasets/v3/source/Cambodia _2013_2016_2023_.dta,_2013_q140c_90,"q140c_90. for how much would it cost to replace each piece of your machinery, eq"
+datasets/v3/source/Cambodia _2013_2016_2023_.dta,_2013_q140d_91,"q140d_91. what is  the total replacement cost of these machinery, equipment (inc"
+datasets/v3/source/Cambodia _2013_2016_2023_.dta,_2013_q140d_92,"q140d_92. what is  the total replacement cost of these machinery, equipment (inc"
+datasets/v3/source/Cambodia _2013_2016_2023_.dta,_2013_q140d_93,"q140d_93. what is  the total replacement cost of these machinery, equipment (inc"
+datasets/v3/source/Cambodia _2013_2016_2023_.dta,_2013_q140d_94,"q140d_94. what is  the total replacement cost of these machinery, equipment (inc"
+datasets/v3/source/Cambodia _2013_2016_2023_.dta,_2013_q140d_95,"q140d_95. what is  the total replacement cost of these machinery, equipment (inc"
+datasets/v3/source/Cambodia _2013_2016_2023_.dta,_2013_q149_24,"q149_24. what is the average monthly wage of a unskilled  production worker, exc"
+datasets/v3/source/Cambodia _2013_2016_2023_.dta,_2013_q150_25,"q150_25. what is the average monthly wage of an unskilled  production worker,  i"
+datasets/v3/source/Cambodia _2013_2016_2023_.dta,_2013_s5_5,s5_5. what are the top 3 reasons to invest in the zone rather than in the countr
+datasets/v3/source/Cambodia _2013_2016_2023_.dta,_2013_s5_6,s5_6. what are the top 3 reasons to invest in the zone rather than in the countr
+datasets/v3/source/Cambodia _2013_2016_2023_.dta,_2013_s5_7,s5_7. what are the top 3 reasons to invest in the zone rather than in the countr
+datasets/v3/source/Cambodia _2013_2016_2023_.dta,_2013_s8_7,s8_7. if there was a paid-in minimum capital requirement to establish your busin
+datasets/v3/source/Cambodia-2007--full-data-1.dta,q5_14,q5_14 What is the current legal status o
+datasets/v3/source/Cambodia-2007--full-data-1.dta,q18_14,q18_14 What is your prospect for investm
+datasets/v3/source/Cambodia-2007--full-data-1.dta,q21_20,"q21_20 They avoid sales tax, VAT or othe"
+datasets/v3/source/Cambodia-2007--full-data-1.dta,q25a_now,q25a_currency for electricity for now (R
+datasets/v3/source/Cambodia-2007--full-data-1.dta,q25a_204,q25a_currency for electricity for 2004 (
+datasets/v3/source/Cambodia-2007--full-data-1.dta,q25d_21,q25d_21 What % of your electricity comes
+datasets/v3/source/Cambodia-2007--full-data-1.dta,q31_41,q31_41 Electricity
+datasets/v3/source/Cambodia-2007--full-data-1.dta,q33a_70,q33a_70 competitive cost of the above me
+datasets/v3/source/Cambodia-2007--full-data-1.dta,q41a_35,q41a_35 What % of your sales to private
+datasets/v3/source/Cambodia-2007--full-data-1.dta,q41e_39,q41e_39 What % of your sales to governme
+datasets/v3/source/Cambodia-2007--full-data-1.dta,q49a_26,q49a_26 Does your firm own or rent premi
+datasets/v3/source/Cambodia-2007--full-data-1.dta,q49b_27,q49b_27 Does your firm own or rent land
+datasets/v3/source/Cambodia-2007--full-data-1.dta,q50_31,q50_31 TTL cost
+datasets/v3/source/Cambodia-2007--full-data-1.dta,q50_32,q50_32 TTL cost
+datasets/v3/source/Cambodia-2007--full-data-1.dta,q52_41,q52_41 TTL cost
+datasets/v3/source/Cambodia-2007--full-data-1.dta,q52_42,q52_42 TTL cost
+datasets/v3/source/Cambodia-2007--full-data-1.dta,q52_43,q52_43 TTL cost
+datasets/v3/source/Cambodia-2007--full-data-1.dta,q53c_56,"q53c_56 TTL time , Electricity (Days)"
+datasets/v3/source/Cambodia-2007--full-data-1.dta,q53d_59,q53d_59 TTL cost Electricity
+datasets/v3/source/Cambodia-2007--full-data-1.dta,q53d_60,q53d_60 TTL cost Water sewer
+datasets/v3/source/Cambodia-2007--full-data-1.dta,q53d_61,q53d_61 TTL cost Phone
+datasets/v3/source/Cambodia-2007--full-data-1.dta,q61_103,q61_103 What percentage of total sales w
+datasets/v3/source/Cambodia-2007--full-data-1.dta,q62b_109,"q62b_109 Tax authority, TTL cost of fine"
+datasets/v3/source/Cambodia-2007--full-data-1.dta,q62b_123,"q62b_123 Total , TTL cost of fines"
+datasets/v3/source/Cambodia-2007--full-data-1.dta,q63a_129,q63a_129 Salary tax
+datasets/v3/source/Cambodia-2007--full-data-1.dta,q63b_134,q63b_134 Salary tax
+datasets/v3/source/Cambodia-2007--full-data-1.dta,q63c_139,q63c_139 Salary tax
+datasets/v3/source/Cambodia-2007--full-data-1.dta,q69_173,q69_173 Business Licensing and Operating
+datasets/v3/source/Cambodia-2007--full-data-1.dta,q72b_12,q72b_12 Sales to individuals
+datasets/v3/source/Cambodia-2007--full-data-1.dta,q74_17,q74_17 Value of sales(annual)
+datasets/v3/source/Cambodia-2007--full-data-1.dta,q74_28,q74_28 Value of sales(annual)
+datasets/v3/source/Cambodia-2007--full-data-1.dta,q76_6,q76_6 Cost of Financing(e.g. interest ra
+datasets/v3/source/Cambodia-2007--full-data-1.dta,q79_42,q79_42 % of sales(annual value)routed th
+datasets/v3/source/Cambodia-2007--full-data-1.dta,q79_46,q79_46 % of sales(annual value)routed th
+datasets/v3/source/Cambodia-2007--full-data-1.dta,q80_48,q80_48 Domestic sales
+datasets/v3/source/Cambodia-2007--full-data-1.dta,q81b_57,q81b_57 Sales to Domestic markets (What
+datasets/v3/source/Cambodia-2007--full-data-1.dta,q85_78,"q85_78 In 2006, what percentage of sales"
+datasets/v3/source/Cambodia-2007--full-data-1.dta,q88_88,q88_88 How many days of inventory do you
+datasets/v3/source/Cambodia-2007--full-data-1.dta,q90_90,q90_90 What % of sales on 2006 were lost
+datasets/v3/source/Cambodia-2007--full-data-1.dta,q92a_94,q92a_94 Total Cost
+datasets/v3/source/Cambodia-2007--full-data-1.dta,q92a_99,q92a_99 Total Cost
+datasets/v3/source/Cambodia-2007--full-data-1.dta,q92b_102,q92b_102 Total Cost
+datasets/v3/source/Cambodia-2007--full-data-1.dta,q92b_107,q92b_107 Total Cost
+datasets/v3/source/Cambodia-2007--full-data-1.dta,q92c_110,q92c_110 Total Cost
+datasets/v3/source/Cambodia-2007--full-data-1.dta,q92c_113,q92c_113 Total Cost
+datasets/v3/source/Cambodia-2007--full-data-1.dta,q92d_116,q92d_ 116 Total Cost
+datasets/v3/source/Cambodia-2007--full-data-1.dta,q92d_121,q92d_121 Total Cost
+datasets/v3/source/Cambodia-2007--full-data-1.dta,q92d_124,q92d_124 Total Cost
+datasets/v3/source/Cambodia-2007--full-data-1.dta,q93_135,q93_135 Border Police (TTL Cost)
+datasets/v3/source/Cambodia-2007--full-data-1.dta,q93_137,q93_137 Customs clearance (TTL Cost)
+datasets/v3/source/Cambodia-2007--full-data-1.dta,q93_138,q93_138 MoC-CAM Control (TTL Cost)
+datasets/v3/source/Cambodia-2007--full-data-1.dta,q93_139,q93_139 MoC-GSP Department (TTL Cost)
+datasets/v3/source/Cambodia-2007--full-data-1.dta,q93_140,q93_140 MoC-FT Department (TTL Cost)
+datasets/v3/source/Cambodia-2007--full-data-1.dta,q93_141,q93_141 VAT rebate (TTL Cost)
+datasets/v3/source/Cambodia-2007--full-data-1.dta,q93_142,q93_142 Other (TTL Cost)
+datasets/v3/source/Cambodia-2007--full-data-1.dta,q93_143,q93_143 Total (TTL Cost)
+datasets/v3/source/Cambodia-2007--full-data-1.dta,q93_171,q93_171 Border Police (TTL Cost)
+datasets/v3/source/Cambodia-2007--full-data-1.dta,q93_173,q93_173 Customs clearance (TTL Cost)
+datasets/v3/source/Cambodia-2007--full-data-1.dta,q93_174,q93_174 MoC-CAM Control (TTL Cost)
+datasets/v3/source/Cambodia-2007--full-data-1.dta,q93_175,q93_175 Moc-GSP Department (TTL Cost)
+datasets/v3/source/Cambodia-2007--full-data-1.dta,q93_176,q93_176 Moc-FT Department (TTL Cost)
+datasets/v3/source/Cambodia-2007--full-data-1.dta,q93_177,q93_177 VAT rebate (TTL Cost)
+datasets/v3/source/Cambodia-2007--full-data-1.dta,q93_178,q93_178 Other (TTL Cost)
+datasets/v3/source/Cambodia-2007--full-data-1.dta,q93_179,q93_179 Total (TTL Cost)
+datasets/v3/source/Cambodia-2007--full-data-1.dta,q103_208,q103_208 Border Police (TTL Cost)
+datasets/v3/source/Cambodia-2007--full-data-1.dta,q103_210,q103_210 Customs clearance (TTL Cost)
+datasets/v3/source/Cambodia-2007--full-data-1.dta,q103_211,q103_211 MoC-CAM Control (TTL Cost)
+datasets/v3/source/Cambodia-2007--full-data-1.dta,q103_212,q103_212 MoC-GSP Department (TTL Cost)
+datasets/v3/source/Cambodia-2007--full-data-1.dta,q103_213,q103_213 MoC-FT Department (TTL Cost)
+datasets/v3/source/Cambodia-2007--full-data-1.dta,q103_214,q103_214 Other (TTL Cost)
+datasets/v3/source/Cambodia-2007--full-data-1.dta,q103_215,q103_215 Total (TTL Cost)
+datasets/v3/source/Cambodia-2007--full-data-1.dta,q103_242,q103_242 Border Police (TTL Cost)
+datasets/v3/source/Cambodia-2007--full-data-1.dta,q103_244,q103_244 Customs clearance (TTL Cost)
+datasets/v3/source/Cambodia-2007--full-data-1.dta,q103_245,q103_245 MoC-CAM Control (TTL Cost)
+datasets/v3/source/Cambodia-2007--full-data-1.dta,q103_246,q103_246 Moc-GSP Department (TTL Cost)
+datasets/v3/source/Cambodia-2007--full-data-1.dta,q103_247,q103_247 Moc-FT Department (TTL Cost)
+datasets/v3/source/Cambodia-2007--full-data-1.dta,q103_248,q9103_248 Other (TTL Cost)
+datasets/v3/source/Cambodia-2007--full-data-1.dta,q103_249,q103_249 Total (TTL Cost)
+datasets/v3/source/Cambodia-2007--full-data-1.dta,q120_5,q120_5 Total sales (For fiscal Year 2006
+datasets/v3/source/Cambodia-2007--full-data-1.dta,q120_7,"q120_7 Cost of labor (including wages, s"
+datasets/v3/source/Cambodia-2007--full-data-1.dta,q120_8,q120_8 Cost of raw materials and interme
+datasets/v3/source/Cambodia-2007--full-data-1.dta,q120_9,"q120_9 Cost of electricity, fuel and wat"
+datasets/v3/source/Cambodia-2007--full-data-1.dta,q120_10,q120_10 Cost of communication services
+datasets/v3/source/Cambodia-2007--full-data-1.dta,q120_11,q120_11 Cost of transport for goods (not
+datasets/v3/source/Cambodia-2007--full-data-1.dta,q120_12,q120_12 Cost of rental of land / buildin
+datasets/v3/source/Cambodia-2007--full-data-1.dta,q120_14,q120_14 Total sales (For fiscal Year 200
+datasets/v3/source/Cambodia-2007--full-data-1.dta,q120_16,"q120_16 Cost of labor (including wages,"
+datasets/v3/source/Cambodia-2007--full-data-1.dta,q120_17,q120_17 Cost of raw materials and interm
+datasets/v3/source/Cambodia-2007--full-data-1.dta,q120_18,"q120_18 Cost of electricity, fuel and wa"
+datasets/v3/source/Cambodia-2007--full-data-1.dta,q120_19,q120_19 Cost of communication services
+datasets/v3/source/Cambodia-2007--full-data-1.dta,q120_20,q120_20 Cost of transport for goods (not
+datasets/v3/source/Cambodia-2007--full-data-1.dta,q120_21,q120_21 Cost of rental of land / buildin
+datasets/v3/source/Cambodia-2007--full-data-1.dta,q132_72,q132_72 % salary
+datasets/v3/source/Cambodia-2013-full-data.dta,q4_23,q4_23. what is the current legal status of your firm?
+datasets/v3/source/Cambodia-2013-full-data.dta,q24_14,"q24_14. during the last three years, did this establishment invest on formal res"
+datasets/v3/source/Cambodia-2013-full-data.dta,q26_16,"q26_16. what is your prospect for investment for the next 3 years (land, equipme"
+datasets/v3/source/Cambodia-2013-full-data.dta,q34a_9,q34a_9. what is the average cost of a kilowatt-hour (kwh) of electricity from th
+datasets/v3/source/Cambodia-2013-full-data.dta,q34d_12,q34d_12. what % of your electricity comes from your own or a shared generator?
+datasets/v3/source/Cambodia-2013-full-data.dta,q45a_10,q45a_10. what % of your sales to private customers involve overdue payments?
+datasets/v3/source/Cambodia-2013-full-data.dta,q62_12,q62_12. have you ever decided not to make a major investment because of problems
+datasets/v3/source/Cambodia-2013-full-data.dta,q67_43,"q67_43. on average, what % of annual sales value would such informal expenses co"
+datasets/v3/source/Cambodia-2013-full-data.dta,q75_5,q75_5. what % of your establishment's sales are_ sold domestically
+datasets/v3/source/Cambodia-2013-full-data.dta,q75_6,q75_6. what % of your establishment's sales are_ exported directly
+datasets/v3/source/Cambodia-2013-full-data.dta,q75_7,q75_7. what % of your establishment's sales are_ exported indirectly (through di
+datasets/v3/source/Cambodia-2013-full-data.dta,q77_9,q77_9. what % of your establishment's sales are sold on credit (i.e. full paymen
+datasets/v3/source/Cambodia-2013-full-data.dta,q78_10,"q78_10. for your two main products, please indicate the annual value of sales, t"
+datasets/v3/source/Cambodia-2013-full-data.dta,q78_11,"q78_11. for your two main products, please indicate the annual value of sales, t"
+datasets/v3/source/Cambodia-2013-full-data.dta,q78_12,"q78_12. for your two main products, please indicate the annual value of sales, t"
+datasets/v3/source/Cambodia-2013-full-data.dta,q78_13,"q78_13. for your two main products, please indicate the annual value of sales, t"
+datasets/v3/source/Cambodia-2013-full-data.dta,q78_14,"q78_14. for your two main products, please indicate the annual value of sales, t"
+datasets/v3/source/Cambodia-2013-full-data.dta,q78_15,"q78_15. for your two main products, please indicate the annual value of sales, t"
+datasets/v3/source/Cambodia-2013-full-data.dta,q78_16,"q78_16. for your two main products, please indicate the annual value of sales, t"
+datasets/v3/source/Cambodia-2013-full-data.dta,q78_17,"q78_17. for your two main products, please indicate the annual value of sales, t"
+datasets/v3/source/Cambodia-2013-full-data.dta,q84_41,"q84_41. for your leading product, please give the total cost for transporting a "
+datasets/v3/source/Cambodia-2013-full-data.dta,q84_42,"q84_42. for your leading product, please give the total cost for transporting a "
+datasets/v3/source/Cambodia-2013-full-data.dta,q87_61,"q87_61. in 2011, what percentage of sales (estimated) have you lost (including d"
+datasets/v3/source/Cambodia-2013-full-data.dta,q87_62,"q87_62. in 2011, what percentage of sales (estimated) have you lost (including d"
+datasets/v3/source/Cambodia-2013-full-data.dta,q92_74,q92_74. what % of sales in 2011 were lost due to delivery delays from suplliers?
+datasets/v3/source/Cambodia-2013-full-data.dta,q104_11,q104_11. would your company consider raising capital through the sale of equity 
+datasets/v3/source/Cambodia-2013-full-data.dta,q106_13,"q106_13. in your own view, how costly do you consider the process of complying w"
+datasets/v3/source/Cambodia-2013-full-data.dta,q106_14,"q106_14. in your own view, how costly do you consider the process of complying w"
+datasets/v3/source/Cambodia-2013-full-data.dta,q106_15,"q106_15. in your own view, how costly do you consider the process of complying w"
+datasets/v3/source/Cambodia-2013-full-data.dta,q106_16,"q106_16. in your own view, how costly do you consider the process of complying w"
+datasets/v3/source/Cambodia-2013-full-data.dta,q106_17,"q106_17. in your own view, how costly do you consider the process of complying w"
+datasets/v3/source/Cambodia-2013-full-data.dta,q113d_9,q113d_9. how much did it cost? ($)
+datasets/v3/source/Cambodia-2013-full-data.dta,q113d_16,q113d_16. how much did it cost? ($)
+datasets/v3/source/Cambodia-2013-full-data.dta,q113d_23,q113d_23. how much did it cost? ($)
+datasets/v3/source/Cambodia-2013-full-data.dta,q113d_30,q113d_30. how much did it cost? ($)
+datasets/v3/source/Cambodia-2013-full-data.dta,q113d_37,q113d_37. how much did it cost? ($)
+datasets/v3/source/Cambodia-2013-full-data.dta,q113d_44,q113d_44. how much did it cost? ($)
+datasets/v3/source/Cambodia-2013-full-data.dta,q113d_51,q113d_51. how much did it cost? ($)
+datasets/v3/source/Cambodia-2013-full-data.dta,q115_10,q115_10. now lets talk about the establishments current situation. at this tim
+datasets/v3/source/Cambodia-2013-full-data.dta,q131_5,q131_5. what  is the best time period for you to use in discussing the costs and
+datasets/v3/source/Cambodia-2013-full-data.dta,q133b_9,q133b_9. can this period be considered as average in terms of sales compared to 
+datasets/v3/source/Cambodia-2013-full-data.dta,q134a_10,q134a_10. were sales below or above the average period in 2011?
+datasets/v3/source/Cambodia-2013-full-data.dta,q134b_11,q134b_11. how much (in percent) were the sales below or above the average sales?
+datasets/v3/source/Cambodia-2013-full-data.dta,q135_15,q135_15. total revenue from each product was
+datasets/v3/source/Cambodia-2013-full-data.dta,q135_16,q135_16. total revenue from each product was
+datasets/v3/source/Cambodia-2013-full-data.dta,q135_17,q135_17. total revenue from each product was
+datasets/v3/source/Cambodia-2013-full-data.dta,q135_18,q135_18. total revenue from each product was
+datasets/v3/source/Cambodia-2013-full-data.dta,q135_19,q135_19. percent of total revenue
+datasets/v3/source/Cambodia-2013-full-data.dta,q135_20,q135_20. percent of total revenue
+datasets/v3/source/Cambodia-2013-full-data.dta,q135_21,q135_21. percent of total revenue
+datasets/v3/source/Cambodia-2013-full-data.dta,q135_22,q135_22. percent of total revenue
+datasets/v3/source/Cambodia-2013-full-data.dta,q135_23,q135_23. total cost of raw materials for each product sold is
+datasets/v3/source/Cambodia-2013-full-data.dta,q135_24,q135_24. total cost of raw materials for each product sold is
+datasets/v3/source/Cambodia-2013-full-data.dta,q135_25,q135_25. total cost of raw materials for each product sold is
+datasets/v3/source/Cambodia-2013-full-data.dta,q135_26,q135_26. total cost of raw materials for each product sold is
+datasets/v3/source/Cambodia-2013-full-data.dta,q135_30,q135_30. total profit from each product was
+datasets/v3/source/Cambodia-2013-full-data.dta,q135_31,q135_31. total profit from each product was
+datasets/v3/source/Cambodia-2013-full-data.dta,q135_32,q135_32. total profit from each product was
+datasets/v3/source/Cambodia-2013-full-data.dta,q135_33,q135_33. total profit from each product was
+datasets/v3/source/Cambodia-2013-full-data.dta,q135_34,q135_34. percent of total profit from each product was
+datasets/v3/source/Cambodia-2013-full-data.dta,q135_35,q135_35. percent of total profit from each product was
+datasets/v3/source/Cambodia-2013-full-data.dta,q135_36,q135_36. percent of total profit from each product was
+datasets/v3/source/Cambodia-2013-full-data.dta,q135_37,q135_37. percent of total profit from each product was
+datasets/v3/source/Cambodia-2013-full-data.dta,q135a_38,q135a_38. calculate value of sales of manufactured products / services (tot1/tot
+datasets/v3/source/Cambodia-2013-full-data.dta,q135c_40,q135c_40. calculate the value of profit from trading (tot4/tot5*100)
+datasets/v3/source/Cambodia-2013-full-data.dta,q135d_41,q135d_41. cost of electricity
+datasets/v3/source/Cambodia-2013-full-data.dta,q135e_42,"q135e_42. cost of fuel (vehicle, generator and gas)"
+datasets/v3/source/Cambodia-2013-full-data.dta,q135f_43,"q135f_43. cost of labor, including wages, bonuses and social payments"
+datasets/v3/source/Cambodia-2013-full-data.dta,q135g_44,q135g_44. cost of communications services
+datasets/v3/source/Cambodia-2013-full-data.dta,q135h_45,q135h_45. other cost of production/trading not included above (exclude investmen
+datasets/v3/source/Cambodia-2013-full-data.dta,q138e_69,q138e_69. what was the estimated purchase value of remaining investment in machi
+datasets/v3/source/Cambodia-2013-full-data.dta,q140c_86,"q140c_86. for how much would it cost to replace each piece of your machinery, eq"
+datasets/v3/source/Cambodia-2013-full-data.dta,q140c_87,"q140c_87. for how much would it cost to replace each piece of your machinery, eq"
+datasets/v3/source/Cambodia-2013-full-data.dta,q140c_88,"q140c_88. for how much would it cost to replace each piece of your machinery, eq"
+datasets/v3/source/Cambodia-2013-full-data.dta,q140c_89,"q140c_89. for how much would it cost to replace each piece of your machinery, eq"
+datasets/v3/source/Cambodia-2013-full-data.dta,q140c_90,"q140c_90. for how much would it cost to replace each piece of your machinery, eq"
+datasets/v3/source/Cambodia-2013-full-data.dta,q140d_91,"q140d_91. what is  the total replacement cost of these machinery, equipment (inc"
+datasets/v3/source/Cambodia-2013-full-data.dta,q140d_92,"q140d_92. what is  the total replacement cost of these machinery, equipment (inc"
+datasets/v3/source/Cambodia-2013-full-data.dta,q140d_93,"q140d_93. what is  the total replacement cost of these machinery, equipment (inc"
+datasets/v3/source/Cambodia-2013-full-data.dta,q140d_94,"q140d_94. what is  the total replacement cost of these machinery, equipment (inc"
+datasets/v3/source/Cambodia-2013-full-data.dta,q140d_95,"q140d_95. what is  the total replacement cost of these machinery, equipment (inc"
+datasets/v3/source/Cambodia-2013-full-data.dta,q140e_96,"q140e_96. what is the estimated replacement cost of remaining machinery, equipme"
+datasets/v3/source/Cambodia-2013-full-data.dta,q149_24,"q149_24. what is the average monthly wage of a unskilled  production worker, exc"
+datasets/v3/source/Cambodia-2013-full-data.dta,q150_25,"q150_25. what is the average monthly wage of an unskilled  production worker,  i"
+datasets/v3/source/Cambodia-2013-full-data.dta,s5_5,s5_5. what are the top 3 reasons to invest in the zone rather than in the countr
+datasets/v3/source/Cambodia-2013-full-data.dta,s5_6,s5_6. what are the top 3 reasons to invest in the zone rather than in the countr
+datasets/v3/source/Cambodia-2013-full-data.dta,s5_7,s5_7. what are the top 3 reasons to invest in the zone rather than in the countr
+datasets/v3/source/Cambodia-2013-full-data.dta,s8_7,s8_7. if there was a paid-in minimum capital requirement to establish your busin
+datasets/v3/source/Cambodia-2016-full-data.dta,a3b,Is this city the official capital city?
+datasets/v3/source/Cambodia-2016-full-data.dta,eaa3a3x,The current month
+datasets/v3/source/Cambodia-2016-full-data.dta,c9a,"In last FY, losses as % of annual sales due to power outages"
+datasets/v3/source/Cambodia-2016-full-data.dta,c11,% Electricity From Generator Owned/Shared By The Establishment In Last Fiscal Yr
+datasets/v3/source/Cambodia-2016-full-data.dta,c30a,How Much Of An Obstacle: Electricity To Operations Of This Establishment?
+datasets/v3/source/Cambodia-2016-full-data.dta,d1a1x,Main Product/Service (By The Largest % Of Annual Sales) In Last Fiscal Year
+datasets/v3/source/Cambodia-2016-full-data.dta,d1a3,"First Product/Service, Percent Of Total Annual Sales"
+datasets/v3/source/Cambodia-2016-full-data.dta,d2,"In Last Fiscal Year, What Were This Establishment's Total Annual Sales?"
+datasets/v3/source/Cambodia-2016-full-data.dta,d2x,Establishment's total annual sales (in words)
+datasets/v3/source/Cambodia-2016-full-data.dta,n3,What Were the Establishment Sales 3 years ago
+datasets/v3/source/Cambodia-2016-full-data.dta,n3x,Establishment's total annual sales 3 years ago (in words)
+datasets/v3/source/Cambodia-2016-full-data.dta,d3a,% of sales: National sales
+datasets/v3/source/Cambodia-2016-full-data.dta,d3b,% o sales: Indirect exports
+datasets/v3/source/Cambodia-2016-full-data.dta,d3c,% of sales: Direct exports
+datasets/v3/source/Cambodia-2016-full-data.dta,d16,Avg. days of inventory of most important input kept by establishment
+datasets/v3/source/Cambodia-2016-full-data.dta,d17,Avg. days of inventory of main sales item kept by establishment
+datasets/v3/source/Cambodia-2016-full-data.dta,eah2a,% of sales from the main new or significantly improved product or service
+datasets/v3/source/Cambodia-2016-full-data.dta,i2a,Percentage Of Total Annual Sales Paid For Security In Last Fiscal Year
+datasets/v3/source/Cambodia-2016-full-data.dta,i2b,"In Last Fiscal Year, What Is The Total Annual Cost Of Security?"
+datasets/v3/source/Cambodia-2016-full-data.dta,i4a,"Losses Due To Theft, Robbery, Vandalism Or Arson In Last Fiscal Yr (% Of Sales)"
+datasets/v3/source/Cambodia-2016-full-data.dta,k2c,"In last FY, % Of Total Annual Sales Paid For After Delivery"
+datasets/v3/source/Cambodia-2016-full-data.dta,k3a,% Of Working Capital Financed From Internal Funds/Retained Earnings
+datasets/v3/source/Cambodia-2016-full-data.dta,k3bc,% Of Working Capital Borrowed From Banks
+datasets/v3/source/Cambodia-2016-full-data.dta,k3e,% Of Working Capital Borrowed From Non-Bank Financial Institutions
+datasets/v3/source/Cambodia-2016-full-data.dta,k3f,% Of Working Capital Purchased On Credit/Advances From Suppliers /Customers
+datasets/v3/source/Cambodia-2016-full-data.dta,k3hd,"% Of Working Capital Financed By Other (Money Lenders, Friends, Relatives, Etc)"
+datasets/v3/source/Cambodia-2016-full-data.dta,j7a,Percent Of Total Annual Sales Paid In Informal Payments
+datasets/v3/source/Cambodia-2016-full-data.dta,j13,Application To Obtain An Operating License Submitted Over Last 2 Years?
+datasets/v3/source/Cambodia-2016-full-data.dta,j14,How Many Days Did It Take To Obtain Your Operating License?
+datasets/v3/source/Cambodia-2016-full-data.dta,j15,When You Applied For Operating License Was An Informal Gift/payment Requested?
+datasets/v3/source/Cambodia-2016-full-data.dta,n2a,"Total Labor Cost (Incl. Wages, Salaries, Bonuses, Etc) In Last Fiscal Year"
+datasets/v3/source/Cambodia-2016-full-data.dta,n2e,Cost Of Raw Materials And Intermediate Goods Used In Prod. In Last Fiscal Year
+datasets/v3/source/Cambodia-2016-full-data.dta,n2f,Total Annual Costs Of Fuel In Last Fiscal Year
+datasets/v3/source/Cambodia-2016-full-data.dta,n2b,Total Annual Costs Of Electricity In Last Fiscal Year
+datasets/v3/source/Cambodia-2016-full-data.dta,n2i,Total Annual Cost Of Finished Goods/Materials Bought To Resell In Last Fiscal Yr
+datasets/v3/source/Cambodia-2016-full-data.dta,n2p,Total costs of production
+datasets/v3/source/Cambodia-2016-full-data.dta,n7a,Cost For Establishment To Re-Purchase All Of Its Machinery
+datasets/v3/source/Cambodia-2016-full-data.dta,n7b,Cost For Establishment To Re-Purchase All Of Its Land And Buildings
+datasets/v3/source/Cambodia-2023-full-data.dta,a7c,Does This Headquarters Location Engage In Production or Sales At This Location?
+datasets/v3/source/Cambodia-2023-full-data.dta,c31,Cost to obtain electrical connection
+datasets/v3/source/Cambodia-2023-full-data.dta,c32,Electricity consumption in a typical month (kWh)
+datasets/v3/source/Cambodia-2023-full-data.dta,c9a,"In Last FY, Losses As % of Annual Sales Due To Power Outages"
+datasets/v3/source/Cambodia-2023-full-data.dta,c11,% Electricity From Generator Owned/Shared By The Establishment In Last FY
+datasets/v3/source/Cambodia-2023-full-data.dta,c33,Cost to obtain water connection
+datasets/v3/source/Cambodia-2023-full-data.dta,c35a,"In Last FY, Losses As % of Annual Sales Due To Water Shortages"
+datasets/v3/source/Cambodia-2023-full-data.dta,c38,Cost to obtain Internet connection
+datasets/v3/source/Cambodia-2023-full-data.dta,c41a,"In Last FY, Losses As % of Annual Sales Due To Internet Disruptions"
+datasets/v3/source/Cambodia-2023-full-data.dta,c30a,How Much of An Obstacle: Electricity To Operations of This Establishment?
+datasets/v3/source/Cambodia-2023-full-data.dta,d1a3,Main Product/Service: Percent of Total Annual Sales
+datasets/v3/source/Cambodia-2023-full-data.dta,d2,"In Last Fiscal Year, What Were This EstablishmentâS Total Annual Sales?"
+datasets/v3/source/Cambodia-2023-full-data.dta,d2a1,What were the establishment's sales 2 years ago?
+datasets/v3/source/Cambodia-2023-full-data.dta,n3,What were the establishment's sales 3 years ago?
+datasets/v3/source/Cambodia-2023-full-data.dta,d3a,% of Sales: National Sales
+datasets/v3/source/Cambodia-2023-full-data.dta,d3b,% O Sales: Indirect Exports
+datasets/v3/source/Cambodia-2023-full-data.dta,d3c,% of Sales: Direct Exports
+datasets/v3/source/Cambodia-2023-full-data.dta,d34,FCA costs to comply with all export requirements (% of value of goods exported)
+datasets/v3/source/Cambodia-2023-full-data.dta,d37,Average cost of digital exports (% of value of goods)
+datasets/v3/source/Cambodia-2023-full-data.dta,d41,DAP costs to comply with all import requirements (% of value of goods imported)
+datasets/v3/source/Cambodia-2023-full-data.dta,e34,SOEs operating in the establishment's main market?
+datasets/v3/source/Cambodia-2023-full-data.dta,g33,Cost of occupancy permit
+datasets/v3/source/Cambodia-2023-full-data.dta,k3a,% of Working Capital Financed From Internal Funds/Retained Earnings
+datasets/v3/source/Cambodia-2023-full-data.dta,k3bc,% of Working Capital Borrowed From Banks
+datasets/v3/source/Cambodia-2023-full-data.dta,k3e,% of Working Capital Borrowed From Non-Bank Financial Institutions
+datasets/v3/source/Cambodia-2023-full-data.dta,k3f,% of Working Capital Purchased On Credit/Advances From Suppliers /Customers
+datasets/v3/source/Cambodia-2023-full-data.dta,k3hd,"% of Working Capital Financed By Other (Money Lenders, Friends, Relatives, Etc)"
+datasets/v3/source/Cambodia-2023-full-data.dta,k31,Total cost to apply for most recent loan
+datasets/v3/source/Cambodia-2023-full-data.dta,k36,Cost per transaction (% of transaction) to receive main type of e-payment
+datasets/v3/source/Cambodia-2023-full-data.dta,k37,Monthly fees and subscription costs to receive main type of e-payment
+datasets/v3/source/Cambodia-2023-full-data.dta,k40,Cost per transaction (% of transaction) to make main type of e-payment
+datasets/v3/source/Cambodia-2023-full-data.dta,j7a,Percent of Total Annual Sales Paid In Informal Payments
+datasets/v3/source/Cambodia-2023-full-data.dta,j13,Application To Obtain An Operating License Submitted Over Last 2 Years?
+datasets/v3/source/Cambodia-2023-full-data.dta,j14,How Many Days Did It Take To Obtain Your Operating License?
+datasets/v3/source/Cambodia-2023-full-data.dta,j15,When You Applied For Operating License Was An Informal Gift/Payment Requested?
+datasets/v3/source/Cambodia-2023-full-data.dta,l39,Cost to resolve labor dispute
+datasets/v3/source/Cambodia-2023-full-data.dta,m1a_electricity_pos,m1a: Position  of Electricity
+datasets/v3/source/Cambodia-2023-full-data.dta,n2a,"Total Labor Cost (Incl. Wages, Salaries, Bonuses, Etc) In Last Fiscal Year"
+datasets/v3/source/Cambodia-2023-full-data.dta,n2b,Total Annual Costs of Electricity In Last Fiscal Year
+datasets/v3/source/Cambodia-2023-full-data.dta,n2k,Total Annual Cost of Water
+datasets/v3/source/Cambodia-2023-full-data.dta,n2l,"Total Annual Cost of high-speed, fixed broadband internet"
+datasets/v3/source/Cambodia-2023-full-data.dta,n2e,Cost of Raw Materials And Intermediate Goods Used In Prod. In Last Fiscal Year
+datasets/v3/source/Cambodia-2023-full-data.dta,n2i,Total Annual Cost of Finished Goods/Materials Bought To Resell In Last FY
+datasets/v3/source/Cambodia-2023-full-data.dta,n2a1,"Total Labor Cost (Incl. Wages, Salaries, Bonuses, Etc) 2 fiscal years ago"
+datasets/v3/source/Cambodia-2023-full-data.dta,n2e1,Total Cost of Raw Materials And Intermediate Goods Used In Production
+datasets/v3/source/Cambodia-2023-full-data.dta,n7a,Cost For Establishment To Re-Purchase All of Its Machinery
+datasets/v3/source/Cambodia-2023-full-data.dta,a3b,official Capital City?
+datasets/v3/source/Cambodia-2024-ISBS-full-data.dta,b6b,Reason Started: Opportunity to Start and Develop a Profitable Business
+datasets/v3/source/Cambodia-2024-ISBS-full-data.dta,CMBb1,If offered a comparable wage owner would leave the business and takea  full time
+datasets/v3/source/Cambodia-2024-ISBS-full-data.dta,c1a1,Reason Located within HH: Costs Less to Run a Business from Home
+datasets/v3/source/Cambodia-2024-ISBS-full-data.dta,c5,Business or activity Pays any Rent for the Location It Occupies
+datasets/v3/source/Cambodia-2024-ISBS-full-data.dta,c31,Business or activity Requires Electricity to Produce Goods or Provide Services
+datasets/v3/source/Cambodia-2024-ISBS-full-data.dta,c31a,Business or activity Connected to the Electricity Grid
+datasets/v3/source/Cambodia-2024-ISBS-full-data.dta,c31b,Business or activity Pays for Electricity
+datasets/v3/source/Cambodia-2024-ISBS-full-data.dta,d4,Total Sales: Last Month
+datasets/v3/source/Cambodia-2024-ISBS-full-data.dta,d6,Total Sales: Regular Month
+datasets/v3/source/Cambodia-2024-ISBS-full-data.dta,d7,Total Sales: Lowest Month
+datasets/v3/source/Cambodia-2024-ISBS-full-data.dta,d8,Total Sales: Highest Month
+datasets/v3/source/Cambodia-2024-ISBS-full-data.dta,ir6,Has a Written Budget for Monthly Costs
+datasets/v3/source/Cambodia-2024-ISBS-full-data.dta,ir7,Has a Target for Sales Over the Next Year
+datasets/v3/source/Cambodia-2024-ISBS-full-data.dta,ir8,Frequency this Business or activity Compares actual Sales to Target
+datasets/v3/source/Cambodia-2024-ISBS-full-data.dta,ir9,Made a Budget of the Costs for Next Year
+datasets/v3/source/Cambodia-2024-ISBS-full-data.dta,ir10,Prepares a Profit and Loss State at Least once a Year
+datasets/v3/source/Cambodia-2024-ISBS-full-data.dta,r2a,Reason not registered: Cost and time
+datasets/v3/source/Cambodia-2024-ISBS-full-data.dta,n2a,Total Cost of Labor in the Last Month
+datasets/v3/source/Cambodia-2024-ISBS-full-data.dta,n2c,Total cost of electricity
+datasets/v3/source/Cambodia-2024-ISBS-full-data.dta,CMBn2a,Total cost of raw material
+datasets/v3/source/Cambodia-2024-ISBS-full-data.dta,CMBn2b,Total cost to purchase inventory of gods to resell in the same condition as rece
+datasets/v3/source/Cambodia-2024-ISBS-full-data.dta,n7,Profitability of the Business in the Last Month
+datasets/v3/source/Cambodia-2024-ISBS-full-data.dta,n7a,Net profit
+datasets/v3/source/Cambodia-Informal-2013-full-data.dta,q4_23,q4_23. what is the current legal status of your firm?
+datasets/v3/source/Cambodia-Informal-2013-full-data.dta,q24_14,"q24_14. during the last three years, did this establishment invest on formal res"
+datasets/v3/source/Cambodia-Informal-2013-full-data.dta,q26_16,"q26_16. what is your prospect for investment for the next 3 years (land, equipme"
+datasets/v3/source/Cambodia-Informal-2013-full-data.dta,q34a_9,q34a_9. what is the average cost of a kilowatt-hour (kwh) of electricity from th
+datasets/v3/source/Cambodia-Informal-2013-full-data.dta,q34d_12,q34d_12. what % of your electricity comes from your own or a shared generator?
+datasets/v3/source/Cambodia-Informal-2013-full-data.dta,q45a_10,q45a_10. what % of your sales to private customers involve overdue payments?
+datasets/v3/source/Cambodia-Informal-2013-full-data.dta,q62_12,q62_12. have you ever decided not to make a major investment because of problems
+datasets/v3/source/Cambodia-Informal-2013-full-data.dta,q67_43,"q67_43. on average, what % of annual sales value would such informal expenses co"
+datasets/v3/source/Cambodia-Informal-2013-full-data.dta,q75_5,q75_5. what % of your establishment's sales are_ sold domestically
+datasets/v3/source/Cambodia-Informal-2013-full-data.dta,q75_6,q75_6. what % of your establishment's sales are_ exported directly
+datasets/v3/source/Cambodia-Informal-2013-full-data.dta,q75_7,q75_7. what % of your establishment's sales are_ exported indirectly (through di
+datasets/v3/source/Cambodia-Informal-2013-full-data.dta,q77_9,q77_9. what % of your establishment's sales are sold on credit (i.e. full paymen
+datasets/v3/source/Cambodia-Informal-2013-full-data.dta,q78_10,"q78_10. for your two main products, please indicate the annual value of sales, t"
+datasets/v3/source/Cambodia-Informal-2013-full-data.dta,q78_11,"q78_11. for your two main products, please indicate the annual value of sales, t"
+datasets/v3/source/Cambodia-Informal-2013-full-data.dta,q78_12,"q78_12. for your two main products, please indicate the annual value of sales, t"
+datasets/v3/source/Cambodia-Informal-2013-full-data.dta,q78_13,"q78_13. for your two main products, please indicate the annual value of sales, t"
+datasets/v3/source/Cambodia-Informal-2013-full-data.dta,q78_14,"q78_14. for your two main products, please indicate the annual value of sales, t"
+datasets/v3/source/Cambodia-Informal-2013-full-data.dta,q78_15,"q78_15. for your two main products, please indicate the annual value of sales, t"
+datasets/v3/source/Cambodia-Informal-2013-full-data.dta,q78_16,"q78_16. for your two main products, please indicate the annual value of sales, t"
+datasets/v3/source/Cambodia-Informal-2013-full-data.dta,q78_17,"q78_17. for your two main products, please indicate the annual value of sales, t"
+datasets/v3/source/Cambodia-Informal-2013-full-data.dta,q84_41,"q84_41. for your leading product, please give the total cost for transporting a "
+datasets/v3/source/Cambodia-Informal-2013-full-data.dta,q84_42,"q84_42. for your leading product, please give the total cost for transporting a "
+datasets/v3/source/Cambodia-Informal-2013-full-data.dta,q87_61,"q87_61. in 2011, what percentage of sales (estimated) have you lost (including d"
+datasets/v3/source/Cambodia-Informal-2013-full-data.dta,q87_62,"q87_62. in 2011, what percentage of sales (estimated) have you lost (including d"
+datasets/v3/source/Cambodia-Informal-2013-full-data.dta,q92_74,q92_74. what % of sales in 2011 were lost due to delivery delays from suplliers?
+datasets/v3/source/Cambodia-Informal-2013-full-data.dta,q104_11,q104_11. would your company consider raising capital through the sale of equity 
+datasets/v3/source/Cambodia-Informal-2013-full-data.dta,q106_13,"q106_13. in your own view, how costly do you consider the process of complying w"
+datasets/v3/source/Cambodia-Informal-2013-full-data.dta,q106_14,"q106_14. in your own view, how costly do you consider the process of complying w"
+datasets/v3/source/Cambodia-Informal-2013-full-data.dta,q106_15,"q106_15. in your own view, how costly do you consider the process of complying w"
+datasets/v3/source/Cambodia-Informal-2013-full-data.dta,q106_16,"q106_16. in your own view, how costly do you consider the process of complying w"
+datasets/v3/source/Cambodia-Informal-2013-full-data.dta,q106_17,"q106_17. in your own view, how costly do you consider the process of complying w"
+datasets/v3/source/Cambodia-Informal-2013-full-data.dta,q113d_9,q113d_9. how much did it cost? ($)
+datasets/v3/source/Cambodia-Informal-2013-full-data.dta,q113d_16,q113d_16. how much did it cost? ($)
+datasets/v3/source/Cambodia-Informal-2013-full-data.dta,q113d_23,q113d_23. how much did it cost? ($)
+datasets/v3/source/Cambodia-Informal-2013-full-data.dta,q113d_30,q113d_30. how much did it cost? ($)
+datasets/v3/source/Cambodia-Informal-2013-full-data.dta,q113d_37,q113d_37. how much did it cost? ($)
+datasets/v3/source/Cambodia-Informal-2013-full-data.dta,q113d_44,q113d_44. how much did it cost? ($)
+datasets/v3/source/Cambodia-Informal-2013-full-data.dta,q113d_51,q113d_51. how much did it cost? ($)
+datasets/v3/source/Cambodia-Informal-2013-full-data.dta,q115_10,q115_10. now lets talk about the establishments current situation. at this tim
+datasets/v3/source/Cambodia-Informal-2013-full-data.dta,q131_5,q131_5. what  is the best time period for you to use in discussing the costs and
+datasets/v3/source/Cambodia-Informal-2013-full-data.dta,q133b_9,q133b_9. can this period be considered as average in terms of sales compared to 
+datasets/v3/source/Cambodia-Informal-2013-full-data.dta,q134a_10,q134a_10. were sales below or above the average period in 2011?
+datasets/v3/source/Cambodia-Informal-2013-full-data.dta,q134b_11,q134b_11. how much (in percent) were the sales below or above the average sales?
+datasets/v3/source/Cambodia-Informal-2013-full-data.dta,q135_15,q135_15. total revenue from each product was
+datasets/v3/source/Cambodia-Informal-2013-full-data.dta,q135_16,q135_16. total revenue from each product was
+datasets/v3/source/Cambodia-Informal-2013-full-data.dta,q135_17,q135_17. total revenue from each product was
+datasets/v3/source/Cambodia-Informal-2013-full-data.dta,q135_18,q135_18. total revenue from each product was
+datasets/v3/source/Cambodia-Informal-2013-full-data.dta,q135_19,q135_19. percent of total revenue
+datasets/v3/source/Cambodia-Informal-2013-full-data.dta,q135_20,q135_20. percent of total revenue
+datasets/v3/source/Cambodia-Informal-2013-full-data.dta,q135_21,q135_21. percent of total revenue
+datasets/v3/source/Cambodia-Informal-2013-full-data.dta,q135_22,q135_22. percent of total revenue
+datasets/v3/source/Cambodia-Informal-2013-full-data.dta,q135_23,q135_23. total cost of raw materials for each product sold is
+datasets/v3/source/Cambodia-Informal-2013-full-data.dta,q135_24,q135_24. total cost of raw materials for each product sold is
+datasets/v3/source/Cambodia-Informal-2013-full-data.dta,q135_25,q135_25. total cost of raw materials for each product sold is
+datasets/v3/source/Cambodia-Informal-2013-full-data.dta,q135_26,q135_26. total cost of raw materials for each product sold is
+datasets/v3/source/Cambodia-Informal-2013-full-data.dta,q135_30,q135_30. total profit from each product was
+datasets/v3/source/Cambodia-Informal-2013-full-data.dta,q135_31,q135_31. total profit from each product was
+datasets/v3/source/Cambodia-Informal-2013-full-data.dta,q135_32,q135_32. total profit from each product was
+datasets/v3/source/Cambodia-Informal-2013-full-data.dta,q135_33,q135_33. total profit from each product was
+datasets/v3/source/Cambodia-Informal-2013-full-data.dta,q135_34,q135_34. percent of total profit from each product was
+datasets/v3/source/Cambodia-Informal-2013-full-data.dta,q135_35,q135_35. percent of total profit from each product was
+datasets/v3/source/Cambodia-Informal-2013-full-data.dta,q135_36,q135_36. percent of total profit from each product was
+datasets/v3/source/Cambodia-Informal-2013-full-data.dta,q135_37,q135_37. percent of total profit from each product was
+datasets/v3/source/Cambodia-Informal-2013-full-data.dta,q135a_38,q135a_38. calculate value of sales of manufactured products / services (tot1/tot
+datasets/v3/source/Cambodia-Informal-2013-full-data.dta,q135c_40,q135c_40. calculate the value of profit from trading (tot4/tot5*100)
+datasets/v3/source/Cambodia-Informal-2013-full-data.dta,q135d_41,q135d_41. cost of electricity
+datasets/v3/source/Cambodia-Informal-2013-full-data.dta,q135e_42,"q135e_42. cost of fuel (vehicle, generator and gas)"
+datasets/v3/source/Cambodia-Informal-2013-full-data.dta,q135f_43,"q135f_43. cost of labor, including wages, bonuses and social payments"
+datasets/v3/source/Cambodia-Informal-2013-full-data.dta,q135g_44,q135g_44. cost of communications services
+datasets/v3/source/Cambodia-Informal-2013-full-data.dta,q135h_45,q135h_45. other cost of production/trading not included above (exclude investmen
+datasets/v3/source/Cambodia-Informal-2013-full-data.dta,q138e_69,q138e_69. what was the estimated purchase value of remaining investment in machi
+datasets/v3/source/Cambodia-Informal-2013-full-data.dta,q140c_86,"q140c_86. for how much would it cost to replace each piece of your machinery, eq"
+datasets/v3/source/Cambodia-Informal-2013-full-data.dta,q140c_87,"q140c_87. for how much would it cost to replace each piece of your machinery, eq"
+datasets/v3/source/Cambodia-Informal-2013-full-data.dta,q140c_88,"q140c_88. for how much would it cost to replace each piece of your machinery, eq"
+datasets/v3/source/Cambodia-Informal-2013-full-data.dta,q140c_89,"q140c_89. for how much would it cost to replace each piece of your machinery, eq"
+datasets/v3/source/Cambodia-Informal-2013-full-data.dta,q140c_90,"q140c_90. for how much would it cost to replace each piece of your machinery, eq"
+datasets/v3/source/Cambodia-Informal-2013-full-data.dta,q140d_91,"q140d_91. what is  the total replacement cost of these machinery, equipment (inc"
+datasets/v3/source/Cambodia-Informal-2013-full-data.dta,q140d_92,"q140d_92. what is  the total replacement cost of these machinery, equipment (inc"
+datasets/v3/source/Cambodia-Informal-2013-full-data.dta,q140d_93,"q140d_93. what is  the total replacement cost of these machinery, equipment (inc"
+datasets/v3/source/Cambodia-Informal-2013-full-data.dta,q140d_94,"q140d_94. what is  the total replacement cost of these machinery, equipment (inc"
+datasets/v3/source/Cambodia-Informal-2013-full-data.dta,q140d_95,"q140d_95. what is  the total replacement cost of these machinery, equipment (inc"
+datasets/v3/source/Cambodia-Informal-2013-full-data.dta,q140e_96,"q140e_96. what is the estimated replacement cost of remaining machinery, equipme"
+datasets/v3/source/Cambodia-Informal-2013-full-data.dta,q149_24,"q149_24. what is the average monthly wage of a unskilled  production worker, exc"
+datasets/v3/source/Cambodia-Informal-2013-full-data.dta,q150_25,"q150_25. what is the average monthly wage of an unskilled  production worker,  i"
+datasets/v3/source/Cambodia-Informal-2013-full-data.dta,s5_5,s5_5. what are the top 3 reasons to invest in the zone rather than in the countr
+datasets/v3/source/Cambodia-Informal-2013-full-data.dta,s5_6,s5_6. what are the top 3 reasons to invest in the zone rather than in the countr
+datasets/v3/source/Cambodia-Informal-2013-full-data.dta,s5_7,s5_7. what are the top 3 reasons to invest in the zone rather than in the countr
+datasets/v3/source/Cambodia-Informal-2013-full-data.dta,s8_7,s8_7. if there was a paid-in minimum capital requirement to establish your busin
+datasets/v3/source/Cambodia_2013_2016.dta,_2016_a3b,Is this city the official capital city?
+datasets/v3/source/Cambodia_2013_2016.dta,_2016_eaa3a3x,The current month
+datasets/v3/source/Cambodia_2013_2016.dta,c9a,"In last FY, losses as % of annual sales due to power outages"
+datasets/v3/source/Cambodia_2013_2016.dta,c11,% Electricity From Generator Owned/Shared By The Establishment In Last Fiscal Yr
+datasets/v3/source/Cambodia_2013_2016.dta,c30a,How Much Of An Obstacle: Electricity To Operations Of This Establishment?
+datasets/v3/source/Cambodia_2013_2016.dta,_2016_d1a1x,Main Product/Service (By The Largest % Of Annual Sales) In Last Fiscal Year
+datasets/v3/source/Cambodia_2013_2016.dta,_2016_d1a3,"First Product/Service, Percent Of Total Annual Sales"
+datasets/v3/source/Cambodia_2013_2016.dta,_2016_d2,"In Last Fiscal Year, What Were This Establishment's Total Annual Sales?"
+datasets/v3/source/Cambodia_2013_2016.dta,_2016_d2x,Establishment's total annual sales (in words)
+datasets/v3/source/Cambodia_2013_2016.dta,_2016_n3,What Were the Establishment Sales 3 years ago
+datasets/v3/source/Cambodia_2013_2016.dta,_2016_n3x,Establishment's total annual sales 3 years ago (in words)
+datasets/v3/source/Cambodia_2013_2016.dta,d3a,% of sales: National sales
+datasets/v3/source/Cambodia_2013_2016.dta,d3b,% o sales: Indirect exports
+datasets/v3/source/Cambodia_2013_2016.dta,d3c,% of sales: Direct exports
+datasets/v3/source/Cambodia_2013_2016.dta,d16,Avg. days of inventory of most important input kept by establishment
+datasets/v3/source/Cambodia_2013_2016.dta,_2016_d17,Avg. days of inventory of main sales item kept by establishment
+datasets/v3/source/Cambodia_2013_2016.dta,_2016_eah2a,% of sales from the main new or significantly improved product or service
+datasets/v3/source/Cambodia_2013_2016.dta,_2016_i2a,Percentage Of Total Annual Sales Paid For Security In Last Fiscal Year
+datasets/v3/source/Cambodia_2013_2016.dta,_2016_i2b,"In Last Fiscal Year, What Is The Total Annual Cost Of Security?"
+datasets/v3/source/Cambodia_2013_2016.dta,_2016_i4a,"Losses Due To Theft, Robbery, Vandalism Or Arson In Last Fiscal Yr (% Of Sales)"
+datasets/v3/source/Cambodia_2013_2016.dta,k2c,"In last FY, % Of Total Annual Sales Paid For After Delivery"
+datasets/v3/source/Cambodia_2013_2016.dta,k3a,% Of Working Capital Financed From Internal Funds/Retained Earnings
+datasets/v3/source/Cambodia_2013_2016.dta,k3bc,% Of Working Capital Borrowed From Banks
+datasets/v3/source/Cambodia_2013_2016.dta,k3e,% Of Working Capital Borrowed From Non-Bank Financial Institutions
+datasets/v3/source/Cambodia_2013_2016.dta,k3f,% Of Working Capital Purchased On Credit/Advances From Suppliers /Customers
+datasets/v3/source/Cambodia_2013_2016.dta,k3hd,"% Of Working Capital Financed By Other (Money Lenders, Friends, Relatives, Etc)"
+datasets/v3/source/Cambodia_2013_2016.dta,j7a,Percent Of Total Annual Sales Paid In Informal Payments
+datasets/v3/source/Cambodia_2013_2016.dta,_2016_j13,Application To Obtain An Operating License Submitted Over Last 2 Years?
+datasets/v3/source/Cambodia_2013_2016.dta,_2016_j14,How Many Days Did It Take To Obtain Your Operating License?
+datasets/v3/source/Cambodia_2013_2016.dta,_2016_j15,When You Applied For Operating License Was An Informal Gift/payment Requested?
+datasets/v3/source/Cambodia_2013_2016.dta,n2a,"Total Labor Cost (Incl. Wages, Salaries, Bonuses, Etc) In Last Fiscal Year"
+datasets/v3/source/Cambodia_2013_2016.dta,_2016_n2e,Cost Of Raw Materials And Intermediate Goods Used In Prod. In Last Fiscal Year
+datasets/v3/source/Cambodia_2013_2016.dta,n2f,Total Annual Costs Of Fuel In Last Fiscal Year
+datasets/v3/source/Cambodia_2013_2016.dta,n2b,Total Annual Costs Of Electricity In Last Fiscal Year
+datasets/v3/source/Cambodia_2013_2016.dta,_2016_n2i,Total Annual Cost Of Finished Goods/Materials Bought To Resell In Last Fiscal Yr
+datasets/v3/source/Cambodia_2013_2016.dta,_2016_n2p,Total costs of production
+datasets/v3/source/Cambodia_2013_2016.dta,n7a,Cost For Establishment To Re-Purchase All Of Its Machinery
+datasets/v3/source/Cambodia_2013_2016.dta,n7b,Cost For Establishment To Re-Purchase All Of Its Land And Buildings
+datasets/v3/source/Cambodia_2013_2016.dta,_2013_q26_16,"q26_16. what is your prospect for investment for the next 3 years (land, equipme"
+datasets/v3/source/Cambodia_2013_2016.dta,_2013_q34a_9,q34a_9. what is the average cost of a kilowatt-hour (kwh) of electricity from th
+datasets/v3/source/Cambodia_2013_2016.dta,_2013_q45a_10,q45a_10. what % of your sales to private customers involve overdue payments?
+datasets/v3/source/Cambodia_2013_2016.dta,_2013_q62_12,q62_12. have you ever decided not to make a major investment because of problems
+datasets/v3/source/Cambodia_2013_2016.dta,_2013_q78_10,"q78_10. for your two main products, please indicate the annual value of sales, t"
+datasets/v3/source/Cambodia_2013_2016.dta,_2013_q78_11,"q78_11. for your two main products, please indicate the annual value of sales, t"
+datasets/v3/source/Cambodia_2013_2016.dta,_2013_q78_12,"q78_12. for your two main products, please indicate the annual value of sales, t"
+datasets/v3/source/Cambodia_2013_2016.dta,_2013_q78_13,"q78_13. for your two main products, please indicate the annual value of sales, t"
+datasets/v3/source/Cambodia_2013_2016.dta,_2013_q78_14,"q78_14. for your two main products, please indicate the annual value of sales, t"
+datasets/v3/source/Cambodia_2013_2016.dta,_2013_q78_15,"q78_15. for your two main products, please indicate the annual value of sales, t"
+datasets/v3/source/Cambodia_2013_2016.dta,_2013_q78_16,"q78_16. for your two main products, please indicate the annual value of sales, t"
+datasets/v3/source/Cambodia_2013_2016.dta,_2013_q78_17,"q78_17. for your two main products, please indicate the annual value of sales, t"
+datasets/v3/source/Cambodia_2013_2016.dta,_2013_q84_41,"q84_41. for your leading product, please give the total cost for transporting a "
+datasets/v3/source/Cambodia_2013_2016.dta,_2013_q84_42,"q84_42. for your leading product, please give the total cost for transporting a "
+datasets/v3/source/Cambodia_2013_2016.dta,_2013_q87_61,"q87_61. in 2011, what percentage of sales (estimated) have you lost (including d"
+datasets/v3/source/Cambodia_2013_2016.dta,_2013_q87_62,"q87_62. in 2011, what percentage of sales (estimated) have you lost (including d"
+datasets/v3/source/Cambodia_2013_2016.dta,_2013_q92_74,q92_74. what % of sales in 2011 were lost due to delivery delays from suplliers?
+datasets/v3/source/Cambodia_2013_2016.dta,_2013_q104_11,q104_11. would your company consider raising capital through the sale of equity 
+datasets/v3/source/Cambodia_2013_2016.dta,_2013_q106_13,"q106_13. in your own view, how costly do you consider the process of complying w"
+datasets/v3/source/Cambodia_2013_2016.dta,_2013_q106_14,"q106_14. in your own view, how costly do you consider the process of complying w"
+datasets/v3/source/Cambodia_2013_2016.dta,_2013_q106_15,"q106_15. in your own view, how costly do you consider the process of complying w"
+datasets/v3/source/Cambodia_2013_2016.dta,_2013_q106_16,"q106_16. in your own view, how costly do you consider the process of complying w"
+datasets/v3/source/Cambodia_2013_2016.dta,_2013_q106_17,"q106_17. in your own view, how costly do you consider the process of complying w"
+datasets/v3/source/Cambodia_2013_2016.dta,_2013_q113d_9,q113d_9. how much did it cost? ($)
+datasets/v3/source/Cambodia_2013_2016.dta,_2013_q113d_16,q113d_16. how much did it cost? ($)
+datasets/v3/source/Cambodia_2013_2016.dta,_2013_q113d_23,q113d_23. how much did it cost? ($)
+datasets/v3/source/Cambodia_2013_2016.dta,_2013_q113d_30,q113d_30. how much did it cost? ($)
+datasets/v3/source/Cambodia_2013_2016.dta,_2013_q113d_37,q113d_37. how much did it cost? ($)
+datasets/v3/source/Cambodia_2013_2016.dta,_2013_q113d_44,q113d_44. how much did it cost? ($)
+datasets/v3/source/Cambodia_2013_2016.dta,_2013_q113d_51,q113d_51. how much did it cost? ($)
+datasets/v3/source/Cambodia_2013_2016.dta,_2013_q131_5,q131_5. what  is the best time period for you to use in discussing the costs and
+datasets/v3/source/Cambodia_2013_2016.dta,_2013_q133b_9,q133b_9. can this period be considered as average in terms of sales compared to 
+datasets/v3/source/Cambodia_2013_2016.dta,_2013_q134a_10,q134a_10. were sales below or above the average period in 2011?
+datasets/v3/source/Cambodia_2013_2016.dta,_2013_q134b_11,q134b_11. how much (in percent) were the sales below or above the average sales?
+datasets/v3/source/Cambodia_2013_2016.dta,_2013_q135_15,q135_15. total revenue from each product was
+datasets/v3/source/Cambodia_2013_2016.dta,_2013_q135_16,q135_16. total revenue from each product was
+datasets/v3/source/Cambodia_2013_2016.dta,_2013_q135_17,q135_17. total revenue from each product was
+datasets/v3/source/Cambodia_2013_2016.dta,_2013_q135_18,q135_18. total revenue from each product was
+datasets/v3/source/Cambodia_2013_2016.dta,_2013_q135_19,q135_19. percent of total revenue
+datasets/v3/source/Cambodia_2013_2016.dta,_2013_q135_20,q135_20. percent of total revenue
+datasets/v3/source/Cambodia_2013_2016.dta,_2013_q135_21,q135_21. percent of total revenue
+datasets/v3/source/Cambodia_2013_2016.dta,_2013_q135_22,q135_22. percent of total revenue
+datasets/v3/source/Cambodia_2013_2016.dta,_2013_q135_23,q135_23. total cost of raw materials for each product sold is
+datasets/v3/source/Cambodia_2013_2016.dta,_2013_q135_24,q135_24. total cost of raw materials for each product sold is
+datasets/v3/source/Cambodia_2013_2016.dta,_2013_q135_25,q135_25. total cost of raw materials for each product sold is
+datasets/v3/source/Cambodia_2013_2016.dta,_2013_q135_26,q135_26. total cost of raw materials for each product sold is
+datasets/v3/source/Cambodia_2013_2016.dta,_2013_q135_30,q135_30. total profit from each product was
+datasets/v3/source/Cambodia_2013_2016.dta,_2013_q135_31,q135_31. total profit from each product was
+datasets/v3/source/Cambodia_2013_2016.dta,_2013_q135_32,q135_32. total profit from each product was
+datasets/v3/source/Cambodia_2013_2016.dta,_2013_q135_33,q135_33. total profit from each product was
+datasets/v3/source/Cambodia_2013_2016.dta,_2013_q135_34,q135_34. percent of total profit from each product was
+datasets/v3/source/Cambodia_2013_2016.dta,_2013_q135_35,q135_35. percent of total profit from each product was
+datasets/v3/source/Cambodia_2013_2016.dta,_2013_q135_36,q135_36. percent of total profit from each product was
+datasets/v3/source/Cambodia_2013_2016.dta,_2013_q135_37,q135_37. percent of total profit from each product was
+datasets/v3/source/Cambodia_2013_2016.dta,_2013_q135a_38,q135a_38. calculate value of sales of manufactured products / services (tot1/tot
+datasets/v3/source/Cambodia_2013_2016.dta,_2013_q135c_40,q135c_40. calculate the value of profit from trading (tot4/tot5*100)
+datasets/v3/source/Cambodia_2013_2016.dta,_2013_q135g_44,q135g_44. cost of communications services
+datasets/v3/source/Cambodia_2013_2016.dta,_2013_q135h_45,q135h_45. other cost of production/trading not included above (exclude investmen
+datasets/v3/source/Cambodia_2013_2016.dta,_2013_q140c_86,"q140c_86. for how much would it cost to replace each piece of your machinery, eq"
+datasets/v3/source/Cambodia_2013_2016.dta,_2013_q140c_87,"q140c_87. for how much would it cost to replace each piece of your machinery, eq"
+datasets/v3/source/Cambodia_2013_2016.dta,_2013_q140c_88,"q140c_88. for how much would it cost to replace each piece of your machinery, eq"
+datasets/v3/source/Cambodia_2013_2016.dta,_2013_q140c_89,"q140c_89. for how much would it cost to replace each piece of your machinery, eq"
+datasets/v3/source/Cambodia_2013_2016.dta,_2013_q140c_90,"q140c_90. for how much would it cost to replace each piece of your machinery, eq"
+datasets/v3/source/Cambodia_2013_2016.dta,_2013_q140d_91,"q140d_91. what is  the total replacement cost of these machinery, equipment (inc"
+datasets/v3/source/Cambodia_2013_2016.dta,_2013_q140d_92,"q140d_92. what is  the total replacement cost of these machinery, equipment (inc"
+datasets/v3/source/Cambodia_2013_2016.dta,_2013_q140d_93,"q140d_93. what is  the total replacement cost of these machinery, equipment (inc"
+datasets/v3/source/Cambodia_2013_2016.dta,_2013_q140d_94,"q140d_94. what is  the total replacement cost of these machinery, equipment (inc"
+datasets/v3/source/Cambodia_2013_2016.dta,_2013_q140d_95,"q140d_95. what is  the total replacement cost of these machinery, equipment (inc"
+datasets/v3/source/Cambodia_2013_2016.dta,_2013_q149_24,"q149_24. what is the average monthly wage of a unskilled  production worker, exc"
+datasets/v3/source/Cambodia_2013_2016.dta,_2013_q150_25,"q150_25. what is the average monthly wage of an unskilled  production worker,  i"
+datasets/v3/source/Cambodia_2013_2016.dta,_2013_s5_5,s5_5. what are the top 3 reasons to invest in the zone rather than in the countr
+datasets/v3/source/Cambodia_2013_2016.dta,_2013_s5_6,s5_6. what are the top 3 reasons to invest in the zone rather than in the countr
+datasets/v3/source/Cambodia_2013_2016.dta,_2013_s5_7,s5_7. what are the top 3 reasons to invest in the zone rather than in the countr
+datasets/v3/source/Cambodia_2013_2016.dta,_2013_s8_7,s8_7. if there was a paid-in minimum capital requirement to establish your busin

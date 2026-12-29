@@ -1,0 +1,8 @@
+operation,samples,cold_ms,p50_ms,p95_ms,p99_ms,ram_used_pct,gpu_vram_mib
+api_v72_health_warm,30,93.4,4.53,5.01,67.77,71.1,65
+api_v72_recommend_warm,30,15.05,9.33,10.47,13.78,71.1,65
+sqlite_moc_discover,30,38.19,29.6,402.18,859.57,71.1,65
+rag_reranked_retrieval,15,7338.75,5.13,26.57,28.01,71.1,65
+api_v72_recommend_concurrent_8w,16,83.66,76.58,83.61,83.65,71.1,65
+ollama_qwen3_4b_section_warm,5,24241.25,4090.27,7152.14,7761.17,92.6,2815
+ollama_section_cache_hit,5,0.07,0.02,0.07,0.07,92.6,2815

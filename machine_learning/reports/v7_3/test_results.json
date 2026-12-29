@@ -1,0 +1,35 @@
+{
+  "version": "7.3.0",
+  "engine": "7.3",
+  "full_suite_with_live_ollama": {
+    "env": { "V5_LIVE": "1", "V7_LIVE_OLLAMA": "1" },
+    "tests_total": 444,
+    "passed": 444,
+    "failures": 0,
+    "errors": 0,
+    "skipped": 0,
+    "warnings": 0,
+    "time_seconds": 199.14,
+    "junit_xml": "reports/v7_3/suite_full_live.xml"
+  },
+  "v73_dedicated_suite": {
+    "file": "tests/test_v73.py",
+    "tests_total": 10,
+    "passed": 10,
+    "failures": 0,
+    "warnings": 0
+  },
+  "v72_http_session_regression_suite": {
+    "file": "tests/test_v72_sessions.py",
+    "tests_total": 24,
+    "passed": 24,
+    "failures": 0
+  },
+  "synthetic_profiles_verified": 2000,
+  "synthetic_nlu_utterances_verified": 520,
+  "concurrent_users_max_verified": 50,
+  "concurrent_http_errors": 0,
+  "concurrent_session_leaks": 0,
+  "live_ollama_verified": true,
+  "browser_verified_port_8172": true
+}

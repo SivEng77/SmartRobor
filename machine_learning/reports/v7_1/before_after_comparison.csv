@@ -1,0 +1,526 @@
+profile_id,province,budget_usd,reserve_usd,available_usd,business_type,premises,v66_returned,v71_eligible_returned,v71_outcome_status,v71_empty_reasons,v71_discovery_alternatives,v71_budget_targets,hard_constraints_bypassed
+SYN-001,Banteay Meanchey,1000,500,500,ONLINE,rent,0,0,USER_ASSUMPTIONS_REQUIRED,online_business_type_no_online_templates,5,3,False
+SYN-002,Battambang,30000,15000,15000,PHYSICAL,unspecified,3,3,FINANCIALLY_ELIGIBLE,,5,3,False
+SYN-003,Kampong Cham,1000,1000,0,PHYSICAL,own,0,0,INSUFFICIENT_BUDGET,zero_available_capital_or_excessive_reserve,5,3,False
+SYN-004,Kampong Chhnang,2000,0,2000,PHYSICAL,unspecified,0,0,INSUFFICIENT_BUDGET,insufficient_budget_for_simulated_templates,5,3,False
+SYN-005,Kampong Speu,2000,2000,0,ONLINE,unspecified,0,0,USER_ASSUMPTIONS_REQUIRED,zero_available_capital_or_excessive_reserve;online_business_type_no_online_templates,5,3,False
+SYN-006,Kampong Thom,500,0,500,ONLINE,rent,0,0,USER_ASSUMPTIONS_REQUIRED,online_business_type_no_online_templates,5,3,False
+SYN-007,Kampot,8000,0,8000,PHYSICAL,unspecified,3,3,FINANCIALLY_ELIGIBLE,,5,3,False
+SYN-008,Kandal,3000,3000,0,HYBRID,rent,0,0,INSUFFICIENT_BUDGET,zero_available_capital_or_excessive_reserve,5,3,False
+SYN-009,Kep,8000,8000,0,PHYSICAL,rent,0,0,INSUFFICIENT_BUDGET,zero_available_capital_or_excessive_reserve,5,3,False
+SYN-010,Koh Kong,5000,0,5000,PHYSICAL,own,3,3,FINANCIALLY_ELIGIBLE,,5,3,False
+SYN-011,Kratie,8000,8000,0,PHYSICAL,own,0,0,INSUFFICIENT_BUDGET,zero_available_capital_or_excessive_reserve,5,3,False
+SYN-012,Mondul Kiri,1000,1000,0,PHYSICAL,rent,0,0,INSUFFICIENT_BUDGET,zero_available_capital_or_excessive_reserve,5,3,False
+SYN-013,Oddar Meanchey,1000,500,500,ONLINE,unspecified,0,0,USER_ASSUMPTIONS_REQUIRED,online_business_type_no_online_templates,5,3,False
+SYN-014,Pailin,15000,0,15000,ONLINE,unspecified,0,0,USER_ASSUMPTIONS_REQUIRED,online_business_type_no_online_templates,5,3,False
+SYN-015,Phnom Penh,1000,1000,0,PHYSICAL,own,0,0,INSUFFICIENT_BUDGET,zero_available_capital_or_excessive_reserve,5,3,False
+SYN-016,Preah Sihanouk,8000,4000,4000,PHYSICAL,rent,3,3,FINANCIALLY_ELIGIBLE,,5,3,False
+SYN-017,Preah Vihear,500,250,250,PHYSICAL,rent,0,0,INSUFFICIENT_BUDGET,insufficient_budget_for_simulated_templates,5,3,False
+SYN-018,Prey Veng,5000,5000,0,PHYSICAL,unspecified,0,0,INSUFFICIENT_BUDGET,zero_available_capital_or_excessive_reserve,5,3,False
+SYN-019,Pursat,30000,15000,15000,PHYSICAL,unspecified,3,3,FINANCIALLY_ELIGIBLE,,5,3,False
+SYN-020,Ratanak Kiri,2000,1000,1000,PHYSICAL,rent,0,0,INSUFFICIENT_BUDGET,insufficient_budget_for_simulated_templates,5,3,False
+SYN-021,Siem Reap,8000,0,8000,PHYSICAL,rent,3,3,FINANCIALLY_ELIGIBLE,,5,3,False
+SYN-022,Stung Treng,500,500,0,PHYSICAL,rent,0,0,INSUFFICIENT_BUDGET,zero_available_capital_or_excessive_reserve,5,3,False
+SYN-023,Svay Rieng,2000,400,1600,PHYSICAL,unspecified,0,0,INSUFFICIENT_BUDGET,insufficient_budget_for_simulated_templates,5,3,False
+SYN-024,Takeo,15000,0,15000,HYBRID,rent,3,3,FINANCIALLY_ELIGIBLE,,5,3,False
+SYN-025,Tboung Khmum,5000,5000,0,HYBRID,unspecified,0,0,INSUFFICIENT_BUDGET,zero_available_capital_or_excessive_reserve,5,3,False
+SYN-026,Banteay Meanchey,3000,0,3000,PHYSICAL,own,2,2,FINANCIALLY_ELIGIBLE,,5,3,False
+SYN-027,Battambang,1000,200,800,HYBRID,own,0,0,INSUFFICIENT_BUDGET,insufficient_budget_for_simulated_templates,5,3,False
+SYN-028,Kampong Cham,8000,1600,6400,HYBRID,rent,3,3,FINANCIALLY_ELIGIBLE,,5,3,False
+SYN-029,Kampong Chhnang,5000,5000,0,PHYSICAL,own,0,0,INSUFFICIENT_BUDGET,zero_available_capital_or_excessive_reserve,5,3,False
+SYN-030,Kampong Speu,15000,0,15000,PHYSICAL,rent,3,3,FINANCIALLY_ELIGIBLE,,5,3,False
+SYN-031,Kampong Thom,15000,3000,12000,PHYSICAL,unspecified,3,3,FINANCIALLY_ELIGIBLE,,5,3,False
+SYN-032,Kampot,2000,400,1600,PHYSICAL,rent,0,0,INSUFFICIENT_BUDGET,insufficient_budget_for_simulated_templates,5,3,False
+SYN-033,Kandal,1000,1000,0,PHYSICAL,unspecified,0,0,INSUFFICIENT_BUDGET,zero_available_capital_or_excessive_reserve,5,3,False
+SYN-034,Kep,2000,1000,1000,HYBRID,unspecified,0,0,INSUFFICIENT_BUDGET,insufficient_budget_for_simulated_templates,5,3,False
+SYN-035,Koh Kong,15000,15000,0,PHYSICAL,unspecified,0,0,INSUFFICIENT_BUDGET,zero_available_capital_or_excessive_reserve,5,3,False
+SYN-036,Kratie,1000,500,500,PHYSICAL,own,0,0,INSUFFICIENT_BUDGET,insufficient_budget_for_simulated_templates,5,3,False
+SYN-037,Mondul Kiri,5000,2500,2500,PHYSICAL,unspecified,0,0,INSUFFICIENT_BUDGET,insufficient_budget_for_simulated_templates,5,3,False
+SYN-038,Oddar Meanchey,1000,1000,0,ONLINE,unspecified,0,0,USER_ASSUMPTIONS_REQUIRED,zero_available_capital_or_excessive_reserve;online_business_type_no_online_templates,5,3,False
+SYN-039,Pailin,8000,0,8000,PHYSICAL,rent,3,3,FINANCIALLY_ELIGIBLE,,5,3,False
+SYN-040,Phnom Penh,3000,3000,0,HYBRID,own,0,0,INSUFFICIENT_BUDGET,zero_available_capital_or_excessive_reserve,5,3,False
+SYN-041,Preah Sihanouk,8000,1600,6400,HYBRID,own,3,3,FINANCIALLY_ELIGIBLE,,5,3,False
+SYN-042,Preah Vihear,3000,0,3000,ONLINE,rent,0,0,USER_ASSUMPTIONS_REQUIRED,online_business_type_no_online_templates,5,3,False
+SYN-043,Prey Veng,5000,2500,2500,PHYSICAL,rent,0,0,INSUFFICIENT_BUDGET,insufficient_budget_for_simulated_templates,5,3,False
+SYN-044,Pursat,2000,1000,1000,PHYSICAL,own,0,0,INSUFFICIENT_BUDGET,insufficient_budget_for_simulated_templates,5,3,False
+SYN-045,Ratanak Kiri,2000,1000,1000,PHYSICAL,rent,0,0,INSUFFICIENT_BUDGET,insufficient_budget_for_simulated_templates,5,3,False
+SYN-046,Siem Reap,15000,15000,0,PHYSICAL,unspecified,0,0,INSUFFICIENT_BUDGET,zero_available_capital_or_excessive_reserve,5,3,False
+SYN-047,Stung Treng,15000,15000,0,HYBRID,unspecified,0,0,INSUFFICIENT_BUDGET,zero_available_capital_or_excessive_reserve,5,3,False
+SYN-048,Svay Rieng,15000,0,15000,HYBRID,rent,3,3,FINANCIALLY_ELIGIBLE,,5,3,False
+SYN-049,Takeo,3000,3000,0,HYBRID,rent,0,0,INSUFFICIENT_BUDGET,zero_available_capital_or_excessive_reserve,5,3,False
+SYN-050,Tboung Khmum,2000,400,1600,ONLINE,own,0,0,USER_ASSUMPTIONS_REQUIRED,online_business_type_no_online_templates,5,3,False
+SYN-051,Banteay Meanchey,5000,2500,2500,PHYSICAL,own,0,0,INSUFFICIENT_BUDGET,insufficient_budget_for_simulated_templates,5,3,False
+SYN-052,Battambang,15000,0,15000,ONLINE,rent,0,0,USER_ASSUMPTIONS_REQUIRED,online_business_type_no_online_templates,5,3,False
+SYN-053,Kampong Cham,8000,8000,0,PHYSICAL,own,0,0,INSUFFICIENT_BUDGET,zero_available_capital_or_excessive_reserve,5,3,False
+SYN-054,Kampong Chhnang,1000,0,1000,PHYSICAL,unspecified,0,0,INSUFFICIENT_BUDGET,insufficient_budget_for_simulated_templates,5,3,False
+SYN-055,Kampong Speu,500,250,250,HYBRID,own,0,0,INSUFFICIENT_BUDGET,insufficient_budget_for_simulated_templates,5,3,False
+SYN-056,Kampong Thom,3000,0,3000,PHYSICAL,rent,0,0,INSUFFICIENT_BUDGET,insufficient_budget_for_simulated_templates,5,3,False
+SYN-057,Kampot,8000,4000,4000,HYBRID,rent,3,3,FINANCIALLY_ELIGIBLE,,5,3,False
+SYN-058,Kandal,8000,8000,0,PHYSICAL,rent,0,0,INSUFFICIENT_BUDGET,zero_available_capital_or_excessive_reserve,5,3,False
+SYN-059,Kep,5000,2500,2500,HYBRID,unspecified,0,0,INSUFFICIENT_BUDGET,insufficient_budget_for_simulated_templates,5,3,False
+SYN-060,Koh Kong,15000,3000,12000,HYBRID,unspecified,3,3,FINANCIALLY_ELIGIBLE,,5,3,False
+SYN-061,Kratie,500,100,400,PHYSICAL,own,0,0,INSUFFICIENT_BUDGET,insufficient_budget_for_simulated_templates,5,3,False
+SYN-062,Mondul Kiri,3000,600,2400,PHYSICAL,rent,0,0,INSUFFICIENT_BUDGET,insufficient_budget_for_simulated_templates,5,3,False
+SYN-063,Oddar Meanchey,5000,2500,2500,HYBRID,rent,0,0,INSUFFICIENT_BUDGET,insufficient_budget_for_simulated_templates,5,3,False
+SYN-064,Pailin,3000,1500,1500,ONLINE,rent,0,0,USER_ASSUMPTIONS_REQUIRED,online_business_type_no_online_templates,5,3,False
+SYN-065,Phnom Penh,8000,1600,6400,PHYSICAL,unspecified,3,3,FINANCIALLY_ELIGIBLE,,5,3,False
+SYN-066,Preah Sihanouk,15000,0,15000,PHYSICAL,unspecified,3,3,FINANCIALLY_ELIGIBLE,,5,3,False
+SYN-067,Preah Vihear,3000,1500,1500,ONLINE,own,0,0,USER_ASSUMPTIONS_REQUIRED,online_business_type_no_online_templates,5,3,False
+SYN-068,Prey Veng,8000,1600,6400,PHYSICAL,rent,3,3,FINANCIALLY_ELIGIBLE,,5,3,False
+SYN-069,Pursat,2000,400,1600,ONLINE,rent,0,0,USER_ASSUMPTIONS_REQUIRED,online_business_type_no_online_templates,5,3,False
+SYN-070,Ratanak Kiri,5000,5000,0,PHYSICAL,rent,0,0,INSUFFICIENT_BUDGET,zero_available_capital_or_excessive_reserve,5,3,False
+SYN-071,Siem Reap,30000,6000,24000,PHYSICAL,rent,3,3,FINANCIALLY_ELIGIBLE,,5,3,False
+SYN-072,Stung Treng,8000,8000,0,HYBRID,rent,0,0,INSUFFICIENT_BUDGET,zero_available_capital_or_excessive_reserve,5,3,False
+SYN-073,Svay Rieng,1000,1000,0,ONLINE,rent,0,0,USER_ASSUMPTIONS_REQUIRED,zero_available_capital_or_excessive_reserve;online_business_type_no_online_templates,5,3,False
+SYN-074,Takeo,8000,0,8000,HYBRID,unspecified,3,3,FINANCIALLY_ELIGIBLE,,5,3,False
+SYN-075,Tboung Khmum,5000,0,5000,PHYSICAL,rent,3,3,FINANCIALLY_ELIGIBLE,,5,3,False
+SYN-076,Banteay Meanchey,2000,2000,0,PHYSICAL,rent,0,0,INSUFFICIENT_BUDGET,zero_available_capital_or_excessive_reserve,5,3,False
+SYN-077,Battambang,5000,2500,2500,PHYSICAL,unspecified,0,0,INSUFFICIENT_BUDGET,insufficient_budget_for_simulated_templates,5,3,False
+SYN-078,Kampong Cham,2000,2000,0,PHYSICAL,unspecified,0,0,INSUFFICIENT_BUDGET,zero_available_capital_or_excessive_reserve,5,3,False
+SYN-079,Kampong Chhnang,30000,30000,0,ONLINE,own,0,0,USER_ASSUMPTIONS_REQUIRED,zero_available_capital_or_excessive_reserve;online_business_type_no_online_templates,5,3,False
+SYN-080,Kampong Speu,30000,0,30000,PHYSICAL,rent,3,3,FINANCIALLY_ELIGIBLE,,5,2,False
+SYN-081,Kampong Thom,30000,6000,24000,HYBRID,own,3,3,FINANCIALLY_ELIGIBLE,,5,3,False
+SYN-082,Kampot,500,500,0,ONLINE,unspecified,0,0,USER_ASSUMPTIONS_REQUIRED,zero_available_capital_or_excessive_reserve;online_business_type_no_online_templates,5,3,False
+SYN-083,Kandal,8000,0,8000,HYBRID,unspecified,3,3,FINANCIALLY_ELIGIBLE,,5,3,False
+SYN-084,Kep,15000,3000,12000,PHYSICAL,rent,3,3,FINANCIALLY_ELIGIBLE,,5,3,False
+SYN-085,Koh Kong,15000,15000,0,HYBRID,rent,0,0,INSUFFICIENT_BUDGET,zero_available_capital_or_excessive_reserve,5,3,False
+SYN-086,Kratie,2000,400,1600,PHYSICAL,rent,0,0,INSUFFICIENT_BUDGET,insufficient_budget_for_simulated_templates,5,3,False
+SYN-087,Mondul Kiri,5000,2500,2500,HYBRID,own,0,0,INSUFFICIENT_BUDGET,insufficient_budget_for_simulated_templates,5,3,False
+SYN-088,Oddar Meanchey,15000,3000,12000,PHYSICAL,own,3,3,FINANCIALLY_ELIGIBLE,,5,3,False
+SYN-089,Pailin,15000,7500,7500,ONLINE,unspecified,0,0,USER_ASSUMPTIONS_REQUIRED,online_business_type_no_online_templates,5,3,False
+SYN-090,Phnom Penh,30000,6000,24000,PHYSICAL,own,3,3,FINANCIALLY_ELIGIBLE,,5,3,False
+SYN-091,Preah Sihanouk,3000,3000,0,PHYSICAL,rent,0,0,INSUFFICIENT_BUDGET,zero_available_capital_or_excessive_reserve,5,3,False
+SYN-092,Preah Vihear,8000,0,8000,PHYSICAL,own,3,3,FINANCIALLY_ELIGIBLE,,5,3,False
+SYN-093,Prey Veng,1000,200,800,ONLINE,unspecified,0,0,USER_ASSUMPTIONS_REQUIRED,online_business_type_no_online_templates,5,3,False
+SYN-094,Pursat,5000,0,5000,ONLINE,unspecified,0,0,USER_ASSUMPTIONS_REQUIRED,online_business_type_no_online_templates,5,3,False
+SYN-095,Ratanak Kiri,1000,500,500,PHYSICAL,own,0,0,INSUFFICIENT_BUDGET,insufficient_budget_for_simulated_templates,5,3,False
+SYN-096,Siem Reap,5000,2500,2500,ONLINE,unspecified,0,0,USER_ASSUMPTIONS_REQUIRED,online_business_type_no_online_templates,5,3,False
+SYN-097,Stung Treng,500,0,500,PHYSICAL,own,0,0,INSUFFICIENT_BUDGET,insufficient_budget_for_simulated_templates,5,3,False
+SYN-098,Svay Rieng,30000,0,30000,ONLINE,unspecified,0,0,USER_ASSUMPTIONS_REQUIRED,online_business_type_no_online_templates,5,2,False
+SYN-099,Takeo,15000,7500,7500,PHYSICAL,rent,3,3,FINANCIALLY_ELIGIBLE,,5,3,False
+SYN-100,Tboung Khmum,5000,1000,4000,HYBRID,rent,3,3,FINANCIALLY_ELIGIBLE,,5,3,False
+SYN-101,Banteay Meanchey,1000,500,500,ONLINE,own,0,0,USER_ASSUMPTIONS_REQUIRED,online_business_type_no_online_templates,5,3,False
+SYN-102,Battambang,15000,3000,12000,ONLINE,unspecified,0,0,USER_ASSUMPTIONS_REQUIRED,online_business_type_no_online_templates,5,3,False
+SYN-103,Kampong Cham,15000,3000,12000,PHYSICAL,rent,3,3,FINANCIALLY_ELIGIBLE,,5,3,False
+SYN-104,Kampong Chhnang,500,500,0,PHYSICAL,unspecified,0,0,INSUFFICIENT_BUDGET,zero_available_capital_or_excessive_reserve,5,3,False
+SYN-105,Kampong Speu,3000,1500,1500,PHYSICAL,own,0,0,INSUFFICIENT_BUDGET,insufficient_budget_for_simulated_templates,5,3,False
+SYN-106,Kampong Thom,5000,1000,4000,PHYSICAL,unspecified,3,3,FINANCIALLY_ELIGIBLE,,5,3,False
+SYN-107,Kampot,5000,1000,4000,PHYSICAL,rent,3,3,FINANCIALLY_ELIGIBLE,,5,3,False
+SYN-108,Kandal,30000,15000,15000,HYBRID,own,3,3,FINANCIALLY_ELIGIBLE,,5,3,False
+SYN-109,Kep,1000,500,500,ONLINE,rent,0,0,USER_ASSUMPTIONS_REQUIRED,online_business_type_no_online_templates,5,3,False
+SYN-110,Koh Kong,500,0,500,PHYSICAL,unspecified,0,0,INSUFFICIENT_BUDGET,insufficient_budget_for_simulated_templates,5,3,False
+SYN-111,Kratie,5000,1000,4000,ONLINE,rent,0,0,USER_ASSUMPTIONS_REQUIRED,online_business_type_no_online_templates,5,3,False
+SYN-112,Mondul Kiri,2000,0,2000,PHYSICAL,unspecified,0,0,INSUFFICIENT_BUDGET,insufficient_budget_for_simulated_templates,5,3,False
+SYN-113,Oddar Meanchey,15000,3000,12000,HYBRID,own,3,3,FINANCIALLY_ELIGIBLE,,5,3,False
+SYN-114,Pailin,1000,500,500,PHYSICAL,own,0,0,INSUFFICIENT_BUDGET,insufficient_budget_for_simulated_templates,5,3,False
+SYN-115,Phnom Penh,30000,6000,24000,HYBRID,unspecified,3,3,FINANCIALLY_ELIGIBLE,,5,3,False
+SYN-116,Preah Sihanouk,8000,8000,0,ONLINE,own,0,0,USER_ASSUMPTIONS_REQUIRED,zero_available_capital_or_excessive_reserve;online_business_type_no_online_templates,5,3,False
+SYN-117,Preah Vihear,5000,1000,4000,PHYSICAL,unspecified,3,3,FINANCIALLY_ELIGIBLE,,5,3,False
+SYN-118,Prey Veng,5000,0,5000,PHYSICAL,unspecified,3,3,FINANCIALLY_ELIGIBLE,,5,3,False
+SYN-119,Pursat,30000,0,30000,PHYSICAL,unspecified,3,3,FINANCIALLY_ELIGIBLE,,5,2,False
+SYN-120,Ratanak Kiri,15000,0,15000,PHYSICAL,own,3,3,FINANCIALLY_ELIGIBLE,,5,3,False
+SYN-121,Siem Reap,15000,3000,12000,PHYSICAL,own,3,3,FINANCIALLY_ELIGIBLE,,5,3,False
+SYN-122,Stung Treng,15000,3000,12000,PHYSICAL,rent,3,3,FINANCIALLY_ELIGIBLE,,5,3,False
+SYN-123,Svay Rieng,500,250,250,PHYSICAL,rent,0,0,INSUFFICIENT_BUDGET,insufficient_budget_for_simulated_templates,5,3,False
+SYN-124,Takeo,8000,8000,0,PHYSICAL,own,0,0,INSUFFICIENT_BUDGET,zero_available_capital_or_excessive_reserve,5,3,False
+SYN-125,Tboung Khmum,8000,4000,4000,PHYSICAL,unspecified,3,3,FINANCIALLY_ELIGIBLE,,5,3,False
+SYN-126,Banteay Meanchey,3000,1500,1500,PHYSICAL,unspecified,0,0,INSUFFICIENT_BUDGET,insufficient_budget_for_simulated_templates,5,3,False
+SYN-127,Battambang,8000,1600,6400,PHYSICAL,unspecified,3,3,FINANCIALLY_ELIGIBLE,,5,3,False
+SYN-128,Kampong Cham,1000,500,500,HYBRID,own,0,0,INSUFFICIENT_BUDGET,insufficient_budget_for_simulated_templates,5,3,False
+SYN-129,Kampong Chhnang,1000,200,800,PHYSICAL,unspecified,0,0,INSUFFICIENT_BUDGET,insufficient_budget_for_simulated_templates,5,3,False
+SYN-130,Kampong Speu,30000,15000,15000,ONLINE,unspecified,0,0,USER_ASSUMPTIONS_REQUIRED,online_business_type_no_online_templates,5,3,False
+SYN-131,Kampong Thom,5000,2500,2500,PHYSICAL,unspecified,0,0,INSUFFICIENT_BUDGET,insufficient_budget_for_simulated_templates,5,3,False
+SYN-132,Kampot,5000,1000,4000,PHYSICAL,unspecified,3,3,FINANCIALLY_ELIGIBLE,,5,3,False
+SYN-133,Kandal,1000,1000,0,ONLINE,rent,0,0,USER_ASSUMPTIONS_REQUIRED,zero_available_capital_or_excessive_reserve;online_business_type_no_online_templates,5,3,False
+SYN-134,Kep,8000,4000,4000,PHYSICAL,rent,1,1,FINANCIALLY_ELIGIBLE,,5,3,False
+SYN-135,Koh Kong,1000,0,1000,PHYSICAL,rent,0,0,INSUFFICIENT_BUDGET,insufficient_budget_for_simulated_templates,5,3,False
+SYN-136,Kratie,3000,3000,0,PHYSICAL,unspecified,0,0,INSUFFICIENT_BUDGET,zero_available_capital_or_excessive_reserve,5,3,False
+SYN-137,Mondul Kiri,2000,1000,1000,PHYSICAL,own,0,0,INSUFFICIENT_BUDGET,insufficient_budget_for_simulated_templates,5,3,False
+SYN-138,Oddar Meanchey,5000,2500,2500,PHYSICAL,own,0,0,INSUFFICIENT_BUDGET,insufficient_budget_for_simulated_templates,5,3,False
+SYN-139,Pailin,3000,3000,0,PHYSICAL,unspecified,0,0,INSUFFICIENT_BUDGET,zero_available_capital_or_excessive_reserve,5,3,False
+SYN-140,Phnom Penh,1000,200,800,PHYSICAL,unspecified,0,0,INSUFFICIENT_BUDGET,insufficient_budget_for_simulated_templates,5,3,False
+SYN-141,Preah Sihanouk,15000,7500,7500,PHYSICAL,unspecified,3,3,FINANCIALLY_ELIGIBLE,,5,3,False
+SYN-142,Preah Vihear,1000,0,1000,HYBRID,rent,0,0,INSUFFICIENT_BUDGET,insufficient_budget_for_simulated_templates,5,3,False
+SYN-143,Prey Veng,30000,15000,15000,PHYSICAL,rent,3,3,FINANCIALLY_ELIGIBLE,,5,3,False
+SYN-144,Pursat,8000,0,8000,ONLINE,unspecified,0,0,USER_ASSUMPTIONS_REQUIRED,online_business_type_no_online_templates,5,3,False
+SYN-145,Ratanak Kiri,2000,2000,0,PHYSICAL,rent,0,0,INSUFFICIENT_BUDGET,zero_available_capital_or_excessive_reserve,5,3,False
+SYN-146,Siem Reap,1000,500,500,PHYSICAL,own,0,0,INSUFFICIENT_BUDGET,insufficient_budget_for_simulated_templates,5,3,False
+SYN-147,Stung Treng,8000,1600,6400,ONLINE,unspecified,0,0,USER_ASSUMPTIONS_REQUIRED,online_business_type_no_online_templates,5,3,False
+SYN-148,Svay Rieng,1000,1000,0,PHYSICAL,unspecified,0,0,INSUFFICIENT_BUDGET,zero_available_capital_or_excessive_reserve,5,3,False
+SYN-149,Takeo,15000,0,15000,PHYSICAL,unspecified,3,3,FINANCIALLY_ELIGIBLE,,5,3,False
+SYN-150,Tboung Khmum,5000,2500,2500,ONLINE,unspecified,0,0,USER_ASSUMPTIONS_REQUIRED,online_business_type_no_online_templates,5,3,False
+SYN-151,Banteay Meanchey,2000,1000,1000,ONLINE,unspecified,0,0,USER_ASSUMPTIONS_REQUIRED,online_business_type_no_online_templates,5,3,False
+SYN-152,Battambang,15000,15000,0,PHYSICAL,own,0,0,INSUFFICIENT_BUDGET,zero_available_capital_or_excessive_reserve,5,3,False
+SYN-153,Kampong Cham,2000,400,1600,PHYSICAL,unspecified,0,0,INSUFFICIENT_BUDGET,insufficient_budget_for_simulated_templates,5,3,False
+SYN-154,Kampong Chhnang,3000,3000,0,PHYSICAL,own,0,0,INSUFFICIENT_BUDGET,zero_available_capital_or_excessive_reserve,5,3,False
+SYN-155,Kampong Speu,8000,8000,0,HYBRID,unspecified,0,0,INSUFFICIENT_BUDGET,zero_available_capital_or_excessive_reserve,5,3,False
+SYN-156,Kampong Thom,5000,0,5000,PHYSICAL,rent,3,3,FINANCIALLY_ELIGIBLE,,5,3,False
+SYN-157,Kampot,15000,7500,7500,ONLINE,rent,0,0,USER_ASSUMPTIONS_REQUIRED,online_business_type_no_online_templates,5,3,False
+SYN-158,Kandal,5000,5000,0,ONLINE,rent,0,0,USER_ASSUMPTIONS_REQUIRED,zero_available_capital_or_excessive_reserve;online_business_type_no_online_templates,5,3,False
+SYN-159,Kep,5000,2500,2500,ONLINE,rent,0,0,USER_ASSUMPTIONS_REQUIRED,online_business_type_no_online_templates,5,3,False
+SYN-160,Koh Kong,3000,1500,1500,ONLINE,own,0,0,USER_ASSUMPTIONS_REQUIRED,online_business_type_no_online_templates,5,3,False
+SYN-161,Kratie,3000,1500,1500,HYBRID,rent,0,0,INSUFFICIENT_BUDGET,insufficient_budget_for_simulated_templates,5,3,False
+SYN-162,Mondul Kiri,8000,8000,0,PHYSICAL,unspecified,0,0,INSUFFICIENT_BUDGET,zero_available_capital_or_excessive_reserve,5,3,False
+SYN-163,Oddar Meanchey,30000,15000,15000,ONLINE,unspecified,0,0,USER_ASSUMPTIONS_REQUIRED,online_business_type_no_online_templates,5,3,False
+SYN-164,Pailin,5000,5000,0,PHYSICAL,unspecified,0,0,INSUFFICIENT_BUDGET,zero_available_capital_or_excessive_reserve,5,3,False
+SYN-165,Phnom Penh,15000,7500,7500,ONLINE,rent,0,0,USER_ASSUMPTIONS_REQUIRED,online_business_type_no_online_templates,5,3,False
+SYN-166,Preah Sihanouk,500,250,250,PHYSICAL,own,0,0,INSUFFICIENT_BUDGET,insufficient_budget_for_simulated_templates,5,3,False
+SYN-167,Preah Vihear,30000,6000,24000,PHYSICAL,own,3,3,FINANCIALLY_ELIGIBLE,,5,3,False
+SYN-168,Prey Veng,2000,400,1600,PHYSICAL,unspecified,0,0,INSUFFICIENT_BUDGET,insufficient_budget_for_simulated_templates,5,3,False
+SYN-169,Pursat,8000,1600,6400,PHYSICAL,rent,3,3,FINANCIALLY_ELIGIBLE,,5,3,False
+SYN-170,Ratanak Kiri,30000,30000,0,PHYSICAL,own,0,0,INSUFFICIENT_BUDGET,zero_available_capital_or_excessive_reserve,5,3,False
+SYN-171,Siem Reap,8000,4000,4000,PHYSICAL,unspecified,3,3,FINANCIALLY_ELIGIBLE,,5,3,False
+SYN-172,Stung Treng,1000,0,1000,ONLINE,rent,0,0,USER_ASSUMPTIONS_REQUIRED,online_business_type_no_online_templates,5,3,False
+SYN-173,Svay Rieng,1000,1000,0,PHYSICAL,unspecified,0,0,INSUFFICIENT_BUDGET,zero_available_capital_or_excessive_reserve,5,3,False
+SYN-174,Takeo,15000,15000,0,HYBRID,rent,0,0,INSUFFICIENT_BUDGET,zero_available_capital_or_excessive_reserve,5,3,False
+SYN-175,Tboung Khmum,3000,0,3000,PHYSICAL,unspecified,0,0,INSUFFICIENT_BUDGET,insufficient_budget_for_simulated_templates,5,3,False
+SYN-176,Banteay Meanchey,30000,6000,24000,PHYSICAL,unspecified,3,3,FINANCIALLY_ELIGIBLE,,5,3,False
+SYN-177,Battambang,1000,1000,0,PHYSICAL,rent,0,0,INSUFFICIENT_BUDGET,zero_available_capital_or_excessive_reserve,5,3,False
+SYN-178,Kampong Cham,2000,400,1600,PHYSICAL,unspecified,0,0,INSUFFICIENT_BUDGET,insufficient_budget_for_simulated_templates,5,3,False
+SYN-179,Kampong Chhnang,1000,1000,0,PHYSICAL,unspecified,0,0,INSUFFICIENT_BUDGET,zero_available_capital_or_excessive_reserve,5,3,False
+SYN-180,Kampong Speu,5000,5000,0,PHYSICAL,unspecified,0,0,INSUFFICIENT_BUDGET,zero_available_capital_or_excessive_reserve,5,3,False
+SYN-181,Kampong Thom,1000,500,500,PHYSICAL,rent,0,0,INSUFFICIENT_BUDGET,insufficient_budget_for_simulated_templates,5,3,False
+SYN-182,Kampot,3000,3000,0,ONLINE,own,0,0,USER_ASSUMPTIONS_REQUIRED,zero_available_capital_or_excessive_reserve;online_business_type_no_online_templates,5,3,False
+SYN-183,Kandal,500,0,500,ONLINE,unspecified,0,0,USER_ASSUMPTIONS_REQUIRED,online_business_type_no_online_templates,5,3,False
+SYN-184,Kep,3000,1500,1500,PHYSICAL,own,0,0,INSUFFICIENT_BUDGET,insufficient_budget_for_simulated_templates,5,3,False
+SYN-185,Koh Kong,500,100,400,ONLINE,unspecified,0,0,USER_ASSUMPTIONS_REQUIRED,online_business_type_no_online_templates,5,3,False
+SYN-186,Kratie,30000,0,30000,ONLINE,unspecified,0,0,USER_ASSUMPTIONS_REQUIRED,online_business_type_no_online_templates,5,2,False
+SYN-187,Mondul Kiri,500,250,250,HYBRID,own,0,0,INSUFFICIENT_BUDGET,insufficient_budget_for_simulated_templates,5,3,False
+SYN-188,Oddar Meanchey,5000,1000,4000,PHYSICAL,unspecified,3,3,FINANCIALLY_ELIGIBLE,,5,3,False
+SYN-189,Pailin,3000,3000,0,ONLINE,rent,0,0,USER_ASSUMPTIONS_REQUIRED,zero_available_capital_or_excessive_reserve;online_business_type_no_online_templates,5,3,False
+SYN-190,Phnom Penh,3000,0,3000,PHYSICAL,unspecified,0,0,INSUFFICIENT_BUDGET,insufficient_budget_for_simulated_templates,5,3,False
+SYN-191,Preah Sihanouk,5000,5000,0,PHYSICAL,rent,0,0,INSUFFICIENT_BUDGET,zero_available_capital_or_excessive_reserve,5,3,False
+SYN-192,Preah Vihear,15000,0,15000,ONLINE,rent,0,0,USER_ASSUMPTIONS_REQUIRED,online_business_type_no_online_templates,5,3,False
+SYN-193,Prey Veng,1000,200,800,HYBRID,rent,0,0,INSUFFICIENT_BUDGET,insufficient_budget_for_simulated_templates,5,3,False
+SYN-194,Pursat,1000,500,500,ONLINE,unspecified,0,0,USER_ASSUMPTIONS_REQUIRED,online_business_type_no_online_templates,5,3,False
+SYN-195,Ratanak Kiri,500,100,400,ONLINE,rent,0,0,USER_ASSUMPTIONS_REQUIRED,online_business_type_no_online_templates,5,3,False
+SYN-196,Siem Reap,500,0,500,PHYSICAL,unspecified,0,0,INSUFFICIENT_BUDGET,insufficient_budget_for_simulated_templates,5,3,False
+SYN-197,Stung Treng,15000,0,15000,ONLINE,own,0,0,USER_ASSUMPTIONS_REQUIRED,online_business_type_no_online_templates,5,3,False
+SYN-198,Svay Rieng,5000,5000,0,PHYSICAL,rent,0,0,INSUFFICIENT_BUDGET,zero_available_capital_or_excessive_reserve,5,3,False
+SYN-199,Takeo,8000,1600,6400,PHYSICAL,own,3,3,FINANCIALLY_ELIGIBLE,,5,3,False
+SYN-200,Tboung Khmum,5000,5000,0,HYBRID,rent,0,0,INSUFFICIENT_BUDGET,zero_available_capital_or_excessive_reserve,5,3,False
+SYN-201,Banteay Meanchey,8000,0,8000,HYBRID,rent,3,3,FINANCIALLY_ELIGIBLE,,5,3,False
+SYN-202,Battambang,3000,600,2400,HYBRID,rent,0,0,INSUFFICIENT_BUDGET,insufficient_budget_for_simulated_templates,5,3,False
+SYN-203,Kampong Cham,3000,600,2400,PHYSICAL,unspecified,0,0,INSUFFICIENT_BUDGET,insufficient_budget_for_simulated_templates,5,3,False
+SYN-204,Kampong Chhnang,500,250,250,HYBRID,own,0,0,INSUFFICIENT_BUDGET,insufficient_budget_for_simulated_templates,5,3,False
+SYN-205,Kampong Speu,1000,500,500,PHYSICAL,rent,0,0,INSUFFICIENT_BUDGET,insufficient_budget_for_simulated_templates,5,3,False
+SYN-206,Kampong Thom,8000,8000,0,PHYSICAL,unspecified,0,0,INSUFFICIENT_BUDGET,zero_available_capital_or_excessive_reserve,5,3,False
+SYN-207,Kampot,500,100,400,ONLINE,own,0,0,USER_ASSUMPTIONS_REQUIRED,online_business_type_no_online_templates,5,3,False
+SYN-208,Kandal,8000,8000,0,HYBRID,rent,0,0,INSUFFICIENT_BUDGET,zero_available_capital_or_excessive_reserve,5,3,False
+SYN-209,Kep,5000,0,5000,PHYSICAL,unspecified,3,3,FINANCIALLY_ELIGIBLE,,5,3,False
+SYN-210,Koh Kong,3000,3000,0,ONLINE,unspecified,0,0,USER_ASSUMPTIONS_REQUIRED,zero_available_capital_or_excessive_reserve;online_business_type_no_online_templates,5,3,False
+SYN-211,Kratie,2000,0,2000,HYBRID,unspecified,0,0,INSUFFICIENT_BUDGET,insufficient_budget_for_simulated_templates,5,3,False
+SYN-212,Mondul Kiri,500,0,500,HYBRID,unspecified,0,0,INSUFFICIENT_BUDGET,insufficient_budget_for_simulated_templates,5,3,False
+SYN-213,Oddar Meanchey,5000,5000,0,PHYSICAL,rent,0,0,INSUFFICIENT_BUDGET,zero_available_capital_or_excessive_reserve,5,3,False
+SYN-214,Pailin,5000,1000,4000,PHYSICAL,rent,3,3,FINANCIALLY_ELIGIBLE,,5,3,False
+SYN-215,Phnom Penh,3000,1500,1500,PHYSICAL,unspecified,0,0,INSUFFICIENT_BUDGET,insufficient_budget_for_simulated_templates,5,3,False
+SYN-216,Preah Sihanouk,2000,400,1600,PHYSICAL,unspecified,0,0,INSUFFICIENT_BUDGET,insufficient_budget_for_simulated_templates,5,3,False
+SYN-217,Preah Vihear,8000,0,8000,PHYSICAL,unspecified,3,3,FINANCIALLY_ELIGIBLE,,5,3,False
+SYN-218,Prey Veng,15000,3000,12000,PHYSICAL,rent,3,3,FINANCIALLY_ELIGIBLE,,5,3,False
+SYN-219,Pursat,5000,1000,4000,PHYSICAL,rent,3,3,FINANCIALLY_ELIGIBLE,,5,3,False
+SYN-220,Ratanak Kiri,15000,15000,0,PHYSICAL,rent,0,0,INSUFFICIENT_BUDGET,zero_available_capital_or_excessive_reserve,5,3,False
+SYN-221,Siem Reap,2000,0,2000,HYBRID,own,0,0,INSUFFICIENT_BUDGET,insufficient_budget_for_simulated_templates,5,3,False
+SYN-222,Stung Treng,1000,500,500,PHYSICAL,rent,0,0,INSUFFICIENT_BUDGET,insufficient_budget_for_simulated_templates,5,3,False
+SYN-223,Svay Rieng,5000,1000,4000,ONLINE,own,0,0,USER_ASSUMPTIONS_REQUIRED,online_business_type_no_online_templates,5,3,False
+SYN-224,Takeo,30000,0,30000,PHYSICAL,unspecified,3,3,FINANCIALLY_ELIGIBLE,,5,2,False
+SYN-225,Tboung Khmum,1000,1000,0,PHYSICAL,unspecified,0,0,INSUFFICIENT_BUDGET,zero_available_capital_or_excessive_reserve,5,3,False
+SYN-226,Banteay Meanchey,15000,3000,12000,PHYSICAL,rent,3,3,FINANCIALLY_ELIGIBLE,,5,3,False
+SYN-227,Battambang,8000,0,8000,PHYSICAL,unspecified,3,3,FINANCIALLY_ELIGIBLE,,5,3,False
+SYN-228,Kampong Cham,30000,15000,15000,PHYSICAL,unspecified,3,3,FINANCIALLY_ELIGIBLE,,5,3,False
+SYN-229,Kampong Chhnang,5000,1000,4000,PHYSICAL,rent,1,1,FINANCIALLY_ELIGIBLE,,5,3,False
+SYN-230,Kampong Speu,30000,6000,24000,PHYSICAL,unspecified,3,3,FINANCIALLY_ELIGIBLE,,5,3,False
+SYN-231,Kampong Thom,5000,5000,0,ONLINE,own,0,0,USER_ASSUMPTIONS_REQUIRED,zero_available_capital_or_excessive_reserve;online_business_type_no_online_templates,5,3,False
+SYN-232,Kampot,3000,0,3000,PHYSICAL,own,2,2,FINANCIALLY_ELIGIBLE,,5,3,False
+SYN-233,Kandal,2000,1000,1000,PHYSICAL,unspecified,0,0,INSUFFICIENT_BUDGET,insufficient_budget_for_simulated_templates,5,3,False
+SYN-234,Kep,500,100,400,PHYSICAL,rent,0,0,INSUFFICIENT_BUDGET,insufficient_budget_for_simulated_templates,5,3,False
+SYN-235,Koh Kong,500,500,0,HYBRID,unspecified,0,0,INSUFFICIENT_BUDGET,zero_available_capital_or_excessive_reserve,5,3,False
+SYN-236,Kratie,2000,0,2000,PHYSICAL,unspecified,0,0,INSUFFICIENT_BUDGET,insufficient_budget_for_simulated_templates,5,3,False
+SYN-237,Mondul Kiri,1000,200,800,PHYSICAL,own,0,0,INSUFFICIENT_BUDGET,insufficient_budget_for_simulated_templates,5,3,False
+SYN-238,Oddar Meanchey,3000,3000,0,ONLINE,own,0,0,USER_ASSUMPTIONS_REQUIRED,zero_available_capital_or_excessive_reserve;online_business_type_no_online_templates,5,3,False
+SYN-239,Pailin,500,250,250,HYBRID,unspecified,0,0,INSUFFICIENT_BUDGET,insufficient_budget_for_simulated_templates,5,3,False
+SYN-240,Phnom Penh,8000,0,8000,PHYSICAL,own,3,3,FINANCIALLY_ELIGIBLE,,5,3,False
+SYN-241,Preah Sihanouk,5000,5000,0,PHYSICAL,rent,0,0,INSUFFICIENT_BUDGET,zero_available_capital_or_excessive_reserve,5,3,False
+SYN-242,Preah Vihear,8000,1600,6400,PHYSICAL,rent,3,3,FINANCIALLY_ELIGIBLE,,5,3,False
+SYN-243,Prey Veng,8000,1600,6400,ONLINE,rent,0,0,USER_ASSUMPTIONS_REQUIRED,online_business_type_no_online_templates,5,3,False
+SYN-244,Pursat,30000,15000,15000,PHYSICAL,own,3,3,FINANCIALLY_ELIGIBLE,,5,3,False
+SYN-245,Ratanak Kiri,2000,2000,0,ONLINE,own,0,0,USER_ASSUMPTIONS_REQUIRED,zero_available_capital_or_excessive_reserve;online_business_type_no_online_templates,5,3,False
+SYN-246,Siem Reap,2000,2000,0,PHYSICAL,own,0,0,INSUFFICIENT_BUDGET,zero_available_capital_or_excessive_reserve,5,3,False
+SYN-247,Stung Treng,30000,30000,0,ONLINE,unspecified,0,0,USER_ASSUMPTIONS_REQUIRED,zero_available_capital_or_excessive_reserve;online_business_type_no_online_templates,5,3,False
+SYN-248,Svay Rieng,500,250,250,ONLINE,unspecified,0,0,USER_ASSUMPTIONS_REQUIRED,online_business_type_no_online_templates,5,3,False
+SYN-249,Takeo,8000,8000,0,PHYSICAL,unspecified,0,0,INSUFFICIENT_BUDGET,zero_available_capital_or_excessive_reserve,5,3,False
+SYN-250,Tboung Khmum,3000,1500,1500,PHYSICAL,rent,0,0,INSUFFICIENT_BUDGET,insufficient_budget_for_simulated_templates,5,3,False
+SYN-251,Banteay Meanchey,5000,1000,4000,PHYSICAL,unspecified,3,3,FINANCIALLY_ELIGIBLE,,5,3,False
+SYN-252,Battambang,30000,30000,0,ONLINE,unspecified,0,0,USER_ASSUMPTIONS_REQUIRED,zero_available_capital_or_excessive_reserve;online_business_type_no_online_templates,5,3,False
+SYN-253,Kampong Cham,1000,500,500,PHYSICAL,rent,0,0,INSUFFICIENT_BUDGET,insufficient_budget_for_simulated_templates,5,3,False
+SYN-254,Kampong Chhnang,2000,1000,1000,HYBRID,rent,0,0,INSUFFICIENT_BUDGET,insufficient_budget_for_simulated_templates,5,3,False
+SYN-255,Kampong Speu,3000,0,3000,PHYSICAL,unspecified,0,0,INSUFFICIENT_BUDGET,insufficient_budget_for_simulated_templates,5,3,False
+SYN-256,Kampong Thom,1000,1000,0,HYBRID,rent,0,0,INSUFFICIENT_BUDGET,zero_available_capital_or_excessive_reserve,5,3,False
+SYN-257,Kampot,5000,1000,4000,HYBRID,unspecified,3,3,FINANCIALLY_ELIGIBLE,,5,3,False
+SYN-258,Kandal,2000,2000,0,HYBRID,rent,0,0,INSUFFICIENT_BUDGET,zero_available_capital_or_excessive_reserve,5,3,False
+SYN-259,Kep,5000,2500,2500,PHYSICAL,rent,0,0,INSUFFICIENT_BUDGET,insufficient_budget_for_simulated_templates,5,3,False
+SYN-260,Koh Kong,5000,0,5000,HYBRID,rent,3,3,FINANCIALLY_ELIGIBLE,,5,3,False
+SYN-261,Kratie,3000,0,3000,HYBRID,unspecified,0,0,INSUFFICIENT_BUDGET,insufficient_budget_for_simulated_templates,5,3,False
+SYN-262,Mondul Kiri,5000,1000,4000,PHYSICAL,rent,3,3,FINANCIALLY_ELIGIBLE,,5,3,False
+SYN-263,Oddar Meanchey,2000,400,1600,ONLINE,unspecified,0,0,USER_ASSUMPTIONS_REQUIRED,online_business_type_no_online_templates,5,3,False
+SYN-264,Pailin,5000,5000,0,PHYSICAL,rent,0,0,INSUFFICIENT_BUDGET,zero_available_capital_or_excessive_reserve,5,3,False
+SYN-265,Phnom Penh,2000,1000,1000,ONLINE,own,0,0,USER_ASSUMPTIONS_REQUIRED,online_business_type_no_online_templates,5,3,False
+SYN-266,Preah Sihanouk,15000,3000,12000,PHYSICAL,rent,3,3,FINANCIALLY_ELIGIBLE,,5,3,False
+SYN-267,Preah Vihear,5000,1000,4000,HYBRID,own,1,1,FINANCIALLY_ELIGIBLE,,5,3,False
+SYN-268,Prey Veng,500,100,400,PHYSICAL,own,0,0,INSUFFICIENT_BUDGET,insufficient_budget_for_simulated_templates,5,3,False
+SYN-269,Pursat,15000,7500,7500,ONLINE,unspecified,0,0,USER_ASSUMPTIONS_REQUIRED,online_business_type_no_online_templates,5,3,False
+SYN-270,Ratanak Kiri,500,0,500,ONLINE,unspecified,0,0,USER_ASSUMPTIONS_REQUIRED,online_business_type_no_online_templates,5,3,False
+SYN-271,Siem Reap,8000,8000,0,HYBRID,rent,0,0,INSUFFICIENT_BUDGET,zero_available_capital_or_excessive_reserve,5,3,False
+SYN-272,Stung Treng,2000,400,1600,ONLINE,own,0,0,USER_ASSUMPTIONS_REQUIRED,online_business_type_no_online_templates,5,3,False
+SYN-273,Svay Rieng,5000,1000,4000,PHYSICAL,rent,3,3,FINANCIALLY_ELIGIBLE,,5,3,False
+SYN-274,Takeo,15000,0,15000,HYBRID,unspecified,3,3,FINANCIALLY_ELIGIBLE,,5,3,False
+SYN-275,Tboung Khmum,8000,0,8000,PHYSICAL,unspecified,3,3,FINANCIALLY_ELIGIBLE,,5,3,False
+SYN-276,Banteay Meanchey,5000,0,5000,PHYSICAL,unspecified,3,3,FINANCIALLY_ELIGIBLE,,5,3,False
+SYN-277,Battambang,30000,0,30000,HYBRID,own,3,3,FINANCIALLY_ELIGIBLE,,5,2,False
+SYN-278,Kampong Cham,30000,15000,15000,HYBRID,own,3,3,FINANCIALLY_ELIGIBLE,,5,3,False
+SYN-279,Kampong Chhnang,8000,1600,6400,PHYSICAL,rent,3,3,FINANCIALLY_ELIGIBLE,,5,3,False
+SYN-280,Kampong Speu,5000,5000,0,PHYSICAL,unspecified,0,0,INSUFFICIENT_BUDGET,zero_available_capital_or_excessive_reserve,5,3,False
+SYN-281,Kampong Thom,500,250,250,HYBRID,unspecified,0,0,INSUFFICIENT_BUDGET,insufficient_budget_for_simulated_templates,5,3,False
+SYN-282,Kampot,2000,1000,1000,PHYSICAL,own,0,0,INSUFFICIENT_BUDGET,insufficient_budget_for_simulated_templates,5,3,False
+SYN-283,Kandal,2000,400,1600,ONLINE,own,0,0,USER_ASSUMPTIONS_REQUIRED,online_business_type_no_online_templates,5,3,False
+SYN-284,Kep,8000,1600,6400,PHYSICAL,rent,3,3,FINANCIALLY_ELIGIBLE,,5,3,False
+SYN-285,Koh Kong,2000,400,1600,PHYSICAL,own,0,0,INSUFFICIENT_BUDGET,insufficient_budget_for_simulated_templates,5,3,False
+SYN-286,Kratie,30000,15000,15000,PHYSICAL,unspecified,3,3,FINANCIALLY_ELIGIBLE,,5,3,False
+SYN-287,Mondul Kiri,2000,400,1600,PHYSICAL,rent,0,0,INSUFFICIENT_BUDGET,insufficient_budget_for_simulated_templates,5,3,False
+SYN-288,Oddar Meanchey,1000,0,1000,HYBRID,rent,0,0,INSUFFICIENT_BUDGET,insufficient_budget_for_simulated_templates,5,3,False
+SYN-289,Pailin,8000,0,8000,ONLINE,rent,0,0,USER_ASSUMPTIONS_REQUIRED,online_business_type_no_online_templates,5,3,False
+SYN-290,Phnom Penh,30000,0,30000,PHYSICAL,own,3,3,FINANCIALLY_ELIGIBLE,,5,2,False
+SYN-291,Preah Sihanouk,2000,400,1600,ONLINE,rent,0,0,USER_ASSUMPTIONS_REQUIRED,online_business_type_no_online_templates,5,3,False
+SYN-292,Preah Vihear,1000,1000,0,HYBRID,rent,0,0,INSUFFICIENT_BUDGET,zero_available_capital_or_excessive_reserve,5,3,False
+SYN-293,Prey Veng,3000,3000,0,PHYSICAL,own,0,0,INSUFFICIENT_BUDGET,zero_available_capital_or_excessive_reserve,5,3,False
+SYN-294,Pursat,1000,0,1000,PHYSICAL,rent,0,0,INSUFFICIENT_BUDGET,insufficient_budget_for_simulated_templates,5,3,False
+SYN-295,Ratanak Kiri,15000,3000,12000,PHYSICAL,unspecified,3,3,FINANCIALLY_ELIGIBLE,,5,3,False
+SYN-296,Siem Reap,15000,15000,0,PHYSICAL,unspecified,0,0,INSUFFICIENT_BUDGET,zero_available_capital_or_excessive_reserve,5,3,False
+SYN-297,Stung Treng,8000,0,8000,PHYSICAL,rent,3,3,FINANCIALLY_ELIGIBLE,,5,3,False
+SYN-298,Svay Rieng,5000,5000,0,ONLINE,rent,0,0,USER_ASSUMPTIONS_REQUIRED,zero_available_capital_or_excessive_reserve;online_business_type_no_online_templates,5,3,False
+SYN-299,Takeo,5000,0,5000,PHYSICAL,own,3,3,FINANCIALLY_ELIGIBLE,,5,3,False
+SYN-300,Tboung Khmum,30000,0,30000,PHYSICAL,own,3,3,FINANCIALLY_ELIGIBLE,,5,2,False
+SYN-301,Banteay Meanchey,8000,1600,6400,PHYSICAL,rent,3,3,FINANCIALLY_ELIGIBLE,,5,3,False
+SYN-302,Battambang,8000,0,8000,ONLINE,rent,0,0,USER_ASSUMPTIONS_REQUIRED,online_business_type_no_online_templates,5,3,False
+SYN-303,Kampong Cham,500,0,500,PHYSICAL,own,0,0,INSUFFICIENT_BUDGET,insufficient_budget_for_simulated_templates,5,3,False
+SYN-304,Kampong Chhnang,15000,15000,0,PHYSICAL,unspecified,0,0,INSUFFICIENT_BUDGET,zero_available_capital_or_excessive_reserve,5,3,False
+SYN-305,Kampong Speu,1000,200,800,ONLINE,own,0,0,USER_ASSUMPTIONS_REQUIRED,online_business_type_no_online_templates,5,3,False
+SYN-306,Kampong Thom,5000,2500,2500,PHYSICAL,own,0,0,INSUFFICIENT_BUDGET,insufficient_budget_for_simulated_templates,5,3,False
+SYN-307,Kampot,500,500,0,HYBRID,own,0,0,INSUFFICIENT_BUDGET,zero_available_capital_or_excessive_reserve,5,3,False
+SYN-308,Kandal,3000,3000,0,HYBRID,unspecified,0,0,INSUFFICIENT_BUDGET,zero_available_capital_or_excessive_reserve,5,3,False
+SYN-309,Kep,8000,4000,4000,PHYSICAL,unspecified,3,3,FINANCIALLY_ELIGIBLE,,5,3,False
+SYN-310,Koh Kong,2000,2000,0,ONLINE,own,0,0,USER_ASSUMPTIONS_REQUIRED,zero_available_capital_or_excessive_reserve;online_business_type_no_online_templates,5,3,False
+SYN-311,Kratie,8000,8000,0,HYBRID,unspecified,0,0,INSUFFICIENT_BUDGET,zero_available_capital_or_excessive_reserve,5,3,False
+SYN-312,Mondul Kiri,1000,200,800,ONLINE,rent,0,0,USER_ASSUMPTIONS_REQUIRED,online_business_type_no_online_templates,5,3,False
+SYN-313,Oddar Meanchey,30000,15000,15000,HYBRID,own,3,3,FINANCIALLY_ELIGIBLE,,5,3,False
+SYN-314,Pailin,500,0,500,PHYSICAL,own,0,0,INSUFFICIENT_BUDGET,insufficient_budget_for_simulated_templates,5,3,False
+SYN-315,Phnom Penh,1000,500,500,PHYSICAL,own,0,0,INSUFFICIENT_BUDGET,insufficient_budget_for_simulated_templates,5,3,False
+SYN-316,Preah Sihanouk,1000,200,800,PHYSICAL,own,0,0,INSUFFICIENT_BUDGET,insufficient_budget_for_simulated_templates,5,3,False
+SYN-317,Preah Vihear,500,100,400,PHYSICAL,rent,0,0,INSUFFICIENT_BUDGET,insufficient_budget_for_simulated_templates,5,3,False
+SYN-318,Prey Veng,500,500,0,PHYSICAL,unspecified,0,0,INSUFFICIENT_BUDGET,zero_available_capital_or_excessive_reserve,5,3,False
+SYN-319,Pursat,500,0,500,ONLINE,own,0,0,USER_ASSUMPTIONS_REQUIRED,online_business_type_no_online_templates,5,3,False
+SYN-320,Ratanak Kiri,5000,1000,4000,PHYSICAL,rent,3,3,FINANCIALLY_ELIGIBLE,,5,3,False
+SYN-321,Siem Reap,2000,2000,0,PHYSICAL,unspecified,0,0,INSUFFICIENT_BUDGET,zero_available_capital_or_excessive_reserve,5,3,False
+SYN-322,Stung Treng,500,500,0,PHYSICAL,own,0,0,INSUFFICIENT_BUDGET,zero_available_capital_or_excessive_reserve,5,3,False
+SYN-323,Svay Rieng,5000,2500,2500,PHYSICAL,unspecified,0,0,INSUFFICIENT_BUDGET,insufficient_budget_for_simulated_templates,5,3,False
+SYN-324,Takeo,8000,1600,6400,ONLINE,rent,0,0,USER_ASSUMPTIONS_REQUIRED,online_business_type_no_online_templates,5,3,False
+SYN-325,Tboung Khmum,2000,1000,1000,PHYSICAL,unspecified,0,0,INSUFFICIENT_BUDGET,insufficient_budget_for_simulated_templates,5,3,False
+SYN-326,Banteay Meanchey,15000,15000,0,PHYSICAL,unspecified,0,0,INSUFFICIENT_BUDGET,zero_available_capital_or_excessive_reserve,5,3,False
+SYN-327,Battambang,500,0,500,ONLINE,unspecified,0,0,USER_ASSUMPTIONS_REQUIRED,online_business_type_no_online_templates,5,3,False
+SYN-328,Kampong Cham,500,100,400,PHYSICAL,rent,0,0,INSUFFICIENT_BUDGET,insufficient_budget_for_simulated_templates,5,3,False
+SYN-329,Kampong Chhnang,2000,1000,1000,ONLINE,unspecified,0,0,USER_ASSUMPTIONS_REQUIRED,online_business_type_no_online_templates,5,3,False
+SYN-330,Kampong Speu,15000,3000,12000,HYBRID,rent,3,3,FINANCIALLY_ELIGIBLE,,5,3,False
+SYN-331,Kampong Thom,1000,200,800,ONLINE,own,0,0,USER_ASSUMPTIONS_REQUIRED,online_business_type_no_online_templates,5,3,False
+SYN-332,Kampot,30000,30000,0,PHYSICAL,rent,0,0,INSUFFICIENT_BUDGET,zero_available_capital_or_excessive_reserve,5,3,False
+SYN-333,Kandal,30000,15000,15000,PHYSICAL,unspecified,3,3,FINANCIALLY_ELIGIBLE,,5,3,False
+SYN-334,Kep,500,500,0,PHYSICAL,own,0,0,INSUFFICIENT_BUDGET,zero_available_capital_or_excessive_reserve,5,3,False
+SYN-335,Koh Kong,2000,0,2000,HYBRID,own,0,0,INSUFFICIENT_BUDGET,insufficient_budget_for_simulated_templates,5,3,False
+SYN-336,Kratie,8000,0,8000,ONLINE,rent,0,0,USER_ASSUMPTIONS_REQUIRED,online_business_type_no_online_templates,5,3,False
+SYN-337,Mondul Kiri,15000,3000,12000,PHYSICAL,own,3,3,FINANCIALLY_ELIGIBLE,,5,3,False
+SYN-338,Oddar Meanchey,500,100,400,HYBRID,unspecified,0,0,INSUFFICIENT_BUDGET,insufficient_budget_for_simulated_templates,5,3,False
+SYN-339,Pailin,30000,0,30000,PHYSICAL,unspecified,3,3,FINANCIALLY_ELIGIBLE,,5,2,False
+SYN-340,Phnom Penh,3000,1500,1500,HYBRID,unspecified,0,0,INSUFFICIENT_BUDGET,insufficient_budget_for_simulated_templates,5,3,False
+SYN-341,Preah Sihanouk,15000,15000,0,PHYSICAL,own,0,0,INSUFFICIENT_BUDGET,zero_available_capital_or_excessive_reserve,5,3,False
+SYN-342,Preah Vihear,15000,7500,7500,PHYSICAL,own,3,3,FINANCIALLY_ELIGIBLE,,5,3,False
+SYN-343,Prey Veng,30000,6000,24000,PHYSICAL,own,3,3,FINANCIALLY_ELIGIBLE,,5,3,False
+SYN-344,Pursat,5000,2500,2500,PHYSICAL,unspecified,0,0,INSUFFICIENT_BUDGET,insufficient_budget_for_simulated_templates,5,3,False
+SYN-345,Ratanak Kiri,3000,3000,0,ONLINE,unspecified,0,0,USER_ASSUMPTIONS_REQUIRED,zero_available_capital_or_excessive_reserve;online_business_type_no_online_templates,5,3,False
+SYN-346,Siem Reap,15000,3000,12000,ONLINE,unspecified,0,0,USER_ASSUMPTIONS_REQUIRED,online_business_type_no_online_templates,5,3,False
+SYN-347,Stung Treng,15000,0,15000,HYBRID,rent,3,3,FINANCIALLY_ELIGIBLE,,5,3,False
+SYN-348,Svay Rieng,5000,1000,4000,HYBRID,unspecified,3,3,FINANCIALLY_ELIGIBLE,,5,3,False
+SYN-349,Takeo,30000,30000,0,HYBRID,unspecified,0,0,INSUFFICIENT_BUDGET,zero_available_capital_or_excessive_reserve,5,3,False
+SYN-350,Tboung Khmum,2000,1000,1000,PHYSICAL,unspecified,0,0,INSUFFICIENT_BUDGET,insufficient_budget_for_simulated_templates,5,3,False
+SYN-351,Banteay Meanchey,2000,2000,0,ONLINE,own,0,0,USER_ASSUMPTIONS_REQUIRED,zero_available_capital_or_excessive_reserve;online_business_type_no_online_templates,5,3,False
+SYN-352,Battambang,15000,0,15000,PHYSICAL,own,3,3,FINANCIALLY_ELIGIBLE,,5,3,False
+SYN-353,Kampong Cham,5000,5000,0,ONLINE,unspecified,0,0,USER_ASSUMPTIONS_REQUIRED,zero_available_capital_or_excessive_reserve;online_business_type_no_online_templates,5,3,False
+SYN-354,Kampong Chhnang,8000,0,8000,PHYSICAL,rent,3,3,FINANCIALLY_ELIGIBLE,,5,3,False
+SYN-355,Kampong Speu,30000,30000,0,PHYSICAL,unspecified,0,0,INSUFFICIENT_BUDGET,zero_available_capital_or_excessive_reserve,5,3,False
+SYN-356,Kampong Thom,8000,8000,0,HYBRID,own,0,0,INSUFFICIENT_BUDGET,zero_available_capital_or_excessive_reserve,5,3,False
+SYN-357,Kampot,3000,1500,1500,ONLINE,rent,0,0,USER_ASSUMPTIONS_REQUIRED,online_business_type_no_online_templates,5,3,False
+SYN-358,Kandal,15000,15000,0,HYBRID,rent,0,0,INSUFFICIENT_BUDGET,zero_available_capital_or_excessive_reserve,5,3,False
+SYN-359,Kep,15000,0,15000,PHYSICAL,own,3,3,FINANCIALLY_ELIGIBLE,,5,3,False
+SYN-360,Koh Kong,2000,0,2000,ONLINE,unspecified,0,0,USER_ASSUMPTIONS_REQUIRED,online_business_type_no_online_templates,5,3,False
+SYN-361,Kratie,15000,7500,7500,HYBRID,own,3,3,FINANCIALLY_ELIGIBLE,,5,3,False
+SYN-362,Mondul Kiri,500,100,400,HYBRID,own,0,0,INSUFFICIENT_BUDGET,insufficient_budget_for_simulated_templates,5,3,False
+SYN-363,Oddar Meanchey,2000,400,1600,PHYSICAL,own,0,0,INSUFFICIENT_BUDGET,insufficient_budget_for_simulated_templates,5,3,False
+SYN-364,Pailin,500,100,400,ONLINE,unspecified,0,0,USER_ASSUMPTIONS_REQUIRED,online_business_type_no_online_templates,5,3,False
+SYN-365,Phnom Penh,3000,3000,0,ONLINE,unspecified,0,0,USER_ASSUMPTIONS_REQUIRED,zero_available_capital_or_excessive_reserve;online_business_type_no_online_templates,5,3,False
+SYN-366,Preah Sihanouk,500,0,500,PHYSICAL,unspecified,0,0,INSUFFICIENT_BUDGET,insufficient_budget_for_simulated_templates,5,3,False
+SYN-367,Preah Vihear,500,250,250,ONLINE,unspecified,0,0,USER_ASSUMPTIONS_REQUIRED,online_business_type_no_online_templates,5,3,False
+SYN-368,Prey Veng,3000,600,2400,PHYSICAL,own,0,0,INSUFFICIENT_BUDGET,insufficient_budget_for_simulated_templates,5,3,False
+SYN-369,Pursat,5000,2500,2500,PHYSICAL,unspecified,0,0,INSUFFICIENT_BUDGET,insufficient_budget_for_simulated_templates,5,3,False
+SYN-370,Ratanak Kiri,500,100,400,PHYSICAL,own,0,0,INSUFFICIENT_BUDGET,insufficient_budget_for_simulated_templates,5,3,False
+SYN-371,Siem Reap,30000,15000,15000,PHYSICAL,rent,3,3,FINANCIALLY_ELIGIBLE,,5,3,False
+SYN-372,Stung Treng,1000,200,800,PHYSICAL,unspecified,0,0,INSUFFICIENT_BUDGET,insufficient_budget_for_simulated_templates,5,3,False
+SYN-373,Svay Rieng,15000,15000,0,HYBRID,unspecified,0,0,INSUFFICIENT_BUDGET,zero_available_capital_or_excessive_reserve,5,3,False
+SYN-374,Takeo,8000,1600,6400,PHYSICAL,rent,3,3,FINANCIALLY_ELIGIBLE,,5,3,False
+SYN-375,Tboung Khmum,1000,500,500,PHYSICAL,unspecified,0,0,INSUFFICIENT_BUDGET,insufficient_budget_for_simulated_templates,5,3,False
+SYN-376,Banteay Meanchey,5000,1000,4000,PHYSICAL,unspecified,3,3,FINANCIALLY_ELIGIBLE,,5,3,False
+SYN-377,Battambang,500,100,400,PHYSICAL,unspecified,0,0,INSUFFICIENT_BUDGET,insufficient_budget_for_simulated_templates,5,3,False
+SYN-378,Kampong Cham,8000,1600,6400,PHYSICAL,unspecified,3,3,FINANCIALLY_ELIGIBLE,,5,3,False
+SYN-379,Kampong Chhnang,8000,1600,6400,PHYSICAL,own,3,3,FINANCIALLY_ELIGIBLE,,5,3,False
+SYN-380,Kampong Speu,8000,4000,4000,HYBRID,own,3,3,FINANCIALLY_ELIGIBLE,,5,3,False
+SYN-381,Kampong Thom,8000,8000,0,PHYSICAL,unspecified,0,0,INSUFFICIENT_BUDGET,zero_available_capital_or_excessive_reserve,5,3,False
+SYN-382,Kampot,8000,4000,4000,PHYSICAL,own,3,3,FINANCIALLY_ELIGIBLE,,5,3,False
+SYN-383,Kandal,500,0,500,PHYSICAL,unspecified,0,0,INSUFFICIENT_BUDGET,insufficient_budget_for_simulated_templates,5,3,False
+SYN-384,Kep,3000,0,3000,PHYSICAL,rent,0,0,INSUFFICIENT_BUDGET,insufficient_budget_for_simulated_templates,5,3,False
+SYN-385,Koh Kong,500,500,0,PHYSICAL,unspecified,0,0,INSUFFICIENT_BUDGET,zero_available_capital_or_excessive_reserve,5,3,False
+SYN-386,Kratie,2000,1000,1000,HYBRID,rent,0,0,INSUFFICIENT_BUDGET,insufficient_budget_for_simulated_templates,5,3,False
+SYN-387,Mondul Kiri,30000,6000,24000,PHYSICAL,unspecified,3,3,FINANCIALLY_ELIGIBLE,,5,3,False
+SYN-388,Oddar Meanchey,3000,600,2400,HYBRID,unspecified,0,0,INSUFFICIENT_BUDGET,insufficient_budget_for_simulated_templates,5,3,False
+SYN-389,Pailin,2000,2000,0,HYBRID,unspecified,0,0,INSUFFICIENT_BUDGET,zero_available_capital_or_excessive_reserve,5,3,False
+SYN-390,Phnom Penh,1000,1000,0,PHYSICAL,rent,0,0,INSUFFICIENT_BUDGET,zero_available_capital_or_excessive_reserve,5,3,False
+SYN-391,Preah Sihanouk,3000,1500,1500,PHYSICAL,unspecified,0,0,INSUFFICIENT_BUDGET,insufficient_budget_for_simulated_templates,5,3,False
+SYN-392,Preah Vihear,15000,3000,12000,PHYSICAL,rent,3,3,FINANCIALLY_ELIGIBLE,,5,3,False
+SYN-393,Prey Veng,8000,1600,6400,ONLINE,rent,0,0,USER_ASSUMPTIONS_REQUIRED,online_business_type_no_online_templates,5,3,False
+SYN-394,Pursat,30000,6000,24000,HYBRID,unspecified,3,3,FINANCIALLY_ELIGIBLE,,5,3,False
+SYN-395,Ratanak Kiri,8000,4000,4000,ONLINE,rent,0,0,USER_ASSUMPTIONS_REQUIRED,online_business_type_no_online_templates,5,3,False
+SYN-396,Siem Reap,15000,0,15000,PHYSICAL,unspecified,3,3,FINANCIALLY_ELIGIBLE,,5,3,False
+SYN-397,Stung Treng,8000,4000,4000,HYBRID,unspecified,3,3,FINANCIALLY_ELIGIBLE,,5,3,False
+SYN-398,Svay Rieng,30000,30000,0,PHYSICAL,own,0,0,INSUFFICIENT_BUDGET,zero_available_capital_or_excessive_reserve,5,3,False
+SYN-399,Takeo,1000,0,1000,ONLINE,unspecified,0,0,USER_ASSUMPTIONS_REQUIRED,online_business_type_no_online_templates,5,3,False
+SYN-400,Tboung Khmum,1000,200,800,ONLINE,rent,0,0,USER_ASSUMPTIONS_REQUIRED,online_business_type_no_online_templates,5,3,False
+SYN-401,Banteay Meanchey,5000,1000,4000,ONLINE,rent,0,0,USER_ASSUMPTIONS_REQUIRED,online_business_type_no_online_templates,5,3,False
+SYN-402,Battambang,15000,7500,7500,ONLINE,own,0,0,USER_ASSUMPTIONS_REQUIRED,online_business_type_no_online_templates,5,3,False
+SYN-403,Kampong Cham,3000,3000,0,ONLINE,unspecified,0,0,USER_ASSUMPTIONS_REQUIRED,zero_available_capital_or_excessive_reserve;online_business_type_no_online_templates,5,3,False
+SYN-404,Kampong Chhnang,2000,2000,0,PHYSICAL,own,0,0,INSUFFICIENT_BUDGET,zero_available_capital_or_excessive_reserve,5,3,False
+SYN-405,Kampong Speu,2000,0,2000,HYBRID,unspecified,0,0,INSUFFICIENT_BUDGET,insufficient_budget_for_simulated_templates,5,3,False
+SYN-406,Kampong Thom,5000,1000,4000,PHYSICAL,own,3,3,FINANCIALLY_ELIGIBLE,,5,3,False
+SYN-407,Kampot,1000,500,500,PHYSICAL,unspecified,0,0,INSUFFICIENT_BUDGET,insufficient_budget_for_simulated_templates,5,3,False
+SYN-408,Kandal,30000,30000,0,ONLINE,unspecified,0,0,USER_ASSUMPTIONS_REQUIRED,zero_available_capital_or_excessive_reserve;online_business_type_no_online_templates,5,3,False
+SYN-409,Kep,1000,0,1000,HYBRID,unspecified,0,0,INSUFFICIENT_BUDGET,insufficient_budget_for_simulated_templates,5,3,False
+SYN-410,Koh Kong,3000,0,3000,ONLINE,rent,0,0,USER_ASSUMPTIONS_REQUIRED,online_business_type_no_online_templates,5,3,False
+SYN-411,Kratie,2000,2000,0,HYBRID,unspecified,0,0,INSUFFICIENT_BUDGET,zero_available_capital_or_excessive_reserve,5,3,False
+SYN-412,Mondul Kiri,5000,1000,4000,PHYSICAL,own,3,3,FINANCIALLY_ELIGIBLE,,5,3,False
+SYN-413,Oddar Meanchey,2000,2000,0,HYBRID,unspecified,0,0,INSUFFICIENT_BUDGET,zero_available_capital_or_excessive_reserve,5,3,False
+SYN-414,Pailin,1000,200,800,PHYSICAL,own,0,0,INSUFFICIENT_BUDGET,insufficient_budget_for_simulated_templates,5,3,False
+SYN-415,Phnom Penh,8000,4000,4000,PHYSICAL,rent,3,3,FINANCIALLY_ELIGIBLE,,5,3,False
+SYN-416,Preah Sihanouk,1000,0,1000,PHYSICAL,unspecified,0,0,INSUFFICIENT_BUDGET,insufficient_budget_for_simulated_templates,5,3,False
+SYN-417,Preah Vihear,3000,0,3000,PHYSICAL,own,2,2,FINANCIALLY_ELIGIBLE,,5,3,False
+SYN-418,Prey Veng,2000,0,2000,PHYSICAL,rent,0,0,INSUFFICIENT_BUDGET,insufficient_budget_for_simulated_templates,5,3,False
+SYN-419,Pursat,5000,1000,4000,PHYSICAL,own,1,1,FINANCIALLY_ELIGIBLE,,5,3,False
+SYN-420,Ratanak Kiri,8000,0,8000,HYBRID,rent,3,3,FINANCIALLY_ELIGIBLE,,5,3,False
+SYN-421,Siem Reap,2000,2000,0,HYBRID,rent,0,0,INSUFFICIENT_BUDGET,zero_available_capital_or_excessive_reserve,5,3,False
+SYN-422,Stung Treng,1000,1000,0,PHYSICAL,unspecified,0,0,INSUFFICIENT_BUDGET,zero_available_capital_or_excessive_reserve,5,3,False
+SYN-423,Svay Rieng,1000,1000,0,PHYSICAL,unspecified,0,0,INSUFFICIENT_BUDGET,zero_available_capital_or_excessive_reserve,5,3,False
+SYN-424,Takeo,2000,0,2000,PHYSICAL,own,0,0,INSUFFICIENT_BUDGET,insufficient_budget_for_simulated_templates,5,3,False
+SYN-425,Tboung Khmum,15000,15000,0,HYBRID,rent,0,0,INSUFFICIENT_BUDGET,zero_available_capital_or_excessive_reserve,5,3,False
+SYN-426,Banteay Meanchey,2000,2000,0,HYBRID,own,0,0,INSUFFICIENT_BUDGET,zero_available_capital_or_excessive_reserve,5,3,False
+SYN-427,Battambang,5000,5000,0,PHYSICAL,own,0,0,INSUFFICIENT_BUDGET,zero_available_capital_or_excessive_reserve,5,3,False
+SYN-428,Kampong Cham,500,500,0,PHYSICAL,rent,0,0,INSUFFICIENT_BUDGET,zero_available_capital_or_excessive_reserve,5,3,False
+SYN-429,Kampong Chhnang,2000,0,2000,PHYSICAL,rent,0,0,INSUFFICIENT_BUDGET,insufficient_budget_for_simulated_templates,5,3,False
+SYN-430,Kampong Speu,500,250,250,PHYSICAL,rent,0,0,INSUFFICIENT_BUDGET,insufficient_budget_for_simulated_templates,5,3,False
+SYN-431,Kampong Thom,3000,1500,1500,HYBRID,rent,0,0,INSUFFICIENT_BUDGET,insufficient_budget_for_simulated_templates,5,3,False
+SYN-432,Kampot,500,0,500,PHYSICAL,rent,0,0,INSUFFICIENT_BUDGET,insufficient_budget_for_simulated_templates,5,3,False
+SYN-433,Kandal,500,250,250,PHYSICAL,rent,0,0,INSUFFICIENT_BUDGET,insufficient_budget_for_simulated_templates,5,3,False
+SYN-434,Kep,30000,30000,0,ONLINE,unspecified,0,0,USER_ASSUMPTIONS_REQUIRED,zero_available_capital_or_excessive_reserve;online_business_type_no_online_templates,5,3,False
+SYN-435,Koh Kong,5000,2500,2500,HYBRID,unspecified,0,0,INSUFFICIENT_BUDGET,insufficient_budget_for_simulated_templates,5,3,False
+SYN-436,Kratie,5000,5000,0,ONLINE,own,0,0,USER_ASSUMPTIONS_REQUIRED,zero_available_capital_or_excessive_reserve;online_business_type_no_online_templates,5,3,False
+SYN-437,Mondul Kiri,5000,1000,4000,PHYSICAL,rent,3,3,FINANCIALLY_ELIGIBLE,,5,3,False
+SYN-438,Oddar Meanchey,30000,30000,0,PHYSICAL,unspecified,0,0,INSUFFICIENT_BUDGET,zero_available_capital_or_excessive_reserve,5,3,False
+SYN-439,Pailin,30000,30000,0,PHYSICAL,own,0,0,INSUFFICIENT_BUDGET,zero_available_capital_or_excessive_reserve,5,3,False
+SYN-440,Phnom Penh,1000,1000,0,PHYSICAL,unspecified,0,0,INSUFFICIENT_BUDGET,zero_available_capital_or_excessive_reserve,5,3,False
+SYN-441,Preah Sihanouk,500,0,500,HYBRID,own,0,0,INSUFFICIENT_BUDGET,insufficient_budget_for_simulated_templates,5,3,False
+SYN-442,Preah Vihear,15000,15000,0,PHYSICAL,own,0,0,INSUFFICIENT_BUDGET,zero_available_capital_or_excessive_reserve,5,3,False
+SYN-443,Prey Veng,2000,1000,1000,PHYSICAL,rent,0,0,INSUFFICIENT_BUDGET,insufficient_budget_for_simulated_templates,5,3,False
+SYN-444,Pursat,3000,0,3000,PHYSICAL,rent,0,0,INSUFFICIENT_BUDGET,insufficient_budget_for_simulated_templates,5,3,False
+SYN-445,Ratanak Kiri,15000,15000,0,PHYSICAL,own,0,0,INSUFFICIENT_BUDGET,zero_available_capital_or_excessive_reserve,5,3,False
+SYN-446,Siem Reap,5000,1000,4000,PHYSICAL,unspecified,3,3,FINANCIALLY_ELIGIBLE,,5,3,False
+SYN-447,Stung Treng,5000,0,5000,ONLINE,unspecified,0,0,USER_ASSUMPTIONS_REQUIRED,online_business_type_no_online_templates,5,3,False
+SYN-448,Svay Rieng,5000,5000,0,PHYSICAL,unspecified,0,0,INSUFFICIENT_BUDGET,zero_available_capital_or_excessive_reserve,5,3,False
+SYN-449,Takeo,3000,1500,1500,PHYSICAL,own,0,0,INSUFFICIENT_BUDGET,insufficient_budget_for_simulated_templates,5,3,False
+SYN-450,Tboung Khmum,8000,1600,6400,PHYSICAL,rent,3,3,FINANCIALLY_ELIGIBLE,,5,3,False
+SYN-451,Banteay Meanchey,30000,6000,24000,PHYSICAL,unspecified,3,3,FINANCIALLY_ELIGIBLE,,5,3,False
+SYN-452,Battambang,8000,0,8000,HYBRID,rent,3,3,FINANCIALLY_ELIGIBLE,,5,3,False
+SYN-453,Kampong Cham,500,0,500,ONLINE,rent,0,0,USER_ASSUMPTIONS_REQUIRED,online_business_type_no_online_templates,5,3,False
+SYN-454,Kampong Chhnang,500,0,500,ONLINE,own,0,0,USER_ASSUMPTIONS_REQUIRED,online_business_type_no_online_templates,5,3,False
+SYN-455,Kampong Speu,500,500,0,ONLINE,unspecified,0,0,USER_ASSUMPTIONS_REQUIRED,zero_available_capital_or_excessive_reserve;online_business_type_no_online_templates,5,3,False
+SYN-456,Kampong Thom,500,0,500,PHYSICAL,own,0,0,INSUFFICIENT_BUDGET,insufficient_budget_for_simulated_templates,5,3,False
+SYN-457,Kampot,15000,3000,12000,PHYSICAL,unspecified,3,3,FINANCIALLY_ELIGIBLE,,5,3,False
+SYN-458,Kandal,5000,1000,4000,HYBRID,own,3,3,FINANCIALLY_ELIGIBLE,,5,3,False
+SYN-459,Kep,500,0,500,PHYSICAL,own,0,0,INSUFFICIENT_BUDGET,insufficient_budget_for_simulated_templates,5,3,False
+SYN-460,Koh Kong,15000,0,15000,PHYSICAL,rent,3,3,FINANCIALLY_ELIGIBLE,,5,3,False
+SYN-461,Kratie,30000,0,30000,ONLINE,unspecified,0,0,USER_ASSUMPTIONS_REQUIRED,online_business_type_no_online_templates,5,2,False
+SYN-462,Mondul Kiri,15000,15000,0,PHYSICAL,unspecified,0,0,INSUFFICIENT_BUDGET,zero_available_capital_or_excessive_reserve,5,3,False
+SYN-463,Oddar Meanchey,2000,400,1600,PHYSICAL,unspecified,0,0,INSUFFICIENT_BUDGET,insufficient_budget_for_simulated_templates,5,3,False
+SYN-464,Pailin,500,0,500,HYBRID,own,0,0,INSUFFICIENT_BUDGET,insufficient_budget_for_simulated_templates,5,3,False
+SYN-465,Phnom Penh,8000,1600,6400,PHYSICAL,rent,3,3,FINANCIALLY_ELIGIBLE,,5,3,False
+SYN-466,Preah Sihanouk,2000,1000,1000,PHYSICAL,own,0,0,INSUFFICIENT_BUDGET,insufficient_budget_for_simulated_templates,5,3,False
+SYN-467,Preah Vihear,15000,7500,7500,PHYSICAL,own,3,3,FINANCIALLY_ELIGIBLE,,5,3,False
+SYN-468,Prey Veng,8000,4000,4000,PHYSICAL,rent,3,3,FINANCIALLY_ELIGIBLE,,5,3,False
+SYN-469,Pursat,15000,15000,0,PHYSICAL,rent,0,0,INSUFFICIENT_BUDGET,zero_available_capital_or_excessive_reserve,5,3,False
+SYN-470,Ratanak Kiri,30000,30000,0,PHYSICAL,unspecified,0,0,INSUFFICIENT_BUDGET,zero_available_capital_or_excessive_reserve,5,3,False
+SYN-471,Siem Reap,5000,0,5000,ONLINE,own,0,0,USER_ASSUMPTIONS_REQUIRED,online_business_type_no_online_templates,5,3,False
+SYN-472,Stung Treng,2000,400,1600,HYBRID,rent,0,0,INSUFFICIENT_BUDGET,insufficient_budget_for_simulated_templates,5,3,False
+SYN-473,Svay Rieng,2000,1000,1000,PHYSICAL,rent,0,0,INSUFFICIENT_BUDGET,insufficient_budget_for_simulated_templates,5,3,False
+SYN-474,Takeo,500,100,400,PHYSICAL,own,0,0,INSUFFICIENT_BUDGET,insufficient_budget_for_simulated_templates,5,3,False
+SYN-475,Tboung Khmum,15000,3000,12000,PHYSICAL,unspecified,3,3,FINANCIALLY_ELIGIBLE,,5,3,False
+SYN-476,Banteay Meanchey,2000,0,2000,PHYSICAL,own,0,0,INSUFFICIENT_BUDGET,insufficient_budget_for_simulated_templates,5,3,False
+SYN-477,Battambang,5000,2500,2500,PHYSICAL,own,0,0,INSUFFICIENT_BUDGET,insufficient_budget_for_simulated_templates,5,3,False
+SYN-478,Kampong Cham,2000,1000,1000,PHYSICAL,own,0,0,INSUFFICIENT_BUDGET,insufficient_budget_for_simulated_templates,5,3,False
+SYN-479,Kampong Chhnang,3000,0,3000,HYBRID,own,2,2,FINANCIALLY_ELIGIBLE,,5,3,False
+SYN-480,Kampong Speu,30000,6000,24000,PHYSICAL,unspecified,3,3,FINANCIALLY_ELIGIBLE,,5,3,False
+SYN-481,Kampong Thom,2000,2000,0,PHYSICAL,own,0,0,INSUFFICIENT_BUDGET,zero_available_capital_or_excessive_reserve,5,3,False
+SYN-482,Kampot,5000,2500,2500,PHYSICAL,own,0,0,INSUFFICIENT_BUDGET,insufficient_budget_for_simulated_templates,5,3,False
+SYN-483,Kandal,5000,2500,2500,PHYSICAL,unspecified,0,0,INSUFFICIENT_BUDGET,insufficient_budget_for_simulated_templates,5,3,False
+SYN-484,Kep,15000,7500,7500,PHYSICAL,rent,3,3,FINANCIALLY_ELIGIBLE,,5,3,False
+SYN-485,Koh Kong,5000,5000,0,ONLINE,own,0,0,USER_ASSUMPTIONS_REQUIRED,zero_available_capital_or_excessive_reserve;online_business_type_no_online_templates,5,3,False
+SYN-486,Kratie,2000,400,1600,PHYSICAL,unspecified,0,0,INSUFFICIENT_BUDGET,insufficient_budget_for_simulated_templates,5,3,False
+SYN-487,Mondul Kiri,8000,0,8000,PHYSICAL,own,3,3,FINANCIALLY_ELIGIBLE,,5,3,False
+SYN-488,Oddar Meanchey,1000,0,1000,ONLINE,own,0,0,USER_ASSUMPTIONS_REQUIRED,online_business_type_no_online_templates,5,3,False
+SYN-489,Pailin,500,0,500,ONLINE,own,0,0,USER_ASSUMPTIONS_REQUIRED,online_business_type_no_online_templates,5,3,False
+SYN-490,Phnom Penh,8000,0,8000,PHYSICAL,rent,3,3,FINANCIALLY_ELIGIBLE,,5,3,False
+SYN-491,Preah Sihanouk,2000,0,2000,HYBRID,rent,0,0,INSUFFICIENT_BUDGET,insufficient_budget_for_simulated_templates,5,3,False
+SYN-492,Preah Vihear,1000,0,1000,PHYSICAL,own,0,0,INSUFFICIENT_BUDGET,insufficient_budget_for_simulated_templates,5,3,False
+SYN-493,Prey Veng,2000,1000,1000,PHYSICAL,own,0,0,INSUFFICIENT_BUDGET,insufficient_budget_for_simulated_templates,5,3,False
+SYN-494,Pursat,1000,0,1000,HYBRID,unspecified,0,0,INSUFFICIENT_BUDGET,insufficient_budget_for_simulated_templates,5,3,False
+SYN-495,Ratanak Kiri,15000,3000,12000,ONLINE,unspecified,0,0,USER_ASSUMPTIONS_REQUIRED,online_business_type_no_online_templates,5,3,False
+SYN-496,Siem Reap,500,0,500,PHYSICAL,own,0,0,INSUFFICIENT_BUDGET,insufficient_budget_for_simulated_templates,5,3,False
+SYN-497,Stung Treng,15000,3000,12000,PHYSICAL,unspecified,3,3,FINANCIALLY_ELIGIBLE,,5,3,False
+SYN-498,Svay Rieng,30000,6000,24000,PHYSICAL,rent,3,3,FINANCIALLY_ELIGIBLE,,5,3,False
+SYN-499,Takeo,15000,0,15000,PHYSICAL,unspecified,3,3,FINANCIALLY_ELIGIBLE,,5,3,False
+SYN-500,Tboung Khmum,15000,7500,7500,ONLINE,own,0,0,USER_ASSUMPTIONS_REQUIRED,online_business_type_no_online_templates,5,3,False
+SYN-501,Banteay Meanchey,30000,0,30000,PHYSICAL,unspecified,3,3,FINANCIALLY_ELIGIBLE,,5,2,False
+SYN-502,Battambang,2000,0,2000,PHYSICAL,unspecified,0,0,INSUFFICIENT_BUDGET,insufficient_budget_for_simulated_templates,5,3,False
+SYN-503,Kampong Cham,3000,600,2400,PHYSICAL,unspecified,0,0,INSUFFICIENT_BUDGET,insufficient_budget_for_simulated_templates,5,3,False
+SYN-504,Kampong Chhnang,2000,400,1600,PHYSICAL,rent,0,0,INSUFFICIENT_BUDGET,insufficient_budget_for_simulated_templates,5,3,False
+SYN-505,Kampong Speu,30000,6000,24000,PHYSICAL,unspecified,3,3,FINANCIALLY_ELIGIBLE,,5,3,False
+SYN-506,Kampong Thom,1000,200,800,PHYSICAL,own,0,0,INSUFFICIENT_BUDGET,insufficient_budget_for_simulated_templates,5,3,False
+SYN-507,Kampot,15000,15000,0,PHYSICAL,rent,0,0,INSUFFICIENT_BUDGET,zero_available_capital_or_excessive_reserve,5,3,False
+SYN-508,Kandal,15000,3000,12000,PHYSICAL,rent,3,3,FINANCIALLY_ELIGIBLE,,5,3,False
+SYN-509,Kep,3000,3000,0,PHYSICAL,rent,0,0,INSUFFICIENT_BUDGET,zero_available_capital_or_excessive_reserve,5,3,False
+SYN-510,Koh Kong,500,500,0,PHYSICAL,own,0,0,INSUFFICIENT_BUDGET,zero_available_capital_or_excessive_reserve,5,3,False
+SYN-511,Kratie,5000,2500,2500,HYBRID,unspecified,0,0,INSUFFICIENT_BUDGET,insufficient_budget_for_simulated_templates,5,3,False
+SYN-512,Mondul Kiri,3000,3000,0,PHYSICAL,own,0,0,INSUFFICIENT_BUDGET,zero_available_capital_or_excessive_reserve,5,3,False
+SYN-513,Oddar Meanchey,500,100,400,ONLINE,own,0,0,USER_ASSUMPTIONS_REQUIRED,online_business_type_no_online_templates,5,3,False
+SYN-514,Pailin,5000,5000,0,PHYSICAL,own,0,0,INSUFFICIENT_BUDGET,zero_available_capital_or_excessive_reserve,5,3,False
+SYN-515,Phnom Penh,15000,15000,0,HYBRID,unspecified,0,0,INSUFFICIENT_BUDGET,zero_available_capital_or_excessive_reserve,5,3,False
+SYN-516,Preah Sihanouk,8000,8000,0,PHYSICAL,rent,0,0,INSUFFICIENT_BUDGET,zero_available_capital_or_excessive_reserve,5,3,False
+SYN-517,Preah Vihear,2000,2000,0,HYBRID,rent,0,0,INSUFFICIENT_BUDGET,zero_available_capital_or_excessive_reserve,5,3,False
+SYN-518,Prey Veng,500,250,250,ONLINE,own,0,0,USER_ASSUMPTIONS_REQUIRED,online_business_type_no_online_templates,5,3,False
+SYN-519,Pursat,8000,8000,0,HYBRID,own,0,0,INSUFFICIENT_BUDGET,zero_available_capital_or_excessive_reserve,5,3,False
+SYN-520,Ratanak Kiri,3000,600,2400,PHYSICAL,own,0,0,INSUFFICIENT_BUDGET,insufficient_budget_for_simulated_templates,5,3,False
+SYN-521,Siem Reap,5000,2500,2500,PHYSICAL,own,0,0,INSUFFICIENT_BUDGET,insufficient_budget_for_simulated_templates,5,3,False
+SYN-522,Stung Treng,500,100,400,HYBRID,unspecified,0,0,INSUFFICIENT_BUDGET,insufficient_budget_for_simulated_templates,5,3,False
+SYN-523,Svay Rieng,30000,0,30000,ONLINE,rent,0,0,USER_ASSUMPTIONS_REQUIRED,online_business_type_no_online_templates,5,2,False
+SYN-524,Takeo,1000,500,500,HYBRID,unspecified,0,0,INSUFFICIENT_BUDGET,insufficient_budget_for_simulated_templates,5,3,False
+SYN-525,Tboung Khmum,2000,1000,1000,HYBRID,own,0,0,INSUFFICIENT_BUDGET,insufficient_budget_for_simulated_templates,5,3,False

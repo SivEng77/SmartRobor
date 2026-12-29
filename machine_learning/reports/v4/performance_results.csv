@@ -1,0 +1,10 @@
+path,median_ms,max_ms,runs
+businesses,71.13,105.4,5
+businesses/search?q=coffee,15.2,15.24,5
+businesses/search?q=ក្រុម,6.98,8.17,5
+businesses/nearby?latitude=11.5564&longitude=104.9282,28.06,28.53,5
+businesses/statistics,215.61,218.34,5
+businesses/M1000000083,6.98,7.81,5
+businesses/M1000000083/similar,26.15,26.85,5
+locations/provinces,5.4,5.63,5
+recommend,42.0,42.99,5

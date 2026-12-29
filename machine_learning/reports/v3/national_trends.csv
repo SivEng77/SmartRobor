@@ -1,0 +1,13 @@
+new_business_registration,number_of_registration,year,annual_change
+Capital Company,4747.0,2022,
+Capital Company,4375.0,2023,-372.0
+Capital Company,4725.0,2024,350.0
+Foreign Trade Company,44.0,2022,
+Foreign Trade Company,65.0,2023,21.0
+Foreign Trade Company,54.0,2024,-11.0
+Partnership Company,,2022,
+Partnership Company,,2023,
+Partnership Company,1.0,2024,
+Sole Proprietorship,5910.0,2022,
+Sole Proprietorship,7066.0,2023,1156.0
+Sole Proprietorship,4750.0,2024,-2316.0

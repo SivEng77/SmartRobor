@@ -1,0 +1,29 @@
+dataset,source,year,coverage,path,sha256,rows,columns,duplicates,missing,locations
+affordable_businesses_simulated.csv,Simulation,unknown or synthetic,see data_quality_report.md,datasets/processed/affordable_businesses_simulated.csv,c7a75758ac7a709fe2f1176a14330e130be254f12b04cc5858e977aeb8fcf31b,3,26,0,0,
+business_activities.csv,Company registry,unknown or synthetic,see data_quality_report.md,datasets/processed/business_activities.csv,b01309e90ed0d200f470712bfabb3bcec360548c71924095ef3adcb684f57e39,44852,19,0,45,25.0
+business_categories.csv,Company registry,unknown or synthetic,see data_quality_report.md,datasets/processed/business_categories.csv,df20620d7826250092e996bd8a02067c08039eacdfe6f617531f2850e7a6b0a7,689,3,0,1,
+business_clusters.csv,POI derivative,unknown or synthetic,see data_quality_report.md,datasets/processed/business_clusters.csv,0bcdf3879ab6031bdfa83072ce34fbb45794397b9a4eb638883a524bef835f33,166,16,0,0,
+business_competition.csv,Company registry,unknown or synthetic,see data_quality_report.md,datasets/processed/business_competition.csv,bb6d3ea3fe079cbf71ac29778acb0df73848209e5fb9f4d65ac7efd559cbb65e,5837,4,0,0,25.0
+business_features.csv,ISES 2024 derivative,2024,four survey cities,datasets/processed/business_features.csv,cfb9047f200757c07e138aa9510c6e66df1bc20ebcf7a71ae57ee0321220c764,1460,8,941,7,4.0
+business_financial_analysis_simulated.csv,Simulation,unknown or synthetic,see data_quality_report.md,datasets/processed/business_financial_analysis_simulated.csv,de68b4bdfdcbc71f3c3e0f853a64fc9f377490597153b0345955e397bbc86e20,12,31,0,0,
+business_market_analysis_simulated.csv,Simulation,unknown or synthetic,see data_quality_report.md,datasets/processed/business_market_analysis_simulated.csv,ccc11d47fde5aab3b8c0f434b5bc64271fee3dd750fd39c5871953c2a2f173de,12,35,0,0,1.0
+cluster_profiles.csv,POI derivative,unknown or synthetic,see data_quality_report.md,datasets/processed/cluster_profiles.csv,c4c489b1397edbec38aa3383ace41849436e813e70dfa6b5b2e162f7227ef165,2,13,0,0,
+companies_clean.csv,Company registry,unknown or synthetic,see data_quality_report.md,datasets/processed/companies_clean.csv,ec53e62ea219ef108708826cb50e601b3644bebeaf2cb91d68bb9d7371e227a1,30776,17,0,12,25.0
+competition_multi_radius.csv,POI derivative,unknown or synthetic,see data_quality_report.md,datasets/processed/competition_multi_radius.csv,2e62dbf168b96a4477d4af77e6031e73c3dff8f8313a09327f8b9c4fde81f7f2,48,9,0,2,
+competition_scores.csv,POI derivative,unknown or synthetic,see data_quality_report.md,datasets/processed/competition_scores.csv,87355c6cab5cb96e1ca14dad9a7088aa4a3542d4e0b8c09f8c8023ba5c63b017,12,11,0,0,
+economic_census_clean.csv,Census 2022,2022,province aggregates,datasets/processed/economic_census_clean.csv,1d82a97b9d02c6e2d1da078352eedfb5de00fcf7536afb22a99409d044bd57df,25,16,0,0,25.0
+financial_dataset_simulated.csv,Simulation,unknown or synthetic,see data_quality_report.md,datasets/processed/financial_dataset_simulated.csv,218ddca1c207a8b1065c27d8c7bed64ef41007a81617ea38bbdbf5b9bfbbe25f,12,26,0,0,
+nearby_competitors.csv,POI derivative,unknown or synthetic,see data_quality_report.md,datasets/processed/nearby_competitors.csv,8e3964c514f0c8b1076ff77e5f464629c626fa3028d5c5187b1f8d2167efa7c0,111,14,0,520,0.0
+poi_clean.csv,OSM POI,unknown or synthetic,see data_quality_report.md,datasets/processed/poi_clean.csv,624cb75770115501608bec84861c53e8cfeb270c97d5453de35973d0b5014e73,18067,12,0,85630,1.0
+province_summary.csv,Company registry,unknown or synthetic,see data_quality_report.md,datasets/processed/province_summary.csv,5f38545b0d48369b001c97a66be1d9cb93227bbdf7a71623f104c0c2b351b5b6,25,2,0,0,25.0
+radius_analysis.csv,POI derivative,unknown or synthetic,see data_quality_report.md,datasets/processed/radius_analysis.csv,c4540991bfbd68016a3f812706df64e16bec1948f9c312abe3cd9d4b796b46e3,4,9,0,0,
+recommendations_simulated.csv,Simulation,unknown or synthetic,see data_quality_report.md,datasets/processed/recommendations_simulated.csv,b58832005e9092fb750cb6737e9abd0ae9e284e2187a1ea4913a9c621b067d7e,3,42,0,0,1.0
+Cambodia-2024-ISBS-full-data.dta,ISES 2024,2024,four survey cities,datasets/raw/Cambodia-2024-ISBS-full-data.dta,8283e83cad7c111b66f98ec908cf6b380568923393e6c191ffcf1ace54c9bec8,1759,192,0,75801,4.0
+Cambodia_POI.csv,OSM POI,unknown or synthetic,see data_quality_report.md,datasets/raw/Cambodia_POI.csv,624cb75770115501608bec84861c53e8cfeb270c97d5453de35973d0b5014e73,18067,12,0,85630,1.0
+companies.sqlite.companies,Company registry,unknown or synthetic,see data_quality_report.md,datasets/raw/companies.sqlite,a9e5a1030dd629c99895f16f14fdad7de7720640f97ac9f1a02b9787360bf8d1,30874,17,0,12,25.0
+companies.sqlite.activities,Company registry,unknown or synthetic,see data_quality_report.md,datasets/raw/companies.sqlite,a9e5a1030dd629c99895f16f14fdad7de7720640f97ac9f1a02b9787360bf8d1,120009,5,0,0,
+companies.sqlite.detail_errors,Company registry,unknown or synthetic,see data_quality_report.md,datasets/raw/companies.sqlite,a9e5a1030dd629c99895f16f14fdad7de7720640f97ac9f1a02b9787360bf8d1,0,4,0,0,
+companies.sqlite.planned_searches,Company registry,unknown or synthetic,see data_quality_report.md,datasets/raw/companies.sqlite,a9e5a1030dd629c99895f16f14fdad7de7720640f97ac9f1a02b9787360bf8d1,1,1,0,0,
+companies.sqlite.search_runs,Company registry,unknown or synthetic,see data_quality_report.md,datasets/raw/companies.sqlite,a9e5a1030dd629c99895f16f14fdad7de7720640f97ac9f1a02b9787360bf8d1,1,4,0,0,
+economic-census-2022-attribute.csv,Census 2022,2022,province aggregates,datasets/raw/economic-census-2022-attribute.csv,b4309b415907d230254d8332327158153a3c09c614c9f9b6db39bf4e61dc3758,339,4,0,0,
+economic_census_2022.sqlite.economic,Census 2022,2022,province aggregates,datasets/raw/economic_census_2022.sqlite,8c2c84573d322bb4914397d279c42a14c89c792878686f5dce0ce26861c72014,25,342,0,2,25.0

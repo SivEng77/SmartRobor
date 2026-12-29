@@ -1,0 +1,50 @@
+{
+  "version": "7.7.1",
+  "questionnaire_version": "V7.7.1-Q2",
+  "command": "V5_LIVE=1 V7_LIVE_OLLAMA=1 pytest -q",
+  "passed": 562,
+  "failed": 0,
+  "skipped": 0,
+  "warnings": 0,
+  "duration_seconds": 266.27,
+  "v77_and_v771_tests": 36,
+  "datasets_sha256_verified": "85/85",
+  "models_sha256_verified": "44/44",
+  "notebooks_preserved": 169,
+  "openapi_total_paths": 247,
+  "openapi_historical_paths": 221,
+  "openapi_v770_paths": 23,
+  "openapi_v771_additive_paths": 3,
+  "default_db_active_mode": "TEST",
+  "real_participants_in_default_db": 0,
+  "real_submissions_in_default_db": 0,
+  "mode_counts_default_db": {
+    "TEST": {
+      "total_participants": 0,
+      "active_in_progress": 0,
+      "submitted": 0,
+      "declined": 0,
+      "withdrawn": 0,
+      "consents_accepted": 0,
+      "consents_declined": 0
+    },
+    "PILOT": {
+      "total_participants": 0,
+      "active_in_progress": 0,
+      "submitted": 0,
+      "declined": 0,
+      "withdrawn": 0,
+      "consents_accepted": 0,
+      "consents_declined": 0
+    },
+    "REAL": {
+      "total_participants": 0,
+      "active_in_progress": 0,
+      "submitted": 0,
+      "declined": 0,
+      "withdrawn": 0,
+      "consents_accepted": 0,
+      "consents_declined": 0
+    }
+  }
+}

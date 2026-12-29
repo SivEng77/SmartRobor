@@ -1,0 +1,62 @@
+[
+  {
+    "notebook": "96_recommendation_bug_analysis.ipynb",
+    "executed": true,
+    "seconds": 17.04,
+    "kernel": "smartrobor-ai-research"
+  },
+  {
+    "notebook": "97_multifactor_scoring.ipynb",
+    "executed": true,
+    "seconds": 8.09,
+    "kernel": "smartrobor-ai-research"
+  },
+  {
+    "notebook": "98_business_activity_classification.ipynb",
+    "executed": true,
+    "seconds": 5.81,
+    "kernel": "smartrobor-ai-research"
+  },
+  {
+    "notebook": "99_financial_validation.ipynb",
+    "executed": true,
+    "seconds": 8.45,
+    "kernel": "smartrobor-ai-research"
+  },
+  {
+    "notebook": "100_financial_data_expansion.ipynb",
+    "executed": true,
+    "seconds": 7.91,
+    "kernel": "smartrobor-ai-research"
+  },
+  {
+    "notebook": "101_machine_learning_usage_audit.ipynb",
+    "executed": true,
+    "seconds": 6.03,
+    "kernel": "smartrobor-ai-research"
+  },
+  {
+    "notebook": "102_khmer_conversation_evaluation.ipynb",
+    "executed": true,
+    "seconds": 15.08,
+    "kernel": "smartrobor-ai-research"
+  },
+  {
+    "notebook": "103_rag_quality_analysis.ipynb",
+    "executed": true,
+    "seconds": 7.83,
+    "kernel": "smartrobor-ai-research"
+  },
+  {
+    "notebook": "104_v6_6_engine_comparison.ipynb",
+    "executed": true,
+    "seconds": 5.92,
+    "kernel": "smartrobor-ai-research"
+  },
+  {
+    "notebook": "105_v6_6_final_research_results.ipynb",
+    "executed": true,
+    "seconds": 5.77,
+    "kernel": "smartrobor-ai-research"
+  }
+]

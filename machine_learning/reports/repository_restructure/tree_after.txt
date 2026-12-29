@@ -1,0 +1,439 @@
+Repository Tree Snapshot (AFTER) — D:\AI-Research
+[DIR]  .baseline-v4-temp/ (ACCESS_DENIED_LEGACY_ACL)
+[DIR]  .pytest_cache/ (4 items)
+[DIR]  .ruff_cache/ (3 items)
+[DIR]  .test-v4-1/ (ACCESS_DENIED_LEGACY_ACL)
+[DIR]  .test-v4-2/ (ACCESS_DENIED_LEGACY_ACL)
+[DIR]  .v6-final-a/ (ACCESS_DENIED_LEGACY_ACL)
+[DIR]  .v6-final-b/ (ACCESS_DENIED_LEGACY_ACL)
+[DIR]  .v6-final-c/ (ACCESS_DENIED_LEGACY_ACL)
+[DIR]  .v6-test-a/ (ACCESS_DENIED_LEGACY_ACL)
+[DIR]  .v6-test-c/ (ACCESS_DENIED_LEGACY_ACL)
+[DIR]  .venv/ (6 items)
+[DIR]  .vscode/ (1 items)
+       [FILE] settings.json
+[DIR]  .workbook/ (53 items)
+       [DIR]  full65a
+       [DIR]  full65b
+       [DIR]  full65c
+       [DIR]  kernel-check
+       [DIR]  pytest-442c8065-93e3-4562-ba8e-0d008c968b32
+       [DIR]  pytest-561d0282-6c56-49e8-864f-90abaef65d33
+       [DIR]  pytest-62c2023b-c2d9-4dc9-aa9f-0cfeadf00dd9
+       [DIR]  pytest-726ce9f5-5b48-4454-95f7-f7ab734a4218
+       [DIR]  pytest-a204f11d-5e3a-4f48-be4c-3b56ce09d9ab
+       [DIR]  pytest-a7745987-15fc-4d1b-bd23-8772405da69d
+       [DIR]  pytest-ef0baee6-bb53-49d8-a7be-c936d7ad1c63
+       [DIR]  pytest-fe8491b0-c08b-4a25-8a61-d19092649697
+       [DIR]  pytest-v4-final
+       [DIR]  test65a
+       [DIR]  v4-ipython
+       [DIR]  v5
+       [DIR]  v5-ipython
+       [DIR]  v51
+       [DIR]  v5base
+       [DIR]  v6-ipython
+       [DIR]  v6-mpl
+       [DIR]  v6-runtime
+       [DIR]  v65
+       [DIR]  v7
+       [DIR]  v7_3
+       [FILE] 65audit.log
+       [FILE] 65bench.log
+       [FILE] 65browser.log
+       [FILE] 65browser2.log
+       [FILE] 65http.log
+       [FILE] 65live.log
+       [FILE] 65ml.log
+       [FILE] 65nb.log
+       [FILE] 65ollama.log
+       [FILE] 65rag.log
+       [FILE] 65rank.log
+       [FILE] 65server.log
+       [FILE] 65suite.log
+       [FILE] 65suitec.log
+       [FILE] 65test.log
+       [FILE] build.mjs
+       [FILE] business_financial_survey.xlsx.inspect.ndjson
+       [FILE] check.png
+       [FILE] site.png
+       [FILE] smartrobor-v6.sqlite
+       [FILE] ui-check.png
+       [FILE] v4-kernel.log
+       [FILE] v6-server.log
+       [FILE] v6_more.py
+       [FILE] v6docs.py
+       [FILE] v6part.py
+       [FILE] v6refine.py
+       [FILE] v6upgrade.py
+[DIR]  api/ (17 items)
+       [DIR]  __pycache__
+       [FILE] __init__.py
+       [FILE] dashboard.py
+       [FILE] locations.py
+       [FILE] main.py
+       [FILE] schemas.py
+       [FILE] v2.py
+       [FILE] v3.py
+       [FILE] v4.py
+       [FILE] v5.py
+       [FILE] v6.py
+       [FILE] v65.py
+       [FILE] v66.py
+       [FILE] v7.py
+       [FILE] v71.py
+       [FILE] v72.py
+       [FILE] v73.py
+[DIR]  archive/ (3 items)
+       [DIR]  legacy_scratch_2026-12-26
+       [FILE] ARCHIVE_MANIFEST.csv
+       [FILE] README.md
+[DIR]  artifacts/ (1 items)
+       [FILE] README.md
+[DIR]  backups/ (18 items)
+       [DIR]  20261222-164225-382100
+       [DIR]  20261222-164655-240458
+       [DIR]  initial_v2
+       [DIR]  original
+       [DIR]  pre-dashboard
+       [DIR]  pre-location
+       [DIR]  pre-restructure-20261226
+       [DIR]  pre-v4-20261223
+       [DIR]  pre-v5-20261224
+       [DIR]  pre-v6
+       [DIR]  pre-v6_5
+       [DIR]  pre-v6_6
+       [DIR]  pre-v7
+       [DIR]  pre-v7_1
+       [DIR]  pre-v7_2
+       [DIR]  pre-v7_3
+       [DIR]  pre-v7_3_maintainability
+       [FILE] pre-kernel-20261223.zip
+[DIR]  config/ (9 items)
+       [FILE] scoring_weights.yaml
+       [FILE] settings.yaml
+       [FILE] v3.yaml
+       [FILE] v4.json
+       [FILE] v6.json
+       [FILE] v65.json
+       [FILE] v66.json
+       [FILE] v71.json
+       [FILE] v73.json
+[DIR]  datasets/ (14 items)
+       [DIR]  interim
+       [DIR]  metadata
+       [DIR]  processed
+       [DIR]  raw
+       [DIR]  reference
+       [DIR]  synthetic
+       [DIR]  templates
+       [DIR]  testing
+       [DIR]  training
+       [DIR]  v2
+       [DIR]  v3
+       [DIR]  v4
+       [DIR]  v5
+       [DIR]  validation
+[DIR]  docs/ (62 items)
+       [DIR]  api
+       [DIR]  architecture
+       [DIR]  datasets
+       [DIR]  financial
+       [DIR]  getting_started
+       [DIR]  llm_rag
+       [DIR]  machine_learning
+       [DIR]  recommendation
+       [DIR]  testing
+       [DIR]  thesis
+       [DIR]  v5
+       [DIR]  v6
+       [DIR]  v6_5
+       [DIR]  v6_6
+       [DIR]  v7
+       [DIR]  v7_1
+       [FILE] advanced_ml_methodology.md
+       [FILE] algorithm_comparison.md
+       [FILE] api_contract.md
+       [FILE] business_category_mapping.md
+       [FILE] business_directory.md
+       [FILE] business_entity_resolution.md
+       [FILE] business_survey_english.md
+       [FILE] business_survey_khmer.md
+       [FILE] competitor_analysis_v4.md
+       [FILE] data_collection_methodology.md
+       [FILE] data_dictionary.md
+       [FILE] data_limitations.md
+       [FILE] data_preprocessing.md
+       [FILE] dataset_description.md
+       [FILE] example_response.json
+       [FILE] feature_engineering.md
+       [FILE] financial_formulas.md
+       [FILE] flutter_integration.md
+       [FILE] future_work.md
+       [FILE] installation_guide.md
+       [FILE] laravel_integration.md
+       [FILE] limitations.md
+       [FILE] location_test_results.md
+       [FILE] mathematical_formulas.md
+       [FILE] model_evaluation.md
+       [FILE] openapi.json
+       [FILE] openapi_v4.json
+       [FILE] postgis_v4.sql
+       [FILE] postgresql_business_schema.md
+       [FILE] postgresql_schema.md
+       [FILE] recommendation_engine_v4.md
+       [FILE] recommendation_methodology.md
+       [FILE] research_methodology.md
+       [FILE] research_objectives.md
+       [FILE] screening.dart
+       [FILE] SmartRobor.php
+       [FILE] SmartRobor.postman_collection.json
+       [FILE] system_architecture.md
+       [FILE] testing_dashboard.md
+       [FILE] thesis_results.md
+       [FILE] uat.md
+       [FILE] user_manual.md
+       [FILE] v4_api_contract.md
+       [FILE] v4_architecture.md
+       ... (2 more items)
+[DIR]  models/ (13 items)
+       [DIR]  active
+       [DIR]  experimental
+       [DIR]  legacy
+       [DIR]  metadata
+       [DIR]  v2
+       [DIR]  v4
+       [DIR]  v5
+       [FILE] business_clustering_model.pkl
+       [FILE] decision_tree_model.pkl
+       [FILE] improved_profitability_model.pkl
+       [FILE] profitability_model.pkl
+       [FILE] random_forest_model.pkl
+       [FILE] xgboost_model.pkl
+[DIR]  notebooks/ (13 items)
+       [DIR]  01_data_collection
+       [DIR]  02_data_preparation
+       [DIR]  03_exploratory_analysis
+       [DIR]  04_feature_engineering
+       [DIR]  05_model_training
+       [DIR]  06_model_evaluation
+       [DIR]  07_geospatial_analysis
+       [DIR]  08_financial_analysis
+       [DIR]  09_recommendation_system
+       [DIR]  10_llm_and_rag
+       [DIR]  11_system_evaluation
+       [DIR]  12_thesis_results
+       [FILE] README.md
+[DIR]  outputs/ (4 items)
+       [DIR]  smartrobor-v5
+       [DIR]  smartrobor-v7
+       [DIR]  smartrobor-v7_1
+       [DIR]  v6_5
+[DIR]  reports/ (45 items)
+       [DIR]  repository_restructure
+       [DIR]  v2
+       [DIR]  v3
+       [DIR]  v4
+       [DIR]  v5
+       [DIR]  v5_1
+       [DIR]  v6
+       [DIR]  v6_5
+       [DIR]  v6_6
+       [DIR]  v7
+       [DIR]  v7_1
+       [DIR]  v7_2
+       [DIR]  v7_3
+       [FILE] business_clusters.png
+       [FILE] business_distribution.png
+       [FILE] business_map.html
+       [FILE] cluster_heatmap.png
+       [FILE] clustering_evaluation.csv
+       [FILE] clustering_evaluation.png
+       [FILE] competition_analysis.png
+       [FILE] competition_comparison.csv
+       [FILE] competition_heatmap.png
+       [FILE] data_quality_report.md
+       [FILE] data_quality_summary.csv
+       [FILE] dataset_inventory.csv
+       [FILE] decision_tree.png
+       [FILE] economic_activity.png
+       [FILE] economic_distribution.png
+       [FILE] four_models_comparison.csv
+       [FILE] four_models_comparison.png
+       [FILE] input_validation.csv
+       [FILE] investment_analysis.png
+       [FILE] location_validation.csv
+       [FILE] missing_values.csv
+       [FILE] model_comparison.csv
+       [FILE] model_comparison.png
+       [FILE] performance_test.csv
+       [FILE] poi_categories.png
+       [FILE] recommendation_validation.csv
+       [FILE] recommendations.json
+       [FILE] recommendations.png
+       [FILE] survey_codes.csv
+       [FILE] three_models_comparison.csv
+       [FILE] three_models_comparison.png
+       [FILE] validation_results.png
+[DIR]  scripts/ (62 items)
+       [DIR]  __pycache__
+       [FILE] archive.py
+       [FILE] audit.py
+       [FILE] baseline.py
+       [FILE] build_v73_notebooks.py
+       [FILE] charts.py
+       [FILE] cluster.py
+       [FILE] evaluate.py
+       [FILE] examples.py
+       [FILE] import_survey.py
+       [FILE] notebooks.py
+       [FILE] smoke.py
+       [FILE] train.py
+       [FILE] v3_compare.py
+       [FILE] v3_context.py
+       [FILE] v3_inventory.py
+       [FILE] v3_osm.py
+       [FILE] v3_panel.py
+       [FILE] v3_research.py
+       [FILE] v3_sources.py
+       [FILE] v4.sql
+       [FILE] v4_build.py
+       [FILE] v4_compare.py
+       [FILE] v4_ml.py
+       [FILE] v4_osm.py
+       [FILE] v4_research.py
+       [FILE] v4_similarity.py
+       [FILE] v4_sources.py
+       [FILE] v51_eval.py
+       [FILE] v51_retrieval.py
+       [FILE] v5_eval.py
+       [FILE] v5_exports.py
+       [FILE] v5_ml.py
+       [FILE] v5_notebooks.py
+       [FILE] v5_questions.py
+       [FILE] v5_summary.py
+       [FILE] v65_audit.py
+       [FILE] v65_browser.py
+       [FILE] v65_extract.py
+       [FILE] v65_http.py
+       [FILE] v65_ml.py
+       [FILE] v65_notebooks.py
+       [FILE] v65_quality.py
+       [FILE] v65_rank.py
+       [FILE] v66_browser.py
+       [FILE] v66_eval.py
+       [FILE] v66_notebooks.py
+       [FILE] v6_browser.py
+       [FILE] v6_delivery.py
+       [FILE] v6_eval.py
+       [FILE] v6_research.py
+       [FILE] v71_browser.py
+       [FILE] v71_notebooks.py
+       [FILE] v71_verify_all.py
+       [FILE] v72_browser.py
+       [FILE] v72_notebooks.py
+       [FILE] v72_verify_all.py
+       [FILE] v73_benchmarks.py
+       [FILE] v73_browser.py
+       [FILE] v7_browser.py
+       ... (2 more items)
+[DIR]  src/ (32 items)
+       [DIR]  __pycache__
+       [DIR]  assistant
+       [DIR]  business_directory
+       [DIR]  business_planning
+       [DIR]  core
+       [DIR]  data
+       [DIR]  financial
+       [DIR]  geographic
+       [DIR]  llm
+       [DIR]  ml
+       [DIR]  rag
+       [DIR]  recommendation
+       [DIR]  v5
+       [DIR]  v6
+       [DIR]  v6_5
+       [DIR]  v6_6
+       [DIR]  v7
+       [DIR]  v7_1
+       [DIR]  v7_2
+       [DIR]  v7_3
+       [FILE] __init__.py
+       [FILE] directory.py
+       [FILE] evaluation.py
+       [FILE] explanation_engine.py
+       [FILE] financial_engine.py
+       [FILE] geographic_engine.py
+       [FILE] opportunity.py
+       [FILE] recommendation_engine.py
+       [FILE] recommendation_engine_v2.py
+       [FILE] recommendation_engine_v3.py
+       [FILE] recommendation_engine_v4.py
+       [FILE] risk_engine.py
+[DIR]  tests/ (26 items)
+       [DIR]  __pycache__
+       [FILE] browser_dashboard.py
+       [FILE] browser_locations.py
+       [FILE] browser_review_v4.py
+       [FILE] browser_v4.py
+       [FILE] browser_v5.py
+       [FILE] browser_v51.py
+       [FILE] conftest.py
+       [FILE] test_collection.py
+       [FILE] test_dashboard.py
+       [FILE] test_evidence.py
+       [FILE] test_locations.py
+       [FILE] test_service.py
+       [FILE] test_v3.py
+       [FILE] test_v4.py
+       [FILE] test_v5.py
+       [FILE] test_v51.py
+       [FILE] test_v5_live.py
+       [FILE] test_v6.py
+       [FILE] test_v65.py
+       [FILE] test_v66.py
+       [FILE] test_v7.py
+       [FILE] test_v71.py
+       [FILE] test_v72.py
+       [FILE] test_v72_sessions.py
+       [FILE] test_v73.py
+[DIR]  web/ (9 items)
+       [DIR]  assets
+       [DIR]  css
+       [DIR]  js
+       [FILE] index.html
+       [FILE] index65.html
+       [FILE] index66.html
+       [FILE] index7.html
+       [FILE] index71.html
+       [FILE] index73.html
+[FILE] .dockerignore
+[FILE] .env.example
+[FILE] .gitignore
+[FILE] ACTIVE_FILES.md
+[FILE] AGENT_HANDOVER.md
+[FILE] AI_RESEARCH_EVALUATION.md
+[FILE] AI_WORKFLOW.md
+[FILE] ARCHITECTURE.md
+[FILE] CHANGELOG.md
+[FILE] compose.yaml
+[FILE] DATASET_GUIDE.md
+[FILE] DATASET_REGISTRY.md
+[FILE] Dockerfile
+[FILE] HOW_MY_AI_WORKS.md
+[FILE] MODEL_GUIDE.md
+[FILE] MODEL_REGISTRY.md
+[FILE] PROJECT_PROGRESS.md
+[FILE] PROJECT_STATUS.md
+[FILE] PROJECT_STRUCTURE.md
+[FILE] pytest.ini
+[FILE] README.md
+[FILE] requirements-service.txt
+[FILE] requirements-v5.txt
+[FILE] requirements.txt
+[FILE] run.ps1
+[FILE] RUN_AND_TEST.md
+[FILE] SmartRobor-Development.code-workspace
+[FILE] SmartRobor-Research.code-workspace
+[FILE] START_HERE.md
+[FILE] THESIS_DEFENSE_GUIDE.md

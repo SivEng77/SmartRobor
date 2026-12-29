@@ -1,0 +1,275 @@
+{
+  "version": "7.5.1",
+  "holdout_profiles_sha256": "bc0e2e0f76b841cb42bbe9d8bce07c968c180ff96bf923cc892bc562eae057aa",
+  "catalog_summary": {
+    "taxonomy_categories_preserved": 115,
+    "documented_opportunity_profiles": 52,
+    "simulated_v6_templates": 12,
+    "documented_illustrative_profiles": 40,
+    "verified_field_cost_templates": 0,
+    "counts_by_investment_tier": {
+      "3000_to_5000": 3,
+      "5000_to_10000": 4,
+      "above_10000": 4,
+      "1000_to_3000": 9,
+      "500_to_1000": 6,
+      "300_to_500": 4,
+      "100_to_300": 15,
+      "below_100": 7
+    },
+    "transparency_note": "SmartRobor preserves the exact 115-category taxonomy without inflating category count. 52 documented Cambodian business opportunity profiles (12 V6 simulated templates + 40 documented illustrative profiles across all 8 investment tiers) are supported; zero templates claim field-verified market prices."
+  },
+  "regression_250_metrics": {
+    "total_profiles": 250,
+    "total_recommendations_returned": 1042,
+    "average_recommendations_per_profile": 4.17,
+    "1_overall_recommendation_coverage": {
+      "numerator": 220,
+      "denominator": 250,
+      "excluded_not_applicable": 0,
+      "pct": 88.0
+    },
+    "2_complete_profile_coverage": {
+      "numerator": 220,
+      "denominator": 220,
+      "excluded_not_applicable": 30,
+      "pct": 100.0
+    },
+    "3_feasible_profile_coverage": {
+      "numerator": 220,
+      "denominator": 220,
+      "excluded_not_applicable": 30,
+      "pct": 100.0
+    },
+    "4_top5_completion_rate": {
+      "numerator": 198,
+      "denominator": 250,
+      "excluded_not_applicable": 0,
+      "pct": 79.2
+    },
+    "5_correct_rejection_rate": {
+      "numerator": 10,
+      "denominator": 10,
+      "excluded_not_applicable": 240,
+      "pct": 100.0
+    },
+    "6_clarification_quality": {
+      "numerator": 20,
+      "denominator": 20,
+      "excluded_not_applicable": 230,
+      "pct": 100.0
+    },
+    "7_budget_violation_rate": {
+      "violations": 0,
+      "eligible_recommendations_evaluated": 1042,
+      "pct": 0.0
+    },
+    "8_claim_level_evidence_support_rate": {
+      "supported_claims": 6252,
+      "verifiable_claims": 6252,
+      "pct": 100.0
+    },
+    "non_empty_financial_consistency": {
+      "numerator": 220,
+      "denominator": 220,
+      "excluded_not_applicable": 30,
+      "pct": 100.0
+    },
+    "non_empty_duplicate_free": {
+      "numerator": 220,
+      "denominator": 220,
+      "excluded_not_applicable": 30,
+      "pct": 100.0
+    },
+    "non_empty_explanation_consistency": {
+      "numerator": 220,
+      "denominator": 220,
+      "excluded_not_applicable": 30,
+      "pct": 100.0
+    },
+    "empty_result_transparent_handling": {
+      "numerator": 30,
+      "denominator": 30,
+      "excluded_not_applicable": 220,
+      "pct": 100.0
+    },
+    "hard_constraint_compliance": {
+      "numerator": 250,
+      "denominator": 250,
+      "excluded_not_applicable": 0,
+      "pct": 100.0
+    },
+    "latency_mean_ms": 92.83,
+    "latency_p50_ms": 28.64,
+    "latency_p95_ms": 176.46
+  },
+  "regression_zero_by_budget": {
+    "100": 0,
+    "300": 5,
+    "500": 5,
+    "1000": 0,
+    "2000": 5,
+    "3000": 0,
+    "5000": 5,
+    "10000": 5,
+    "20000": 0,
+    "50000": 5
+  },
+  "holdout_260_metrics": {
+    "total_profiles": 260,
+    "total_recommendations_returned": 965,
+    "average_recommendations_per_profile": 3.71,
+    "1_overall_recommendation_coverage": {
+      "numerator": 202,
+      "denominator": 260,
+      "excluded_not_applicable": 0,
+      "pct": 77.69
+    },
+    "2_complete_profile_coverage": {
+      "numerator": 202,
+      "denominator": 233,
+      "excluded_not_applicable": 27,
+      "pct": 86.7
+    },
+    "3_feasible_profile_coverage": {
+      "numerator": 202,
+      "denominator": 202,
+      "excluded_not_applicable": 58,
+      "pct": 100.0
+    },
+    "4_top5_completion_rate": {
+      "numerator": 183,
+      "denominator": 260,
+      "excluded_not_applicable": 0,
+      "pct": 70.38
+    },
+    "5_correct_rejection_rate": {
+      "numerator": 40,
+      "denominator": 40,
+      "excluded_not_applicable": 220,
+      "pct": 100.0
+    },
+    "6_clarification_quality": {
+      "numerator": 18,
+      "denominator": 18,
+      "excluded_not_applicable": 242,
+      "pct": 100.0
+    },
+    "7_budget_violation_rate": {
+      "violations": 0,
+      "eligible_recommendations_evaluated": 965,
+      "pct": 0.0
+    },
+    "8_claim_level_evidence_support_rate": {
+      "supported_claims": 5790,
+      "verifiable_claims": 5790,
+      "pct": 100.0
+    },
+    "non_empty_financial_consistency": {
+      "numerator": 202,
+      "denominator": 202,
+      "excluded_not_applicable": 58,
+      "pct": 100.0
+    },
+    "non_empty_duplicate_free": {
+      "numerator": 202,
+      "denominator": 202,
+      "excluded_not_applicable": 58,
+      "pct": 100.0
+    },
+    "non_empty_explanation_consistency": {
+      "numerator": 202,
+      "denominator": 202,
+      "excluded_not_applicable": 58,
+      "pct": 100.0
+    },
+    "empty_result_transparent_handling": {
+      "numerator": 58,
+      "denominator": 58,
+      "excluded_not_applicable": 202,
+      "pct": 100.0
+    },
+    "hard_constraint_compliance": {
+      "numerator": 260,
+      "denominator": 260,
+      "excluded_not_applicable": 0,
+      "pct": 100.0
+    },
+    "latency_mean_ms": 26.03,
+    "latency_p50_ms": 25.58,
+    "latency_p95_ms": 29.54
+  },
+  "stability_250": {
+    "total_profiles_tested": 250,
+    "runs_per_profile": 3,
+    "non_empty_profiles_tested": 220,
+    "non_empty_deterministic_stability_pct": 100.0,
+    "empty_profiles_tested": 30,
+    "empty_consistency_pct": 100.0,
+    "all_10_budgets_covered": true,
+    "all_25_provinces_covered": true,
+    "llm_stochastic_note": "Deterministic engine stability (100%) is reported strictly separately from stochastic LLM phrasing."
+  },
+  "personalization": {
+    "distinct_top1_across_ABCD_at_1000": 4,
+    "video_editing_equipment_deduction_flip_verified": true,
+    "irrelevant_language_ranking_invariance_verified": true
+  },
+  "diversity": [
+    {
+      "ranking_mode": "Original (Suitability Only)",
+      "non_empty_profiles": 220,
+      "unique_businesses_recommended": 45,
+      "catalog_coverage_pct": 86.54,
+      "unique_top1_businesses": 32,
+      "top3_business_concentration_top1_pct": 35.91,
+      "legacy_3_items_top1_share_pct": 14.55,
+      "mean_distinct_categories_top5": 2.073,
+      "mean_distinct_models_top5": 2.45,
+      "mean_intra_list_diversity": 0.5084,
+      "top5_most_frequent_top1": "online_clothing_shop:28; printing_brokerage_service:26; commission_based_selling:25; home_gardening_supplies:19; computer_maintenance_cleaning:16"
+    },
+    {
+      "ranking_mode": "V7.5.1 MMR Diversity (lambda=0.85)",
+      "non_empty_profiles": 220,
+      "unique_businesses_recommended": 45,
+      "catalog_coverage_pct": 86.54,
+      "unique_top1_businesses": 32,
+      "top3_business_concentration_top1_pct": 35.91,
+      "legacy_3_items_top1_share_pct": 14.55,
+      "mean_distinct_categories_top5": 3.582,
+      "mean_distinct_models_top5": 3.709,
+      "mean_intra_list_diversity": 0.8473,
+      "top5_most_frequent_top1": "online_clothing_shop:28; printing_brokerage_service:26; commission_based_selling:25; home_gardening_supplies:19; computer_maintenance_cleaning:16"
+    }
+  ],
+  "performance": {
+    "recommendation_engine": {
+      "p50_ms": 296.97,
+      "p95_ms": 358.39,
+      "mean_ms": 302.53
+    },
+    "financial_scenarios": {
+      "p50_ms": 109.74,
+      "p95_ms": 119.91,
+      "mean_ms": 110.63
+    },
+    "geographic_analysis": {
+      "p50_ms": 0.2,
+      "p95_ms": 21.72,
+      "mean_ms": 1.64
+    },
+    "moc_bilingual_search": {
+      "p50_ms": 262.99,
+      "p95_ms": 267.13,
+      "mean_ms": 263.36
+    },
+    "peak_traced_python_memory_mb": 1.26
+  },
+  "figures": [
+    "fig01_coverage_before_after_by_budget",
+    "fig02_zero_result_root_causes",
+    "fig03_diversity_mmr_comparison",
+    "fig04_latency_optimization"
+  ]
+}

@@ -1,0 +1,48 @@
+{
+  "version": "7.0.0",
+  "pytest": {
+    "total": 390,
+    "passed": 390,
+    "failures": 0,
+    "errors": 0,
+    "skipped": 0,
+    "warnings": 0,
+    "time_seconds": 114.934,
+    "v5_live_enabled": true,
+    "v7_live_ollama_enabled": true
+  },
+  "browser": {
+    "base_url": "http://127.0.0.1:8169/ui",
+    "total_checks": 21,
+    "passed_checks": 21,
+    "failed_checks": 0,
+    "page_errors": [],
+    "console_errors": []
+  },
+  "notebooks_106_120": {
+    "total": 15,
+    "executed_ok": 15,
+    "total_project_notebooks": 120,
+    "kernel": "smartrobor-ai-research"
+  },
+  "synthetic_100_plans": {
+    "count": 100,
+    "mean_completeness_pct": 100.0,
+    "cash_flow_reconciled_pct": 100.0,
+    "max_reconciliation_diff": 0.0,
+    "unsupported_claims_total": 0,
+    "median_generation_ms": 484.2,
+    "p95_generation_ms": 1451.5
+  },
+  "live_ollama_qwen3_4b": {
+    "total_sections_probed": 10,
+    "llm_validated_sections": 10,
+    "deterministic_fallbacks": 0,
+    "mean_en_ms": 11433.6,
+    "mean_km_ms": 5617.0
+  },
+  "api_v7": {
+    "paths": 31,
+    "operations": 37
+  }
+}

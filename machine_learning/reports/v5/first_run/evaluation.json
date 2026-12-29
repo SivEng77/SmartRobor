@@ -1,0 +1,230 @@
+{
+  "origin": "generated",
+  "questions": 114,
+  "human_evaluation": null,
+  "groundedness": null,
+  "unsupported_claim_rate": null,
+  "khmer_quality": null,
+  "relevance_metrics": null,
+  "A": {
+    "attempted": 114,
+    "executed": 10,
+    "errors": 0,
+    "median_ms": 44.75,
+    "p95_ms": 193.88,
+    "peak_sampled_rss_mb": 850.3,
+    "model_calls": 0
+  },
+  "B": {
+    "attempted": 114,
+    "executed": 112,
+    "errors": 2,
+    "median_ms": 738.35,
+    "p95_ms": 1397.81,
+    "peak_sampled_rss_mb": 855.2,
+    "model_calls": 112,
+    "intent_accuracy": 0.2946
+  },
+  "C": {
+    "attempted": 114,
+    "executed": 101,
+    "errors": 13,
+    "median_ms": 870.94,
+    "p95_ms": 1899.37,
+    "peak_sampled_rss_mb": 815.1,
+    "model_calls": 101,
+    "intent_accuracy": 0.297
+  },
+  "D": {
+    "attempted": 114,
+    "executed": 114,
+    "errors": 0,
+    "median_ms": 1409.02,
+    "p95_ms": 1971.52,
+    "peak_sampled_rss_mb": 855.3,
+    "model_calls": 88,
+    "intent_accuracy": 1.0,
+    "tool_correct": {
+      "matched": 88,
+      "tested": 88
+    },
+    "citation_exists": {
+      "matched": 88,
+      "tested": 88
+    },
+    "financial_equal": {
+      "matched": 6,
+      "tested": 6
+    }
+  },
+  "retrieval_probes": [
+    {
+      "question": "Q101",
+      "language": "en",
+      "mode": "keyword",
+      "expected_guide": "break-even",
+      "position": 1
+    },
+    {
+      "question": "Q101",
+      "language": "en",
+      "mode": "vector",
+      "expected_guide": "break-even",
+      "position": 1
+    },
+    {
+      "question": "Q101",
+      "language": "en",
+      "mode": "hybrid",
+      "expected_guide": "break-even",
+      "position": 1
+    },
+    {
+      "question": "Q102",
+      "language": "km",
+      "mode": "keyword",
+      "expected_guide": "break-even",
+      "position": 1
+    },
+    {
+      "question": "Q102",
+      "language": "km",
+      "mode": "vector",
+      "expected_guide": "break-even",
+      "position": 1
+    },
+    {
+      "question": "Q102",
+      "language": "km",
+      "mode": "hybrid",
+      "expected_guide": "break-even",
+      "position": 1
+    },
+    {
+      "question": "Q103",
+      "language": "en",
+      "mode": "keyword",
+      "expected_guide": "reserve",
+      "position": 1
+    },
+    {
+      "question": "Q103",
+      "language": "en",
+      "mode": "vector",
+      "expected_guide": "reserve",
+      "position": 1
+    },
+    {
+      "question": "Q103",
+      "language": "en",
+      "mode": "hybrid",
+      "expected_guide": "reserve",
+      "position": 1
+    },
+    {
+      "question": "Q104",
+      "language": "km",
+      "mode": "keyword",
+      "expected_guide": "reserve",
+      "position": 1
+    },
+    {
+      "question": "Q104",
+      "language": "km",
+      "mode": "vector",
+      "expected_guide": "reserve",
+      "position": 2
+    },
+    {
+      "question": "Q104",
+      "language": "km",
+      "mode": "hybrid",
+      "expected_guide": "reserve",
+      "position": 1
+    },
+    {
+      "question": "Q105",
+      "language": "en",
+      "mode": "keyword",
+      "expected_guide": "cash",
+      "position": 1
+    },
+    {
+      "question": "Q105",
+      "language": "en",
+      "mode": "vector",
+      "expected_guide": "cash",
+      "position": 1
+    },
+    {
+      "question": "Q105",
+      "language": "en",
+      "mode": "hybrid",
+      "expected_guide": "cash",
+      "position": 1
+    },
+    {
+      "question": "Q106",
+      "language": "km",
+      "mode": "keyword",
+      "expected_guide": "cash",
+      "position": 1
+    },
+    {
+      "question": "Q106",
+      "language": "km",
+      "mode": "vector",
+      "expected_guide": "cash",
+      "position": 1
+    },
+    {
+      "question": "Q106",
+      "language": "km",
+      "mode": "hybrid",
+      "expected_guide": "cash",
+      "position": 1
+    },
+    {
+      "question": "Q107",
+      "language": "en",
+      "mode": "keyword",
+      "expected_guide": "funding",
+      "position": 1
+    },
+    {
+      "question": "Q107",
+      "language": "en",
+      "mode": "vector",
+      "expected_guide": "funding",
+      "position": 1
+    },
+    {
+      "question": "Q107",
+      "language": "en",
+      "mode": "hybrid",
+      "expected_guide": "funding",
+      "position": 1
+    },
+    {
+      "question": "Q108",
+      "language": "km",
+      "mode": "keyword",
+      "expected_guide": "funding",
+      "position": 1
+    },
+    {
+      "question": "Q108",
+      "language": "km",
+      "mode": "vector",
+      "expected_guide": "funding",
+      "position": 1
+    },
+    {
+      "question": "Q108",
+      "language": "km",
+      "mode": "hybrid",
+      "expected_guide": "funding",
+      "position": 1
+    }
+  ]
+}

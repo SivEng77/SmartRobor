@@ -1,0 +1,9 @@
+endpoint,runs,cold_ms,warm_p50_ms,warm_p95_ms,warm_p99_ms,warm_mean_ms,errors
+v73_health,20,609.24,378.81,394.51,546.9,389.7,0
+v73_recommend_15f,25,17.38,8.7,9.59,10.04,8.84,0
+v72_moc_like_search,15,553.17,501.46,519.13,537.68,507.15,0
+v73_moc_fts5_search,25,8.79,7.31,8.22,8.37,7.37,0
+v73_rag_reranked,15,6403.9,8.87,9.35,9.38,8.89,0
+v73_financial_whatif,20,41.99,9.71,10.51,11.96,9.79,0
+v73_chat_deterministic,20,43.55,18.45,20.16,22.8,18.79,0
+v73_chat_live_ollama,3,2407.68,1391.82,1912.59,1912.59,1652.21,0

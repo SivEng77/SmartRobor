@@ -1,0 +1,8 @@
+# SmartRobor AI V7.2 — Remaining Research & System Limitations
+
+1. **Zero Field-Verified Startup Cost Templates (`0 / 115`):** All 12 built-in physical cost templates remain labeled `SIMULATED`; 103 taxonomy categories have `UNAVAILABLE` templates and rely on user-provided assumptions.
+2. **Startup Profitability Prediction Remains Disabled:** Six-model Leave-One-City-Out validation (`LogisticRegression`, `DecisionTree`, `RandomForest`, `XGBoost`, `LightGBM`, `CatBoost`) on deduplicated `datasets/v2/analytic.csv` (`n=1,237`) confirmed pooled LOCO ROC-AUC `0.3072–0.4411` and mean per-city AUC `0.5436–0.5886` driven by severe city base-rate shift (`8.8%` vs `95.5%`). Multi-province longitudinal startup data is required before enabling any survival/profit classifier.
+3. **Independent Human Evaluation Pending:** Automated tests and synthetic 1,000-profile runs verify software invariants only — NOT human entrepreneur satisfaction or field validity. All human evaluation workbooks remain blank awaiting blind review.
+4. **Partial Registry & Map Coverage:** MoC (`30,874` companies, zero GPS, unverified operating status) and OpenStreetMap (`18,134` mapped features) do not represent complete national business registries or customer demand.
+5. **Local Single-GPU LLM Throughput:** `qwen3:4b` runs comfortably inside GTX 1660 Ti 6 GB VRAM (`~2,815 MiB` used; warm P50 `4.09s/section`, cached P50 `0.02 ms`), suitable for single-user research/demo; production multi-user concurrency requires V8 GPU serving.
+6. **V8 Application Integration Deferred:** Spring Boot backend, PostgreSQL/PostGIS database, and Flutter mobile app integration are intentionally deferred to V8.

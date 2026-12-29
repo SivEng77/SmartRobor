@@ -1,0 +1,336 @@
+{
+  "version": "7.6.0",
+  "engine": "7.6",
+  "generated_at": "2026-12-26T15:35:29.670886+00:00",
+  "profitability_prediction_enabled": false,
+  "kb_inventory": {
+    "total_structured_documents": 278,
+    "embedding_model": "intfloat/multilingual-e5-small",
+    "embedding_prefixes": {
+      "query": "query: ",
+      "passage": "passage: "
+    },
+    "dense_matrix_ready": true,
+    "dense_matrix_shape": [
+      278,
+      384
+    ],
+    "documents_by_source_type": {
+      "directory_registry": 84,
+      "md": 37,
+      "economic_census": 50,
+      "simulated_template": 24,
+      "methodology_evidence": 18,
+      "business_catalog": 52,
+      "financial_glossary": 11,
+      "directory_methodology": 1,
+      "financial_methodology": 1
+    },
+    "private_microdata_indexed": false,
+    "credentials_or_backups_indexed": false
+  },
+  "conversation_520": {
+    "total_cases": 495,
+    "cases_sha256": "4068b2d227d849067ba5868d78c529080198cb6ee718e24b6f0ef56db3842c6d",
+    "dev_cases": 347,
+    "holdout_cases": 148,
+    "overall_intent_accuracy_pct": 99.8,
+    "dev_accuracy_pct": 99.71,
+    "holdout_accuracy_pct": 100.0,
+    "macro_f1_pct": 99.81,
+    "accuracy_by_bucket": {
+      "natural_khmer": 100.0,
+      "informal_khmer": 100.0,
+      "mixed_km_en": 100.0,
+      "english": 100.0,
+      "contextual_followup": 98.0,
+      "ambiguous_contradictory": 100.0
+    },
+    "nlu_latency_mean_ms": 0.27,
+    "nlu_latency_p95_ms": 0.38
+  },
+  "entity_extraction": [
+    {
+      "entity_group": "investment_budget_numeric",
+      "tp": 298,
+      "fp": 4,
+      "fn": 0,
+      "precision_pct": 98.68,
+      "recall_pct": 100.0,
+      "f1_pct": 99.33
+    },
+    {
+      "entity_group": "currency_recognition",
+      "tp": 263,
+      "fp": 0,
+      "fn": 0,
+      "precision_pct": 100.0,
+      "recall_pct": 100.0,
+      "f1_pct": 100.0
+    },
+    {
+      "entity_group": "province_resolution",
+      "tp": 313,
+      "fp": 0,
+      "fn": 0,
+      "precision_pct": 100.0,
+      "recall_pct": 100.0,
+      "f1_pct": 100.0
+    },
+    {
+      "entity_group": "emergency_reserve",
+      "tp": 2,
+      "fp": 0,
+      "fn": 0,
+      "precision_pct": 100.0,
+      "recall_pct": 100.0,
+      "f1_pct": 100.0
+    },
+    {
+      "entity_group": "negation_exclusion",
+      "tp": 15,
+      "fp": 0,
+      "fn": 0,
+      "precision_pct": 100.0,
+      "recall_pct": 100.0,
+      "f1_pct": 100.0
+    },
+    {
+      "entity_group": "missing_currency_clarification",
+      "tp": 45,
+      "fp": 0,
+      "fn": 0,
+      "precision_pct": 100.0,
+      "recall_pct": 100.0,
+      "f1_pct": 100.0
+    }
+  ],
+  "multi_turn_50": {
+    "total_scenarios": 50,
+    "turns_per_scenario": 5,
+    "total_turns_executed": 250,
+    "context_retention_rate_pct": 100.0,
+    "hypothetical_preservation_rate_pct": 100.0,
+    "followup_resolution_rate_pct": 100.0,
+    "correction_handling_rate_pct": 100.0,
+    "task_completion_rate_pct": 100.0,
+    "mean_5turn_latency_ms": 427.51
+  },
+  "rag_150_sha256": "b62aac01470e6e9c4edbafe946da85b588631389aeb0f11681c063550acaea8d",
+  "rag_5_method_comparison": [
+    {
+      "method": "bm25_only",
+      "relevant_queries": 130,
+      "abstention_queries": 20,
+      "recall_at_1": 0.9615,
+      "recall_at_3": 0.9923,
+      "recall_at_5": 0.9923,
+      "precision_at_5": 0.5562,
+      "mrr": 0.9769,
+      "ndcg_at_5": 0.9698,
+      "citation_hygiene_rate": 1.0,
+      "abstention_accuracy": 0.2,
+      "latency_mean_ms": 1.15,
+      "latency_p95_ms": 2.68
+    },
+    {
+      "method": "dense_only",
+      "relevant_queries": 130,
+      "abstention_queries": 20,
+      "recall_at_1": 0.8,
+      "recall_at_3": 0.8462,
+      "recall_at_5": 0.8538,
+      "precision_at_5": 0.4615,
+      "mrr": 0.8212,
+      "ndcg_at_5": 0.8213,
+      "citation_hygiene_rate": 1.0,
+      "abstention_accuracy": 0.1,
+      "latency_mean_ms": 16.48,
+      "latency_p95_ms": 19.7
+    },
+    {
+      "method": "existing_hybrid",
+      "relevant_queries": 130,
+      "abstention_queries": 20,
+      "recall_at_1": 0.9769,
+      "recall_at_3": 0.9923,
+      "recall_at_5": 0.9923,
+      "precision_at_5": 0.5608,
+      "mrr": 0.9846,
+      "ndcg_at_5": 0.9741,
+      "citation_hygiene_rate": 1.0,
+      "abstention_accuracy": 0.2,
+      "latency_mean_ms": 1.21,
+      "latency_p95_ms": 2.77
+    },
+    {
+      "method": "rrf_hybrid",
+      "relevant_queries": 130,
+      "abstention_queries": 20,
+      "recall_at_1": 0.8923,
+      "recall_at_3": 0.9385,
+      "recall_at_5": 0.9538,
+      "precision_at_5": 0.5646,
+      "mrr": 0.9121,
+      "ndcg_at_5": 0.9077,
+      "citation_hygiene_rate": 1.0,
+      "abstention_accuracy": 1.0,
+      "latency_mean_ms": 20.61,
+      "latency_p95_ms": 30.48
+    },
+    {
+      "method": "rrf_filtered",
+      "relevant_queries": 130,
+      "abstention_queries": 20,
+      "recall_at_1": 0.8923,
+      "recall_at_3": 0.9385,
+      "recall_at_5": 0.9538,
+      "precision_at_5": 0.4769,
+      "mrr": 0.9121,
+      "ndcg_at_5": 0.9055,
+      "citation_hygiene_rate": 1.0,
+      "abstention_accuracy": 1.0,
+      "latency_mean_ms": 9.88,
+      "latency_p95_ms": 11.6
+    }
+  ],
+  "issue_a_and_510_regression": {
+    "total_profiles": 510,
+    "profiles_with_recommendations": 422,
+    "combined_coverage_pct": 82.75,
+    "total_recommendations": 2007,
+    "budget_violations": 0,
+    "issue_a_min_additional_capital_violations": 0,
+    "latency_mean_ms": 35.68,
+    "latency_p95_ms": 39.6
+  },
+  "issue_b_independent_finance_oracle": {
+    "total_scenarios": 18,
+    "passed": 18,
+    "pass_rate_pct": 100.0,
+    "oracle_imports_production_code": false
+  },
+  "issue_c_claim_verification": {
+    "total_tests": 12,
+    "passed": 12,
+    "accuracy_pct": 100.0
+  },
+  "session_isolation": {
+    "tests": 3,
+    "passed": 3,
+    "total_leaks": 0
+  },
+  "hardware": {
+    "os": "Windows-11-10.0.26300-SP0",
+    "python": "3.12.10",
+    "cpu": "Intel64 Family 6 Model 165 Stepping 2, GenuineIntel",
+    "cpu_cores": 16,
+    "ram_gb": 15.84,
+    "gpu_name": "NVIDIA GeForce GTX 1660 Ti",
+    "gpu_vram_total_mb": 6144,
+    "gpu_vram_used_mb": 13
+  },
+  "performance_benchmark": [
+    {
+      "component": "hardware_profile",
+      "metric": "cpu_ram_gpu",
+      "value": "16 cores | RAM 15.84 GB | NVIDIA GeForce GTX 1660 Ti (6144 MB VRAM)",
+      "unit": "spec",
+      "status": "MEASURED"
+    },
+    {
+      "component": "ollama_qwen3:4b",
+      "metric": "ollama_khmer_concise_ttft_ms",
+      "value": 6062.3,
+      "unit": "ms",
+      "status": "MEASURED"
+    },
+    {
+      "component": "ollama_qwen3:4b",
+      "metric": "ollama_khmer_concise_total_ms",
+      "value": 8414.03,
+      "unit": "ms",
+      "status": "MEASURED"
+    },
+    {
+      "component": "ollama_qwen3:4b",
+      "metric": "ollama_khmer_concise_tokens_per_sec",
+      "value": 51.06,
+      "unit": "tok/s",
+      "status": "MEASURED"
+    },
+    {
+      "component": "ollama_qwen3:4b",
+      "metric": "ollama_english_concise_ttft_ms",
+      "value": 355.88,
+      "unit": "ms",
+      "status": "MEASURED"
+    },
+    {
+      "component": "ollama_qwen3:4b",
+      "metric": "ollama_english_concise_total_ms",
+      "value": 2271.67,
+      "unit": "ms",
+      "status": "MEASURED"
+    },
+    {
+      "component": "ollama_qwen3:4b",
+      "metric": "ollama_english_concise_tokens_per_sec",
+      "value": 62.69,
+      "unit": "tok/s",
+      "status": "MEASURED"
+    },
+    {
+      "component": "nlu_v76",
+      "metric": "520_cases_mean_ms",
+      "value": 0.27,
+      "unit": "ms",
+      "status": "MEASURED"
+    },
+    {
+      "component": "nlu_v76",
+      "metric": "520_cases_p95_ms",
+      "value": 0.38,
+      "unit": "ms",
+      "status": "MEASURED"
+    },
+    {
+      "component": "rag_rrf_filtered",
+      "metric": "150_queries_mean_ms",
+      "value": 9.88,
+      "unit": "ms",
+      "status": "MEASURED"
+    },
+    {
+      "component": "rag_rrf_filtered",
+      "metric": "150_queries_p95_ms",
+      "value": 11.6,
+      "unit": "ms",
+      "status": "MEASURED"
+    },
+    {
+      "component": "recommend_v75_510",
+      "metric": "510_profiles_mean_ms",
+      "value": 35.68,
+      "unit": "ms",
+      "status": "MEASURED"
+    },
+    {
+      "component": "recommend_v75_510",
+      "metric": "510_profiles_p95_ms",
+      "value": 39.6,
+      "unit": "ms",
+      "status": "MEASURED"
+    }
+  ],
+  "failed_cases_count": 7,
+  "human_khmer_evaluation_status": "NOT EVALUATED",
+  "figures_generated": [
+    "fig01_intent_accuracy_by_bucket",
+    "fig02_rag_5method_comparison",
+    "fig03_entity_extraction_metrics",
+    "fig04_multi_turn_reliability",
+    "fig05_rag_latency_comparison",
+    "fig06_error_and_verification_summary"
+  ]
+}
