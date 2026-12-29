@@ -2,6 +2,6 @@ services:
   analysis:
     build: .
     ports:
-      - "127.0.0.1:8000:8000"
+      - "127.0.0.1:${AI_SERVICE_PORT:-8172}:8172"
     environment:
       SMARTROBOR_TOKEN: ${SMARTROBOR_TOKEN:?Set a private service token}

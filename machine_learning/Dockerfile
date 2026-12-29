@@ -15,5 +15,8 @@ COPY reports/v4/model_comparison.csv reports/v4/
 COPY web web
 COPY reports/v2/comparison.csv reports/v2/
 USER 10001
-EXPOSE 8000
-CMD ["python","-m","uvicorn","api.main:app","--host","0.0.0.0","--port","8000"]
+# Align container port with SmartRobor's standard host-facing FastAPI port (8172).
+EXPOSE 8172
+HEALTHCHECK --interval=15s --timeout=5s --start-period=30s --retries=5 \
+    CMD ["python", "-c", "import urllib.request; urllib.request.urlopen('http://127.0.0.1:8172/health', timeout=3)"]
+CMD ["python","-m","uvicorn","api.main:app","--host","0.0.0.0","--port","8172"]

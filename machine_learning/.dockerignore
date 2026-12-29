@@ -6,6 +6,7 @@
 !src/*.py
 !config/
 !config/*.yaml
+!config/*.json
 !datasets/
 !datasets/processed/
 !datasets/processed/poi_clean.csv
