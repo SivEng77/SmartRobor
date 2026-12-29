@@ -406,6 +406,31 @@ class RestFastApiAiClientTest {
         assertThat(new AiClientConfig().aiServiceRestClient(validDockerDnsProps)).isNotNull();
     }
 
+    @Test
+    void mapsUpstream503MissingDatasetsToServiceUnavailableAndSurfacesDegradedHealthMessage() {
+        mockServer.expect(requestTo("http://127.0.0.1:8172/api/v7_5/recommend"))
+                .andRespond(withStatus(HttpStatus.SERVICE_UNAVAILABLE)
+                        .contentType(MediaType.APPLICATION_JSON)
+                        .body("{\"detail\": \"Required runtime datasets are not provisioned\"}"));
+
+        assertThatThrownBy(() -> client.recommendV75(defaultRequest()))
+                .isInstanceOf(ServiceUnavailableException.class)
+                .hasMessageContaining("Required runtime datasets are not provisioned");
+
+        mockServer.reset();
+        mockServer.expect(requestTo("http://127.0.0.1:8172/health"))
+                .andRespond(withSuccess(
+                        "{\"status\":\"degraded\",\"engine\":\"datasets_missing\",\"ready\":false,"
+                                + "\"message\":\"FastAPI process is alive, but required external AI runtime datasets are not provisioned.\"}",
+                        MediaType.APPLICATION_JSON
+                ));
+
+        AiHealthResponse degraded = client.checkHealth();
+        assertThat(degraded.status()).isEqualTo("DEGRADED");
+        assertThat(degraded.engine()).isEqualTo("datasets_missing");
+        assertThat(degraded.message()).contains("datasets are not provisioned");
+    }
+
     private FastApiRecommendRequest defaultRequest() {
         return new FastApiRecommendRequest(
                 new FastApiUserProfileV75(

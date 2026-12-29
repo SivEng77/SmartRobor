@@ -80,6 +80,13 @@ public class RestFastApiAiClient implements FastApiAiClient {
                         ? "AI service rejected project profile: " + detail
                         : "AI service rejected the project profile inputs");
             }
+            if (status == 503) {
+                String detail = extractFastApiDetail(ex.getResponseBodyAsString());
+                log.warn("FastAPI /api/v7_5/recommend not ready (HTTP 503)");
+                throw new ServiceUnavailableException(detail != null
+                        ? "AI recommendation service is not ready: " + detail
+                        : "AI recommendation service is currently unavailable");
+            }
             log.warn("FastAPI /api/v7_5/recommend failed with HTTP {}", status);
             throw new BadGatewayException("AI service returned HTTP " + status);
         } catch (ResourceAccessException ex) {
@@ -107,11 +114,17 @@ public class RestFastApiAiClient implements FastApiAiClient {
                     .body(JsonNode.class);
             String status = body != null && body.hasNonNull("status") ? body.path("status").asString() : "unknown";
             String engine = body != null && body.hasNonNull("engine") ? body.path("engine").asString() : null;
+            String upstreamMessage = body != null && body.hasNonNull("message")
+                    ? sanitizeMessage(body.path("message").asString())
+                    : null;
             boolean healthy = "healthy".equalsIgnoreCase(status) || "ok".equalsIgnoreCase(status);
+            String degradedDetail = upstreamMessage != null && !upstreamMessage.isBlank()
+                    ? upstreamMessage
+                    : "AI service reported status: " + status;
             return new AiHealthResponse(
                     healthy ? "UP" : "DEGRADED",
                     engine,
-                    healthy ? "Connected to SmartRobor FastAPI AI service" : "AI service reported status: " + status
+                    healthy ? "Connected to SmartRobor FastAPI AI service" : degradedDetail
             );
         } catch (RestClientResponseException ex) {
             return new AiHealthResponse("DOWN", null, "AI service health check returned HTTP " + ex.getStatusCode().value());
