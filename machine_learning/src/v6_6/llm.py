@@ -16,6 +16,7 @@ from typing import Any
 
 import httpx
 
+from src.core.runtime_assets import CANONICAL_CAMBODIA_JURISDICTIONS, is_valid_runtime_file
 from src.directory import ROOT
 from src.v6.engine import census
 
@@ -23,7 +24,12 @@ CONFIG = json.loads((ROOT / "config/v66.json").read_bytes())["llm"]
 HOST = CONFIG["host"]
 BASELINE_MODEL = CONFIG["baseline_model"]
 
-CANONICAL_PROVINCES = sorted(census().keys())
+# Avoid blocking module import when external census CSV is unmounted; census queries still fail closed.
+CANONICAL_PROVINCES = (
+    sorted(census().keys())
+    if is_valid_runtime_file("datasets/processed/economic_census_clean.csv")
+    else list(CANONICAL_CAMBODIA_JURISDICTIONS)
+)
 
 # Hardware compatibility matrix verified against this workstation:
 # Intel Core i7-10870H (8C/16T), 15.84 GB RAM, NVIDIA GTX 1660 Ti (6,144 MiB VRAM)

@@ -4,11 +4,18 @@ from typing import Annotated, Literal
 
 from pydantic import Field
 
+from src.core.runtime_assets import is_valid_runtime_file, require_runtime_assets, resolve_dataset_path
 from src.v6.engine import Profile, Scenario, Strict, catalog, rank, simulate
 
 from .data import DATA, ROOT, normalize
 
-taxonomy = json.loads((DATA / "taxonomy.json").read_bytes())
+_TAXONOMY_REL = "datasets/processed/v6_5/taxonomy.json"
+# Defer fatal error until endpoint execution when external taxonomy.json is not mounted yet.
+taxonomy = (
+    json.loads(resolve_dataset_path(_TAXONOMY_REL).read_bytes())
+    if is_valid_runtime_file(_TAXONOMY_REL)
+    else []
+)
 aliases = {
     normalize(s): r["id"]
     for r in taxonomy

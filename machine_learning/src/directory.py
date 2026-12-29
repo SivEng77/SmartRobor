@@ -7,8 +7,10 @@ from pathlib import Path
 
 from rapidfuzz import fuzz
 
+from src.core.runtime_assets import is_valid_runtime_file, require_runtime_assets, resolve_dataset_path
+
 ROOT = Path(__file__).resolve().parents[1]
-DB = ROOT / "datasets/v4/directory.sqlite"
+DB = resolve_dataset_path("datasets/v4/directory.sqlite")
 OUT = ROOT / "reports/v4"
 CONFIG = json.loads((ROOT / "config/v4.json").read_text())
 GROUPS = {
@@ -83,7 +85,14 @@ def norm(x):
 
 @contextmanager
 def connect():
-    c = sqlite3.connect(DB.as_uri() + "?mode=rw", uri=True)
+    db_path = resolve_dataset_path("datasets/v4/directory.sqlite")
+    if not is_valid_runtime_file("datasets/v4/directory.sqlite"):
+        require_runtime_assets("Business directory database", ("datasets/v4/directory.sqlite",))
+    # Support both writable host environments and read-only Docker ':ro' dataset mounts.
+    try:
+        c = sqlite3.connect(db_path.resolve().as_uri() + "?mode=rw", uri=True)
+    except sqlite3.OperationalError:
+        c = sqlite3.connect(db_path.resolve().as_uri() + "?mode=ro&immutable=1", uri=True)
     c.row_factory = sqlite3.Row
     c.execute("pragma foreign_keys=on")
     c.create_function("similarity", 2, lambda a, b: fuzz.ratio(a, b))

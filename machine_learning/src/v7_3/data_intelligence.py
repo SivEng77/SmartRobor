@@ -19,6 +19,7 @@ import time
 from pathlib import Path
 from typing import Any
 
+from src.core.runtime_assets import open_sqlite_readonly
 from src.directory import ROOT
 from src.v6.engine import OSM
 from src.v7_2.datasets_audit import DIR_DB
@@ -115,7 +116,7 @@ def ensure_moc_fts_index(force_rebuild: bool = False) -> Path:
         if tmp_path.exists():
             tmp_path.unlink()
 
-        src_con = sqlite3.connect(DIR_DB)
+        src_con = open_sqlite_readonly("datasets/v4/directory.sqlite")
         src_con.row_factory = sqlite3.Row
         dst_con = sqlite3.connect(tmp_path)
         dst_con.execute("PRAGMA journal_mode=WAL")
