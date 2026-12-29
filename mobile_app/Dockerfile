@@ -43,9 +43,9 @@ RUN flutter pub get --offline
 EXPOSE 3000
 
 HEALTHCHECK --interval=15s --timeout=5s --start-period=60s --retries=8 \
-    CMD ["bash", "-c", "exec 3<>/dev/tcp/127.0.0.1/3000"]
+    CMD ["curl", "-fsS", "http://127.0.0.1:3000/", "-o", "/dev/null"]
 
-# Serve Flutter Web on 0.0.0.0:3000 (allowed by backend CORS_ALLOWED_ORIGINS=http://localhost:3000).
+# Serve Flutter Web on 0.0.0.0:3000 (allowed by backend CORS_ALLOWED_ORIGINS for localhost and 127.0.0.1).
 CMD ["flutter", "run", "-d", "web-server", "--web-hostname", "0.0.0.0", "--web-port", "3000"]
 
 FROM dev AS build
@@ -55,3 +55,5 @@ FROM nginx:1.27-alpine AS runtime
 COPY nginx.conf /etc/nginx/conf.d/default.conf
 COPY --from=build /app/build/web /usr/share/nginx/html
 EXPOSE 80
+HEALTHCHECK --interval=15s --timeout=5s --start-period=10s --retries=5 \
+    CMD ["sh", "-c", "wget -qO- http://127.0.0.1:80/ >/dev/null || exit 1"]

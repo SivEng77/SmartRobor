@@ -25,8 +25,15 @@ services:
       - ./docker/postgres/init-smartrobor.sql:/docker-entrypoint-initdb.d/20-init-smartrobor.sql:ro
       - ./backend/src/main/resources/db/migration/V1__initial_smartrobor_schema.sql:/migrations/V1__initial_smartrobor_schema.sql:ro
     healthcheck:
-      # Verifies TCP listener is up AND init-smartrobor.sql finished creating the 'smartrobor' DB.
-      test: ["CMD-SHELL", "pg_isready -h 127.0.0.1 -U $${POSTGRES_USER:-postgres} -d smartrobor"]
+      # pg_isready alone only checks TCP acceptance (even if 'smartrobor' DB or schema is missing);
+      # also verify SQL login to 'smartrobor', extensions.postgis, and all 14 approved tables.
+      test:
+        - "CMD-SHELL"
+        - >-
+          pg_isready -h 127.0.0.1 -U "$${POSTGRES_USER:-postgres}" -d smartrobor
+          && PGPASSWORD="$${POSTGRES_PASSWORD:-}" psql -h 127.0.0.1 -U "$${POSTGRES_USER:-postgres}" -d smartrobor -v ON_ERROR_STOP=1 -Atqc
+          "SELECT CASE WHEN EXISTS (SELECT 1 FROM pg_extension e JOIN pg_namespace n ON n.oid = e.extnamespace WHERE e.extname = 'postgis' AND n.nspname = 'extensions') AND (SELECT COUNT(*) FROM information_schema.tables WHERE table_schema = 'public' AND table_type = 'BASE TABLE' AND table_name IN ('users','product_categories','market_benchmarks','business_projects','ai_business_ideas','financial_scenarios','scenario_cost_items','provider_stores','marketplace_listings','quotations','ai_reports','ai_recommendations','project_tasks','financial_entries')) = 14 THEN 1 ELSE 0 END"
+          | grep -qx 1
       interval: 5s
       timeout: 5s
       retries: 20
@@ -43,7 +50,7 @@ services:
     ports:
       - "127.0.0.1:${BACKEND_PORT:-8080}:8080"
     extra_hosts:
-      # Allows Linux hosts to reach a locally running FastAPI AI server via host.docker.internal.
+      # Allows Linux and Docker Desktop containers to reach host FastAPI via host.docker.internal.
       - "host.docker.internal:host-gateway"
     # Single source of truth for backend config (shared by Docker Compose and local mvnw runs).
     env_file:
@@ -52,6 +59,27 @@ services:
       # Keep container port fixed at 8080 and never allow Hibernate to mutate/drop PostGIS objects.
       SERVER_PORT: 8080
       JPA_DDL_AUTO: validate
+      # Override host-oriented 127.0.0.1 from backend/.env so Docker reaches host FastAPI on 8172
+      # by default, or Docker DNS (DOCKER_AI_SERVICE_URL=http://ai-service:8172) with '--profile ai'.
+      AI_SERVICE_URL: ${DOCKER_AI_SERVICE_URL:-http://host.docker.internal:${AI_SERVICE_PORT:-8172}}
+
+  ai-service:
+    # Optional profile keeps the default dev stack lightweight when ML datasets/venv live on the host.
+    # Use RFC-1123 hyphenated DNS name ('ai-service') because Java HttpClient/URI rejects underscores in hostnames.
+    # Run with: DOCKER_AI_SERVICE_URL=http://ai-service:8172 docker compose --profile ai up -d --build
+    profiles: ["ai"]
+    build:
+      context: ./machine_learning
+      dockerfile: Dockerfile
+    restart: unless-stopped
+    ports:
+      - "127.0.0.1:${AI_SERVICE_PORT:-8172}:8172"
+    healthcheck:
+      test: ["CMD", "python", "-c", "import urllib.request; urllib.request.urlopen('http://127.0.0.1:8172/health', timeout=3)"]
+      interval: 15s
+      timeout: 5s
+      retries: 5
+      start_period: 30s
 
   web_app:
     build:
