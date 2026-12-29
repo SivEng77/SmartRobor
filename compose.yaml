@@ -66,7 +66,10 @@ services:
   ai-service:
     # Optional profile keeps the default dev stack lightweight when ML datasets/venv live on the host.
     # Use RFC-1123 hyphenated DNS name ('ai-service') because Java HttpClient/URI rejects underscores in hostnames.
-    # Run with: DOCKER_AI_SERVICE_URL=http://ai-service:8172 docker compose --profile ai up -d --build
+    # Recommended full-Docker AI mode (auto-routes backend -> http://ai-service:8172):
+    #   docker compose -f compose.yaml -f compose.ai.yaml up -d --build
+    # Or with --profile ai:
+    #   DOCKER_AI_SERVICE_URL=http://ai-service:8172 docker compose --profile ai up -d --build
     profiles: ["ai"]
     build:
       context: ./machine_learning
@@ -74,12 +77,18 @@ services:
     restart: unless-stopped
     ports:
       - "127.0.0.1:${AI_SERVICE_PORT:-8172}:8172"
+    environment:
+      SMARTROBOR_DATASETS_DIR: /data/datasets
+    volumes:
+      # Mount team-managed external ML datasets read-only (defaults to ./machine_learning/datasets on clean clones).
+      - ${ML_DATASETS_DIR:-./machine_learning/datasets}:/data/datasets:ro
     healthcheck:
-      test: ["CMD", "python", "-c", "import urllib.request; urllib.request.urlopen('http://127.0.0.1:8172/health', timeout=3)"]
+      # /ready verifies FastAPI is serving AND all required external ML datasets are provisioned.
+      test: ["CMD", "python", "-c", "import urllib.request; urllib.request.urlopen('http://127.0.0.1:8172/ready', timeout=3)"]
       interval: 15s
       timeout: 5s
       retries: 5
-      start_period: 30s
+      start_period: 20s
 
   web_app:
     build:

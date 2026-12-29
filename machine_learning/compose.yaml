@@ -4,4 +4,8 @@ services:
     ports:
       - "127.0.0.1:${AI_SERVICE_PORT:-8172}:8172"
     environment:
-      SMARTROBOR_TOKEN: ${SMARTROBOR_TOKEN:?Set a private service token}
+      SMARTROBOR_TOKEN: ${SMARTROBOR_TOKEN:-}
+      SMARTROBOR_DATASETS_DIR: /data/datasets
+    volumes:
+      # Mount external team ML datasets read-only; never embed private/large datasets in images.
+      - ${ML_DATASETS_DIR:-./datasets}:/data/datasets:ro
