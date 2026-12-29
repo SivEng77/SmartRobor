@@ -1,0 +1,15 @@
+# Exclude host-generated Flutter caches/builds (Windows paths in .dart_tool break Linux containers).
+.dart_tool/
+build/
+.git/
+.gitignore
+.idea/
+.vscode/
+android/.gradle/
+android/local.properties
+ios/Pods/
+macos/Pods/
+windows/
+linux/
+macos/
+*.log
