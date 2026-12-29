@@ -1,0 +1,6 @@
+-- Bootstrap the local development database from template0 so V1__initial_smartrobor_schema.sql
+-- installs PostGIS in the 'extensions' schema (mirroring Supabase and Testcontainers)
+-- instead of inheriting a pre-installed public.postgis extension.
+CREATE DATABASE smartrobor TEMPLATE template0 ENCODING 'UTF8';
+\connect smartrobor
+\i /migrations/V1__initial_smartrobor_schema.sql

@@ -1,0 +1,11 @@
+# Exclude host node_modules (Windows native binaries break Linux containers) and build outputs.
+node_modules/
+dist/
+.git/
+.gitignore
+.vscode/
+.idea/
+.env
+.env.*
+!.env.example
+*.log
