@@ -1,0 +1,14 @@
+# Exclude build artifacts, secrets, and local IDE/docs files from Docker build context.
+target/
+.env
+.env.*
+!.env.example
+.git/
+.gitignore
+.idea/
+.vscode/
+*.iml
+docs/
+HELP.md
+README.md
+*.log

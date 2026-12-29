@@ -1,0 +1,90 @@
+# Standardized team Docker Compose stack for SmartRobor:
+#   - postgis    : PostgreSQL 16 + PostGIS 3.4 (auto-initialized with V1 schema in 'extensions')
+#   - backend    : Spring Boot 4.2.0 on Eclipse Temurin Java 21 (reads single env_file: backend/.env)
+#   - web_app    : React 19 + Vite 8 + Tailwind 4 on Node 26.13.0 LTS
+#   - mobile_app : Flutter 3.47.1 / Dart 3.13.1 (Web preview + flutter test/analyze inside Docker)
+#
+# Run everything: docker compose up -d --build
+# Run one app   : docker compose up -d --build web_app   (or mobile_app / backend)
+services:
+  postgis:
+    # Pinned to the exact PostGIS version used by backend Testcontainers integration tests.
+    image: postgis/postgis:16-3.4
+    restart: unless-stopped
+    environment:
+      # Keep bootstrap DB as 'postgres'; init-smartrobor.sql creates 'smartrobor' from template0.
+      POSTGRES_DB: postgres
+      POSTGRES_USER: ${LOCAL_DB_USERNAME:-postgres}
+      POSTGRES_PASSWORD: ${LOCAL_DB_PASSWORD:-smartrobor_local_dev}
+    ports:
+      # Default host port 5433 avoids clashing with an existing local PostgreSQL install on 5432.
+      - "127.0.0.1:${LOCAL_DB_PORT:-5433}:5432"
+    volumes:
+      - smartrobor_postgis_data:/var/lib/postgresql/data
+      # Prefix '20-' guarantees execution after postgis image's built-in 10_postgis.sh.
+      - ./docker/postgres/init-smartrobor.sql:/docker-entrypoint-initdb.d/20-init-smartrobor.sql:ro
+      - ./backend/src/main/resources/db/migration/V1__initial_smartrobor_schema.sql:/migrations/V1__initial_smartrobor_schema.sql:ro
+    healthcheck:
+      # Verifies TCP listener is up AND init-smartrobor.sql finished creating the 'smartrobor' DB.
+      test: ["CMD-SHELL", "pg_isready -h 127.0.0.1 -U $${POSTGRES_USER:-postgres} -d smartrobor"]
+      interval: 5s
+      timeout: 5s
+      retries: 20
+      start_period: 15s
+
+  backend:
+    build:
+      context: ./backend
+      dockerfile: Dockerfile
+    restart: unless-stopped
+    depends_on:
+      postgis:
+        condition: service_healthy
+    ports:
+      - "127.0.0.1:${BACKEND_PORT:-8080}:8080"
+    extra_hosts:
+      # Allows Linux hosts to reach a locally running FastAPI AI server via host.docker.internal.
+      - "host.docker.internal:host-gateway"
+    # Single source of truth for backend config (shared by Docker Compose and local mvnw runs).
+    env_file:
+      - ./backend/.env
+    environment:
+      # Keep container port fixed at 8080 and never allow Hibernate to mutate/drop PostGIS objects.
+      SERVER_PORT: 8080
+      JPA_DDL_AUTO: validate
+
+  web_app:
+    build:
+      context: ./web_app
+      dockerfile: Dockerfile
+      target: dev
+    restart: unless-stopped
+    ports:
+      - "127.0.0.1:${WEB_PORT:-5173}:5173"
+    environment:
+      # Enables reliable Vite HMR file watching across Windows/macOS Docker Desktop bind mounts.
+      CHOKIDAR_USEPOLLING: "true"
+    volumes:
+      - ./web_app:/app
+      # Isolate container Linux node_modules from host Windows/macOS native binaries.
+      - /app/node_modules
+
+  mobile_app:
+    build:
+      context: ./mobile_app
+      dockerfile: Dockerfile
+      target: dev
+    restart: unless-stopped
+    # Keep stdin/tty open so 'flutter run -d web-server' stays alive cleanly inside Docker.
+    stdin_open: true
+    tty: true
+    ports:
+      - "127.0.0.1:${MOBILE_WEB_PORT:-3000}:3000"
+    volumes:
+      # Mount only source folders so Windows host .dart_tool/build paths never overwrite Linux container caches.
+      - ./mobile_app/lib:/app/lib
+      - ./mobile_app/test:/app/test
+      - ./mobile_app/web:/app/web
+
+volumes:
+  smartrobor_postgis_data:
