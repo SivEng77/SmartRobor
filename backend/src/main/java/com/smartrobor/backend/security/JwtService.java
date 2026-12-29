@@ -1,0 +1,197 @@
+package com.smartrobor.backend.security;
+
+import com.nimbusds.jose.jwk.source.ImmutableSecret;
+import com.smartrobor.backend.auth.model.User;
+import com.smartrobor.backend.auth.model.UserRole;
+import java.nio.charset.StandardCharsets;
+import java.time.Clock;
+import java.time.Duration;
+import java.time.Instant;
+import java.util.Collections;
+import java.util.List;
+import java.util.Map;
+import java.util.Optional;
+import java.util.UUID;
+import javax.crypto.SecretKey;
+import javax.crypto.spec.SecretKeySpec;
+import org.springframework.beans.factory.annotation.Autowired;
+import org.springframework.core.convert.converter.Converter;
+import org.springframework.security.oauth2.core.DelegatingOAuth2TokenValidator;
+import org.springframework.security.oauth2.core.OAuth2Error;
+import org.springframework.security.oauth2.core.OAuth2TokenValidator;
+import org.springframework.security.oauth2.core.OAuth2TokenValidatorResult;
+import org.springframework.security.oauth2.jose.jws.MacAlgorithm;
+import org.springframework.security.oauth2.jwt.JwsHeader;
+import org.springframework.security.oauth2.jwt.Jwt;
+import org.springframework.security.oauth2.jwt.JwtClaimsSet;
+import org.springframework.security.oauth2.jwt.JwtDecoder;
+import org.springframework.security.oauth2.jwt.JwtEncoder;
+import org.springframework.security.oauth2.jwt.JwtEncoderParameters;
+import org.springframework.security.oauth2.jwt.JwtException;
+import org.springframework.security.oauth2.jwt.JwtIssuerValidator;
+import org.springframework.security.oauth2.jwt.JwtTimestampValidator;
+import org.springframework.security.oauth2.jwt.MappedJwtClaimSetConverter;
+import org.springframework.security.oauth2.jwt.NimbusJwtDecoder;
+import org.springframework.security.oauth2.jwt.NimbusJwtEncoder;
+import org.springframework.stereotype.Service;
+
+@Service
+public class JwtService {
+
+    private static final int MIN_HS256_SECRET_BYTES = 32;
+    private static final OAuth2Error INVALID_CLAIMS_ERROR = new OAuth2Error(
+            "invalid_token",
+            "Token is missing required claims or contains malformed values",
+            null
+    );
+
+    private final JwtProperties properties;
+    private final String issuer;
+    private final Clock clock;
+    private final JwtEncoder jwtEncoder;
+    private final JwtDecoder jwtDecoder;
+
+    @Autowired
+    public JwtService(JwtProperties properties) {
+        this(properties, Clock.systemUTC());
+    }
+
+    // Package-private constructor allows deterministic expiration tests without sleeping.
+    JwtService(JwtProperties properties, Clock clock) {
+        this.properties = properties;
+        this.clock = clock;
+
+        String rawSecret = properties != null ? properties.getSecret() : null;
+        if (rawSecret == null || rawSecret.isBlank()) {
+            throw new IllegalStateException(
+                    "JWT_SECRET (app.jwt.secret) must be configured externally and cannot be blank"
+            );
+        }
+
+        byte[] keyBytes = rawSecret.getBytes(StandardCharsets.UTF_8);
+        // HS256 requires a 256-bit (32-byte) minimum key to prevent weak HMAC signatures.
+        if (keyBytes.length < MIN_HS256_SECRET_BYTES) {
+            throw new IllegalStateException(
+                    "JWT_SECRET (app.jwt.secret) must be at least 32 UTF-8 bytes for HS256"
+            );
+        }
+
+        String configuredIssuer = properties.getIssuer();
+        if (configuredIssuer == null || configuredIssuer.isBlank()) {
+            throw new IllegalStateException("app.jwt.issuer must not be blank");
+        }
+        this.issuer = configuredIssuer.trim();
+
+        if (properties.getExpirationMs() <= 0) {
+            throw new IllegalStateException("app.jwt.expiration-ms must be greater than zero");
+        }
+
+        SecretKey secretKey = new SecretKeySpec(keyBytes, "HmacSHA256");
+        this.jwtEncoder = new NimbusJwtEncoder(new ImmutableSecret<>(secretKey));
+
+        NimbusJwtDecoder decoder = NimbusJwtDecoder.withSecretKey(secretKey)
+                .macAlgorithm(MacAlgorithm.HS256)
+                .build();
+
+        // Reject missing 'iat' or 'exp' on raw claims before Spring's Jwt.Builder synthesizes a default 'iat'.
+        Converter<Map<String, Object>, Map<String, Object>> defaultClaimConverter =
+                MappedJwtClaimSetConverter.withDefaults(Collections.emptyMap());
+        decoder.setClaimSetConverter(rawClaims -> {
+            if (rawClaims.get("iat") == null || rawClaims.get("exp") == null) {
+                throw new JwtException("Token is missing required iat or exp claim");
+            }
+            return defaultClaimConverter.convert(rawClaims);
+        });
+
+        // Enforce zero clock skew because this service is both the token issuer and verifier.
+        JwtTimestampValidator timestampValidator = new JwtTimestampValidator(Duration.ZERO);
+        timestampValidator.setClock(this.clock);
+
+        OAuth2TokenValidator<Jwt> validator = new DelegatingOAuth2TokenValidator<>(List.of(
+                new JwtIssuerValidator(this.issuer),
+                timestampValidator,
+                this::validateRequiredClaims
+        ));
+        decoder.setJwtValidator(validator);
+        this.jwtDecoder = decoder;
+    }
+
+    public String generateToken(User user) {
+        if (user == null || user.getId() == null || user.getEmail() == null || user.getRole() == null) {
+            throw new IllegalArgumentException("User id, email, and role are required to issue a JWT");
+        }
+
+        Instant now = Instant.now(clock);
+        Instant expiresAt = now.plusMillis(properties.getExpirationMs());
+
+        JwtClaimsSet claims = JwtClaimsSet.builder()
+                .issuer(issuer)
+                .issuedAt(now)
+                .expiresAt(expiresAt)
+                .subject(user.getId().toString())
+                .claim("email", user.getEmail())
+                .claim("role", user.getRole().name())
+                .build();
+
+        JwsHeader header = JwsHeader.with(MacAlgorithm.HS256).build();
+        return jwtEncoder.encode(JwtEncoderParameters.from(header, claims)).getTokenValue();
+    }
+
+    /**
+     * Parses and verifies HS256 signature, issuer, expiration, and required claims,
+     * returning the subject UUID when the token is valid.
+     */
+    public Optional<UUID> extractUserId(String token) {
+        if (token == null || token.isBlank()) {
+            return Optional.empty();
+        }
+        try {
+            Jwt jwt = jwtDecoder.decode(token);
+            return Optional.of(UUID.fromString(jwt.getSubject()));
+        } catch (JwtException | IllegalArgumentException ex) {
+            return Optional.empty();
+        }
+    }
+
+    public long getExpirationMs() {
+        return properties.getExpirationMs();
+    }
+
+    public String getIssuer() {
+        return issuer;
+    }
+
+    /**
+     * Spring's default timestamp validator skips null exp/iat claims and Jwt.getIssuedAt()
+     * synthesizes a timestamp when 'iat' is absent, so verify raw claim presence explicitly.
+     */
+    private OAuth2TokenValidatorResult validateRequiredClaims(Jwt jwt) {
+        if (!jwt.hasClaim("iat") || jwt.getIssuedAt() == null
+                || !jwt.hasClaim("exp") || jwt.getExpiresAt() == null) {
+            return OAuth2TokenValidatorResult.failure(INVALID_CLAIMS_ERROR);
+        }
+
+        String subject = jwt.getSubject();
+        if (subject == null || subject.isBlank()) {
+            return OAuth2TokenValidatorResult.failure(INVALID_CLAIMS_ERROR);
+        }
+        try {
+            UUID.fromString(subject);
+        } catch (IllegalArgumentException ex) {
+            return OAuth2TokenValidatorResult.failure(INVALID_CLAIMS_ERROR);
+        }
+
+        String email = jwt.getClaimAsString("email");
+        String role = jwt.getClaimAsString("role");
+        if (email == null || email.isBlank() || role == null || role.isBlank()) {
+            return OAuth2TokenValidatorResult.failure(INVALID_CLAIMS_ERROR);
+        }
+        try {
+            UserRole.valueOf(role);
+        } catch (IllegalArgumentException ex) {
+            return OAuth2TokenValidatorResult.failure(INVALID_CLAIMS_ERROR);
+        }
+
+        return OAuth2TokenValidatorResult.success();
+    }
+}
