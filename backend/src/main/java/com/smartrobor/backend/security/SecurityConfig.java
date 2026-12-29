@@ -72,14 +72,25 @@ public class SecurityConfig {
     @Bean
     public CorsConfigurationSource corsConfigurationSource() {
         CorsConfiguration configuration = new CorsConfiguration();
+        // Trim, strip accidental trailing slashes, deduplicate, and reject wildcards so
+        // allowCredentials=true never weakens cross-origin protection.
         List<String> sanitizedOrigins = corsProperties.getAllowedOrigins().stream()
                 .filter(origin -> origin != null && !origin.isBlank())
                 .map(String::trim)
+                .map(origin -> origin.endsWith("/") ? origin.substring(0, origin.length() - 1) : origin)
+                .filter(origin -> !origin.isEmpty())
+                .distinct()
                 .toList();
+        if (sanitizedOrigins.stream().anyMatch(origin -> origin.contains("*"))) {
+            throw new IllegalStateException(
+                    "Wildcard CORS origins are not allowed; configure explicit origins via CORS_ALLOWED_ORIGINS"
+            );
+        }
         configuration.setAllowedOrigins(sanitizedOrigins);
         configuration.setAllowedMethods(List.of("GET", "POST", "PUT", "PATCH", "DELETE", "OPTIONS"));
         configuration.setAllowedHeaders(List.of("Authorization", "Content-Type", "Accept", "X-Request-Key"));
         configuration.setAllowCredentials(true);
+        configuration.setMaxAge(3600L);
 
         UrlBasedCorsConfigurationSource source = new UrlBasedCorsConfigurationSource();
         source.registerCorsConfiguration("/**", configuration);
