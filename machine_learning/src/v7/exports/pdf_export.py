@@ -17,9 +17,17 @@ import html
 from functools import lru_cache
 from pathlib import Path
 
-from playwright.sync_api import sync_playwright
-
 from src.directory import ROOT
+
+
+def _require_playwright():
+    try:
+        from playwright.sync_api import sync_playwright
+    except ImportError as exc:
+        raise RuntimeError(
+            "PDF/PNG Chromium export requires the optional 'playwright' package (install requirements.txt)."
+        ) from exc
+    return sync_playwright
 from src.v7.validation.schemas import CANVAS_BLOCKS, SECTION_KEYS
 
 DOC_VERSION = "7.1.0"
@@ -401,6 +409,7 @@ def export_business_plan_pdf(project: dict, lang: str | None = None, out_path: P
     """Render A4 PDF Business Plan with Khmer HarfBuzz shaping and page numbers via Chromium."""
     use_lang = lang or project["data"].get("preferred_language", "en")
     html_str = _render_plan_html(project, use_lang)
+    sync_playwright = _require_playwright()
     with sync_playwright() as p:
         browser = p.chromium.launch(channel="chrome", headless=True)
         page = browser.new_page()
@@ -430,6 +439,7 @@ def export_canvas_document(project: dict, fmt: str = "png", lang: str | None = N
     """Export 9-block Business Model Canvas as high-DPI PNG or landscape A4 PDF."""
     use_lang = lang or project["data"].get("preferred_language", "en")
     html_str = _render_canvas_html(project, use_lang)
+    sync_playwright = _require_playwright()
     with sync_playwright() as p:
         browser = p.chromium.launch(channel="chrome", headless=True)
         context = browser.new_context(viewport={"width": 1400, "height": 740}, device_scale_factor=2)
@@ -451,6 +461,7 @@ def export_swot_png(project: dict, lang: str | None = None, out_path: Path | Non
     """Export 4-quadrant personalized SWOT visualization as high-DPI PNG."""
     use_lang = lang or project["data"].get("preferred_language", "en")
     html_str = _render_swot_html(project, use_lang)
+    sync_playwright = _require_playwright()
     with sync_playwright() as p:
         browser = p.chromium.launch(channel="chrome", headless=True)
         context = browser.new_context(viewport={"width": 1360, "height": 820}, device_scale_factor=2)

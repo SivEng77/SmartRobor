@@ -10,11 +10,12 @@ from typing import Literal, Protocol
 import pandas as pd
 from pydantic import BaseModel, ConfigDict, Field
 
+from src.core.runtime_assets import resolve_dataset_path
 from src.directory import ROOT
 from src.v6.engine import census
 
 OUT = ROOT / "reports/v6_5"
-DATA = ROOT / "datasets/processed/v6_5"
+DATA = resolve_dataset_path("datasets/processed/v6_5")
 
 
 class Provenance(BaseModel):

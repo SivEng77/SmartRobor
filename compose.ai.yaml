@@ -1,0 +1,16 @@
+# Full-Docker AI overlay for SmartRobor.
+# Starts the containerized FastAPI 'ai-service' and automatically routes 'backend' over
+# internal Docker DNS (http://ai-service:8172) without modifying backend/.env or silently
+# falling back to host.docker.internal.
+#
+# Usage:
+#   docker compose -f compose.yaml -f compose.ai.yaml up -d --build
+# With external team ML datasets:
+#   ML_DATASETS_DIR=/path/to/datasets docker compose -f compose.yaml -f compose.ai.yaml up -d --build
+services:
+  backend:
+    environment:
+      AI_SERVICE_URL: ${DOCKER_AI_SERVICE_URL:-http://ai-service:8172}
+
+  ai-service:
+    profiles: !reset []

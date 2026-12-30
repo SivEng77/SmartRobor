@@ -20,6 +20,7 @@ from __future__ import annotations
 import re
 from typing import Any, Callable
 
+from src.core.runtime_assets import CANONICAL_CAMBODIA_JURISDICTIONS, is_valid_runtime_file
 from src.v6.engine import census
 from src.v7_3.llm_service import strip_think_tags
 
@@ -32,7 +33,12 @@ DEV_PATH_RE = re.compile(
     r"(?:[A-Za-z]:[/\\]{1,2}AI-Research|datasets/v\d|src/v\d|\.sqlite\b|\.workbook/|docs/v\d)",
     re.I,
 )
-ALL_PROVINCES = sorted(census().keys())
+# Avoid blocking module import when external census CSV is unmounted; census queries still fail closed.
+ALL_PROVINCES = (
+    sorted(census().keys())
+    if is_valid_runtime_file("datasets/processed/economic_census_clean.csv")
+    else list(CANONICAL_CAMBODIA_JURISDICTIONS)
+)
 
 
 def _extract_money_or_large_numbers(text: str) -> list[float]:

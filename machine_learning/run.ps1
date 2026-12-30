@@ -1,4 +1,10 @@
-param([ValidateSet('prepare','train','evaluate','reports','tests','serve','all','baseline','smoke')][string]$Task='tests')
+param(
+    [ValidateSet('prepare','train','evaluate','reports','tests','serve','all','baseline','smoke')][string]$Task='tests',
+    # Default to loopback on port 8172 (matching backend/.env.example and README) without exposing publicly;
+    # override via -BindHost 0.0.0.0 or AI_SERVICE_HOST=0.0.0.0 when a Docker container on Linux uses host-gateway.
+    [string]$BindHost=$(if ($env:AI_SERVICE_HOST) { $env:AI_SERVICE_HOST } else { '127.0.0.1' }),
+    [int]$Port=$(if ($env:AI_SERVICE_PORT) { [int]$env:AI_SERVICE_PORT } else { 8172 })
+)
 $ErrorActionPreference='Stop'
 Set-Location $PSScriptRoot
 $env:OMP_NUM_THREADS='2'
@@ -16,4 +22,4 @@ if ($Task -in 'tests','all') { Invoke-ResearchPython -m pytest -q }
 if ($Task -in 'evaluate','all') { Invoke-ResearchPython -m scripts.v2_market_analysis.benchmark_api }
 if ($Task -in 'reports','all') { Invoke-ResearchPython -m scripts.v2_market_analysis.generate_figures; Invoke-ResearchPython -m scripts.v2_market_analysis.build_notebooks }
 if ($Task -in 'smoke','all') { Invoke-ResearchPython -m scripts.maintenance.run_api_smoke_tests }
-if ($Task -eq 'serve') { Invoke-ResearchPython -m uvicorn api.main:app --host 127.0.0.1 --port 8000 }
+if ($Task -eq 'serve') { Invoke-ResearchPython -m uvicorn api.main:app --host $BindHost --port $Port }

@@ -8,6 +8,11 @@ from pyproj import Transformer
 from shapely import Point, from_wkb, prepare
 from sklearn.neighbors import BallTree
 
+from src.core.runtime_assets import (
+    is_valid_runtime_file,
+    open_sqlite_readonly,
+    require_runtime_assets,
+)
 from src.financial_engine import Field, Strict
 from src.recommendation_engine import np, poi, root
 
@@ -25,10 +30,8 @@ project = Transformer.from_crs(4326, 32648, always_xy=True)
 
 
 def boundaries():
-    db = sqlite3.connect(
-        (root / "datasets/raw/economic_census_2022.sqlite").as_uri() + "?mode=ro",
-        uri=True,
-    )
+    require_runtime_assets("Geographic census boundaries", ("datasets/raw/economic_census_2022.sqlite",))
+    db = open_sqlite_readonly("datasets/raw/economic_census_2022.sqlite")
     result = {}
     for name, b in db.execute("SELECT province,geometry FROM economic"):
         # Uncompressed little-endian SpatiaLite XY MultiPolygon, EPSG 32648.
@@ -43,10 +46,14 @@ def boundaries():
     return result
 
 
-areas = boundaries()
+# Avoid import-time crash when external raw census SQLite is not mounted yet;
+# functions below fail fast with MissingRuntimeAssetsError (HTTP 503) if queried without data.
+areas = boundaries() if is_valid_runtime_file("datasets/raw/economic_census_2022.sqlite") else {}
 
 
 def province(q: Location) -> str:
+    if not areas:
+        areas.update(boundaries())
     name = next((n for n in areas if n.casefold() == q.province.casefold()), None)
     if not name:
         raise ValueError("Unknown province")
@@ -60,6 +67,8 @@ points = (
     poi[poi.latitude.between(-90, 90) & poi.longitude.between(-180, 180)]
     .drop_duplicates("osm_key")
     .reset_index(drop=True)
+    if len(poi)
+    else poi.copy()
 )
 R = 6371000
 
@@ -68,17 +77,21 @@ def tree(data):
     return BallTree(np.radians(data[coords].to_numpy()), metric="haversine")
 
 
-index = tree(points)
+index = tree(points) if len(points) else None
 
 
 @lru_cache(32)
 def category_tree(category: str):
+    require_runtime_assets("OSM spatial index", ("datasets/processed/poi_clean.csv",))
     subset = points[points.category == category]
     return tree(subset) if len(subset) else None
 
 
 @lru_cache(512)
 def nearby(lat: float, lon: float, radius: int):
+    require_runtime_assets("OSM spatial index", ("datasets/processed/poi_clean.csv",))
+    if index is None:
+        raise ValueError("Spatial index not initialized")
     ids = index.query_radius(np.radians([[lat, lon]]), r=radius / R)[0]
     p = points.iloc[ids]
     return len(p), p.category.value_counts().to_dict(), int(p.duplicated(coords).sum())

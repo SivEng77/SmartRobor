@@ -6,6 +6,7 @@ from typing import Literal
 import yaml
 from pydantic import Field, model_validator
 
+from src.core.runtime_assets import require_runtime_assets
 from src.explanation_engine import explain
 from src.financial_engine import Amount, Budget, Finance, calculate
 from src.geographic_engine import Location, market, nearby, province
@@ -84,6 +85,14 @@ def score(values: dict, w: dict) -> tuple:
 def recommend(
     q: Profile, compare: list[str] | None = None, *, require_poi: bool = True
 ) -> dict:
+    require_runtime_assets(
+        "V2 recommendation engine",
+        (
+            "datasets/processed/business_market_analysis_simulated.csv",
+            "datasets/processed/poi_clean.csv",
+            "datasets/raw/economic_census_2022.sqlite",
+        ),
+    )
     name = province(q)
     available = float(q.investment_budget - q.emergency_reserve)
     result = dict(
