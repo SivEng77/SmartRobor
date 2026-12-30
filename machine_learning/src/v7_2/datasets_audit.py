@@ -15,10 +15,11 @@ from typing import Any
 
 import pandas as pd
 
+from src.core.runtime_assets import resolve_dataset_path
 from src.directory import ROOT
 
 DS_ROOT = ROOT / "datasets"
-DIR_DB = DS_ROOT / "v4/directory.sqlite"
+DIR_DB = resolve_dataset_path("datasets/v4/directory.sqlite")
 
 
 def _classify_dataset_meta(rel_path: str) -> dict[str, str]:

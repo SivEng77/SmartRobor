@@ -33,9 +33,19 @@ from src.recommendation_engine_v2 import (
     settings,
 )
 from src.recommendation_engine import economic, root
+from functools import lru_cache
+from src.core.runtime_assets import is_valid_runtime_file, require_runtime_assets, resolve_dataset_path
 from src.risk_engine import assess
 
-grid = pd.read_csv(root / "datasets/v2/grid.csv").set_index(["east", "north"])
+_GRID_REL = "datasets/v2/grid.csv"
+
+
+@lru_cache(1)
+def _load_grid() -> pd.DataFrame:
+    require_runtime_assets("Legacy V2 spatial grid", (_GRID_REL,))
+    return pd.read_csv(resolve_dataset_path(_GRID_REL)).set_index(["east", "north"])
+
+
 router = APIRouter(prefix="/api/v2")
 
 
@@ -190,8 +200,12 @@ class Compare(Profile):
 
 @router.get("/health")
 def health() -> Health:
+    cells = len(_load_grid()) if is_valid_runtime_file(_GRID_REL) else 0
     return Health(
-        status="healthy", provinces=len(areas), profiles=len(catalog), cells=len(grid)
+        status="healthy" if areas and catalog else "degraded",
+        provinces=len(areas),
+        profiles=len(catalog),
+        cells=cells,
     )
 
 
@@ -268,13 +282,14 @@ def location(q: Location) -> LocationReport:
 @router.post("/business-cluster")
 def cluster(q: Location) -> Cluster:
     province(q)
+    g = _load_grid()
     key = tuple(int(v // 1000) for v in project.transform(q.longitude, q.latitude))
-    if key not in grid.index:
+    if key not in g.index:
         return Cluster(status="unavailable", reason="No qualifying grid cell")
     return Cluster(
         method="Exploratory KMeans 2",
-        cluster=int(grid.loc[key, "cluster"]),
-        cell_counts=grid.loc[key].drop("cluster").to_dict(),
+        cluster=int(g.loc[key, "cluster"]),
+        cell_counts=g.loc[key].drop("cluster").to_dict(),
     )
 
 

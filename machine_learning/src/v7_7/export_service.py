@@ -28,7 +28,6 @@ from typing import Any
 import openpyxl
 from openpyxl.styles import Alignment, Font, PatternFill
 from openpyxl.utils import get_column_letter
-from playwright.sync_api import sync_playwright
 
 from src.directory import ROOT
 from src.v7_7 import QUESTIONNAIRE_VERSION, VERSION
@@ -800,6 +799,13 @@ td.num {{ text-align: right; font-variant-numeric: tabular-nums; }}
         "<span>Page <span class='pageNumber'></span> of <span class='totalPages'></span></span>"
         "</div>"
     )
+
+    try:
+        from playwright.sync_api import sync_playwright
+    except ImportError as exc:
+        raise RuntimeError(
+            "Evaluation PDF export requires the optional 'playwright' package (install requirements.txt)."
+        ) from exc
 
     with sync_playwright() as p:
         try:
