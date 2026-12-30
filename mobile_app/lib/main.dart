@@ -4,7 +4,7 @@ import 'app/bindings/initial_binding.dart';
 import 'app/routes/app_pages.dart';
 import 'app/routes/app_routes.dart';
 import 'app/translations/app_translations.dart';
-import 'core/theme/app_colors.dart';
+import 'core/theme/app_theme.dart';
 
 void main() {
   runApp(const SmartRoborApp());
@@ -20,11 +20,7 @@ class SmartRoborApp extends StatelessWidget {
     return GetMaterialApp(
       title: 'SmartRobor',
       debugShowCheckedModeBanner: false,
-      theme: ThemeData(
-        useMaterial3: true,
-        colorScheme: ColorScheme.fromSeed(seedColor: AppColors.primaryBlue),
-        scaffoldBackgroundColor: AppColors.surfaceWhite,
-      ),
+      theme: AppTheme.light(),
       translations: AppTranslations(),
       locale: const Locale('en', 'US'),
       fallbackLocale: const Locale('en', 'US'),

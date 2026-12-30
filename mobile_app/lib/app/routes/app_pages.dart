@@ -19,11 +19,16 @@ abstract final class AppPages {
       name: AppRoutes.onboarding,
       page: () => const OnboardingView(),
       binding: OnboardingBinding(),
+      // Blends the shared GradientBackground smoothly from Splash into Onboarding.
+      transition: Transition.fadeIn,
+      transitionDuration: const Duration(milliseconds: 350),
     ),
     GetPage<void>(
       name: AppRoutes.onboardingTour,
       page: () => const OnboardingTourView(),
       binding: OnboardingTourBinding(),
+      transition: Transition.rightToLeftWithFade,
+      transitionDuration: const Duration(milliseconds: 320),
     ),
   ];
 }

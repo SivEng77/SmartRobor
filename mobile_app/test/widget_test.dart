@@ -2,6 +2,7 @@ import 'package:flutter/material.dart';
 import 'package:flutter_test/flutter_test.dart';
 import 'package:get/get.dart';
 import 'package:mobile_app/app/routes/app_routes.dart';
+import 'package:mobile_app/features/onboarding/widgets/language_option_card.dart';
 import 'package:mobile_app/main.dart';
 
 void main() {
@@ -33,11 +34,15 @@ void main() {
       await tester.pumpAndSettle();
 
       // Switch to Khmer and verify localized button text updates reactively.
+      await tester.ensureVisible(find.text('ភាសាខ្មែរ'));
+      await tester.pumpAndSettle();
       await tester.tap(find.text('ភាសាខ្មែរ'));
       await tester.pumpAndSettle();
       expect(find.text('បន្ទាប់'), findsOneWidget);
 
       // Switch back to English and proceed to the 4-screen tour.
+      await tester.ensureVisible(find.text('English'));
+      await tester.pumpAndSettle();
       await tester.tap(find.text('English'));
       await tester.pumpAndSettle();
       await tester.tap(find.text('Next'));
@@ -68,6 +73,94 @@ void main() {
       await tester.tap(find.text('Back'));
       await tester.pumpAndSettle();
       expect(find.text('Open Your Shop\nand Reach Customers'), findsOneWidget);
+    },
+  );
+
+  testWidgets(
+    'Compact viewport renders Khmer copy and enlarged controls without overflow',
+    (tester) async {
+      tester.view.physicalSize = const Size(360, 640);
+      tester.view.devicePixelRatio = 1.0;
+      tester.platformDispatcher.textScaleFactorTestValue = 1.15;
+      addTearDown(tester.view.resetPhysicalSize);
+      addTearDown(tester.view.resetDevicePixelRatio);
+      addTearDown(tester.platformDispatcher.clearTextScaleFactorTestValue);
+
+      await tester.pumpWidget(
+        const SmartRoborApp(initialRoute: AppRoutes.onboarding),
+      );
+      await tester.pumpAndSettle();
+
+      await tester.ensureVisible(find.text('ភាសាខ្មែរ'));
+      await tester.pumpAndSettle();
+      await tester.tap(find.text('ភាសាខ្មែរ'));
+      await tester.pumpAndSettle();
+      expect(tester.takeException(), isNull);
+
+      final cardSize = tester.getSize(find.byType(LanguageOptionCard).first);
+      expect(cardSize.height, greaterThanOrEqualTo(72.0));
+
+      // Navigate into the Khmer 4-screen tour.
+      await tester.tap(find.text('បន្ទាប់'));
+      await tester.pumpAndSettle();
+      expect(tester.takeException(), isNull);
+
+      // Verify the top-bar logo renders at the legible 48 dp target height.
+      final topLogoSize = tester.getSize(find.byType(Image).first);
+      expect(topLogoSize.height, 48.0);
+
+      // Step through remaining Khmer tour slides to verify _PagedBottomActions.
+      await tester.tap(find.text('បន្ទាប់'));
+      await tester.pumpAndSettle();
+      expect(find.text('ត្រឡប់ក្រោយ'), findsOneWidget);
+      expect(tester.takeException(), isNull);
+
+      await tester.tap(find.text('បន្ទាប់'));
+      await tester.pumpAndSettle();
+      expect(tester.takeException(), isNull);
+
+      await tester.tap(find.text('បន្ទាប់'));
+      await tester.pumpAndSettle();
+      expect(find.text('ចាប់ផ្តើម'), findsOneWidget);
+      expect(tester.takeException(), isNull);
+    },
+  );
+
+  testWidgets(
+    'Tour PageView swipe animates smoothly and respects disableAnimations',
+    (tester) async {
+      await tester.pumpWidget(const SmartRoborApp());
+      // Let Splash FadeSlideEntrance run partway, then complete transition into Onboarding.
+      await tester.pump(const Duration(milliseconds: 300));
+      expect(tester.takeException(), isNull);
+      await tester.pump(const Duration(milliseconds: 1600));
+      await tester.pumpAndSettle();
+
+      await tester.tap(find.text('Next'));
+      await tester.pumpAndSettle();
+      expect(find.text('Skip to Homepage'), findsOneWidget);
+
+      // Swipe left on the tour PageView to exercise AnimatedBuilder parallax and action morph.
+      await tester.drag(find.byType(PageView), const Offset(-400, 0));
+      await tester.pump();
+      await tester.pump(const Duration(milliseconds: 120));
+      expect(tester.takeException(), isNull);
+      await tester.pumpAndSettle();
+
+      expect(find.text('Create a Roadmap\nto Launch'), findsOneWidget);
+      expect(find.text('Back'), findsOneWidget);
+      expect(tester.takeException(), isNull);
+
+      // Verify animations can be disabled via platform accessibility setting.
+      tester.platformDispatcher.accessibilityFeaturesTestValue =
+          const FakeAccessibilityFeatures(disableAnimations: true);
+      addTearDown(
+        tester.platformDispatcher.clearAccessibilityFeaturesTestValue,
+      );
+      await tester.tap(find.text('Next'));
+      await tester.pumpAndSettle();
+      expect(find.text('Open Your Shop\nand Reach Customers'), findsOneWidget);
+      expect(tester.takeException(), isNull);
     },
   );
 }
