@@ -53,7 +53,7 @@ SmartRobor/
 ├── docker/
 │   └── postgres/
 │       └── init-smartrobor.sql  # Fresh-volume PostGIS bootstrap script loading V1__initial_smartrobor_schema.sql
-├── compose.yaml                 # Default lightweight stack (postgis, backend, web_app, mobile_app) + optional ai profile
+├── compose.yaml                 # PostGIS, backend and web with mobile, ai and test profiles
 ├── compose.ai.yaml              # Full-Docker AI overlay (starts ai-service and routes backend -> http://ai-service:8172)
 ├── .gitignore                   # Root ignore rules (protects .env files and generated build outputs)
 ├── .gitattributes               # Cross-platform LF normalization for Dockerfiles, Compose YAML, and shell scripts
@@ -160,13 +160,31 @@ docker compose up -d --build
 docker compose ps
 ```
 
-Wait until `postgis`, `backend`, `web_app`, and `mobile_app` all report `healthy`.
+Wait until `postgis`, `backend` and `web_app` report `healthy`. The development backend still follows `backend/.env` and may use Supabase even when PostGIS is running.
+
+#### Optional services in the same Compose project
+
+If native FastAPI occupies 8172, put `DOCKER_AI_PORT=18197` in the ignored repository-root `.env`. This changes only the published Docker port. The internal port stays 8172.
+
+```powershell
+docker compose --profile mobile up -d mobile_app
+docker compose --profile ai up -d ai-service
+# Start only the isolated API, its database and the shared Docker AI service.
+docker compose --profile test up -d backend-test
+docker compose --profile "*" ps
+# Stop optional services when finished. Keep ai-service running if dev uses the AI overlay.
+docker compose --profile "*" stop backend-test postgis-test mobile_app ai-service
+```
+
+Use `http://127.0.0.1:18097` for Postman tests. Test SQL uses `postgis-test:5432` (host 15497) and the separate `postgis_test_data` volume. Sign in again after each test backend restart because its signing key is ephemeral. The AI server is shared with Docker AI mode. The ai profile alone starts the server without switching development traffic. Use Step 8 for that switch.
+
+Existing databases keep their schema. Check migration compatibility before rebuilding the test backend against an older database. Stop optional services explicitly because a default `up` leaves them running. Avoid volume removal and pruning when retaining data.
 
 ### Step 7 — Open Local Services
 
 - **Backend REST API:** `http://127.0.0.1:8080` (unauthenticated `GET /api/v1/auth/me` returns `401` when healthy)
 - **React Web App:** `http://127.0.0.1:5173` (or `http://localhost:5173`)
-- **Flutter Web Preview:** `http://127.0.0.1:3000` (or `http://localhost:3000`)
+- **Flutter Web Preview** (mobile profile) on `http://127.0.0.1:3000`
 - **Local PostGIS Database:** `127.0.0.1:5433` (database `smartrobor`)
 
 ### Step 8 — Optional: Start Full-Docker Stack with FastAPI AI Service
@@ -292,7 +310,7 @@ docker compose -f compose.yaml -f compose.ai.yaml config --services
 docker compose build
 docker compose -f compose.yaml -f compose.ai.yaml build ai-service
 
-# Start default lightweight stack (postgis, backend, web_app, mobile_app)
+# Start default lightweight stack (postgis, backend, web_app)
 docker compose up -d --build
 
 # Start an individual service
