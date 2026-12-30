@@ -1,7 +1,13 @@
 import json
 import time
 
-from fastapi import FastAPI, HTTPException
+from fastapi import FastAPI, HTTPException, Request
+from fastapi.responses import JSONResponse
+
+# Auto-load machine_learning/.env (OS/Docker env vars always take precedence) before router imports.
+from src.core.settings import configure_logging, get_settings
+
+configure_logging(get_settings())
 
 from api.dashboard import router as dashboard_router
 from api.locations import router as locations_router
@@ -10,6 +16,11 @@ from api.v2 import install
 from api.v3 import router as v3_router
 from api.v4 import router as v4_router
 from api.v5 import router as v5_router
+from src.core.runtime_assets import (
+    MissingRuntimeAssetsError,
+    inspect_runtime_assets,
+    require_runtime_assets,
+)
 from src.recommendation_engine import business_data, economic, smartrobor_recommend
 from src.v7_7 import VERSION as APP_VERSION
 
@@ -18,6 +29,20 @@ app = FastAPI(
     description="Cambodia Business Recommendation & Intelligent Business Planning System",
     version=APP_VERSION,
 )
+
+
+@app.exception_handler(MissingRuntimeAssetsError)
+async def handle_missing_runtime_assets(_request: Request, exc: MissingRuntimeAssetsError):
+    # Return safe HTTP 503 with relative artifact names only (never raw host filesystem paths).
+    return JSONResponse(
+        status_code=503,
+        content={
+            "status": "unavailable",
+            "detail": str(exc),
+            "feature": exc.feature,
+            "missing_artifacts": list(exc.missing_artifacts),
+        },
+    )
 
 
 @app.get("/")
@@ -31,15 +56,76 @@ def home():
     }
 
 
+@app.get("/live")
+def liveness():
+    """Lightweight process liveness probe independent of external runtime dataset mounts."""
+    return {"status": "alive"}
+
+
+@app.get("/ready")
+def readiness():
+    """Verify required external ML runtime datasets exist before reporting recommendation readiness."""
+    assets = inspect_runtime_assets()
+    if assets["ready"]:
+        return {
+            "status": "ready",
+            "ready": True,
+            "recommendation_capable": True,
+            "datasets_source": assets["datasets_source"],
+            "missing_artifacts": [],
+            "optional_assets": assets["optional_assets"],
+        }
+    return JSONResponse(
+        status_code=503,
+        content={
+            "status": "not_ready",
+            "ready": False,
+            "recommendation_capable": False,
+            "datasets_source": assets["datasets_source"],
+            "missing_artifacts": assets["missing_artifacts"],
+            "optional_assets": assets["optional_assets"],
+            "detail": (
+                "Required external ML runtime datasets are not provisioned. "
+                "Mount the team dataset bundle via ML_DATASETS_DIR / SMARTROBOR_DATASETS_DIR."
+            ),
+        },
+    )
+
+
 @app.get("/health")
 def health():
-
-    return {"status": "healthy", "engine": "ready"}
+    # Distinguish process liveness from recommendation readiness without running model inference.
+    assets = inspect_runtime_assets()
+    if assets["ready"]:
+        return {
+            "status": "healthy",
+            "engine": "ready",
+            "liveness": "alive",
+            "ready": True,
+            "recommendation_capable": True,
+            "datasets_source": assets["datasets_source"],
+            "missing_artifacts": [],
+        }
+    return {
+        "status": "degraded",
+        "engine": "datasets_missing",
+        "liveness": "alive",
+        "ready": False,
+        "recommendation_capable": False,
+        "datasets_source": assets["datasets_source"],
+        "missing_artifacts": assets["missing_artifacts"],
+        "message": (
+            "FastAPI process is alive, but required external AI runtime datasets are not provisioned."
+        ),
+    }
 
 
 @app.get("/categories")
 def categories():
-
+    require_runtime_assets(
+        "Categories endpoint",
+        ("datasets/processed/business_market_analysis_simulated.csv",),
+    )
     data = business_data[["category", "business"]].drop_duplicates()
 
     return {"total": len(data), "categories": data.to_dict(orient="records")}
@@ -47,13 +133,23 @@ def categories():
 
 @app.get("/provinces")
 def provinces():
-
+    require_runtime_assets(
+        "Provinces endpoint",
+        ("datasets/processed/economic_census_clean.csv",),
+    )
     return {"total": len(economic), "provinces": economic["province"].tolist()}
 
 
 @app.post("/recommend")
 def recommend(request: RecommendationRequest):
-
+    require_runtime_assets(
+        "Legacy recommendation endpoint",
+        (
+            "datasets/processed/business_market_analysis_simulated.csv",
+            "datasets/processed/poi_clean.csv",
+            "datasets/processed/economic_census_clean.csv",
+        ),
+    )
     start = time.perf_counter()
 
     user = request.model_dump()

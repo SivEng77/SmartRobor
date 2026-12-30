@@ -2,6 +2,19 @@ services:
   analysis:
     build: .
     ports:
-      - "127.0.0.1:8000:8000"
+      - "127.0.0.1:${AI_SERVICE_PORT:-8172}:8172"
+    extra_hosts:
+      # Allows container to reach host Ollama via host.docker.internal.
+      - "host.docker.internal:host-gateway"
+    env_file:
+      - path: ./.env
+        required: false
     environment:
-      SMARTROBOR_TOKEN: ${SMARTROBOR_TOKEN:?Set a private service token}
+      # Container-specific overrides take precedence over host-oriented values in .env.
+      AI_SERVICE_HOST: 0.0.0.0
+      AI_SERVICE_PORT: 8172
+      SMARTROBOR_DATASETS_DIR: /data/datasets
+      OLLAMA_BASE_URL: ${DOCKER_OLLAMA_BASE_URL:-http://host.docker.internal:11434}
+    volumes:
+      # Mount external team ML datasets read-only; never embed private/large datasets in images.
+      - ${ML_DATASETS_DIR:-./datasets}:/data/datasets:ro

@@ -20,13 +20,18 @@ from typing import Any
 
 import httpx
 
+from src.core.settings import get_settings
 from src.directory import ROOT
 
 logger = logging.getLogger(__name__)
 
 CFG = json.loads((ROOT / "config/v73.json").read_bytes())["llm"]
-HOST: str = CFG["host"]
-BASELINE_MODEL: str = CFG["baseline_model"]
+HOST: str = get_settings().ollama_api_base
+BASELINE_MODEL: str = get_settings().ollama_model
+
+
+def _ollama_host() -> str:
+    return get_settings().ollama_api_base
 
 _GEN_SEMAPHORE = threading.Semaphore(int(CFG.get("max_concurrent_generations", 1)))
 _STATE_LOCK = threading.Lock()
@@ -73,14 +78,15 @@ def get_llm_health(model: str = BASELINE_MODEL, connect_timeout: float | None = 
     fallback_reason: str | None = None
     model_available = False
 
+    host = _ollama_host()
     try:
-        resp = httpx.get(HOST + "tags", timeout=ct, trust_env=False)
+        resp = httpx.get(host + "tags", timeout=ct, trust_env=False)
         resp.raise_for_status()
         installed = [m["name"] for m in resp.json().get("models", [])]
         model_available = model in installed
         connection_status = "online"
         try:
-            ps = httpx.get(HOST + "ps", timeout=ct, trust_env=False).json()
+            ps = httpx.get(host + "ps", timeout=ct, trust_env=False).json()
             running = [
                 {
                     "name": m.get("name"),
@@ -98,7 +104,7 @@ def get_llm_health(model: str = BASELINE_MODEL, connect_timeout: float | None = 
         fallback_reason = f"Ollama connection timeout after {ct:.1f}s"
     except httpx.HTTPError as err:
         connection_status = "offline"
-        fallback_reason = f"Ollama unreachable on {HOST}: {type(err).__name__}"
+        fallback_reason = f"Ollama unreachable on {host}: {type(err).__name__}"
     except Exception as err:
         connection_status = "error"
         fallback_reason = f"Ollama probe error: {type(err).__name__}"
@@ -242,7 +248,7 @@ def generate_with_local_llm(
             try:
                 t0 = time.perf_counter()
                 resp = httpx.post(
-                    HOST + "generate",
+                    _ollama_host() + "generate",
                     json=payload,
                     timeout=httpx.Timeout(gen_t, connect=connect_t),
                     trust_env=False,

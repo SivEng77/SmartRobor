@@ -470,7 +470,10 @@ def patch_roadmap_task_v7(project_id: str, task_id: str, req: RoadmapTaskPatchV7
 def export_pdf_v7(project_id: str, req: ExportRequestV7 | None = None, owner_id: str = auth_user):
     req = req or ExportRequestV7()
     proj = _ensure_generated(owner_id, project_id, req.language)
-    data = export_business_plan_pdf(proj, lang=req.language)
+    try:
+        data = export_business_plan_pdf(proj, lang=req.language)
+    except RuntimeError as err:
+        raise HTTPException(status_code=503, detail=str(err)) from err
     return Response(
         content=data,
         media_type="application/pdf",
@@ -516,7 +519,10 @@ def export_json_v7(project_id: str, owner_id: str = auth_user):
 def export_canvas_v7(project_id: str, req: ExportRequestV7 | None = None, owner_id: str = auth_user):
     req = req or ExportRequestV7()
     proj = _ensure_generated(owner_id, project_id, req.language)
-    data = export_canvas_document(proj, fmt=req.canvas_format, lang=req.language)
+    try:
+        data = export_canvas_document(proj, fmt=req.canvas_format, lang=req.language)
+    except RuntimeError as err:
+        raise HTTPException(status_code=503, detail=str(err)) from err
     media = "application/pdf" if req.canvas_format == "pdf" else "image/png"
     ext = "pdf" if req.canvas_format == "pdf" else "png"
     return Response(

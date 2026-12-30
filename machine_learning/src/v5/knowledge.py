@@ -259,10 +259,12 @@ def encoder():
         if _ENCODER_INSTANCE is None:
             from sentence_transformers import SentenceTransformer
             import torch
+            from src.core.runtime_assets import resolve_dataset_path
 
             torch.set_num_threads(3)
+            model_dir = resolve_dataset_path("models/v5/e5")
             _ENCODER_INSTANCE = SentenceTransformer(
-                str(MODEL), device="cpu", local_files_only=True
+                str(model_dir), device="cpu", local_files_only=True
             )
         return _ENCODER_INSTANCE
 
@@ -296,8 +298,12 @@ def db():
 @lru_cache(1)
 def snapshot():
     from rank_bm25 import BM25Okapi
+    from src.core.runtime_assets import resolve_dataset_path
 
-    records = json.loads((INDEX / "records.json").read_bytes())
+    records_path = resolve_dataset_path("datasets/v5/index-v1/records.json")
+    if not records_path.is_file():
+        return [], BM25Okapi([[""]])
+    records = json.loads(records_path.read_bytes())
     return records, BM25Okapi([tokens(r["text"]) for r in records])
 
 
@@ -380,7 +386,9 @@ def status():
 
 
 def enabled():
-    return os.getenv("ENABLE_RAG", "true").lower() == "true"
+    from src.core.settings import get_settings
+
+    return get_settings().enable_rag
 
 
 def retrieve(query):

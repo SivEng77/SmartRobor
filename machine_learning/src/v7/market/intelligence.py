@@ -77,15 +77,14 @@ def analyze_market_and_competitors(project_data: dict) -> dict:
             (province, category),
         ).fetchone()[0]
 
-        # Top registered MoC activities in province
+        # Top registered MoC activities in province (filtered via indexed locations subquery)
         moc_top_activities = [
             {"code": r[0], "description": r[1], "records": r[2]}
             for r in c.execute(
                 """
                 SELECT a.code, MIN(a.description), COUNT(*) AS cnt
                 FROM activities a
-                JOIN locations l ON a.id=l.id
-                WHERE l.province=?
+                WHERE a.id IN (SELECT id FROM locations WHERE province=?)
                 GROUP BY a.code
                 ORDER BY cnt DESC LIMIT 8
                 """,
@@ -93,34 +92,46 @@ def analyze_market_and_competitors(project_data: dict) -> dict:
             ).fetchall()
         ]
 
-        # Sample MoC companies matching category or province (strictly zero GPS)
-        moc_sample = [
-            {
-                "id": r[0],
-                "name_en": r[1],
-                "name_km": r[2],
-                "registration_status": r[3],
-                "province": r[4],
-                "district": r[5],
-                "has_coordinates": False,
-                "operating_status": "UNVERIFIED",
-            }
-            for r in c.execute(
+        # Sample MoC companies matching category or province (strictly zero GPS; LIMIT before name lookups)
+        if category == "custom":
+            sample_base = c.execute(
                 """
-                SELECT b.id,
-                       (SELECT name FROM names WHERE id=b.id AND language='en' LIMIT 1),
-                       (SELECT name FROM names WHERE id=b.id AND language='km' LIMIT 1),
-                       b.registration_status, l.province, l.district
-                FROM businesses b
-                JOIN locations l ON b.id=l.id
-                LEFT JOIN categories cat ON b.id=cat.id
-                WHERE b.source='MoC' AND l.province=? AND (? = 'custom' OR cat.subcategory = ?)
-                GROUP BY b.id
+                SELECT b.id, b.registration_status, l.province, l.district
+                FROM locations l
+                JOIN businesses b ON b.id=l.id
+                WHERE l.province=? AND b.source='MoC'
                 LIMIT 8
                 """,
-                (province, category, category),
+                (province,),
             ).fetchall()
-        ]
+        else:
+            sample_base = c.execute(
+                """
+                SELECT DISTINCT b.id, b.registration_status, l.province, l.district
+                FROM categories cat
+                JOIN businesses b ON b.id=cat.id
+                JOIN locations l ON l.id=b.id
+                WHERE cat.subcategory=? AND b.source='MoC' AND l.province=?
+                LIMIT 8
+                """,
+                (category, province),
+            ).fetchall()
+        moc_sample = []
+        for bid, reg_status, prov_val, dist_val in sample_base:
+            en_row = c.execute("SELECT name FROM names WHERE id=? AND language='en' LIMIT 1", (bid,)).fetchone()
+            km_row = c.execute("SELECT name FROM names WHERE id=? AND language='km' LIMIT 1", (bid,)).fetchone()
+            moc_sample.append(
+                {
+                    "id": bid,
+                    "name_en": en_row[0] if en_row else None,
+                    "name_km": km_row[0] if km_row else None,
+                    "registration_status": reg_status,
+                    "province": prov_val,
+                    "district": dist_val,
+                    "has_coordinates": False,
+                    "operating_status": "UNVERIFIED",
+                }
+            )
 
         # Radius analysis ONLY when genuine GPS coordinates exist
         radius_analysis = None

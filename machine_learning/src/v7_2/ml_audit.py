@@ -23,8 +23,6 @@ from typing import Any
 
 import numpy as np
 import pandas as pd
-from catboost import CatBoostClassifier
-from lightgbm import LGBMClassifier
 from sklearn.compose import ColumnTransformer
 from sklearn.ensemble import RandomForestClassifier
 from sklearn.feature_extraction.text import TfidfVectorizer
@@ -45,7 +43,6 @@ from sklearn.model_selection import GroupKFold, LeaveOneGroupOut, StratifiedKFol
 from sklearn.pipeline import Pipeline
 from sklearn.preprocessing import OneHotEncoder, StandardScaler
 from sklearn.tree import DecisionTreeClassifier
-from xgboost import XGBClassifier
 
 from src.directory import ROOT
 from src.v6_6.classification import merged_mappings
@@ -69,6 +66,18 @@ def _compute_binary_metrics(y_true: np.ndarray, y_prob: np.ndarray) -> dict[str,
 
 
 def _make_classifiers() -> dict[str, Any]:
+    # Lazy-import research GBDT training libraries so the lean FastAPI runtime container
+    # (requirements-service.txt) starts cleanly without multi-hundred-MB training wheels.
+    try:
+        from catboost import CatBoostClassifier
+        from lightgbm import LGBMClassifier
+        from xgboost import XGBClassifier
+    except ImportError as exc:
+        raise RuntimeError(
+            "Research GBDT benchmark dependencies (xgboost, lightgbm, catboost) are not installed "
+            "in the lean runtime image; install machine_learning/requirements.txt to run ML audits."
+        ) from exc
+
     return {
         "LogisticRegression": LogisticRegression(max_iter=500, random_state=42),
         "DecisionTree": DecisionTreeClassifier(max_depth=5, min_samples_leaf=10, random_state=42),

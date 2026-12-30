@@ -17,6 +17,7 @@ from typing import Any, Literal
 from pydantic import Field, field_validator, model_validator
 
 from src.core.paths import resolve_project_root
+from src.core.runtime_assets import CANONICAL_CAMBODIA_JURISDICTIONS, is_valid_runtime_file
 from src.financial_engine import Strict
 from src.v5.screening import census
 from src.v6_5.data import normalize
@@ -32,7 +33,11 @@ PROVENANCE_VALUES = (
     "UNKNOWN",
 )
 
-SUPPORTED_PROVINCES: list[str] = sorted(census().keys())
+SUPPORTED_PROVINCES: list[str] = (
+    sorted(census().keys())
+    if is_valid_runtime_file("datasets/processed/economic_census_clean.csv")
+    else list(CANONICAL_CAMBODIA_JURISDICTIONS)
+)
 _PROVINCE_LOOKUP: dict[str, str] = {normalize(p): p for p in SUPPORTED_PROVINCES}
 _PROVINCE_ALIASES: dict[str, str] = {
     "phnom penh": "Phnom Penh",

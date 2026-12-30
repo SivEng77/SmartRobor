@@ -187,7 +187,10 @@ def export_swot_v71(
     if not proj.get("swot"):
         bundle = generate_full_business_plan(proj, language=req.language, use_llm=False)
         proj = repo.save_artifacts(owner_id, project_id, **bundle, status="GENERATED", summary="Generated prior to SWOT export", actor="system")
-    data = export_swot_png(proj, lang=req.language)
+    try:
+        data = export_swot_png(proj, lang=req.language)
+    except RuntimeError as err:
+        raise HTTPException(status_code=503, detail=str(err)) from err
     return Response(
         content=data,
         media_type="image/png",

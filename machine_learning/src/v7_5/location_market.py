@@ -19,6 +19,7 @@ import time
 from functools import lru_cache
 from typing import Any
 
+from src.core.runtime_assets import open_sqlite_readonly, require_runtime_assets
 from src.geographic_engine import nearby as osm_nearby, points as osm_points
 from src.v5.screening import census as census_map
 from src.v6.engine import evidence as province_osm_counts
@@ -81,7 +82,8 @@ SUPPLIER_QUERY_HINTS: dict[str, list[str]] = {
 @lru_cache(1)
 def recount_moc_and_osm_database() -> dict[str, Any]:
     """Independently recount actual records in datasets/v4/directory.sqlite."""
-    with contextlib.closing(sqlite3.connect(DIR_DB)) as con:
+    require_runtime_assets("MoC/OSM directory database", ("datasets/v4/directory.sqlite",))
+    with contextlib.closing(open_sqlite_readonly("datasets/v4/directory.sqlite")) as con:
         moc_companies = int(con.execute("SELECT COUNT(*) FROM businesses WHERE source='MoC'").fetchone()[0])
         osm_mapped = int(con.execute("SELECT COUNT(*) FROM businesses WHERE source='OSM'").fetchone()[0])
         activities = int(con.execute("SELECT COUNT(*) FROM activities").fetchone()[0])
