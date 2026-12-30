@@ -4,6 +4,11 @@ import time
 from fastapi import FastAPI, HTTPException, Request
 from fastapi.responses import JSONResponse
 
+# Auto-load machine_learning/.env (OS/Docker env vars always take precedence) before router imports.
+from src.core.settings import configure_logging, get_settings
+
+configure_logging(get_settings())
+
 from api.dashboard import router as dashboard_router
 from api.locations import router as locations_router
 from api.schemas import RecommendationRequest

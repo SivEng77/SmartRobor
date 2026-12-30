@@ -376,7 +376,7 @@ def search_moc_fast(
 
 def inspect_entity_matching_candidates(page: int = 1, size: int = 25, status: str | None = None) -> dict[str, Any]:
     """Inspect the 166 MoC <-> OSM entity-matching candidates with evidence (never auto-approving)."""
-    with contextlib.closing(sqlite3.connect(DIR_DB)) as con:
+    with contextlib.closing(open_sqlite_readonly("datasets/v4/directory.sqlite")) as con:
         con.row_factory = sqlite3.Row
         cols = [r["name"] for r in con.execute("PRAGMA table_info(matches)").fetchall()]
         where = ["1=1"]

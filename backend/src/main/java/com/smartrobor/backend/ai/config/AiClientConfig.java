@@ -20,11 +20,23 @@ public class AiClientConfig {
 
     @Bean("aiServiceRestClient")
     public RestClient aiServiceRestClient(AiServiceProperties properties) {
+        return buildRestClient(properties, properties.getReadTimeoutMs());
+    }
+
+    @Bean("aiLongRunningRestClient")
+    public RestClient aiLongRunningRestClient(AiServiceProperties properties) {
+        int effectiveReadMs = Math.max(properties.getReadTimeoutMs(), properties.getLongReadTimeoutMs());
+        return buildRestClient(properties, effectiveReadMs);
+    }
+
+    private RestClient buildRestClient(AiServiceProperties properties, int configuredReadMs) {
         int connectMs = Math.max(500, properties.getConnectTimeoutMs());
-        int readMs = Math.max(1000, properties.getReadTimeoutMs());
+        int readMs = Math.max(1000, configuredReadMs);
         String baseUrl = normalizeAndValidateBaseUrl(properties.getBaseUrl());
 
         HttpClient jdkClient = HttpClient.newBuilder()
+                // Force HTTP/1.1 because Uvicorn does not accept HTTP/2 cleartext (h2c) upgrade headers.
+                .version(HttpClient.Version.HTTP_1_1)
                 .connectTimeout(Duration.ofMillis(connectMs))
                 .build();
 

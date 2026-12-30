@@ -11,15 +11,22 @@ import org.springframework.jdbc.core.JdbcTemplate;
 
 /**
  * Verifies the full Spring Boot application context starts cleanly with Hibernate ddl-auto=validate
- * against all 14 approved PostgreSQL/PostGIS tables (never shared Supabase).
+ * against all 22 approved PostgreSQL/PostGIS tables (14 V1 core + 8 V2 V8.0 AI tables; never shared Supabase).
  */
 @SpringBootTest
 class BackendApplicationTests extends AbstractPostgisIntegrationTest {
 
     private static final List<String> APPROVED_TABLES = List.of(
             "ai_business_ideas",
+            "ai_business_plans",
+            "ai_chat_messages",
+            "ai_conversations",
+            "ai_financial_simulations",
+            "ai_recommendation_runs",
             "ai_recommendations",
             "ai_reports",
+            "ai_risk_assessments",
+            "ai_user_feedback",
             "business_projects",
             "financial_entries",
             "financial_scenarios",
@@ -30,6 +37,7 @@ class BackendApplicationTests extends AbstractPostgisIntegrationTest {
             "provider_stores",
             "quotations",
             "scenario_cost_items",
+            "user_business_profiles",
             "users"
     );
 

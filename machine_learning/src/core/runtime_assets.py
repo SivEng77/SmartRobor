@@ -83,18 +83,37 @@ def _external_datasets_dir() -> Path | None:
     raw = os.environ.get("SMARTROBOR_DATASETS_DIR", "").strip()
     if not raw:
         return None
-    return Path(raw).expanduser()
+    p = Path(raw).expanduser()
+    return p if p.is_absolute() else (resolve_project_root() / p).resolve()
+
+
+def _external_models_dir() -> Path | None:
+    raw = os.environ.get("SMARTROBOR_MODELS_DIR", "").strip()
+    if not raw:
+        return None
+    p = Path(raw).expanduser()
+    return p if p.is_absolute() else (resolve_project_root() / p).resolve()
+
+
+# Git-tracked small fixtures that remain inside the repository/Docker image even when external datasets are mounted.
+TRACKED_RUNTIME_DATASETS: frozenset[str] = frozenset(
+    {
+        "datasets/v3/points.csv",
+        "datasets/v5/questions.json",
+    }
+)
 
 
 def resolve_dataset_path(relative_path: str) -> Path:
-    """Resolve a dataset or model path, preferring SMARTROBOR_DATASETS_DIR when configured.
+    """Resolve a dataset or model path, preferring SMARTROBOR_DATASETS_DIR / SMARTROBOR_MODELS_DIR when configured.
 
-    Accepts both repo-relative 'datasets/...' paths and subpaths so external mounts work whether
-    SMARTROBOR_DATASETS_DIR points directly at the datasets folder or its parent directory.
+    Accepts both repo-relative 'datasets/...' or 'models/...' paths and subpaths so external mounts
+    work whether the override points directly at the folder or its parent directory.
     """
     normalized = relative_path.replace("\\", "/").lstrip("/")
     root = resolve_project_root()
     ext_dir = _external_datasets_dir()
+    ext_models_dir = _external_models_dir()
 
     if ext_dir is not None and normalized.startswith("datasets/"):
         subpath = normalized[len("datasets/") :]
@@ -102,10 +121,20 @@ def resolve_dataset_path(relative_path: str) -> Path:
         for candidate in candidates:
             if candidate.exists():
                 return candidate
-        # Preserve predictable fallback to default repo directory if file is Git-tracked (e.g. v3/points.csv).
-        default_candidate = root / normalized
-        if default_candidate.exists():
-            return default_candidate
+        # Allow fallback to repo directory ONLY for small Git-tracked fixtures so externalized
+        # required datasets strictly fail closed when SMARTROBOR_DATASETS_DIR is empty/missing.
+        if normalized in TRACKED_RUNTIME_DATASETS:
+            default_candidate = root / normalized
+            if default_candidate.exists():
+                return default_candidate
+        return candidates[0]
+
+    if ext_models_dir is not None and normalized.startswith("models/"):
+        subpath = normalized[len("models/") :]
+        candidates = (ext_models_dir / subpath, ext_models_dir / normalized)
+        for candidate in candidates:
+            if candidate.exists():
+                return candidate
         return candidates[0]
 
     return root / normalized

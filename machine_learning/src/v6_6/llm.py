@@ -17,12 +17,17 @@ from typing import Any
 import httpx
 
 from src.core.runtime_assets import CANONICAL_CAMBODIA_JURISDICTIONS, is_valid_runtime_file
+from src.core.settings import get_settings
 from src.directory import ROOT
 from src.v6.engine import census
 
 CONFIG = json.loads((ROOT / "config/v66.json").read_bytes())["llm"]
-HOST = CONFIG["host"]
-BASELINE_MODEL = CONFIG["baseline_model"]
+HOST = get_settings().ollama_api_base
+BASELINE_MODEL = get_settings().ollama_model
+
+
+def _ollama_host() -> str:
+    return get_settings().ollama_api_base
 
 # Avoid blocking module import when external census CSV is unmounted; census queries still fail closed.
 CANONICAL_PROVINCES = (
@@ -60,14 +65,16 @@ MODEL_COMPATIBILITY = {
 
 def ollama_status(timeout: float = 2.5) -> dict:
     """Check live Ollama availability and installed models without altering anything."""
+    host = _ollama_host()
+    baseline = get_settings().ollama_model
     try:
-        resp = httpx.get(HOST + "tags", timeout=timeout, trust_env=False)
+        resp = httpx.get(host + "tags", timeout=timeout, trust_env=False)
         resp.raise_for_status()
         models = resp.json().get("models", [])
         names = [m["name"] for m in models]
         running = []
         try:
-            ps = httpx.get(HOST + "ps", timeout=timeout, trust_env=False).json()
+            ps = httpx.get(host + "ps", timeout=timeout, trust_env=False).json()
             running = [
                 {
                     "name": m.get("name"),
@@ -80,9 +87,9 @@ def ollama_status(timeout: float = 2.5) -> dict:
             pass
         return {
             "online": True,
-            "host": HOST,
-            "baseline_model": BASELINE_MODEL,
-            "baseline_installed": BASELINE_MODEL in names,
+            "host": host,
+            "baseline_model": baseline,
+            "baseline_installed": baseline in names,
             "installed_models": names,
             "running_models": running,
             "optional_comparisons": {
@@ -93,8 +100,8 @@ def ollama_status(timeout: float = 2.5) -> dict:
     except Exception:
         return {
             "online": False,
-            "host": HOST,
-            "baseline_model": BASELINE_MODEL,
+            "host": host,
+            "baseline_model": baseline,
             "baseline_installed": False,
             "installed_models": [],
             "running_models": [],
@@ -138,7 +145,7 @@ def probe_structured_v66(query: str, model: str = BASELINE_MODEL, timeout: float
     last_item: dict[str, Any] = {}
     with httpx.stream(
         "POST",
-        HOST + "generate",
+        _ollama_host() + "generate",
         json={
             "model": model,
             "think": False,
@@ -206,7 +213,7 @@ def polish_advice_with_llm(
     start = time.perf_counter()
     try:
         resp = httpx.post(
-            HOST + "generate",
+            _ollama_host() + "generate",
             json={
                 "model": model,
                 "think": False,

@@ -24,6 +24,7 @@ services:
       # Prefix '20-' guarantees execution after postgis image's built-in 10_postgis.sh.
       - ./docker/postgres/init-smartrobor.sql:/docker-entrypoint-initdb.d/20-init-smartrobor.sql:ro
       - ./backend/src/main/resources/db/migration/V1__initial_smartrobor_schema.sql:/migrations/V1__initial_smartrobor_schema.sql:ro
+      - ./backend/src/main/resources/db/migration/V2__v8_ai_integration_tables.sql:/migrations/V2__v8_ai_integration_tables.sql:ro
     healthcheck:
       # pg_isready alone only checks TCP acceptance (even if 'smartrobor' DB or schema is missing);
       # also verify SQL login to 'smartrobor', extensions.postgis, and all 14 approved tables.
@@ -77,8 +78,19 @@ services:
     restart: unless-stopped
     ports:
       - "127.0.0.1:${AI_SERVICE_PORT:-8172}:8172"
+    extra_hosts:
+      # Allows Linux and Docker Desktop containers to reach host Ollama via host.docker.internal.
+      - "host.docker.internal:host-gateway"
+    # Load machine_learning/.env when present (optional so clean CI clones without .env still boot).
+    env_file:
+      - path: ./machine_learning/.env
+        required: false
     environment:
+      # Container-specific overrides take precedence over host-oriented values in machine_learning/.env.
+      AI_SERVICE_HOST: 0.0.0.0
+      AI_SERVICE_PORT: 8172
       SMARTROBOR_DATASETS_DIR: /data/datasets
+      OLLAMA_BASE_URL: ${DOCKER_OLLAMA_BASE_URL:-http://host.docker.internal:11434}
     volumes:
       # Mount team-managed external ML datasets read-only (defaults to ./machine_learning/datasets on clean clones).
       - ${ML_DATASETS_DIR:-./machine_learning/datasets}:/data/datasets:ro

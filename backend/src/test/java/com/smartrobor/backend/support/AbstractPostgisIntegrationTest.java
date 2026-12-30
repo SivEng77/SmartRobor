@@ -66,6 +66,10 @@ public abstract class AbstractPostgisIntegrationTest {
                                 "/fixtures/V1__initial_smartrobor_schema.sql"
                         )
                         .withCopyFileToContainer(
+                                MountableFile.forClasspathResource("db/migration/V2__v8_ai_integration_tables.sql"),
+                                "/fixtures/V2__v8_ai_integration_tables.sql"
+                        )
+                        .withCopyFileToContainer(
                                 MountableFile.forClasspathResource("fixtures/init_test_db.sql"),
                                 "/docker-entrypoint-initdb.d/99_smartrobor_init.sql"
                         );
