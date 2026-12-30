@@ -42,3 +42,4 @@ archive/
 .v6-test-c/
 *.log
 
+.env
