@@ -4,3 +4,4 @@
 CREATE DATABASE smartrobor TEMPLATE template0 ENCODING 'UTF8';
 \connect smartrobor
 \i /migrations/V1__initial_smartrobor_schema.sql
+\i /migrations/V2__v8_ai_integration_tables.sql

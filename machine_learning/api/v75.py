@@ -24,6 +24,7 @@ from typing import Any, Literal
 from fastapi import APIRouter, Depends, HTTPException, Query, Request
 from pydantic import Field
 
+from src.core.runtime_assets import inspect_runtime_assets, require_runtime_assets
 from src.financial_engine import Strict
 from src.v6.memory import attach_session_cookie, session
 from src.v6_6.rag import rag_component_audit
@@ -140,6 +141,8 @@ class ChatRequestV75(Strict):
 
 @router.post("/recommend")
 def recommend_endpoint_v75(req: RecommendRequestV75):
+    # Fail closed with HTTP 503 if required external ML datasets are missing (never fabricate recommendations).
+    require_runtime_assets("SmartRobor AI V7.5 recommendation engine")
     try:
         return recommend_v75(
             profile=req.profile,
@@ -165,6 +168,7 @@ def profile_validate_v75(req: ProfileValidateRequestV75):
 
 @router.post("/business/compare")
 def business_compare_v75(req: CompareRequestV75):
+    require_runtime_assets("SmartRobor AI V7.5 business comparison")
     try:
         return compare_businesses_v75(
             business_ids=req.business_ids,
@@ -212,6 +216,7 @@ def financial_what_if_v75(req: WhatIfRequestV75):
 
 @router.post("/market/analyze")
 def market_analyze_v75(req: MarketAnalyzeRequestV75):
+    require_runtime_assets("SmartRobor AI V7.5 market analyzer")
     try:
         loc_res = analyze_location_market(
             province=req.province,
@@ -281,6 +286,7 @@ def list_businesses_v75(
     moc_registration_id: str = Query("", max_length=60),
     moc_province: str | None = Query(None, max_length=80),
 ):
+    require_runtime_assets("SmartRobor AI V7.5 business catalog")
     if moc_query.strip() or moc_registration_id.strip():
         return search_moc_intelligence(
             query=moc_query,
@@ -316,22 +322,33 @@ def list_businesses_v75(
 def diagnostics_v75():
     llm = get_llm_health()
     rag = rag_component_audit()
-    db_counts = recount_moc_and_osm_database()
+    assets = inspect_runtime_assets()
+    if assets["ready"]:
+        db_counts = recount_moc_and_osm_database()
+        datasets_info = {
+            "moc_registered_companies": db_counts["moc_registered_companies"],
+            "moc_business_activities": db_counts["moc_business_activities"],
+            "osm_mapped_businesses": db_counts["osm_mapped_businesses"],
+            "jurisdictions_supported": db_counts["jurisdictions_supported"],
+        }
+        catalog_info = catalog_v75_summary()
+    else:
+        datasets_info = {
+            "status": "datasets_missing",
+            "missing_artifacts": assets["missing_artifacts"],
+        }
+        catalog_info = {"status": "unavailable", "reason": "Required external datasets are not provisioned"}
     return {
         "version": VERSION,
         "engine": ENGINE_NAME,
         "baseline_runtime_version": BASELINE_RUNTIME_VERSION,
         "research_baseline_version": RESEARCH_BASELINE_VERSION,
-        "fastapi": {"status": "Operational"},
+        "fastapi": {"status": "Operational" if assets["ready"] else "Degraded (datasets missing)"},
+        "runtime_assets": assets,
         "llm": llm,
         "rag": rag,
-        "catalog": catalog_v75_summary(),
-        "datasets": {
-            "moc_registered_companies": db_counts["moc_registered_companies"],
-            "moc_business_activities": db_counts["moc_business_activities"],
-            "osm_mapped_businesses": db_counts["osm_mapped_businesses"],
-            "jurisdictions_supported": db_counts["jurisdictions_supported"],
-        },
+        "catalog": catalog_info,
+        "datasets": datasets_info,
         "weights_15": DEFAULT_WEIGHTS_15,
         "profitability_prediction_enabled": PROFITABILITY_PREDICTION_ENABLED,
     }

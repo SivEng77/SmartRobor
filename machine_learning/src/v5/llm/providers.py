@@ -16,27 +16,19 @@ class Provider(Protocol):
     def complete(self, prompt: str) -> tuple[str, dict]: ...
 
 
+from src.core.settings import get_settings, validate_ollama_base_url
+
+
 def timeout():
-    return max(1, min(120, float(os.getenv("LLM_TIMEOUT_SECONDS", "60"))))
+    return max(1.0, min(120.0, get_settings().llm_timeout_seconds))
 
 
 def temperature():
-    return max(0, min(1, float(os.getenv("LLM_TEMPERATURE", "0.2"))))
+    return max(0.0, min(1.0, get_settings().llm_temperature))
 
 
 def local_url():
-    u = os.getenv("OLLAMA_BASE_URL", "http://127.0.0.1:11434").rstrip("/")
-    parts = urlsplit(u)
-    if (
-        parts.hostname not in {"127.0.0.1", "localhost", "::1"}
-        or parts.scheme != "http"
-        or parts.username
-        or parts.path
-        or parts.query
-        or parts.fragment
-    ):
-        raise ValueError("Ollama must use loopback")
-    return u
+    return validate_ollama_base_url(os.getenv("OLLAMA_BASE_URL"))
 
 
 def installed():

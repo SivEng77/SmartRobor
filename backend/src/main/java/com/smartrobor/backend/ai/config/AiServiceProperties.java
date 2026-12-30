@@ -9,6 +9,8 @@ public class AiServiceProperties {
     private String baseUrl = "http://127.0.0.1:8172";
     private int connectTimeoutMs = 3000;
     private int readTimeoutMs = 10000;
+    // Extended read timeout for LLM-assisted chat, 17-section plan generation, and binary document exports.
+    private int longReadTimeoutMs = 45000;
     // Conservative default freshness window (days) for verified local market benchmarks pending
     // formal project-owner / thesis policy confirmation; stale rows are never labeled AVAILABLE.
     private int benchmarkMaxAgeDays = 365;
@@ -43,6 +45,14 @@ public class AiServiceProperties {
 
     public void setReadTimeoutMs(int readTimeoutMs) {
         this.readTimeoutMs = readTimeoutMs;
+    }
+
+    public int getLongReadTimeoutMs() {
+        return longReadTimeoutMs;
+    }
+
+    public void setLongReadTimeoutMs(int longReadTimeoutMs) {
+        this.longReadTimeoutMs = longReadTimeoutMs;
     }
 
     public int getBenchmarkMaxAgeDays() {

@@ -12,4 +12,8 @@ macos/Pods/
 windows/
 linux/
 macos/
+# Exclude local environment secrets from Docker build context.
+.env
+.env.*
+!.env.example
 *.log

@@ -13,17 +13,28 @@ from __future__ import annotations
 from pathlib import Path
 from typing import Any
 
-import matplotlib
-
-matplotlib.use("Agg")
-import matplotlib.pyplot as plt
 import numpy as np
 
 from src.v7_7 import DEFAULT_CHARTS_DIR
 from src.v7_7.statistics_service import compute_study_statistics
 
 
-def _save_both(fig: plt.Figure, out_dir: Path, stem: str) -> dict[str, str]:
+def _require_pyplot():
+    # Lazy import keeps the lightweight FastAPI Docker runtime free of GUI/plotting dependencies.
+    try:
+        import matplotlib
+
+        matplotlib.use("Agg")
+        import matplotlib.pyplot as plt
+    except ImportError as exc:
+        raise RuntimeError(
+            "Evaluation chart generation requires the optional 'matplotlib' package (install requirements.txt)."
+        ) from exc
+    return plt
+
+
+def _save_both(fig: Any, out_dir: Path, stem: str) -> dict[str, str]:
+    plt = _require_pyplot()
     out_dir.mkdir(parents=True, exist_ok=True)
     png_path = out_dir / f"{stem}.png"
     svg_path = out_dir / f"{stem}.svg"
@@ -40,6 +51,7 @@ def generate_evaluation_charts(
     db_path: Path | str | None = None,
 ) -> dict[str, Any]:
     """Generate 300-DPI PNG and SVG figures for a single study_mode without mixing modes."""
+    plt = _require_pyplot()
     out_dir = Path(output_dir) if output_dir else (DEFAULT_CHARTS_DIR / study_mode.lower())
     stats = compute_study_statistics(study_mode=study_mode, suppress_small_demographics=True, db_path=db_path)
 

@@ -3,6 +3,7 @@
 import csv
 from functools import lru_cache
 from fastapi import HTTPException
+from src.core.runtime_assets import require_runtime_assets, resolve_dataset_path
 from src.directory import CONFIG, OSM, ROOT, connect
 from src.financial_engine import Budget, Finance, calculate
 from src.recommendation_engine_v2 import catalog, km_names, score
@@ -10,7 +11,8 @@ from src.recommendation_engine_v2 import catalog, km_names, score
 
 @lru_cache(1)
 def census():
-    with (ROOT / "datasets/processed/economic_census_clean.csv").open(
+    require_runtime_assets("Economic Census 2022 dataset", ("datasets/processed/economic_census_clean.csv",))
+    with resolve_dataset_path("datasets/processed/economic_census_clean.csv").open(
         encoding="utf-8-sig"
     ) as f:
         return {r["province"]: r for r in csv.DictReader(f)}

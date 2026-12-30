@@ -5,3 +5,4 @@
 CREATE DATABASE smartrobor_test TEMPLATE template0 ENCODING 'UTF8';
 \connect smartrobor_test
 \i /fixtures/V1__initial_smartrobor_schema.sql
+\i /fixtures/V2__v8_ai_integration_tables.sql

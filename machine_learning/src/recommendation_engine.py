@@ -4,15 +4,36 @@ import numpy as np
 import pandas as pd
 from sklearn.metrics.pairwise import haversine_distances
 
+from src.core.runtime_assets import is_valid_runtime_file, require_runtime_assets, resolve_dataset_path
+
 root = Path(__file__).resolve().parents[1]
 
-output = root / "datasets/processed"
+_PROCESSED_FILES = (
+    "datasets/processed/business_market_analysis_simulated.csv",
+    "datasets/processed/poi_clean.csv",
+    "datasets/processed/economic_census_clean.csv",
+)
 
-business_data = pd.read_csv(output / "business_market_analysis_simulated.csv")
+# Load processed CSVs immediately when provisioned (preserving legacy module exports),
+# or keep empty placeholders at import time so FastAPI boots cleanly and reports missing datasets
+# accurately via /health, /ready, and HTTP 503 instead of crashing the process at import time.
+business_data = (
+    pd.read_csv(resolve_dataset_path(_PROCESSED_FILES[0]))
+    if is_valid_runtime_file(_PROCESSED_FILES[0])
+    else pd.DataFrame(columns=["category", "business"])
+)
 
-poi = pd.read_csv(output / "poi_clean.csv", low_memory=False)
+poi = (
+    pd.read_csv(resolve_dataset_path(_PROCESSED_FILES[1]), low_memory=False)
+    if is_valid_runtime_file(_PROCESSED_FILES[1])
+    else pd.DataFrame(columns=["osm_key", "category", "latitude", "longitude"])
+)
 
-economic = pd.read_csv(output / "economic_census_clean.csv")
+economic = (
+    pd.read_csv(resolve_dataset_path(_PROCESSED_FILES[2]))
+    if is_valid_runtime_file(_PROCESSED_FILES[2])
+    else pd.DataFrame(columns=["province", "province_kh", "total_establishments", "total_persons_engaged"])
+)
 
 
 def validate_user(user):
