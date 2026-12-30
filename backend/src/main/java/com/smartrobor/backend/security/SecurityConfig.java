@@ -57,6 +57,8 @@ public class SecurityConfig {
                         .requestMatchers("/error").permitAll()
                         // Enforce owner-only project access at the HTTP filter level in addition to @PreAuthorize.
                         .requestMatchers("/api/v1/projects", "/api/v1/projects/**").hasRole("ENTREPRENEUR")
+                        // Enforce administrator-only access for all admin dashboard endpoints.
+                        .requestMatchers("/api/v1/admin", "/api/v1/admin/**").hasRole("ADMIN")
                         .anyRequest().authenticated()
                 )
                 .addFilterBefore(jwtAuthenticationFilter, UsernamePasswordAuthenticationFilter.class);
