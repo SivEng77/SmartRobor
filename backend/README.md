@@ -134,7 +134,14 @@ All endpoints return the standard `ApiResponse<T>` envelope (`{ "success": true,
 
 | Method | Endpoint | Authentication / Role | Purpose |
 | --- | --- | --- | --- |
-| `POST` | `/api/v1/auth/register` | Public | Register an `ENTREPRENEUR` (default) or `PROVIDER`; blocks `ADMIN` self-registration |
+| `POST` | `/api/v1/auth/register` | Public | Legacy direct registration endpoint (blocked with `400` when `AUTH_REQUIRE_OTP_FOR_REGISTER=true`, default) |
+| `POST` | `/api/v1/auth/register/request-otp` | Public | Validate signup payload, store an isolated BCrypt-hashed pending registration with an opaque `registrationId` and absolute lifetime (`900s` default), and send a 6-digit OTP email (`mailpit` `http://127.0.0.1:8025` / test `http://127.0.0.1:18025`) |
+| `POST` | `/api/v1/auth/register/resend-otp` | Public | Issue a fresh 6-digit OTP for the specified `registrationId` + `email` after cooldown, capped to the original `registration_expires_at` ceiling (`429` if requested too soon) |
+| `POST` | `/api/v1/auth/register/verify-otp` | Public | Verify 6-digit OTP for the specified `registrationId` + `email`, create `ACTIVE` user, remove pending OTP rows for that email, and return HS256 Bearer JWT (`201 Created`) |
+| `POST` | `/api/v1/auth/password-reset/request-otp` | Public | Anti-enumeration password reset OTP request (`200` + opaque `resetId` for active, unknown, or suspended emails; sends email only for `ACTIVE` users) |
+| `POST` | `/api/v1/auth/password-reset/resend-otp` | Public | Issue a fresh 6-digit reset OTP for `resetId` + `email` after cooldown, capped to `request_expires_at` (`429` if requested too soon) |
+| `POST` | `/api/v1/auth/password-reset/verify-otp` | Public | Verify 6-digit reset OTP and issue a single-use `resetToken` (BCrypt-hashed in DB, `300s` default capped by `request_expires_at`) |
+| `POST` | `/api/v1/auth/password-reset/confirm` | Public | Confirm `resetId` + `email` + single-use `resetToken` + `newPassword` (`>= 8` chars, `<= 72` UTF-8 bytes) and delete all pending reset sessions for that user |
 | `POST` | `/api/v1/auth/login` | Public | Authenticate email/password and issue HS256 Bearer JWT |
 | `GET` | `/api/v1/auth/me` | Authenticated JWT | Retrieve live profile for the authenticated user (rejects suspended accounts) |
 | `GET` | `/api/v1/ai/health` | Authenticated JWT | Check FastAPI AI bridge status (`UP`, `DEGRADED`, `DOWN`, or `DISABLED`) |

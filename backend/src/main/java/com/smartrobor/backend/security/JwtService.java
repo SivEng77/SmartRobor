@@ -38,6 +38,9 @@ import org.springframework.stereotype.Service;
 @Service
 public class JwtService {
 
+    public record VerifiedToken(UUID userId, long tokenVersion) {
+    }
+
     private static final int MIN_HS256_SECRET_BYTES = 32;
     private static final OAuth2Error INVALID_CLAIMS_ERROR = new OAuth2Error(
             "invalid_token",
@@ -131,26 +134,32 @@ public class JwtService {
                 .subject(user.getId().toString())
                 .claim("email", user.getEmail())
                 .claim("role", user.getRole().name())
+                .claim("ver", user.getTokenVersion())
                 .build();
 
         JwsHeader header = JwsHeader.with(MacAlgorithm.HS256).build();
         return jwtEncoder.encode(JwtEncoderParameters.from(header, claims)).getTokenValue();
     }
 
-    /**
-     * Parses and verifies HS256 signature, issuer, expiration, and required claims,
-     * returning the subject UUID when the token is valid.
-     */
-    public Optional<UUID> extractUserId(String token) {
+    /** Parses and verifies HS256 JWT, returning subject UUID and token version. */
+    public Optional<VerifiedToken> extractTokenClaims(String token) {
         if (token == null || token.isBlank()) {
             return Optional.empty();
         }
         try {
             Jwt jwt = jwtDecoder.decode(token);
-            return Optional.of(UUID.fromString(jwt.getSubject()));
+            Long tokenVersion = parseTokenVersion(jwt.getClaim("ver"));
+            if (tokenVersion == null) {
+                return Optional.empty();
+            }
+            return Optional.of(new VerifiedToken(UUID.fromString(jwt.getSubject()), tokenVersion));
         } catch (JwtException | IllegalArgumentException ex) {
             return Optional.empty();
         }
+    }
+
+    public Optional<UUID> extractUserId(String token) {
+        return extractTokenClaims(token).map(VerifiedToken::userId);
     }
 
     public long getExpirationMs() {
@@ -192,6 +201,39 @@ public class JwtService {
             return OAuth2TokenValidatorResult.failure(INVALID_CLAIMS_ERROR);
         }
 
+        if (parseTokenVersion(jwt.getClaim("ver")) == null) {
+            return OAuth2TokenValidatorResult.failure(INVALID_CLAIMS_ERROR);
+        }
+
         return OAuth2TokenValidatorResult.success();
+    }
+
+    // Reject missing, negative, non-numeric, or fractional credential versions.
+    private Long parseTokenVersion(Object rawVersion) {
+        if (rawVersion instanceof Long l) {
+            return l >= 0L ? l : null;
+        }
+        if (rawVersion instanceof Integer i) {
+            return i >= 0 ? i.longValue() : null;
+        }
+        if (rawVersion instanceof Short s) {
+            return s >= 0 ? s.longValue() : null;
+        }
+        if (rawVersion instanceof Byte b) {
+            return b >= 0 ? b.longValue() : null;
+        }
+        if (rawVersion instanceof java.math.BigInteger bi) {
+            if (bi.signum() < 0) return null;
+            try {
+                return bi.longValueExact();
+            } catch (ArithmeticException ex) {
+                return null;
+            }
+        }
+        if (rawVersion instanceof Number n && !(rawVersion instanceof Double) && !(rawVersion instanceof Float)) {
+            long val = n.longValue();
+            return val >= 0L ? val : null;
+        }
+        return null;
     }
 }

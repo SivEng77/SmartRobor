@@ -53,7 +53,18 @@ public class SecurityConfig {
                         .accessDeniedHandler(accessDeniedHandler)
                 )
                 .authorizeHttpRequests(auth -> auth
-                        .requestMatchers(HttpMethod.POST, "/api/v1/auth/register", "/api/v1/auth/login").permitAll()
+                        .requestMatchers(
+                                HttpMethod.POST,
+                                "/api/v1/auth/register",
+                                "/api/v1/auth/register/request-otp",
+                                "/api/v1/auth/register/resend-otp",
+                                "/api/v1/auth/register/verify-otp",
+                                "/api/v1/auth/password-reset/request-otp",
+                                "/api/v1/auth/password-reset/resend-otp",
+                                "/api/v1/auth/password-reset/verify-otp",
+                                "/api/v1/auth/password-reset/confirm",
+                                "/api/v1/auth/login"
+                        ).permitAll()
                         .requestMatchers("/error").permitAll()
                         // FR-01: Allow owners who also hold supplier capabilities (PROVIDER) to access their own
                         // private projects under one sign-in. Per-project owner isolation is enforced in services;

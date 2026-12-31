@@ -1,5 +1,6 @@
 package com.smartrobor.backend.auth.service;
 
+import com.smartrobor.backend.auth.config.AuthOtpProperties;
 import com.smartrobor.backend.auth.dto.AuthResponse;
 import com.smartrobor.backend.auth.dto.LoginRequest;
 import com.smartrobor.backend.auth.dto.RegisterRequest;
@@ -17,6 +18,7 @@ import com.smartrobor.backend.common.exception.UnauthorizedException;
 import com.smartrobor.backend.security.JwtService;
 import java.util.Locale;
 import java.util.UUID;
+import org.springframework.beans.factory.annotation.Autowired;
 import org.springframework.dao.DataIntegrityViolationException;
 import org.springframework.security.crypto.password.PasswordEncoder;
 import org.springframework.stereotype.Service;
@@ -28,15 +30,33 @@ public class AuthService {
     private final UserRepository userRepository;
     private final PasswordEncoder passwordEncoder;
     private final JwtService jwtService;
+    private final AuthOtpProperties otpProperties;
 
     public AuthService(UserRepository userRepository, PasswordEncoder passwordEncoder, JwtService jwtService) {
+        this(userRepository, passwordEncoder, jwtService, AuthOtpProperties.directRegisterAllowedDefaults());
+    }
+
+    @Autowired
+    public AuthService(
+            UserRepository userRepository,
+            PasswordEncoder passwordEncoder,
+            JwtService jwtService,
+            AuthOtpProperties otpProperties
+    ) {
         this.userRepository = userRepository;
         this.passwordEncoder = passwordEncoder;
         this.jwtService = jwtService;
+        this.otpProperties = otpProperties;
     }
 
     @Transactional
     public AuthResponse register(RegisterRequest request) {
+        // Block direct register when OTP is required.
+        if (otpProperties.isRequireForDirectRegister()) {
+            throw new BadRequestException(
+                    "Email verification via OTP is required. Use /api/v1/auth/register/request-otp and /api/v1/auth/register/verify-otp."
+            );
+        }
         // Re-enforce password policy in the service layer so direct callers cannot bypass UTF-8 byte validation.
         PasswordPolicy.validateForRegistration(request.password());
 

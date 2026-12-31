@@ -8,7 +8,6 @@ import jakarta.servlet.http.HttpServletRequest;
 import jakarta.servlet.http.HttpServletResponse;
 import java.io.IOException;
 import java.util.Optional;
-import java.util.UUID;
 import org.springframework.http.HttpHeaders;
 import org.springframework.security.authentication.UsernamePasswordAuthenticationToken;
 import org.springframework.security.core.context.SecurityContextHolder;
@@ -43,13 +42,16 @@ public class JwtAuthenticationFilter extends OncePerRequestFilter {
 
         if (SecurityContextHolder.getContext().getAuthentication() == null) {
             String token = authHeader.substring(BEARER_PREFIX.length()).trim();
-            Optional<UUID> userId = token.isEmpty() ? Optional.empty() : jwtService.extractUserId(token);
+            Optional<JwtService.VerifiedToken> verifiedToken = token.isEmpty()
+                    ? Optional.empty()
+                    : jwtService.extractTokenClaims(token);
 
-            if (userId.isPresent()) {
-                // Re-check live user status and role on every request so SUSPENDED accounts lose access immediately
-                // and stale role claims in an existing JWT are never trusted over current database data.
-                userRepository.findById(userId.get())
+            if (verifiedToken.isPresent()) {
+                JwtService.VerifiedToken claims = verifiedToken.get();
+                // Check live status, role, and tokenVersion on every request.
+                userRepository.findById(claims.userId())
                         .filter(user -> user.getAccountStatus() == AccountStatus.ACTIVE)
+                        .filter(user -> user.getTokenVersion() == claims.tokenVersion())
                         .ifPresent(user -> {
                             AuthenticatedUser principal = AuthenticatedUser.from(user);
                             UsernamePasswordAuthenticationToken authentication =
