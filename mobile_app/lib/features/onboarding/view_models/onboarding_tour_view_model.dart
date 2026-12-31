@@ -1,5 +1,6 @@
 import 'package:flutter/widgets.dart';
 import 'package:get/get.dart';
+import '../../../app/routes/app_routes.dart';
 import '../../../core/services/app_preferences_service.dart';
 import '../models/onboarding_tour_page_model.dart';
 import '../repositories/onboarding_repository.dart';
@@ -57,7 +58,7 @@ class OnboardingTourViewModel extends GetxController {
 
   void completeTour() {
     _preferencesService.markOnboardingCompleted();
-    // TODO: Navigate to Auth/Home route once implemented.
+    Get.offAllNamed<void>(AppRoutes.login);
   }
 
   @override

@@ -8,6 +8,8 @@ class AppPreferencesService extends GetxService {
   final RxString languageCode = 'en'.obs;
   final RxString countryCode = 'US'.obs;
   final RxBool onboardingCompleted = false.obs;
+  final RxBool rememberMe = true.obs;
+  final RxString rememberedIdentifier = ''.obs;
 
   Locale get currentLocale => Locale(languageCode.value, countryCode.value);
 
@@ -24,5 +26,13 @@ class AppPreferencesService extends GetxService {
 
   void markOnboardingCompleted() {
     onboardingCompleted.value = true;
+  }
+
+  void saveRememberedLogin({
+    required bool remember,
+    required String identifier,
+  }) {
+    rememberMe.value = remember;
+    rememberedIdentifier.value = remember ? identifier : '';
   }
 }

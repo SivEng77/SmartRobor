@@ -1,4 +1,15 @@
 import 'package:get/get.dart';
+import '../../features/auth/bindings/forgot_password_binding.dart';
+import '../../features/auth/bindings/login_binding.dart';
+import '../../features/auth/bindings/register_binding.dart';
+import '../../features/auth/bindings/reset_password_binding.dart';
+import '../../features/auth/bindings/verification_binding.dart';
+import '../../features/auth/views/forgot_password_view.dart';
+import '../../features/auth/views/login_view.dart';
+import '../../features/auth/views/password_changed_view.dart';
+import '../../features/auth/views/register_view.dart';
+import '../../features/auth/views/reset_password_view.dart';
+import '../../features/auth/views/verification_view.dart';
 import '../../features/onboarding/bindings/onboarding_binding.dart';
 import '../../features/onboarding/bindings/onboarding_tour_binding.dart';
 import '../../features/onboarding/views/onboarding_tour_view.dart';
@@ -28,6 +39,47 @@ abstract final class AppPages {
       page: () => const OnboardingTourView(),
       binding: OnboardingTourBinding(),
       transition: Transition.rightToLeftWithFade,
+      transitionDuration: const Duration(milliseconds: 320),
+    ),
+    GetPage<void>(
+      name: AppRoutes.login,
+      page: () => const LoginView(),
+      binding: LoginBinding(),
+      transition: Transition.rightToLeftWithFade,
+      transitionDuration: const Duration(milliseconds: 320),
+    ),
+    GetPage<void>(
+      name: AppRoutes.register,
+      page: () => const RegisterView(),
+      binding: RegisterBinding(),
+      transition: Transition.rightToLeftWithFade,
+      transitionDuration: const Duration(milliseconds: 320),
+    ),
+    GetPage<void>(
+      name: AppRoutes.forgotPassword,
+      page: () => const ForgotPasswordView(),
+      binding: ForgotPasswordBinding(),
+      transition: Transition.rightToLeftWithFade,
+      transitionDuration: const Duration(milliseconds: 320),
+    ),
+    GetPage<void>(
+      name: AppRoutes.verification,
+      page: () => const VerificationView(),
+      binding: VerificationBinding(),
+      transition: Transition.rightToLeftWithFade,
+      transitionDuration: const Duration(milliseconds: 320),
+    ),
+    GetPage<void>(
+      name: AppRoutes.resetPassword,
+      page: () => const ResetPasswordView(),
+      binding: ResetPasswordBinding(),
+      transition: Transition.rightToLeftWithFade,
+      transitionDuration: const Duration(milliseconds: 320),
+    ),
+    GetPage<void>(
+      name: AppRoutes.passwordChanged,
+      page: () => const PasswordChangedView(),
+      transition: Transition.fadeIn,
       transitionDuration: const Duration(milliseconds: 320),
     ),
   ];
