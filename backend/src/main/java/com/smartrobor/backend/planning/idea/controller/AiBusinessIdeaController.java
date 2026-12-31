@@ -35,10 +35,12 @@ import jakarta.validation.Valid;
  * selection.
  * Existing businesses may skip these endpoints entirely and keep selectedIdeaId
  * null.
+ * FR-01: Allows ENTREPRENEUR and PROVIDER accounts to access only their own
+ * projects via OwnedProjectLoader; ADMIN remains excluded.
  */
 @RestController
 @RequestMapping("/api/v1/projects/{projectId}")
-@PreAuthorize("hasRole('ENTREPRENEUR')")
+@PreAuthorize("hasAnyRole('ENTREPRENEUR', 'PROVIDER')")
 public class AiBusinessIdeaController {
 
         private final AiBusinessIdeaService ideaService;

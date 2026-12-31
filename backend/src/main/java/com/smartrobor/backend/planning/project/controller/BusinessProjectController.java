@@ -24,11 +24,13 @@ import org.springframework.web.bind.annotation.RestController;
 
 /**
  * Feature 01 (Planning & Monitoring): Business project onboarding and owner-isolated CRUD.
- * Restricted to ENTREPRENEUR accounts so suppliers and non-owners cannot read private owner projects.
+ * FR-01: ENTREPRENEUR and PROVIDER (dual-role supplier-enabled owner) accounts may manage their
+ * own private projects under one sign-in. OwnedProjectLoader enforces strict per-project owner
+ * isolation; ADMIN remains separated from owner project endpoints.
  */
 @RestController
 @RequestMapping("/api/v1/projects")
-@PreAuthorize("hasRole('ENTREPRENEUR')")
+@PreAuthorize("hasAnyRole('ENTREPRENEUR', 'PROVIDER')")
 public class BusinessProjectController {
 
     private final BusinessProjectService projectService;

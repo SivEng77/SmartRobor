@@ -105,6 +105,16 @@ class AdminWebSecurityTest {
                         .header(HttpHeaders.AUTHORIZATION, "Bearer " + jwtService.generateToken(provider)))
                 .andExpect(status().isForbidden())
                 .andExpect(jsonPath("$.status").value(403));
+
+        // Stale ADMIN JWT whose live DB role was downgraded to PROVIDER must lose admin access immediately.
+        User staleAdminClaim = buildUser(UserRole.ADMIN, AccountStatus.ACTIVE);
+        User liveProvider = buildUser(UserRole.PROVIDER, AccountStatus.ACTIVE);
+        liveProvider.setId(staleAdminClaim.getId());
+        when(userRepository.findById(staleAdminClaim.getId())).thenReturn(Optional.of(liveProvider));
+        mockMvc.perform(get("/api/v1/admin/dashboard")
+                        .header(HttpHeaders.AUTHORIZATION, "Bearer " + jwtService.generateToken(staleAdminClaim)))
+                .andExpect(status().isForbidden())
+                .andExpect(jsonPath("$.status").value(403));
     }
 
     @Test

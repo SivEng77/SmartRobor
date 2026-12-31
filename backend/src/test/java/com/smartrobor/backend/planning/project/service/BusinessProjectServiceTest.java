@@ -82,15 +82,16 @@ class BusinessProjectServiceTest {
                 "No GPS Project",
                 EntryMode.NEW,
                 "Battambang",
-                null,
-                null,
-                null,
+                BigDecimal.ZERO,
+                "Sales",
+                "Validate local market",
                 null,
                 null,
                 null,
                 null
         ));
 
+        assertThat(response.budgetAmount()).isEqualByComparingTo("0.00");
         assertThat(response.latitude()).isNull();
         assertThat(response.longitude()).isNull();
         verify(projectRepository, never()).updateLocationPoint(any(), any(Double.class), any(Double.class));
@@ -111,8 +112,10 @@ class BusinessProjectServiceTest {
                 null,
                 null,
                 null
-        ))).isInstanceOf(BadRequestException.class)
-                .hasMessageContaining("openedOn");
+        )))
+                .isInstanceOf(BadRequestException.class)
+                .satisfies(ex -> assertThat(((BadRequestException) ex).getFieldErrors())
+                        .containsKey("openedOn"));
     }
 
     @Test
@@ -234,13 +237,17 @@ class BusinessProjectServiceTest {
         // 3. Reject conflicting clearLocation=true + coordinates (both or single)
         assertThatThrownBy(() -> projectService.updateMyProject(ownerId, existing.getId(), new UpdateProjectRequest(
                 null, null, null, null, null, null, null, 11.5, 104.9, true
-        ))).isInstanceOf(BadRequestException.class)
-                .hasMessageContaining("clearLocation");
+        )))
+                .isInstanceOf(BadRequestException.class)
+                .satisfies(ex -> assertThat(((BadRequestException) ex).getFieldErrors())
+                        .containsKey("clearLocation"));
 
         assertThatThrownBy(() -> projectService.updateMyProject(ownerId, existing.getId(), new UpdateProjectRequest(
                 null, null, null, null, null, null, null, null, 104.9, true
-        ))).isInstanceOf(BadRequestException.class)
-                .hasMessageContaining("clearLocation");
+        )))
+                .isInstanceOf(BadRequestException.class)
+                .satisfies(ex -> assertThat(((BadRequestException) ex).getFieldErrors())
+                        .containsKeys("clearLocation", "latitude"));
     }
 
     @Test
@@ -252,39 +259,190 @@ class BusinessProjectServiceTest {
 
         // Negative budget
         assertThatThrownBy(() -> projectService.createProject(ownerId, new CreateProjectRequest(
-                "Shop", EntryMode.NEW, "Phnom Penh", new BigDecimal("-1.00"), null, null, null, null, null, null
-        ))).isInstanceOf(BadRequestException.class);
+                "Shop", EntryMode.NEW, "Phnom Penh", new BigDecimal("-1.00"), "Barista", "Launch shop", null, null, null, null
+        )))
+                .isInstanceOf(BadRequestException.class)
+                .satisfies(ex -> assertThat(((BadRequestException) ex).getFieldErrors()).containsKey("budgetAmount"));
 
         // Exceeds numeric(14,2) decimal precision
         assertThatThrownBy(() -> projectService.createProject(ownerId, new CreateProjectRequest(
-                "Shop", EntryMode.NEW, "Phnom Penh", new BigDecimal("100.123"), null, null, null, null, null, null
-        ))).isInstanceOf(BadRequestException.class);
+                "Shop", EntryMode.NEW, "Phnom Penh", new BigDecimal("100.123"), "Barista", "Launch shop", null, null, null, null
+        )))
+                .isInstanceOf(BadRequestException.class)
+                .satisfies(ex -> assertThat(((BadRequestException) ex).getFieldErrors()).containsKey("budgetAmount"));
 
         // Only latitude without longitude
         assertThatThrownBy(() -> projectService.createProject(ownerId, new CreateProjectRequest(
-                "Shop", EntryMode.NEW, "Phnom Penh", null, null, null, null, null, 11.55, null
-        ))).isInstanceOf(BadRequestException.class);
+                "Shop", EntryMode.NEW, "Phnom Penh", new BigDecimal("500.00"), "Barista", "Launch shop", null, null, 11.55, null
+        )))
+                .isInstanceOf(BadRequestException.class)
+                .satisfies(ex -> assertThat(((BadRequestException) ex).getFieldErrors()).containsKey("longitude"));
 
         // Out-of-range latitude
         assertThatThrownBy(() -> projectService.createProject(ownerId, new CreateProjectRequest(
-                "Shop", EntryMode.NEW, "Phnom Penh", null, null, null, null, null, 90.1, 104.9
-        ))).isInstanceOf(BadRequestException.class);
+                "Shop", EntryMode.NEW, "Phnom Penh", new BigDecimal("500.00"), "Barista", "Launch shop", null, null, 90.1, 104.9
+        )))
+                .isInstanceOf(BadRequestException.class)
+                .satisfies(ex -> assertThat(((BadRequestException) ex).getFieldErrors()).containsKey("latitude"));
 
         // Blank title on PATCH
         assertThatThrownBy(() -> projectService.updateMyProject(ownerId, existing.getId(), new UpdateProjectRequest(
                 "   ", null, null, null, null, null, null, null, null, null
-        ))).isInstanceOf(BadRequestException.class);
+        )))
+                .isInstanceOf(BadRequestException.class)
+                .satisfies(ex -> assertThat(((BadRequestException) ex).getFieldErrors()).containsKey("title"));
 
         // Blank province on PATCH
         assertThatThrownBy(() -> projectService.updateMyProject(ownerId, existing.getId(), new UpdateProjectRequest(
                 null, "   ", null, null, null, null, null, null, null, null
-        ))).isInstanceOf(BadRequestException.class);
+        )))
+                .isInstanceOf(BadRequestException.class)
+                .satisfies(ex -> assertThat(((BadRequestException) ex).getFieldErrors()).containsKey("province"));
 
         // Moving to OPERATING without openedOn
         assertThatThrownBy(() -> projectService.updateMyProject(ownerId, existing.getId(), new UpdateProjectRequest(
                 null, null, null, null, null, ProjectStatus.OPERATING, null, null, null, null
-        ))).isInstanceOf(BadRequestException.class)
-                .hasMessageContaining("openedOn");
+        )))
+                .isInstanceOf(BadRequestException.class)
+                .satisfies(ex -> assertThat(((BadRequestException) ex).getFieldErrors()).containsKey("openedOn"));
+    }
+
+    @Test
+    void newProjectRequiresCapitalSkillsAndGoalsAndBlankPatchCannotErasePersistedFields() {
+        UUID ownerId = UUID.randomUUID();
+        assertThatThrownBy(() -> projectService.createProject(ownerId, new CreateProjectRequest(
+                "Incomplete New Project", EntryMode.NEW, "Phnom Penh", null, "   ", null, null, null, null, null
+        )))
+                .isInstanceOf(BadRequestException.class)
+                .satisfies(ex -> assertThat(((BadRequestException) ex).getFieldErrors())
+                        .containsKeys("budgetAmount", "skills", "goals"));
+
+        // Existing business may omit optional fields, but blank strings or negative capital are rejected.
+        assertThatThrownBy(() -> projectService.createProject(ownerId, new CreateProjectRequest(
+                "Bad Existing Project", EntryMode.EXISTING, "Siem Reap",
+                new BigDecimal("-5.00"), "   ", "\t", null, LocalDate.of(2025, 5, 1), null, null
+        )))
+                .isInstanceOf(BadRequestException.class)
+                .satisfies(ex -> assertThat(((BadRequestException) ex).getFieldErrors())
+                        .containsKeys("budgetAmount", "skills", "goals"));
+
+        BusinessProject existing = buildProject(ownerId, "Valid Shop", EntryMode.NEW, ProjectStatus.DRAFT);
+        existing.setSkills("Barista");
+        existing.setGoals("Serve commuters");
+        when(projectRepository.lockOwnedProjectRowForUpdate(existing.getId(), ownerId)).thenReturn(true);
+        when(projectRepository.findById(existing.getId())).thenReturn(Optional.of(existing));
+
+        assertThatThrownBy(() -> projectService.updateMyProject(ownerId, existing.getId(), new UpdateProjectRequest(
+                null, null, null, "   ", "", null, null, null, null, null
+        )))
+                .isInstanceOf(BadRequestException.class)
+                .satisfies(ex -> assertThat(((BadRequestException) ex).getFieldErrors())
+                        .containsKeys("skills", "goals"));
+
+        assertThat(existing.getSkills()).isEqualTo("Barista");
+        assertThat(existing.getGoals()).isEqualTo("Serve commuters");
+        verify(projectRepository, never()).saveAndFlush(any());
+    }
+
+    @Test
+    void serviceValidationMatchesDtoOnUnicodeWhitespaceStripsValuesAndPreservesPatchNulls() {
+        UUID ownerId = UUID.randomUUID();
+        String[] blankSamples = {"", "   ", "\t\n\r", "\u2003", " \t\u2003\n "};
+
+        BusinessProject existing = buildProject(ownerId, "Original Cafe", EntryMode.NEW, ProjectStatus.DRAFT);
+        existing.setSkills("Barista");
+        existing.setGoals("Serve commuters");
+        when(projectRepository.lockOwnedProjectRowForUpdate(existing.getId(), ownerId)).thenReturn(true);
+        when(projectRepository.findById(existing.getId())).thenReturn(Optional.of(existing));
+
+        for (String blank : blankSamples) {
+            // Direct NEW creation rejects blank/Unicode-whitespace-only required text fields
+            assertThatThrownBy(() -> projectService.createProject(ownerId, new CreateProjectRequest(
+                    blank, EntryMode.NEW, blank,
+                    new BigDecimal("500.00"), blank, blank, null, null, null, null
+            )))
+                    .isInstanceOf(BadRequestException.class)
+                    .satisfies(ex -> assertThat(((BadRequestException) ex).getFieldErrors())
+                            .containsKeys("title", "province", "skills", "goals"));
+
+            // Direct EXISTING creation rejects blank/Unicode-whitespace-only optional skills/goals
+            assertThatThrownBy(() -> projectService.createProject(ownerId, new CreateProjectRequest(
+                    "Valid Shop", EntryMode.EXISTING, "Phnom Penh",
+                    null, blank, blank, null, LocalDate.of(2025, 5, 1), null, null
+            )))
+                    .isInstanceOf(BadRequestException.class)
+                    .satisfies(ex -> assertThat(((BadRequestException) ex).getFieldErrors())
+                            .containsKeys("skills", "goals"));
+
+            // Direct PATCH rejects blank/Unicode-whitespace-only fields without modifying persisted values
+            assertThatThrownBy(() -> projectService.updateMyProject(ownerId, existing.getId(), new UpdateProjectRequest(
+                    blank, blank, null, blank, blank, null, null, null, null, null
+            )))
+                    .isInstanceOf(BadRequestException.class)
+                    .satisfies(ex -> assertThat(((BadRequestException) ex).getFieldErrors())
+                            .containsKeys("title", "province", "skills", "goals"));
+        }
+
+        // Missing required fields during direct NEW project creation
+        assertThatThrownBy(() -> projectService.createProject(ownerId, new CreateProjectRequest(
+                null, EntryMode.NEW, null, null, null, null, null, null, null, null
+        )))
+                .isInstanceOf(BadRequestException.class)
+                .satisfies(ex -> assertThat(((BadRequestException) ex).getFieldErrors())
+                        .containsKeys("title", "province", "budgetAmount", "skills", "goals"));
+
+        assertThatThrownBy(() -> projectService.createProject(ownerId, new CreateProjectRequest(
+                null, null, null, null, null, null, null, null, null, null
+        )))
+                .isInstanceOf(BadRequestException.class)
+                .satisfies(ex -> assertThat(((BadRequestException) ex).getFieldErrors())
+                        .containsKeys("title", "entryMode", "province"));
+
+        verify(projectRepository, never()).saveAndFlush(any());
+
+        stubSaveAndFlush();
+
+        // Valid Khmer text preserved cleanly
+        BusinessProjectResponse khmer = projectService.createProject(ownerId, new CreateProjectRequest(
+                "ហាងកាហ្វេភ្នំពេញ", EntryMode.NEW, "ភ្នំពេញ",
+                new BigDecimal("1500.00"), "ឆុងកាហ្វេ", "បើកហាងកាហ្វេតូច", null, null, null, null
+        ));
+        assertThat(khmer.title()).isEqualTo("ហាងកាហ្វេភ្នំពេញ");
+        assertThat(khmer.province()).isEqualTo("ភ្នំពេញ");
+        assertThat(khmer.skills()).isEqualTo("ឆុងកាហ្វេ");
+        assertThat(khmer.goals()).isEqualTo("បើកហាងកាហ្វេតូច");
+
+        // Valid English text preserved cleanly
+        BusinessProjectResponse english = projectService.createProject(ownerId, new CreateProjectRequest(
+                "Coffee Corner", EntryMode.NEW, "Phnom Penh",
+                new BigDecimal("1500.00"), "Barista", "Steady monthly profit", null, null, null, null
+        ));
+        assertThat(english.title()).isEqualTo("Coffee Corner");
+        assertThat(english.province()).isEqualTo("Phnom Penh");
+        assertThat(english.skills()).isEqualTo("Barista");
+        assertThat(english.goals()).isEqualTo("Steady monthly profit");
+
+        // Valid text wrapped in Unicode EM SPACE and ASCII whitespace is stripped via String.strip()
+        BusinessProjectResponse stripped = projectService.createProject(ownerId, new CreateProjectRequest(
+                " \u2003Coffee Corner\u2003 ", EntryMode.NEW, "\u2003ភ្នំពេញ\u2003",
+                new BigDecimal("1500.00"), "\u2003Barista\t", "\n\u2003បើកហាងកាហ្វេតូច\u2003",
+                null, null, null, null
+        ));
+        assertThat(stripped.title()).isEqualTo("Coffee Corner");
+        assertThat(stripped.province()).isEqualTo("ភ្នំពេញ");
+        assertThat(stripped.skills()).isEqualTo("Barista");
+        assertThat(stripped.goals()).isEqualTo("បើកហាងកាហ្វេតូច");
+
+        // Null optional fields during PATCH keep existing persisted values intact
+        when(projectRepository.saveAndFlush(any(BusinessProject.class))).thenAnswer(inv -> inv.getArgument(0));
+        when(projectRepository.findCoordinatesByProjectId(existing.getId())).thenReturn(Optional.empty());
+        BusinessProjectResponse patched = projectService.updateMyProject(ownerId, existing.getId(), new UpdateProjectRequest(
+                " \u2003Updated Cafe\u2003 ", null, null, null, null, null, null, null, null, null
+        ));
+        assertThat(patched.title()).isEqualTo("Updated Cafe");
+        assertThat(patched.province()).isEqualTo("Phnom Penh");
+        assertThat(patched.skills()).isEqualTo("Barista");
+        assertThat(patched.goals()).isEqualTo("Serve commuters");
     }
 
     @Test

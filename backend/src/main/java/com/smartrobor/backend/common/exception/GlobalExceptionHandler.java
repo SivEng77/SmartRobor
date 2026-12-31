@@ -31,6 +31,17 @@ public class GlobalExceptionHandler {
     @ExceptionHandler(ApiException.class)
     public ResponseEntity<ApiErrorResponse> handleApiException(ApiException ex, HttpServletRequest request) {
         HttpStatus status = ex.getStatus();
+        if (ex instanceof BadRequestException badRequest && !badRequest.getFieldErrors().isEmpty()) {
+            return ResponseEntity.status(status).body(
+                    ApiErrorResponse.ofValidation(
+                            status.value(),
+                            status.getReasonPhrase(),
+                            badRequest.getMessage(),
+                            badRequest.getFieldErrors(),
+                            request.getRequestURI()
+                    )
+            );
+        }
         return ResponseEntity.status(status).body(
                 ApiErrorResponse.of(status.value(), status.getReasonPhrase(), ex.getMessage(), request.getRequestURI())
         );

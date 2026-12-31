@@ -171,10 +171,33 @@ class Feature01PlanningIntegrationTest extends AbstractPostgisIntegrationTest {
                         .header(HttpHeaders.AUTHORIZATION, "Bearer " + adminToken))
                 .andExpect(status().isForbidden());
 
-        // 4. Provider must be blocked from owner business projects (403 Forbidden)
+        // 4. FR-01: Provider/dual-role account gets its own empty project list (200) and can NEVER access admin tools (403).
         mockMvc.perform(get("/api/v1/projects")
                         .header(HttpHeaders.AUTHORIZATION, "Bearer " + providerToken))
+                .andExpect(status().isOk())
+                .andExpect(jsonPath("$.data.length()").value(0));
+
+        mockMvc.perform(get("/api/v1/admin/dashboard")
+                        .header(HttpHeaders.AUTHORIZATION, "Bearer " + providerToken))
                 .andExpect(status().isForbidden());
+
+        // 4b. WBS 1.2.2 regression: NEW project missing capital, skills, or goals is rejected with 400 + fieldErrors.
+        mockMvc.perform(post("/api/v1/projects")
+                        .header(HttpHeaders.AUTHORIZATION, "Bearer " + ownerAToken)
+                        .contentType(MediaType.APPLICATION_JSON)
+                        .content("""
+                                {
+                                  "title": "Incomplete Project",
+                                  "entryMode": "NEW",
+                                  "province": "Phnom Penh"
+                                }
+                                """))
+                .andExpect(status().isBadRequest())
+                .andExpect(jsonPath("$.fieldErrors.budgetAmount").exists())
+                .andExpect(jsonPath("$.fieldErrors.skills").exists())
+                .andExpect(jsonPath("$.fieldErrors.goals").exists());
+
+        assertThat(projectRepository.count()).isEqualTo(0);
 
         // 5. Restrict search_path to public ONLY to verify schema-qualified PostGIS works when installed in 'extensions'
         entityManager.createNativeQuery("SET LOCAL search_path TO public").executeUpdate();
@@ -269,7 +292,11 @@ class Feature01PlanningIntegrationTest extends AbstractPostgisIntegrationTest {
                 .andExpect(jsonPath("$.data.latitude").value(nullValue()))
                 .andExpect(jsonPath("$.data.longitude").value(nullValue()));
 
-        // 7. Owner B must NOT be able to view, edit, or delete Owner A's project (403 Forbidden)
+        // 7. Owner B AND Provider must NOT be able to view, edit, or delete Owner A's project (403 Forbidden)
+        mockMvc.perform(get("/api/v1/projects/" + projectId)
+                        .header(HttpHeaders.AUTHORIZATION, "Bearer " + providerToken))
+                .andExpect(status().isForbidden());
+
         mockMvc.perform(get("/api/v1/projects/" + projectId)
                         .header(HttpHeaders.AUTHORIZATION, "Bearer " + ownerBToken))
                 .andExpect(status().isForbidden());
@@ -289,6 +316,60 @@ class Feature01PlanningIntegrationTest extends AbstractPostgisIntegrationTest {
                         .header(HttpHeaders.AUTHORIZATION, "Bearer " + ownerBToken))
                 .andExpect(status().isOk())
                 .andExpect(jsonPath("$.data.length()").value(0));
+
+        // 8b. Reject blank skills/goals on PATCH so persisted fields cannot be silently erased
+        mockMvc.perform(patch("/api/v1/projects/" + projectId)
+                        .header(HttpHeaders.AUTHORIZATION, "Bearer " + ownerAToken)
+                        .contentType(MediaType.APPLICATION_JSON)
+                        .content("{\"skills\": \"   \", \"goals\": \"\"}"))
+                .andExpect(status().isBadRequest())
+                .andExpect(jsonPath("$.fieldErrors.skills").exists())
+                .andExpect(jsonPath("$.fieldErrors.goals").exists());
+
+        mockMvc.perform(get("/api/v1/projects/" + projectId)
+                        .header(HttpHeaders.AUTHORIZATION, "Bearer " + ownerAToken))
+                .andExpect(status().isOk())
+                .andExpect(jsonPath("$.data.skills").value("Coffee roasting"))
+                .andExpect(jsonPath("$.data.goals").value("Launch neighborhood coffee bar"));
+
+        // 8c. FR-01: Provider creates & reads own project; Owner A cannot read Provider's project;
+        // Owner A switching to PROVIDER retains access to own project but never gains ADMIN access.
+        MvcResult providerProjectResult = mockMvc.perform(post("/api/v1/projects")
+                        .header(HttpHeaders.AUTHORIZATION, "Bearer " + providerToken)
+                        .contentType(MediaType.APPLICATION_JSON)
+                        .content("""
+                                {
+                                  "title": "Provider Side Venture",
+                                  "entryMode": "NEW",
+                                  "province": "Phnom Penh",
+                                  "budgetAmount": 0.00,
+                                  "skills": "Supply logistics",
+                                  "goals": "Pilot delivery service"
+                                }
+                                """))
+                .andExpect(status().isCreated())
+                .andExpect(jsonPath("$.data.budgetAmount").value(0))
+                .andReturn();
+        String providerProjectId = objectMapper.readTree(providerProjectResult.getResponse().getContentAsString())
+                .path("data").path("id").asString();
+
+        mockMvc.perform(get("/api/v1/projects/" + providerProjectId)
+                        .header(HttpHeaders.AUTHORIZATION, "Bearer " + ownerAToken))
+                .andExpect(status().isForbidden());
+
+        ownerA.setRole(UserRole.PROVIDER);
+        userRepository.saveAndFlush(ownerA);
+        mockMvc.perform(get("/api/v1/projects/" + projectId)
+                        .header(HttpHeaders.AUTHORIZATION, "Bearer " + ownerAToken))
+                .andExpect(status().isOk());
+        mockMvc.perform(get("/api/v1/projects/" + providerProjectId)
+                        .header(HttpHeaders.AUTHORIZATION, "Bearer " + ownerAToken))
+                .andExpect(status().isForbidden());
+        mockMvc.perform(get("/api/v1/admin/dashboard")
+                        .header(HttpHeaders.AUTHORIZATION, "Bearer " + ownerAToken))
+                .andExpect(status().isForbidden());
+        ownerA.setRole(UserRole.ENTREPRENEUR);
+        userRepository.saveAndFlush(ownerA);
 
         // 9. Owner A can delete an unreferenced project cleanly
         mockMvc.perform(delete("/api/v1/projects/" + projectId)
@@ -346,7 +427,10 @@ class Feature01PlanningIntegrationTest extends AbstractPostgisIntegrationTest {
                                 {
                                   "title": "Second Shop Concept",
                                   "entryMode": "NEW",
-                                  "province": "Phnom Penh"
+                                  "province": "Phnom Penh",
+                                  "budgetAmount": 1200.00,
+                                  "skills": "Retail",
+                                  "goals": "Open second kiosk"
                                 }
                                 """))
                 .andExpect(status().isCreated())
@@ -431,7 +515,7 @@ class Feature01PlanningIntegrationTest extends AbstractPostgisIntegrationTest {
         ));
         BusinessProjectResponse project2 = projectService.createProject(owner.getId(), new CreateProjectRequest(
                 "Trigger Project 2", EntryMode.NEW, "Siem Reap", new BigDecimal("1500.00"),
-                null, null, null, null, null, null
+                "Sales", "Open branch", null, null, null, null
         ));
 
         UUID ideaOnProject2 = UUID.randomUUID();
@@ -628,8 +712,8 @@ class Feature01PlanningIntegrationTest extends AbstractPostgisIntegrationTest {
                         EntryMode.NEW,
                         "Phnom Penh",
                         new BigDecimal("500.00"),
-                        null,
-                        null,
+                        "Sales",
+                        "Test rollback",
                         null,
                         null,
                         11.5564,
