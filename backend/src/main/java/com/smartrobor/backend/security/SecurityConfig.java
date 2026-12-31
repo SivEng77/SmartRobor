@@ -53,10 +53,23 @@ public class SecurityConfig {
                         .accessDeniedHandler(accessDeniedHandler)
                 )
                 .authorizeHttpRequests(auth -> auth
-                        .requestMatchers(HttpMethod.POST, "/api/v1/auth/register", "/api/v1/auth/login").permitAll()
+                        .requestMatchers(
+                                HttpMethod.POST,
+                                "/api/v1/auth/register",
+                                "/api/v1/auth/register/request-otp",
+                                "/api/v1/auth/register/resend-otp",
+                                "/api/v1/auth/register/verify-otp",
+                                "/api/v1/auth/password-reset/request-otp",
+                                "/api/v1/auth/password-reset/resend-otp",
+                                "/api/v1/auth/password-reset/verify-otp",
+                                "/api/v1/auth/password-reset/confirm",
+                                "/api/v1/auth/login"
+                        ).permitAll()
                         .requestMatchers("/error").permitAll()
-                        // Enforce owner-only project access at the HTTP filter level in addition to @PreAuthorize.
-                        .requestMatchers("/api/v1/projects", "/api/v1/projects/**").hasRole("ENTREPRENEUR")
+                        // FR-01: Allow owners who also hold supplier capabilities (PROVIDER) to access their own
+                        // private projects under one sign-in. Per-project owner isolation is enforced in services;
+                        // ADMIN stays separated from owner project endpoints and /api/v1/admin/** remains ADMIN-only.
+                        .requestMatchers("/api/v1/projects", "/api/v1/projects/**").hasAnyRole("ENTREPRENEUR", "PROVIDER")
                         // Enforce administrator-only access for all admin dashboard endpoints.
                         .requestMatchers("/api/v1/admin", "/api/v1/admin/**").hasRole("ADMIN")
                         .anyRequest().authenticated()

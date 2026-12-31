@@ -4,10 +4,11 @@
 #   - web_app    : React 19 + Vite 8 + Tailwind 4 on Node 26.13.0 LTS
 #   - mobile_app : Flutter 3.47.1 / Dart 3.13.1 (Web preview + flutter test/analyze inside Docker)
 #
-# Run everything: docker compose up -d --build
+# Default: docker compose up -d (PostGIS, backend and web)
+# Optional profiles: mobile, ai and test. Use compose.ai.yaml to route dev to Docker AI.
 # Run one app   : docker compose up -d --build web_app   (or mobile_app / backend)
 services:
-  postgis:
+  postgis: &database
     # Pinned to the exact PostGIS version used by backend Testcontainers integration tests.
     image: postgis/postgis:16-3.4
     restart: unless-stopped
@@ -25,6 +26,8 @@ services:
       - ./docker/postgres/init-smartrobor.sql:/docker-entrypoint-initdb.d/20-init-smartrobor.sql:ro
       - ./backend/src/main/resources/db/migration/V1__initial_smartrobor_schema.sql:/migrations/V1__initial_smartrobor_schema.sql:ro
       - ./backend/src/main/resources/db/migration/V2__v8_ai_integration_tables.sql:/migrations/V2__v8_ai_integration_tables.sql:ro
+      - ./backend/src/main/resources/db/migration/V3__registration_email_otp.sql:/migrations/V3__registration_email_otp.sql:ro
+      - ./backend/src/main/resources/db/migration/V4__password_reset_otps.sql:/migrations/V4__password_reset_otps.sql:ro
     healthcheck:
       # pg_isready alone only checks TCP acceptance (even if 'smartrobor' DB or schema is missing);
       # also verify SQL login to 'smartrobor', extensions.postgis, and all 14 approved tables.
@@ -39,6 +42,14 @@ services:
       timeout: 5s
       retries: 20
       start_period: 15s
+
+  mailpit:
+    # Local dev SMTP catcher (UI: http://127.0.0.1:8025).
+    image: axllent/mailpit:v1.21
+    restart: unless-stopped
+    ports:
+      - "127.0.0.1:${MAILPIT_SMTP_PORT:-1025}:1025"
+      - "127.0.0.1:${MAILPIT_UI_PORT:-8025}:8025"
 
   backend:
     build:
@@ -63,6 +74,14 @@ services:
       # Override host-oriented 127.0.0.1 from backend/.env so Docker reaches host FastAPI on 8172
       # by default, or Docker DNS (DOCKER_AI_SERVICE_URL=http://ai-service:8172) with '--profile ai'.
       AI_SERVICE_URL: ${DOCKER_AI_SERVICE_URL:-http://host.docker.internal:${AI_SERVICE_PORT:-8172}}
+      # Default to local Mailpit; set DOCKER_MAIL_* for external SMTP.
+      MAIL_HOST: ${DOCKER_MAIL_HOST:-mailpit}
+      MAIL_PORT: ${DOCKER_MAIL_PORT:-1025}
+      MAIL_USERNAME: ${DOCKER_MAIL_USERNAME:-}
+      MAIL_PASSWORD: ${DOCKER_MAIL_PASSWORD:-}
+      MAIL_SMTP_AUTH: ${DOCKER_MAIL_SMTP_AUTH:-false}
+      MAIL_SMTP_STARTTLS: ${DOCKER_MAIL_SMTP_STARTTLS:-false}
+      MAIL_FROM: ${DOCKER_MAIL_FROM:-no-reply@smartrobor.local}
 
   ai-service:
     # Optional profile keeps the default dev stack lightweight when ML datasets/venv live on the host.
@@ -71,13 +90,14 @@ services:
     #   docker compose -f compose.yaml -f compose.ai.yaml up -d --build
     # Or with --profile ai:
     #   DOCKER_AI_SERVICE_URL=http://ai-service:8172 docker compose --profile ai up -d --build
-    profiles: ["ai"]
+    # Tests use the same model server, never the development database.
+    profiles: ["ai", "test"]
     build:
       context: ./machine_learning
       dockerfile: Dockerfile
     restart: unless-stopped
     ports:
-      - "127.0.0.1:${AI_SERVICE_PORT:-8172}:8172"
+      - "127.0.0.1:${DOCKER_AI_PORT:-${AI_SERVICE_PORT:-8172}}:8172"
     extra_hosts:
       # Allows Linux and Docker Desktop containers to reach host Ollama via host.docker.internal.
       - "host.docker.internal:host-gateway"
@@ -119,6 +139,7 @@ services:
       - /app/node_modules
 
   mobile_app:
+    profiles: ["mobile"]
     build:
       context: ./mobile_app
       dockerfile: Dockerfile
@@ -135,5 +156,73 @@ services:
       - ./mobile_app/test:/app/test
       - ./mobile_app/web:/app/web
 
+  postgis-test:
+    <<: *database
+    profiles: ["test"]
+    restart: "no"
+    environment:
+      POSTGRES_DB: postgres
+      POSTGRES_USER: postgres
+      POSTGRES_PASSWORD: ${TEST_DB_PASSWORD:-smartrobor_local_dev}
+    ports:
+      - "127.0.0.1:${TEST_DB_PORT:-15497}:5432"
+    # Never attach the development volume or rerun init scripts on an existing cluster.
+    volumes:
+      - postgis_test_data:/var/lib/postgresql/data
+      - ./docker/postgres/init-smartrobor.sql:/docker-entrypoint-initdb.d/20-init-smartrobor.sql:ro
+      - ./backend/src/main/resources/db/migration/V1__initial_smartrobor_schema.sql:/migrations/V1__initial_smartrobor_schema.sql:ro
+      - ./backend/src/main/resources/db/migration/V2__v8_ai_integration_tables.sql:/migrations/V2__v8_ai_integration_tables.sql:ro
+      - ./backend/src/main/resources/db/migration/V3__registration_email_otp.sql:/migrations/V3__registration_email_otp.sql:ro
+      - ./backend/src/main/resources/db/migration/V4__password_reset_otps.sql:/migrations/V4__password_reset_otps.sql:ro
+
+  mailpit-test:
+    # Test SMTP catcher (UI/API: http://127.0.0.1:18025).
+    profiles: ["test"]
+    image: axllent/mailpit:v1.21
+    restart: "no"
+    ports:
+      - "127.0.0.1:${TEST_MAILPIT_SMTP_PORT:-11025}:1025"
+      - "127.0.0.1:${TEST_MAILPIT_UI_PORT:-18025}:8025"
+
+  backend-test:
+    profiles: ["test"]
+    build: ./backend
+    restart: "no"
+    depends_on:
+      postgis-test:
+        condition: service_healthy
+      ai-service:
+        condition: service_started
+      mailpit-test:
+        condition: service_started
+    ports:
+      - "127.0.0.1:${TEST_BACKEND_PORT:-18097}:8080"
+    # No backend/.env here. Keep test login tokens and SQL connections local.
+    environment:
+      DB_URL: jdbc:postgresql://postgis-test:5432/smartrobor
+      DB_HOST: postgis-test
+      DB_NAME: smartrobor
+      DB_USERNAME: postgres
+      DB_PASSWORD: ${TEST_DB_PASSWORD:-smartrobor_local_dev}
+      JPA_DDL_AUTO: validate
+      AI_SERVICE_URL: http://ai-service:8172
+      # Route test OTP emails to mailpit-test (http://127.0.0.1:18025).
+      MAIL_HOST: mailpit-test
+      MAIL_PORT: 1025
+      MAIL_USERNAME: ""
+      MAIL_PASSWORD: ""
+      MAIL_SMTP_AUTH: "false"
+      MAIL_SMTP_STARTTLS: "false"
+      MAIL_FROM: no-reply@smartrobor.local
+      AUTH_OTP_DELIVERY_MODE: ${TEST_AUTH_OTP_DELIVERY_MODE:-smtp}
+    # Create a per-process signing key so tests never reuse the development JWT secret.
+    entrypoint:
+      - /bin/sh
+      - -ec
+      - |
+        export JWT_SECRET="$$(head -c 48 /dev/urandom | base64)"
+        exec java -XX:MaxRAMPercentage=75.0 -jar /app/app.jar
+
 volumes:
   smartrobor_postgis_data:
+  postgis_test_data:

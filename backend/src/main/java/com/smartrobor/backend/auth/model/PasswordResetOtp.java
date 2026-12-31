@@ -1,0 +1,96 @@
+package com.smartrobor.backend.auth.model;
+
+import jakarta.persistence.Column;
+import jakarta.persistence.Entity;
+import jakarta.persistence.GeneratedValue;
+import jakarta.persistence.GenerationType;
+import jakarta.persistence.Id;
+import jakarta.persistence.PrePersist;
+import jakarta.persistence.PreUpdate;
+import jakarta.persistence.Table;
+import java.time.Instant;
+import java.util.UUID;
+import lombok.Getter;
+import lombok.NoArgsConstructor;
+import lombok.Setter;
+
+@Entity
+@Table(name = "password_reset_otps", schema = "public")
+@Getter
+@Setter
+@NoArgsConstructor
+public class PasswordResetOtp {
+
+    @Id
+    @GeneratedValue(strategy = GenerationType.UUID)
+    @Column(name = "id", nullable = false, updatable = false)
+    private UUID id;
+
+    @Column(name = "reset_id", nullable = false, unique = true, length = 64)
+    private String resetId;
+
+    // Nullable for anti-enumeration dummy reset sessions.
+    @Column(name = "user_id")
+    private UUID userId;
+
+    @Column(name = "email", nullable = false, length = 255)
+    private String email;
+
+    @Column(name = "otp_hash", nullable = false, length = 255)
+    private String otpHash;
+
+    @Column(name = "otp_verified_at")
+    private Instant otpVerifiedAt;
+
+    @Column(name = "reset_token_hash", length = 255)
+    private String resetTokenHash;
+
+    @Column(name = "reset_token_expires_at")
+    private Instant resetTokenExpiresAt;
+
+    @Column(name = "attempt_count", nullable = false)
+    private int attemptCount = 0;
+
+    @Column(name = "max_attempts", nullable = false)
+    private int maxAttempts = 5;
+
+    @Column(name = "resend_count", nullable = false)
+    private int resendCount = 0;
+
+    @Column(name = "last_sent_at", nullable = false)
+    private Instant lastSentAt;
+
+    @Column(name = "expires_at", nullable = false)
+    private Instant expiresAt;
+
+    // Hard expiry cap independent of resends.
+    @Column(name = "request_expires_at", nullable = false)
+    private Instant requestExpiresAt;
+
+    @Column(name = "created_at", nullable = false, updatable = false)
+    private Instant createdAt;
+
+    @Column(name = "updated_at", nullable = false)
+    private Instant updatedAt;
+
+    @PrePersist
+    void prePersist() {
+        Instant now = Instant.now();
+        if (this.createdAt == null) {
+            this.createdAt = now;
+        }
+        if (this.updatedAt == null) {
+            this.updatedAt = now;
+        }
+        if (this.lastSentAt == null) {
+            this.lastSentAt = now;
+        }
+    }
+
+    @PreUpdate
+    void preUpdate() {
+        if (this.updatedAt == null) {
+            this.updatedAt = Instant.now();
+        }
+    }
+}

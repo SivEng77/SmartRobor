@@ -8,11 +8,13 @@ import com.smartrobor.backend.admin.dto.AdminRequests.UpdateAdminProfileRequest;
 import com.smartrobor.backend.admin.dto.AdminRequests.UpdateUserRequest;
 import com.smartrobor.backend.admin.dto.AdminRequests.UpdateUserStatusRequest;
 import com.smartrobor.backend.admin.dto.AdminRequests.UpsertBenchmarkRequest;
+import com.smartrobor.backend.admin.dto.AdminRequests.UpsertCategoryRequest;
 import com.smartrobor.backend.admin.service.AdminService;
 import com.smartrobor.backend.auth.dto.UserProfileResponse;
 import com.smartrobor.backend.common.api.ApiResponse;
 import com.smartrobor.backend.security.AuthenticatedUser;
 import jakarta.validation.Valid;
+import java.util.List;
 import java.util.Map;
 import java.util.UUID;
 import org.springframework.http.HttpStatus;
@@ -225,6 +227,29 @@ public class AdminController {
                         adminService.updateBenchmark(currentAdmin.id(), benchmarkId, request),
                         "Benchmark updated"
                 )
+        );
+    }
+
+    @GetMapping("/categories")
+    public ResponseEntity<ApiResponse<List<Map<String, Object>>>> listCategories() {
+        return ResponseEntity.ok(ApiResponse.ok(adminService.listCategories()));
+    }
+
+    @PostMapping("/categories")
+    public ResponseEntity<ApiResponse<Map<String, Object>>> createCategory(
+            @Valid @RequestBody UpsertCategoryRequest request
+    ) {
+        return ResponseEntity.status(HttpStatus.CREATED)
+                .body(ApiResponse.ok(adminService.createCategory(request), "Category created"));
+    }
+
+    @PatchMapping("/categories/{categoryId}")
+    public ResponseEntity<ApiResponse<Map<String, Object>>> updateCategory(
+            @PathVariable UUID categoryId,
+            @Valid @RequestBody UpsertCategoryRequest request
+    ) {
+        return ResponseEntity.ok(
+                ApiResponse.ok(adminService.updateCategory(categoryId, request), "Category updated")
         );
     }
 

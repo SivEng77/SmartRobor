@@ -33,11 +33,14 @@ class JwtServiceTest {
     void generateAndExtractUserIdWorksForValidToken() {
         JwtService jwtService = new JwtService(validProperties(60_000L), Clock.fixed(BASE_TIME, ZoneOffset.UTC));
         User user = buildUser(UUID.randomUUID(), UserRole.ENTREPRENEUR);
+        user.setTokenVersion(3L);
 
         String token = jwtService.generateToken(user);
 
+        assertThat(jwtService.extractTokenClaims(token))
+                .contains(new JwtService.VerifiedToken(user.getId(), 3L));
         assertThat(jwtService.extractUserId(token)).contains(user.getId());
-        assertThat(jwtService.extractUserId(token + "tampered")).isEmpty();
+        assertThat(jwtService.extractTokenClaims(token + "tampered")).isEmpty();
         assertThat(jwtService.extractUserId("not-a-jwt")).isEmpty();
         assertThat(jwtService.extractUserId("")).isEmpty();
         assertThat(jwtService.extractUserId(null)).isEmpty();
@@ -84,6 +87,7 @@ class JwtServiceTest {
                 .subject(validSubject)
                 .claim("email", "owner@smartrobor.test")
                 .claim("role", "ENTREPRENEUR")
+                .claim("ver", 0L)
                 .build());
         assertThat(verifier.extractUserId(wrongIssuer)).isEmpty();
 
@@ -94,6 +98,7 @@ class JwtServiceTest {
                 .subject(validSubject)
                 .claim("email", "owner@smartrobor.test")
                 .claim("role", "ENTREPRENEUR")
+                .claim("ver", 0L)
                 .build());
         assertThat(verifier.extractUserId(missingIssuer)).isEmpty();
 
@@ -105,6 +110,7 @@ class JwtServiceTest {
                 .subject("not-a-uuid")
                 .claim("email", "owner@smartrobor.test")
                 .claim("role", "ENTREPRENEUR")
+                .claim("ver", 0L)
                 .build());
         assertThat(verifier.extractUserId(invalidSubject)).isEmpty();
 
@@ -115,6 +121,7 @@ class JwtServiceTest {
                 .subject(validSubject)
                 .claim("email", "owner@smartrobor.test")
                 .claim("role", "ENTREPRENEUR")
+                .claim("ver", 0L)
                 .build());
         assertThat(verifier.extractUserId(missingExp)).isEmpty();
 
@@ -125,6 +132,7 @@ class JwtServiceTest {
                 .subject(validSubject)
                 .claim("email", "owner@smartrobor.test")
                 .claim("role", "ENTREPRENEUR")
+                .claim("ver", 0L)
                 .build());
         assertThat(verifier.extractUserId(missingIat)).isEmpty();
 
@@ -135,6 +143,7 @@ class JwtServiceTest {
                 .expirationTime(Date.from(BASE_TIME.plusSeconds(60)))
                 .subject(validSubject)
                 .claim("role", "ENTREPRENEUR")
+                .claim("ver", 0L)
                 .build());
         assertThat(verifier.extractUserId(missingEmail)).isEmpty();
 
@@ -145,6 +154,7 @@ class JwtServiceTest {
                 .expirationTime(Date.from(BASE_TIME.plusSeconds(60)))
                 .subject(validSubject)
                 .claim("email", "owner@smartrobor.test")
+                .claim("ver", 0L)
                 .build());
         assertThat(verifier.extractUserId(missingRole)).isEmpty();
 
@@ -156,8 +166,56 @@ class JwtServiceTest {
                 .subject(validSubject)
                 .claim("email", "owner@smartrobor.test")
                 .claim("role", "SUPERADMIN")
+                .claim("ver", 0L)
                 .build());
         assertThat(verifier.extractUserId(invalidRole)).isEmpty();
+
+        // Missing ver claim
+        String missingVer = signRawJwt(VALID_SECRET, new JWTClaimsSet.Builder()
+                .issuer("smartrobor-backend")
+                .issueTime(Date.from(BASE_TIME))
+                .expirationTime(Date.from(BASE_TIME.plusSeconds(60)))
+                .subject(validSubject)
+                .claim("email", "owner@smartrobor.test")
+                .claim("role", "ENTREPRENEUR")
+                .build());
+        assertThat(verifier.extractTokenClaims(missingVer)).isEmpty();
+
+        // Negative ver claim
+        String negativeVer = signRawJwt(VALID_SECRET, new JWTClaimsSet.Builder()
+                .issuer("smartrobor-backend")
+                .issueTime(Date.from(BASE_TIME))
+                .expirationTime(Date.from(BASE_TIME.plusSeconds(60)))
+                .subject(validSubject)
+                .claim("email", "owner@smartrobor.test")
+                .claim("role", "ENTREPRENEUR")
+                .claim("ver", -1L)
+                .build());
+        assertThat(verifier.extractTokenClaims(negativeVer)).isEmpty();
+
+        // String ver claim
+        String stringVer = signRawJwt(VALID_SECRET, new JWTClaimsSet.Builder()
+                .issuer("smartrobor-backend")
+                .issueTime(Date.from(BASE_TIME))
+                .expirationTime(Date.from(BASE_TIME.plusSeconds(60)))
+                .subject(validSubject)
+                .claim("email", "owner@smartrobor.test")
+                .claim("role", "ENTREPRENEUR")
+                .claim("ver", "0")
+                .build());
+        assertThat(verifier.extractTokenClaims(stringVer)).isEmpty();
+
+        // Fractional ver claim
+        String fractionalVer = signRawJwt(VALID_SECRET, new JWTClaimsSet.Builder()
+                .issuer("smartrobor-backend")
+                .issueTime(Date.from(BASE_TIME))
+                .expirationTime(Date.from(BASE_TIME.plusSeconds(60)))
+                .subject(validSubject)
+                .claim("email", "owner@smartrobor.test")
+                .claim("role", "ENTREPRENEUR")
+                .claim("ver", 1.5)
+                .build());
+        assertThat(verifier.extractTokenClaims(fractionalVer)).isEmpty();
     }
 
     @Test

@@ -9,6 +9,7 @@ import jakarta.persistence.GenerationType;
 import jakarta.persistence.Id;
 import jakarta.persistence.PrePersist;
 import jakarta.persistence.Table;
+import jakarta.persistence.Version;
 import java.time.Instant;
 import java.util.UUID;
 import lombok.Getter;
@@ -50,6 +51,15 @@ public class User {
     // Stored as lowercase 'km' or 'en' to satisfy chk_users_language.
     @Column(name = "language_preference", length = 5)
     private String languagePreference = "km";
+
+    // Incremented on password reset/suspension to revoke prior JWTs.
+    @Column(name = "token_version", nullable = false)
+    private long tokenVersion = 0L;
+
+    // Optimistic lock version preventing stale user overwrites.
+    @Version
+    @Column(name = "version", nullable = false)
+    private long version = 0L;
 
     @Column(name = "created_at", nullable = false, updatable = false)
     private Instant createdAt;
