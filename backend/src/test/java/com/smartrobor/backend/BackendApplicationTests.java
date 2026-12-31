@@ -9,10 +9,7 @@ import org.springframework.beans.factory.annotation.Autowired;
 import org.springframework.boot.test.context.SpringBootTest;
 import org.springframework.jdbc.core.JdbcTemplate;
 
-/**
- * Verifies the full Spring Boot application context starts cleanly with Hibernate ddl-auto=validate
- * against all 22 approved PostgreSQL/PostGIS tables (14 V1 core + 8 V2 V8.0 AI tables; never shared Supabase).
- */
+/** Verifies Spring context and ddl-auto=validate against all 24 approved tables. */
 @SpringBootTest
 class BackendApplicationTests extends AbstractPostgisIntegrationTest {
 
@@ -32,10 +29,12 @@ class BackendApplicationTests extends AbstractPostgisIntegrationTest {
             "financial_scenarios",
             "market_benchmarks",
             "marketplace_listings",
+            "password_reset_otps",
             "product_categories",
             "project_tasks",
             "provider_stores",
             "quotations",
+            "registration_email_otps",
             "scenario_cost_items",
             "user_business_profiles",
             "users"

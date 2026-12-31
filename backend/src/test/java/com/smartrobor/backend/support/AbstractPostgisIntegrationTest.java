@@ -70,6 +70,14 @@ public abstract class AbstractPostgisIntegrationTest {
                                 "/fixtures/V2__v8_ai_integration_tables.sql"
                         )
                         .withCopyFileToContainer(
+                                MountableFile.forClasspathResource("db/migration/V3__registration_email_otp.sql"),
+                                "/fixtures/V3__registration_email_otp.sql"
+                        )
+                        .withCopyFileToContainer(
+                                MountableFile.forClasspathResource("db/migration/V4__password_reset_otps.sql"),
+                                "/fixtures/V4__password_reset_otps.sql"
+                        )
+                        .withCopyFileToContainer(
                                 MountableFile.forClasspathResource("fixtures/init_test_db.sql"),
                                 "/docker-entrypoint-initdb.d/99_smartrobor_init.sql"
                         );

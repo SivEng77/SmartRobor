@@ -128,6 +128,20 @@ class AdminWebSecurityTest {
     }
 
     @Test
+    void blocksStaleTokenVersionWith401() throws Exception {
+        User staleTokenUser = buildUser(UserRole.ADMIN, AccountStatus.ACTIVE);
+        staleTokenUser.setTokenVersion(0L);
+        User liveUser = buildUser(UserRole.ADMIN, AccountStatus.ACTIVE);
+        liveUser.setId(staleTokenUser.getId());
+        liveUser.setTokenVersion(1L);
+        when(userRepository.findById(staleTokenUser.getId())).thenReturn(Optional.of(liveUser));
+
+        mockMvc.perform(get("/api/v1/admin/dashboard")
+                        .header(HttpHeaders.AUTHORIZATION, "Bearer " + jwtService.generateToken(staleTokenUser)))
+                .andExpect(status().isUnauthorized());
+    }
+
+    @Test
     void allowsActiveAdminToAccessDashboardUsersAndReviewEndpoints() throws Exception {
         User admin = buildUser(UserRole.ADMIN, AccountStatus.ACTIVE);
         when(userRepository.findById(admin.getId())).thenReturn(Optional.of(admin));

@@ -82,7 +82,7 @@ public class AdminService {
 
     @Transactional
     public UserProfileResponse updateUser(UUID adminId, UUID userId, UpdateUserRequest request) {
-        User target = userRepository.findById(userId)
+        User target = userRepository.findByIdForUpdate(userId)
                 .orElseThrow(() -> new ResourceNotFoundException("User account not found"));
 
         if (request.role() != null && target.getRole() == UserRole.ADMIN && request.role() != UserRole.ADMIN) {
@@ -109,7 +109,7 @@ public class AdminService {
 
     @Transactional
     public UserProfileResponse updateUserStatus(UUID adminId, UUID userId, UpdateUserStatusRequest request) {
-        User target = userRepository.findById(userId)
+        User target = userRepository.findByIdForUpdate(userId)
                 .orElseThrow(() -> new ResourceNotFoundException("User account not found"));
 
         if (request.accountStatus() == AccountStatus.SUSPENDED) {
@@ -121,6 +121,10 @@ public class AdminService {
                 if (activeAdmins <= 1) {
                     throw new ForbiddenException("Cannot suspend the last active administrator account");
                 }
+            }
+            // Bump tokenVersion so pre-suspension JWTs stay revoked after reactivation.
+            if (target.getAccountStatus() != AccountStatus.SUSPENDED) {
+                target.setTokenVersion(target.getTokenVersion() + 1L);
             }
         }
 
@@ -269,7 +273,7 @@ public class AdminService {
 
     @Transactional
     public UserProfileResponse updateOwnProfile(UUID adminId, UpdateAdminProfileRequest request) {
-        User admin = userRepository.findById(adminId)
+        User admin = userRepository.findByIdForUpdate(adminId)
                 .orElseThrow(() -> new ResourceNotFoundException("Administrator account not found"));
         admin.setFullName(request.fullName().trim());
         admin.setPhone(trimToNull(request.phone()));
@@ -279,7 +283,7 @@ public class AdminService {
 
     @Transactional
     public void changeOwnPassword(UUID adminId, ChangePasswordRequest request) {
-        User admin = userRepository.findById(adminId)
+        User admin = userRepository.findByIdForUpdate(adminId)
                 .orElseThrow(() -> new ResourceNotFoundException("Administrator account not found"));
 
         if (!passwordEncoder.matches(request.currentPassword(), admin.getPasswordHash())) {
