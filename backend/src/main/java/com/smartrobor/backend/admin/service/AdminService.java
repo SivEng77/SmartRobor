@@ -8,6 +8,7 @@ import com.smartrobor.backend.admin.dto.AdminRequests.UpdateAdminProfileRequest;
 import com.smartrobor.backend.admin.dto.AdminRequests.UpdateUserRequest;
 import com.smartrobor.backend.admin.dto.AdminRequests.UpdateUserStatusRequest;
 import com.smartrobor.backend.admin.dto.AdminRequests.UpsertBenchmarkRequest;
+import com.smartrobor.backend.admin.dto.AdminRequests.UpsertCategoryRequest;
 import com.smartrobor.backend.admin.repository.AdminQueryRepository;
 import com.smartrobor.backend.auth.dto.UserProfileResponse;
 import com.smartrobor.backend.auth.model.AccountStatus;
@@ -19,6 +20,7 @@ import com.smartrobor.backend.common.exception.BadRequestException;
 import com.smartrobor.backend.common.exception.ConflictException;
 import com.smartrobor.backend.common.exception.ForbiddenException;
 import com.smartrobor.backend.common.exception.ResourceNotFoundException;
+import java.util.List;
 import java.util.Locale;
 import java.util.Map;
 import java.util.UUID;
@@ -207,7 +209,11 @@ public class AdminService {
     public Map<String, Object> createBenchmark(UUID adminId, UpsertBenchmarkRequest request) {
         validateBenchmark(request);
         UUID id = adminQueryRepository.insertBenchmark(adminId, request);
-        return Map.of("id", id.toString(), "itemName", request.itemName().trim());
+        return Map.of(
+                "id", id.toString(),
+                "categoryId", request.categoryId().toString(),
+                "itemName", request.itemName().trim()
+        );
     }
 
     @Transactional
@@ -217,7 +223,43 @@ public class AdminService {
         if (updated == 0) {
             throw new ResourceNotFoundException("Market benchmark not found");
         }
-        return Map.of("id", benchmarkId.toString(), "itemName", request.itemName().trim());
+        return Map.of(
+                "id", benchmarkId.toString(),
+                "categoryId", request.categoryId().toString(),
+                "itemName", request.itemName().trim()
+        );
+    }
+
+    @Transactional(readOnly = true)
+    public List<Map<String, Object>> listCategories() {
+        return adminQueryRepository.listCategories();
+    }
+
+    @Transactional
+    public Map<String, Object> createCategory(UpsertCategoryRequest request) {
+        validateCategory(request, null);
+        UUID id = adminQueryRepository.insertCategory(request);
+        return Map.of(
+                "id", id.toString(),
+                "nameEn", request.nameEn().trim(),
+                "nameKm", request.nameKm().trim(),
+                "listingType", request.listingType().trim().toUpperCase(Locale.ROOT)
+        );
+    }
+
+    @Transactional
+    public Map<String, Object> updateCategory(UUID categoryId, UpsertCategoryRequest request) {
+        validateCategory(request, categoryId);
+        int updated = adminQueryRepository.updateCategory(categoryId, request);
+        if (updated == 0) {
+            throw new ResourceNotFoundException("Product category not found");
+        }
+        return Map.of(
+                "id", categoryId.toString(),
+                "nameEn", request.nameEn().trim(),
+                "nameKm", request.nameKm().trim(),
+                "listingType", request.listingType().trim().toUpperCase(Locale.ROOT)
+        );
     }
 
     @Transactional(readOnly = true)
@@ -249,12 +291,32 @@ public class AdminService {
     }
 
     private void validateBenchmark(UpsertBenchmarkRequest req) {
+        if (!adminQueryRepository.existsActiveCategory(req.categoryId())) {
+            throw new BadRequestException("Category does not exist or is inactive");
+        }
         String type = req.benchmarkType().trim().toUpperCase(Locale.ROOT);
         if (!type.equals("MARKET_PRICE") && !type.equals("REGULATORY_FEE")) {
             throw new BadRequestException("Benchmark type must be MARKET_PRICE or REGULATORY_FEE");
         }
         if (req.minCostUsd().compareTo(req.maxCostUsd()) > 0) {
             throw new BadRequestException("Minimum cost cannot exceed maximum cost");
+        }
+    }
+
+    private void validateCategory(UpsertCategoryRequest req, UUID selfId) {
+        String listingType = req.listingType().trim().toUpperCase(Locale.ROOT);
+        if (!listingType.equals("PRODUCT")
+                && !listingType.equals("SERVICE")
+                && !listingType.equals("RENTAL")) {
+            throw new BadRequestException("Listing type must be PRODUCT, SERVICE, or RENTAL");
+        }
+        if (req.parentId() != null) {
+            if (req.parentId().equals(selfId)) {
+                throw new BadRequestException("Category cannot be its own parent");
+            }
+            if (!adminQueryRepository.existsCategory(req.parentId())) {
+                throw new BadRequestException("Parent category does not exist");
+            }
         }
     }
 

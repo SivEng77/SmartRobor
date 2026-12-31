@@ -170,8 +170,45 @@ class AdminWebSecurityTest {
                         .contentType(MediaType.APPLICATION_JSON)
                         .content("{\"itemName\": \"\", \"minCostUsd\": -5}"))
                 .andExpect(status().isBadRequest())
+                .andExpect(jsonPath("$.fieldErrors.categoryId").exists())
                 .andExpect(jsonPath("$.fieldErrors.itemName").exists())
                 .andExpect(jsonPath("$.fieldErrors.minCostUsd").exists());
+    }
+
+    @Test
+    void allowsAdminToManageCategoriesAndRejectsInvalidPayload() throws Exception {
+        User admin = buildUser(UserRole.ADMIN, AccountStatus.ACTIVE);
+        when(userRepository.findById(admin.getId())).thenReturn(Optional.of(admin));
+        String token = jwtService.generateToken(admin);
+
+        UUID categoryId = UUID.randomUUID();
+        when(adminService.listCategories()).thenReturn(java.util.List.of(
+                Map.of("id", categoryId.toString(), "nameEn", "Beverages", "nameKm", "ភេសជ្ជៈ", "listingType", "PRODUCT", "isActive", true)
+        ));
+        when(adminService.createCategory(any())).thenReturn(
+                Map.of("id", categoryId.toString(), "nameEn", "Beverages", "nameKm", "ភេសជ្ជៈ", "listingType", "PRODUCT")
+        );
+
+        mockMvc.perform(get("/api/v1/admin/categories")
+                        .header(HttpHeaders.AUTHORIZATION, "Bearer " + token))
+                .andExpect(status().isOk())
+                .andExpect(jsonPath("$.data[0].nameEn").value("Beverages"));
+
+        mockMvc.perform(post("/api/v1/admin/categories")
+                        .header(HttpHeaders.AUTHORIZATION, "Bearer " + token)
+                        .contentType(MediaType.APPLICATION_JSON)
+                        .content("{\"nameEn\": \"Beverages\", \"nameKm\": \"ភេសជ្ជៈ\", \"listingType\": \"PRODUCT\"}"))
+                .andExpect(status().isCreated())
+                .andExpect(jsonPath("$.data.id").value(categoryId.toString()));
+
+        mockMvc.perform(post("/api/v1/admin/categories")
+                        .header(HttpHeaders.AUTHORIZATION, "Bearer " + token)
+                        .contentType(MediaType.APPLICATION_JSON)
+                        .content("{\"nameEn\": \"\", \"nameKm\": \"\", \"listingType\": \"\"}"))
+                .andExpect(status().isBadRequest())
+                .andExpect(jsonPath("$.fieldErrors.nameEn").exists())
+                .andExpect(jsonPath("$.fieldErrors.nameKm").exists())
+                .andExpect(jsonPath("$.fieldErrors.listingType").exists());
     }
 
     private User buildUser(UserRole role, AccountStatus status) {

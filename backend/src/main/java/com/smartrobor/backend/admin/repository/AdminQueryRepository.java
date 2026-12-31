@@ -2,6 +2,7 @@ package com.smartrobor.backend.admin.repository;
 
 import com.smartrobor.backend.admin.dto.AdminPageResponse;
 import com.smartrobor.backend.admin.dto.AdminRequests.UpsertBenchmarkRequest;
+import com.smartrobor.backend.admin.dto.AdminRequests.UpsertCategoryRequest;
 import jakarta.persistence.EntityManager;
 import jakarta.persistence.PersistenceContext;
 import jakarta.persistence.Query;
@@ -603,25 +604,27 @@ public class AdminQueryRepository {
         StringBuilder where = new StringBuilder(" WHERE 1=1 ");
         Map<String, Object> params = new LinkedHashMap<>();
         if (hasText(search)) {
-            where.append(" AND (lower(item_name) LIKE :search OR lower(province) LIKE :search OR lower(source_org) LIKE :search) ");
+            where.append(" AND (lower(mb.item_name) LIKE :search OR lower(mb.province) LIKE :search OR lower(mb.source_org) LIKE :search) ");
             params.put("search", "%" + search.trim().toLowerCase() + "%");
         }
         if (hasText(province)) {
-            where.append(" AND lower(province) = :province ");
+            where.append(" AND lower(mb.province) = :province ");
             params.put("province", province.trim().toLowerCase());
         }
         if (hasText(type)) {
-            where.append(" AND benchmark_type = :type ");
+            where.append(" AND mb.benchmark_type = :type ");
             params.put("type", type.trim().toUpperCase());
         }
 
-        long totalElements = countWithParams("SELECT COUNT(*) FROM public.market_benchmarks" + where, params);
+        long totalElements = countWithParams("SELECT COUNT(*) FROM public.market_benchmarks mb" + where, params);
 
         Query q = em.createNativeQuery(
-                "SELECT id, item_name, benchmark_type, province, min_cost_usd, max_cost_usd, "
-                        + "unit_label, source_org, last_verified_at "
-                        + "FROM public.market_benchmarks" + where
-                        + " ORDER BY last_verified_at DESC, item_name ASC LIMIT :limit OFFSET :offset"
+                "SELECT mb.id, mb.item_name, mb.benchmark_type, mb.province, mb.min_cost_usd, mb.max_cost_usd, "
+                        + "mb.unit_label, mb.source_org, mb.last_verified_at, mb.category_id, pc.name_en, pc.name_km "
+                        + "FROM public.market_benchmarks mb "
+                        + "LEFT JOIN public.product_categories pc ON pc.id = mb.category_id"
+                        + where
+                        + " ORDER BY mb.last_verified_at DESC, mb.item_name ASC LIMIT :limit OFFSET :offset"
         );
         params.forEach(q::setParameter);
         q.setParameter("limit", size);
@@ -640,6 +643,9 @@ public class AdminQueryRepository {
             m.put("unitLabel", str(r[6]));
             m.put("sourceOrg", str(r[7]));
             m.put("lastVerifiedAt", dateStr(r[8]));
+            m.put("categoryId", str(r[9]));
+            m.put("categoryNameEn", str(r[10]));
+            m.put("categoryNameKm", str(r[11]));
             return m;
         }).toList();
 
@@ -657,10 +663,11 @@ public class AdminQueryRepository {
         UUID id = UUID.randomUUID();
         em.createNativeQuery(
                 "INSERT INTO public.market_benchmarks "
-                        + "(id, updated_by, benchmark_type, item_name, province, min_cost_usd, max_cost_usd, unit_label, source_org, last_verified_at) "
-                        + "VALUES (:id, :updatedBy, :type, :itemName, :province, :minCost, :maxCost, :unit, :sourceOrg, :verifiedAt)"
+                        + "(id, category_id, updated_by, benchmark_type, item_name, province, min_cost_usd, max_cost_usd, unit_label, source_org, last_verified_at) "
+                        + "VALUES (:id, :categoryId, :updatedBy, :type, :itemName, :province, :minCost, :maxCost, :unit, :sourceOrg, :verifiedAt)"
         )
                 .setParameter("id", id)
+                .setParameter("categoryId", req.categoryId())
                 .setParameter("updatedBy", adminId)
                 .setParameter("type", req.benchmarkType().trim().toUpperCase())
                 .setParameter("itemName", req.itemName().trim())
@@ -677,12 +684,13 @@ public class AdminQueryRepository {
     public int updateBenchmark(UUID id, UUID adminId, UpsertBenchmarkRequest req) {
         return em.createNativeQuery(
                 "UPDATE public.market_benchmarks "
-                        + "SET updated_by = :updatedBy, benchmark_type = :type, item_name = :itemName, "
+                        + "SET category_id = :categoryId, updated_by = :updatedBy, benchmark_type = :type, item_name = :itemName, "
                         + "province = :province, min_cost_usd = :minCost, max_cost_usd = :maxCost, "
                         + "unit_label = :unit, source_org = :sourceOrg, last_verified_at = :verifiedAt "
                         + "WHERE id = :id"
         )
                 .setParameter("id", id)
+                .setParameter("categoryId", req.categoryId())
                 .setParameter("updatedBy", adminId)
                 .setParameter("type", req.benchmarkType().trim().toUpperCase())
                 .setParameter("itemName", req.itemName().trim())
@@ -692,6 +700,75 @@ public class AdminQueryRepository {
                 .setParameter("unit", req.unitLabel().trim())
                 .setParameter("sourceOrg", req.sourceOrg().trim())
                 .setParameter("verifiedAt", req.lastVerifiedAt())
+                .executeUpdate();
+    }
+
+    public List<Map<String, Object>> listCategories() {
+        @SuppressWarnings("unchecked")
+        List<Object[]> rows = em.createNativeQuery(
+                "SELECT id, parent_id, name_km, name_en, listing_type, is_active "
+                        + "FROM public.product_categories "
+                        + "ORDER BY name_en ASC"
+        ).getResultList();
+
+        List<Map<String, Object>> items = new ArrayList<>(rows.size());
+        for (Object[] r : rows) {
+            Map<String, Object> m = new LinkedHashMap<>();
+            m.put("id", str(r[0]));
+            m.put("parentId", str(r[1]));
+            m.put("nameKm", str(r[2]));
+            m.put("nameEn", str(r[3]));
+            m.put("listingType", str(r[4]));
+            m.put("isActive", r[5]);
+            items.add(m);
+        }
+        return items;
+    }
+
+    public boolean existsCategory(UUID categoryId) {
+        return countWithParams(
+                "SELECT COUNT(*) FROM public.product_categories WHERE id = :id",
+                Map.of("id", categoryId)
+        ) > 0;
+    }
+
+    public boolean existsActiveCategory(UUID categoryId) {
+        return countWithParams(
+                "SELECT COUNT(*) FROM public.product_categories WHERE id = :id AND is_active = true",
+                Map.of("id", categoryId)
+        ) > 0;
+    }
+
+    public UUID insertCategory(UpsertCategoryRequest req) {
+        UUID id = UUID.randomUUID();
+        boolean active = req.isActive() == null || req.isActive();
+        em.createNativeQuery(
+                "INSERT INTO public.product_categories (id, parent_id, name_km, name_en, listing_type, is_active) "
+                        + "VALUES (:id, :parentId, :nameKm, :nameEn, :listingType, :isActive)"
+        )
+                .setParameter("id", id)
+                .setParameter("parentId", req.parentId())
+                .setParameter("nameKm", req.nameKm().trim())
+                .setParameter("nameEn", req.nameEn().trim())
+                .setParameter("listingType", req.listingType().trim().toUpperCase())
+                .setParameter("isActive", active)
+                .executeUpdate();
+        return id;
+    }
+
+    public int updateCategory(UUID id, UpsertCategoryRequest req) {
+        return em.createNativeQuery(
+                "UPDATE public.product_categories "
+                        + "SET parent_id = :parentId, name_km = :nameKm, name_en = :nameEn, "
+                        + "listing_type = :listingType, is_active = COALESCE(:isActive, is_active) "
+                        + "WHERE id = :id"
+        )
+                .setParameter("id", id)
+                .setParameter("parentId", req.parentId())
+                .setParameter("nameKm", req.nameKm().trim())
+                .setParameter("nameEn", req.nameEn().trim())
+                .setParameter("listingType", req.listingType().trim().toUpperCase())
+                .setParameter("isActive", req.isActive())
                 .executeUpdate();
     }
 
