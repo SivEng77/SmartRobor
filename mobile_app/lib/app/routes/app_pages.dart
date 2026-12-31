@@ -10,6 +10,8 @@ import '../../features/auth/views/password_changed_view.dart';
 import '../../features/auth/views/register_view.dart';
 import '../../features/auth/views/reset_password_view.dart';
 import '../../features/auth/views/verification_view.dart';
+import '../../features/home/bindings/home_binding.dart';
+import '../../features/home/views/home_view.dart';
 import '../../features/onboarding/bindings/onboarding_binding.dart';
 import '../../features/onboarding/bindings/onboarding_tour_binding.dart';
 import '../../features/onboarding/views/onboarding_tour_view.dart';
@@ -79,6 +81,13 @@ abstract final class AppPages {
     GetPage<void>(
       name: AppRoutes.passwordChanged,
       page: () => const PasswordChangedView(),
+      transition: Transition.fadeIn,
+      transitionDuration: const Duration(milliseconds: 320),
+    ),
+    GetPage<void>(
+      name: AppRoutes.home,
+      page: () => const HomeView(),
+      binding: HomeBinding(),
       transition: Transition.fadeIn,
       transitionDuration: const Duration(milliseconds: 320),
     ),

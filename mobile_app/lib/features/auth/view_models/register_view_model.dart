@@ -1,11 +1,13 @@
+import 'dart:convert';
 import 'package:flutter/widgets.dart';
 import 'package:get/get.dart';
 import '../../../app/routes/app_routes.dart';
 import '../../../core/services/app_preferences_service.dart';
+import '../models/forgot_password_models.dart';
 import '../models/register_request_model.dart';
 import '../repositories/login_repository.dart';
 
-/// ViewModel managing Create Account / Register screen state and validation.
+/// Register screen state and email OTP request.
 class RegisterViewModel extends GetxController {
   RegisterViewModel({
     required this._repository,
@@ -14,6 +16,9 @@ class RegisterViewModel extends GetxController {
 
   final LoginRepository _repository;
   final AppPreferencesService _preferencesService;
+
+  static const int minPasswordLength = 8;
+  static const int maxPasswordBytes = 72;
 
   final TextEditingController fullNameController = TextEditingController();
   final TextEditingController identifierController = TextEditingController();
@@ -38,7 +43,6 @@ class RegisterViewModel extends GetxController {
   static final RegExp _emailPattern = RegExp(
     r'^[A-Za-z0-9._%+\-]+@[A-Za-z0-9.\-]+\.[A-Za-z]{2,}$',
   );
-  static final RegExp _phonePattern = RegExp(r'^\+?[0-9\s\-]{7,15}$');
 
   @override
   void onInit() {
@@ -91,8 +95,9 @@ class RegisterViewModel extends GetxController {
 
   bool validateForm() {
     final fullName = fullNameController.text.trim();
-    final identifier = identifierController.text.trim();
+    final email = identifierController.text.trim();
     final password = passwordController.text;
+    final passwordBytes = utf8.encode(password).length;
 
     String? nextFullNameError;
     String? nextIdentifierError;
@@ -105,17 +110,19 @@ class RegisterViewModel extends GetxController {
       nextFullNameError = 'register_error_name_short';
     }
 
-    if (identifier.isEmpty) {
-      nextIdentifierError = 'login_error_identifier_required';
-    } else if (!_emailPattern.hasMatch(identifier) &&
-        !_phonePattern.hasMatch(identifier)) {
-      nextIdentifierError = 'login_error_identifier_invalid';
+    // Valid email required for OTP signup.
+    if (email.isEmpty) {
+      nextIdentifierError = 'register_error_email_required';
+    } else if (!_emailPattern.hasMatch(email)) {
+      nextIdentifierError = 'register_error_email_invalid';
     }
 
     if (password.isEmpty) {
       nextPasswordError = 'login_error_password_required';
-    } else if (password.length < 8) {
+    } else if (password.length < minPasswordLength) {
       nextPasswordError = 'register_error_password_short';
+    } else if (passwordBytes > maxPasswordBytes) {
+      nextPasswordError = 'reset_error_password_long';
     }
 
     if (!agreedToTerms.value) {
@@ -141,33 +148,68 @@ class RegisterViewModel extends GetxController {
       return;
     }
 
-    final identifier = identifierController.text.trim();
+    final email = identifierController.text.trim().toLowerCase();
+    final lang = _preferencesService.languageCode.value == 'km' ? 'km' : 'en';
     isLoading.value = true;
     try {
-      final result = await _repository.register(
+      final result = await _repository.requestRegistrationOtp(
         RegisterRequestModel(
           fullName: fullNameController.text.trim(),
-          identifier: identifier,
+          identifier: email,
           password: passwordController.text,
           agreedToTerms: agreedToTerms.value,
+          languagePreference: lang,
         ),
       );
       if (isClosed) return;
 
       if (result.success) {
-        _preferencesService.saveRememberedLogin(
-          remember: true,
-          identifier: identifier,
+        final registrationId = result.registrationId;
+        if (registrationId == null || registrationId.isEmpty) {
+          _showFeedback(
+            'register_error_title'.tr,
+            'auth_error_unexpected_response'.tr,
+          );
+          return;
+        }
+        Get.toNamed<void>(
+          AppRoutes.verification,
+          arguments: VerificationRouteArgs(
+            destination: result.userId ?? email,
+            showSentBanner: true,
+            purpose: VerificationPurpose.registration,
+            registrationId: registrationId,
+            expiresInSeconds: result.expiresInSeconds ?? 180,
+            resendCooldownSeconds: result.resendCooldownSeconds ?? 30,
+          ),
         );
-        // TODO: Navigate to Home/OTP route once implemented.
-        _showFeedback('register_button'.tr, result.messageKey.tr);
       } else {
-        _showFeedback('register_error_title'.tr, result.messageKey.tr);
+        _applyServerErrors(result.fieldErrors, result.statusCode);
+        final message = result.serverMessage ?? result.messageKey.tr;
+        _showFeedback('register_error_title'.tr, message);
       }
     } finally {
       if (!isClosed) {
         isLoading.value = false;
       }
+    }
+  }
+
+  void _applyServerErrors(Map<String, String>? fieldErrors, int? statusCode) {
+    if (statusCode == 409) {
+      identifierError.value = 'register_error_email_exists';
+      return;
+    }
+    if (fieldErrors == null || fieldErrors.isEmpty) return;
+
+    if (fieldErrors.containsKey('email')) {
+      identifierError.value = 'register_error_email_invalid';
+    }
+    if (fieldErrors.containsKey('fullName')) {
+      fullNameError.value = 'register_error_name_required';
+    }
+    if (fieldErrors.containsKey('password')) {
+      passwordError.value = 'register_error_password_short';
     }
   }
 
@@ -186,7 +228,7 @@ class RegisterViewModel extends GetxController {
       message,
       snackPosition: SnackPosition.BOTTOM,
       margin: const EdgeInsets.all(16),
-      duration: const Duration(seconds: 2),
+      duration: const Duration(seconds: 3),
     );
   }
 

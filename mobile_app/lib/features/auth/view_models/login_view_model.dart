@@ -2,6 +2,7 @@ import 'package:flutter/widgets.dart';
 import 'package:get/get.dart';
 import '../../../app/routes/app_routes.dart';
 import '../../../core/services/app_preferences_service.dart';
+import '../../../core/services/auth_session_service.dart';
 import '../models/login_request_model.dart';
 import '../repositories/login_repository.dart';
 
@@ -10,10 +11,12 @@ class LoginViewModel extends GetxController {
   LoginViewModel({
     required this._repository,
     required this._preferencesService,
+    required this._sessionService,
   });
 
   final LoginRepository _repository;
   final AppPreferencesService _preferencesService;
+  final AuthSessionService _sessionService;
 
   final TextEditingController identifierController = TextEditingController();
   final TextEditingController passwordController = TextEditingController();
@@ -125,14 +128,17 @@ class LoginViewModel extends GetxController {
       if (isClosed) return;
 
       if (result.success) {
+        if (result.session != null) {
+          _sessionService.saveSession(result.session!);
+        }
         _preferencesService.saveRememberedLogin(
           remember: rememberMe.value,
           identifier: identifier,
         );
-        // TODO: Navigate to Home route once implemented.
-        _showFeedback('login_title'.tr, result.messageKey.tr);
+        Get.offAllNamed<void>(AppRoutes.home);
       } else {
-        _showFeedback('login_error_title'.tr, result.messageKey.tr);
+        final message = result.serverMessage ?? result.messageKey.tr;
+        _showFeedback('login_error_title'.tr, message);
       }
     } finally {
       if (!isClosed) {

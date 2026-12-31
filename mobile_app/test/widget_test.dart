@@ -2,10 +2,16 @@ import 'package:flutter/material.dart';
 import 'package:flutter_test/flutter_test.dart';
 import 'package:get/get.dart';
 import 'package:mobile_app/app/routes/app_routes.dart';
+import 'package:mobile_app/features/auth/repositories/login_repository.dart';
 import 'package:mobile_app/features/onboarding/widgets/language_option_card.dart';
 import 'package:mobile_app/main.dart';
+import 'helpers/fake_login_repository.dart';
 
 void main() {
+  setUp(() {
+    Get.put<LoginRepository>(FakeLoginRepository(), permanent: true);
+  });
+
   tearDown(Get.reset);
 
   testWidgets('Splash navigates to Onboarding after delay', (tester) async {

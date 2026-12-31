@@ -3,11 +3,18 @@ import 'package:flutter_test/flutter_test.dart';
 import 'package:get/get.dart';
 import 'package:mobile_app/app/routes/app_routes.dart';
 import 'package:mobile_app/core/services/app_preferences_service.dart';
+import 'package:mobile_app/core/services/auth_session_service.dart';
+import 'package:mobile_app/features/auth/repositories/login_repository.dart';
 import 'package:mobile_app/features/auth/widgets/login_gradient_button.dart';
 import 'package:mobile_app/features/auth/widgets/social_login_button.dart';
 import 'package:mobile_app/main.dart';
+import 'helpers/fake_login_repository.dart';
 
 void main() {
+  setUp(() {
+    Get.put<LoginRepository>(FakeLoginRepository(), permanent: true);
+  });
+
   tearDown(Get.reset);
 
   testWidgets('Login renders all elements matching the reference layout', (
@@ -99,10 +106,8 @@ void main() {
 
       expect(prefs.rememberMe.value, isTrue);
       expect(prefs.rememberedIdentifier.value, 'owner@smartrobor.com');
-
-      // Advance past Get.snackbar auto-dismiss timer so test tears down cleanly.
-      await tester.pump(const Duration(seconds: 3));
-      await tester.pumpAndSettle();
+      expect(Get.find<AuthSessionService>().isAuthenticated, isTrue);
+      expect(find.text('Welcome to SmartRobor'), findsOneWidget);
       expect(tester.takeException(), isNull);
     },
   );

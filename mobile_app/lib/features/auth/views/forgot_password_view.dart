@@ -114,7 +114,11 @@ class ForgotPasswordView extends GetView<ForgotPasswordViewModel> {
                                     controller.isIdentifierFocused.value;
                                 final errorKey =
                                     controller.identifierError.value;
-                                final hasError = errorKey != null;
+                                final serverError =
+                                    controller.serverErrorMessage.value;
+                                final displayedError =
+                                    serverError ?? errorKey?.tr;
+                                final hasError = displayedError != null;
 
                                 return Column(
                                   crossAxisAlignment: CrossAxisAlignment.start,
@@ -133,10 +137,11 @@ class ForgotPasswordView extends GetView<ForgotPasswordViewModel> {
                                           color: hasError
                                               ? AppColors.errorRed
                                               : isFocused
-                                                  ? AppColors.inputFocusBorder
-                                                  : const Color(0xFFD5DFEC),
-                                          width:
-                                              isFocused || hasError ? 1.4 : 1.1,
+                                              ? AppColors.inputFocusBorder
+                                              : const Color(0xFFD5DFEC),
+                                          width: isFocused || hasError
+                                              ? 1.4
+                                              : 1.1,
                                         ),
                                         boxShadow: isFocused && !hasError
                                             ? const [
@@ -171,9 +176,7 @@ class ForgotPasswordView extends GetView<ForgotPasswordViewModel> {
                                               textInputAction:
                                                   TextInputAction.done,
                                               autofillHints: const [
-                                                AutofillHints.username,
                                                 AutofillHints.email,
-                                                AutofillHints.telephoneNumber,
                                               ],
                                               onChanged: controller
                                                   .onIdentifierChanged,
@@ -190,7 +193,8 @@ class ForgotPasswordView extends GetView<ForgotPasswordViewModel> {
                                               decoration: InputDecoration(
                                                 isDense: true,
                                                 hintText:
-                                                    'login_identifier_label'.tr,
+                                                    'register_identifier_label'
+                                                        .tr,
                                                 hintStyle: TextStyle(
                                                   fontSize: 16,
                                                   fontWeight: FontWeight.w400,
@@ -217,7 +221,7 @@ class ForgotPasswordView extends GetView<ForgotPasswordViewModel> {
                                       Padding(
                                         padding: const EdgeInsets.only(left: 4),
                                         child: Text(
-                                          errorKey.tr,
+                                          displayedError,
                                           style: TextStyle(
                                             fontSize: 13.5,
                                             color: AppColors.errorRed,

@@ -174,10 +174,14 @@ class ResetPasswordView extends GetView<ResetPasswordViewModel> {
                               ),
                             ),
                             Obx(() {
-                              final messageKey =
-                                  controller.confirmPasswordErrorKey.value ??
-                                  controller.newPasswordErrorKey.value;
-                              if (messageKey == null) {
+                              final message =
+                                  controller.serverErrorMessage.value ??
+                                  controller
+                                      .confirmPasswordErrorKey
+                                      .value
+                                      ?.tr ??
+                                  controller.newPasswordErrorKey.value?.tr;
+                              if (message == null) {
                                 return const SizedBox(height: 28);
                               }
                               return Padding(
@@ -185,7 +189,7 @@ class ResetPasswordView extends GetView<ResetPasswordViewModel> {
                                   vertical: 14,
                                 ),
                                 child: Text(
-                                  messageKey.tr,
+                                  message,
                                   textAlign: TextAlign.center,
                                   style: TextStyle(
                                     fontSize: 13.5,

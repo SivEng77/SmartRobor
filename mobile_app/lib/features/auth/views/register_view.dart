@@ -96,10 +96,7 @@ class RegisterView extends GetView<RegisterViewModel> {
                                         controller.identifierError.value?.tr,
                                     keyboardType: TextInputType.emailAddress,
                                     textInputAction: TextInputAction.next,
-                                    autofillHints: const [
-                                      AutofillHints.email,
-                                      AutofillHints.telephoneNumber,
-                                    ],
+                                    autofillHints: const [AutofillHints.email],
                                     onChanged: controller.onIdentifierChanged,
                                     onSubmitted: (_) => controller
                                         .passwordFocusNode
@@ -299,8 +296,8 @@ class _TermsCheckboxRow extends StatelessWidget {
                           color: hasError
                               ? AppColors.errorRed
                               : checked
-                                  ? AppColors.primaryBlue
-                                  : const Color(0xFF94A3B8),
+                              ? AppColors.primaryBlue
+                              : const Color(0xFF94A3B8),
                           width: 1.5,
                         ),
                       ),

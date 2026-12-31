@@ -115,10 +115,8 @@ class VerificationView extends GetView<VerificationViewModel> {
                                   delay: const Duration(milliseconds: 110),
                                   duration: const Duration(milliseconds: 360),
                                   child: Obx(() {
-                                    final target = controller
-                                            .destination
-                                            .value
-                                            .isNotEmpty
+                                    final target =
+                                        controller.destination.value.isNotEmpty
                                         ? controller.destination.value
                                         : 'verification_default_target'.tr;
                                     return Text(
@@ -163,17 +161,20 @@ class VerificationView extends GetView<VerificationViewModel> {
                                           strokeWidth: 2.2,
                                           valueColor:
                                               AlwaysStoppedAnimation<Color>(
-                                            AppColors.primaryBlue,
-                                          ),
+                                                AppColors.primaryBlue,
+                                              ),
                                         ),
                                       ),
                                     );
                                   }
 
                                   if (controller.hasError.value &&
-                                      controller.errorKey.value != null) {
+                                      (controller.serverErrorMessage.value !=
+                                              null ||
+                                          controller.errorKey.value != null)) {
                                     return Text(
-                                      controller.errorKey.value!.tr,
+                                      controller.serverErrorMessage.value ??
+                                          controller.errorKey.value!.tr,
                                       textAlign: TextAlign.center,
                                       style: TextStyle(
                                         fontSize: 14,
@@ -215,9 +216,9 @@ class VerificationView extends GetView<VerificationViewModel> {
                                     ),
                                     Obx(
                                       () => TextButton(
-                                        onPressed: controller.isResending.value
-                                            ? null
-                                            : controller.resendCode,
+                                        onPressed: controller.canResend
+                                            ? controller.resendCode
+                                            : null,
                                         style: TextButton.styleFrom(
                                           foregroundColor: const Color(
                                             0xFFE69D18,
@@ -234,7 +235,13 @@ class VerificationView extends GetView<VerificationViewModel> {
                                           ),
                                         ),
                                         child: Text(
-                                          'verification_send_again'.tr,
+                                          controller.isResendOnCooldown
+                                              ? 'verification_send_again_in'
+                                                    .trParams({
+                                                      'time':
+                                                          '${controller.resendCooldownRemaining.value}s',
+                                                    })
+                                              : 'verification_send_again'.tr,
                                         ),
                                       ),
                                     ),
@@ -279,7 +286,9 @@ class VerificationView extends GetView<VerificationViewModel> {
                               opacity: visible ? 1.0 : 0.0,
                               child: CheckEmailBanner(
                                 title: 'verification_banner_title'.tr,
-                                message: 'verification_banner_body'.tr,
+                                message: controller.isRegistration
+                                    ? 'verification_register_banner_body'.tr
+                                    : 'verification_banner_body'.tr,
                                 isKhmer: isKhmer,
                                 onDismiss: controller.dismissBanner,
                               ),

@@ -5,13 +5,13 @@ import '../../../app/routes/app_routes.dart';
 import '../models/forgot_password_models.dart';
 import '../repositories/login_repository.dart';
 
-/// ViewModel managing the Set New Password screen state, validation, and submit.
+/// Set New Password state and reset confirmation.
 class ResetPasswordViewModel extends GetxController {
   ResetPasswordViewModel({required this._repository});
 
   final LoginRepository _repository;
 
-  static const int minPasswordBytes = 8;
+  static const int minPasswordLength = 8;
   static const int maxPasswordBytes = 72;
 
   final TextEditingController newPasswordController = TextEditingController();
@@ -28,8 +28,11 @@ class ResetPasswordViewModel extends GetxController {
 
   final RxnString newPasswordErrorKey = RxnString();
   final RxnString confirmPasswordErrorKey = RxnString();
+  final RxnString serverErrorMessage = RxnString();
 
   String _destination = '';
+  String _resetId = '';
+  String _resetToken = '';
 
   @override
   void onInit() {
@@ -37,6 +40,8 @@ class ResetPasswordViewModel extends GetxController {
     final args = Get.arguments;
     if (args is VerificationRouteArgs) {
       _destination = args.destination;
+      _resetId = args.resetId ?? '';
+      _resetToken = args.resetToken ?? '';
     } else if (args is String) {
       _destination = args;
     }
@@ -60,11 +65,17 @@ class ResetPasswordViewModel extends GetxController {
     if (confirmPasswordErrorKey.value != null) {
       confirmPasswordErrorKey.value = null;
     }
+    if (serverErrorMessage.value != null) {
+      serverErrorMessage.value = null;
+    }
   }
 
   void onConfirmPasswordChanged(String _) {
     if (confirmPasswordErrorKey.value != null) {
       confirmPasswordErrorKey.value = null;
+    }
+    if (serverErrorMessage.value != null) {
+      serverErrorMessage.value = null;
     }
   }
 
@@ -81,7 +92,7 @@ class ResetPasswordViewModel extends GetxController {
 
     if (newPassword.isEmpty) {
       nextNewError = 'reset_error_password_required';
-    } else if (byteLength < minPasswordBytes) {
+    } else if (newPassword.length < minPasswordLength) {
       nextNewError = 'register_error_password_short';
     } else if (byteLength > maxPasswordBytes) {
       nextNewError = 'reset_error_password_long';
@@ -105,16 +116,26 @@ class ResetPasswordViewModel extends GetxController {
 
     if (!validateForm()) return;
 
+    if (_resetId.isEmpty || _resetToken.isEmpty || _destination.isEmpty) {
+      serverErrorMessage.value = 'reset_password_error_session_expired'.tr;
+      return;
+    }
+
     isLoading.value = true;
+    serverErrorMessage.value = null;
     try {
       final result = await _repository.resetPassword(
+        resetId: _resetId,
         destination: _destination,
+        resetToken: _resetToken,
         newPassword: newPasswordController.text,
       );
       if (isClosed) return;
 
       if (result.success) {
         Get.offAllNamed<void>(AppRoutes.passwordChanged);
+      } else {
+        serverErrorMessage.value = result.serverMessage ?? result.messageKey.tr;
       }
     } finally {
       if (!isClosed) {
