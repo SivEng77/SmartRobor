@@ -19,6 +19,7 @@ import com.smartrobor.backend.auth.model.User;
 import com.smartrobor.backend.auth.model.UserRole;
 import com.smartrobor.backend.auth.repository.UserRepository;
 import com.smartrobor.backend.common.config.CorsProperties;
+import com.smartrobor.backend.common.exception.ForbiddenException;
 import com.smartrobor.backend.common.exception.GlobalExceptionHandler;
 import com.smartrobor.backend.planning.idea.controller.AiBusinessIdeaController;
 import com.smartrobor.backend.planning.idea.dto.BusinessIdeaResponse;
@@ -115,17 +116,28 @@ class AiBusinessIdeaWebSecurityTest {
     }
 
     @Test
-    void blocksProviderAndAdminFromIdeaEndpointsWith403() throws Exception {
+    void allowsProviderOwnIdeaEndpointsPerFr01AndBlocksAdminAndCrossOwnerWith403() throws Exception {
         UUID projectId = UUID.randomUUID();
+        UUID otherProjectId = UUID.randomUUID();
         User provider = buildUser(UserRole.PROVIDER, AccountStatus.ACTIVE);
         User admin = buildUser(UserRole.ADMIN, AccountStatus.ACTIVE);
         when(userRepository.findById(provider.getId())).thenReturn(Optional.of(provider));
         when(userRepository.findById(admin.getId())).thenReturn(Optional.of(admin));
+        when(ideaService.listProjectIdeas(provider.getId(), projectId)).thenReturn(List.of());
+        when(ideaService.listProjectIdeas(provider.getId(), otherProjectId))
+                .thenThrow(new ForbiddenException("You do not have access to this business project"));
 
         String providerToken = jwtService.generateToken(provider);
         String adminToken = jwtService.generateToken(admin);
 
+        // FR-01: Provider/dual-role account can read ideas on its own project.
         mockMvc.perform(get("/api/v1/projects/" + projectId + "/ideas")
+                        .header(HttpHeaders.AUTHORIZATION, "Bearer " + providerToken))
+                .andExpect(status().isOk())
+                .andExpect(jsonPath("$.data.length()").value(0));
+
+        // Cross-owner project ideas remain strictly blocked (403).
+        mockMvc.perform(get("/api/v1/projects/" + otherProjectId + "/ideas")
                         .header(HttpHeaders.AUTHORIZATION, "Bearer " + providerToken))
                 .andExpect(status().isForbidden())
                 .andExpect(jsonPath("$.status").value(403));
@@ -314,10 +326,13 @@ class AiBusinessIdeaWebSecurityTest {
         UUID ideaId = UUID.randomUUID();
         User owner = buildUser(UserRole.ENTREPRENEUR, AccountStatus.ACTIVE);
         User provider = buildUser(UserRole.PROVIDER, AccountStatus.ACTIVE);
+        User admin = buildUser(UserRole.ADMIN, AccountStatus.ACTIVE);
         when(userRepository.findById(owner.getId())).thenReturn(Optional.of(owner));
         when(userRepository.findById(provider.getId())).thenReturn(Optional.of(provider));
+        when(userRepository.findById(admin.getId())).thenReturn(Optional.of(admin));
         String ownerToken = jwtService.generateToken(owner);
         String providerToken = jwtService.generateToken(provider);
+        String adminToken = jwtService.generateToken(admin);
 
         mockMvc.perform(get("/api/v1/ai/health"))
                 .andExpect(status().isUnauthorized());
@@ -328,6 +343,14 @@ class AiBusinessIdeaWebSecurityTest {
                 .andExpect(status().isOk())
                 .andExpect(jsonPath("$.data.status").value("UP"));
 
+        // ADMIN stays excluded from owner project idea generation.
+        mockMvc.perform(post("/api/v1/projects/" + projectId + "/ideas/generate")
+                        .header(HttpHeaders.AUTHORIZATION, "Bearer " + adminToken))
+                .andExpect(status().isForbidden());
+
+        // PROVIDER attempting to generate ideas on another owner's project is blocked by ownership check (403).
+        when(ideaGenerationService.generateAndSaveIdeas(eq(provider.getId()), eq(projectId), any()))
+                .thenThrow(new ForbiddenException("You do not have access to this business project"));
         mockMvc.perform(post("/api/v1/projects/" + projectId + "/ideas/generate")
                         .header(HttpHeaders.AUTHORIZATION, "Bearer " + providerToken))
                 .andExpect(status().isForbidden());

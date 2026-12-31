@@ -1,6 +1,7 @@
 package com.smartrobor.backend.planning.project.dto;
 
 import com.smartrobor.backend.planning.project.model.ProjectStatus;
+import com.smartrobor.backend.planning.project.validation.ValidUpdateProjectRequest;
 import jakarta.validation.constraints.DecimalMax;
 import jakarta.validation.constraints.DecimalMin;
 import jakarta.validation.constraints.Digits;
@@ -8,6 +9,7 @@ import jakarta.validation.constraints.Size;
 import java.math.BigDecimal;
 import java.time.LocalDate;
 
+@ValidUpdateProjectRequest
 public record UpdateProjectRequest(
         @Size(max = 200, message = "Title must not exceed 200 characters")
         String title,

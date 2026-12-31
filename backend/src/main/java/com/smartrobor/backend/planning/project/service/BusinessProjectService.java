@@ -12,6 +12,7 @@ import com.smartrobor.backend.planning.project.repository.BusinessProjectReposit
 import com.smartrobor.backend.planning.project.repository.ProjectCoordinatesProjection;
 import java.math.BigDecimal;
 import java.time.LocalDate;
+import java.util.LinkedHashMap;
 import java.util.List;
 import java.util.Map;
 import java.util.UUID;
@@ -35,27 +36,56 @@ public class BusinessProjectService {
 
     @Transactional
     public BusinessProjectResponse createProject(UUID entrepreneurId, CreateProjectRequest request) {
-        if (request.entryMode() == null) {
-            throw new BadRequestException("Entry mode is required (NEW or EXISTING)");
+        if (request == null) {
+            throw new BadRequestException("Project request body is required");
         }
-        String trimmedTitle = requireNonBlank(request.title(), "Project title is required");
-        String trimmedProvince = requireNonBlank(request.province(), "Province is required");
-        validateBudgetAmount(request.budgetAmount());
-        validateCoordinates(request.latitude(), request.longitude());
 
-        ProjectStatus initialStatus = resolveInitialStatus(request.entryMode(), request.status());
-        validateStatusAndOpenedOn(initialStatus, request.openedOn());
+        // Mirror DTO validation rules at the service boundary so non-MVC callers cannot bypass FST-06 WBS 1.2.2.
+        Map<String, String> fieldErrors = new LinkedHashMap<>();
+        if (request.entryMode() == null) {
+            fieldErrors.put("entryMode", "Entry mode is required (NEW or EXISTING)");
+        }
+        String trimmedTitle = validateRequiredText(request.title(), "title", "Project title is required", 200, "Title must not exceed 200 characters", fieldErrors);
+        String trimmedProvince = validateRequiredText(request.province(), "province", "Province is required", 100, "Province must not exceed 100 characters", fieldErrors);
+
+        String normalizedSkills = null;
+        String normalizedGoals = null;
+        if (request.entryMode() == EntryMode.NEW) {
+            // FST-06 WBS 1.2.2: New businesses must supply capital (0 allowed), skills, and goals on creation.
+            if (request.budgetAmount() == null) {
+                fieldErrors.put("budgetAmount", "Budget amount is required for new business projects");
+            }
+            normalizedSkills = validateRequiredText(request.skills(), "skills", "Skills are required for new business projects", null, null, fieldErrors);
+            normalizedGoals = validateRequiredText(request.goals(), "goals", "Goals are required for new business projects", null, null, fieldErrors);
+        } else {
+            // Existing businesses may omit optional planning inputs, but explicitly supplied strings cannot be blank.
+            normalizedSkills = validateOptionalNonBlank(request.skills(), "skills", "Skills cannot be blank", fieldErrors);
+            normalizedGoals = validateOptionalNonBlank(request.goals(), "goals", "Goals cannot be blank", fieldErrors);
+        }
+
+        validateBudgetAmount(request.budgetAmount(), fieldErrors);
+        validateCoordinates(request.latitude(), request.longitude(), fieldErrors);
+
+        ProjectStatus initialStatus = null;
+        if (request.entryMode() != null) {
+            initialStatus = resolveInitialStatus(request.entryMode(), request.status());
+            validateStatusAndOpenedOn(initialStatus, request.openedOn(), fieldErrors);
+        }
+
+        if (!fieldErrors.isEmpty()) {
+            throw new BadRequestException("Validation failed", fieldErrors);
+        }
 
         BusinessProject project = new BusinessProject();
-        // Always bind ownership to the authenticated entrepreneur, never a client-supplied user ID.
+        // Always bind ownership to the authenticated user, never a client-supplied user ID.
         project.setEntrepreneurId(entrepreneurId);
         project.setTitle(trimmedTitle);
         project.setEntryMode(request.entryMode());
         project.setProvince(trimmedProvince);
         project.setBudgetAmount(request.budgetAmount());
         project.setCurrency("USD");
-        project.setSkills(trimToNull(request.skills()));
-        project.setGoals(trimToNull(request.goals()));
+        project.setSkills(normalizedSkills);
+        project.setGoals(normalizedGoals);
         project.setStatus(initialStatus);
         project.setOpenedOn(request.openedOn());
 
@@ -117,44 +147,58 @@ public class BusinessProjectService {
                 projectRepository, entrepreneurId, projectId
         );
 
+        if (request == null) {
+            throw new BadRequestException("Project update request body is required");
+        }
+
+        Map<String, String> fieldErrors = new LinkedHashMap<>();
         if (Boolean.TRUE.equals(request.clearLocation())
                 && (request.latitude() != null || request.longitude() != null)) {
-            throw new BadRequestException("Cannot set coordinates and clearLocation=true in the same request");
+            fieldErrors.put("clearLocation", "Cannot set coordinates and clearLocation=true in the same request");
         }
-        validateCoordinates(request.latitude(), request.longitude());
-        validateBudgetAmount(request.budgetAmount());
+        validateCoordinates(request.latitude(), request.longitude(), fieldErrors);
+        validateBudgetAmount(request.budgetAmount(), fieldErrors);
 
+        String updatedTitle = null;
         if (request.title() != null) {
-            String trimmedTitle = request.title().trim();
-            if (trimmedTitle.isEmpty()) {
-                throw new BadRequestException("Project title cannot be blank");
-            }
-            project.setTitle(trimmedTitle);
+            updatedTitle = validateRequiredText(request.title(), "title", "Project title cannot be blank", 200, "Title must not exceed 200 characters", fieldErrors);
         }
 
+        String updatedProvince = null;
         if (request.province() != null) {
-            String trimmedProvince = request.province().trim();
-            if (trimmedProvince.isEmpty()) {
-                throw new BadRequestException("Province cannot be blank");
-            }
-            project.setProvince(trimmedProvince);
+            updatedProvince = validateRequiredText(request.province(), "province", "Province cannot be blank", 100, "Province must not exceed 100 characters", fieldErrors);
         }
 
+        // Reject blank strings on PATCH instead of silently erasing existing skills/goals to NULL.
+        String updatedSkills = validateOptionalNonBlank(request.skills(), "skills", "Skills cannot be blank", fieldErrors);
+        String updatedGoals = validateOptionalNonBlank(request.goals(), "goals", "Goals cannot be blank", fieldErrors);
+
+        LocalDate targetOpenedOn = request.openedOn() != null ? request.openedOn() : project.getOpenedOn();
+        ProjectStatus targetStatus = request.status() != null ? request.status() : project.getStatus();
+        validateStatusAndOpenedOn(targetStatus, targetOpenedOn, fieldErrors);
+
+        if (!fieldErrors.isEmpty()) {
+            throw new BadRequestException("Validation failed", fieldErrors);
+        }
+
+        if (updatedTitle != null) {
+            project.setTitle(updatedTitle);
+        }
+        if (updatedProvince != null) {
+            project.setProvince(updatedProvince);
+        }
         if (request.budgetAmount() != null) {
             project.setBudgetAmount(request.budgetAmount());
         }
-        if (request.skills() != null) {
-            project.setSkills(trimToNull(request.skills()));
+        if (updatedSkills != null) {
+            project.setSkills(updatedSkills);
         }
-        if (request.goals() != null) {
-            project.setGoals(trimToNull(request.goals()));
+        if (updatedGoals != null) {
+            project.setGoals(updatedGoals);
         }
         if (request.openedOn() != null) {
             project.setOpenedOn(request.openedOn());
         }
-
-        ProjectStatus targetStatus = request.status() != null ? request.status() : project.getStatus();
-        validateStatusAndOpenedOn(targetStatus, project.getOpenedOn());
         project.setStatus(targetStatus);
 
         BusinessProject saved = projectRepository.saveAndFlush(project);
@@ -211,51 +255,71 @@ public class BusinessProjectService {
         return entryMode == EntryMode.EXISTING ? ProjectStatus.OPERATING : ProjectStatus.DRAFT;
     }
 
-    private void validateStatusAndOpenedOn(ProjectStatus status, LocalDate openedOn) {
+    private void validateStatusAndOpenedOn(ProjectStatus status, LocalDate openedOn, Map<String, String> fieldErrors) {
         if (status == ProjectStatus.OPERATING && openedOn == null) {
-            throw new BadRequestException("openedOn date is required when project status is OPERATING");
+            fieldErrors.put("openedOn", "openedOn date is required when project status is OPERATING");
         }
     }
 
-    private void validateBudgetAmount(BigDecimal budgetAmount) {
+    private void validateBudgetAmount(BigDecimal budgetAmount, Map<String, String> fieldErrors) {
         if (budgetAmount == null) {
             return;
         }
+        // Zero capital is allowed; only negative values and out-of-precision numbers are rejected.
         if (budgetAmount.compareTo(BigDecimal.ZERO) < 0) {
-            throw new BadRequestException("Budget amount must be non-negative");
-        }
-        if (budgetAmount.stripTrailingZeros().scale() > 2 || budgetAmount.compareTo(MAX_BUDGET_AMOUNT) > 0) {
-            throw new BadRequestException("Budget amount supports up to 12 integer digits and 2 decimals");
-        }
-    }
-
-    private void validateCoordinates(Double latitude, Double longitude) {
-        if ((latitude == null) != (longitude == null)) {
-            throw new BadRequestException("Both latitude and longitude must be provided together");
-        }
-        if (latitude == null) {
-            return;
-        }
-        if (!Double.isFinite(latitude) || latitude < -90.0 || latitude > 90.0) {
-            throw new BadRequestException("Latitude must be between -90 and 90");
-        }
-        if (!Double.isFinite(longitude) || longitude < -180.0 || longitude > 180.0) {
-            throw new BadRequestException("Longitude must be between -180 and 180");
+            fieldErrors.put("budgetAmount", "Budget amount must be non-negative");
+        } else if (budgetAmount.stripTrailingZeros().scale() > 2 || budgetAmount.compareTo(MAX_BUDGET_AMOUNT) > 0) {
+            fieldErrors.put("budgetAmount", "Budget amount supports up to 12 integer digits and 2 decimals");
         }
     }
 
-    private String requireNonBlank(String value, String message) {
-        if (value == null || value.trim().isEmpty()) {
-            throw new BadRequestException(message);
+    private void validateCoordinates(Double latitude, Double longitude, Map<String, String> fieldErrors) {
+        if (latitude != null && longitude == null) {
+            fieldErrors.put("longitude", "Longitude is required when latitude is provided");
+        } else if (longitude != null && latitude == null) {
+            fieldErrors.put("latitude", "Latitude is required when longitude is provided");
         }
-        return value.trim();
+        if (latitude != null && (!Double.isFinite(latitude) || latitude < -90.0 || latitude > 90.0)) {
+            fieldErrors.put("latitude", "Latitude must be between -90 and 90");
+        }
+        if (longitude != null && (!Double.isFinite(longitude) || longitude < -180.0 || longitude > 180.0)) {
+            fieldErrors.put("longitude", "Longitude must be between -180 and 180");
+        }
     }
 
-    private String trimToNull(String value) {
+    private String validateRequiredText(
+            String value,
+            String field,
+            String requiredMessage,
+            Integer maxLength,
+            String maxLengthMessage,
+            Map<String, String> fieldErrors
+    ) {
+        // Use isBlank() and strip() to match DTO validators on Unicode whitespace (e.g., U+2003 EM SPACE).
+        if (value == null || value.isBlank()) {
+            fieldErrors.put(field, requiredMessage);
+            return null;
+        }
+        String stripped = value.strip();
+        if (maxLength != null && stripped.length() > maxLength) {
+            fieldErrors.put(field, maxLengthMessage);
+        }
+        return stripped;
+    }
+
+    private String validateOptionalNonBlank(
+            String value,
+            String field,
+            String blankMessage,
+            Map<String, String> fieldErrors
+    ) {
         if (value == null) {
             return null;
         }
-        String trimmed = value.trim();
-        return trimmed.isEmpty() ? null : trimmed;
+        if (value.isBlank()) {
+            fieldErrors.put(field, blankMessage);
+            return null;
+        }
+        return value.strip();
     }
 }

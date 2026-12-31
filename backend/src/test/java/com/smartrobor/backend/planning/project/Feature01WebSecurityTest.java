@@ -20,6 +20,7 @@ import com.smartrobor.backend.auth.model.UserRole;
 import com.smartrobor.backend.auth.repository.UserRepository;
 import com.smartrobor.backend.auth.service.AuthService;
 import com.smartrobor.backend.common.config.CorsProperties;
+import com.smartrobor.backend.common.exception.BadRequestException;
 import com.smartrobor.backend.common.exception.ForbiddenException;
 import com.smartrobor.backend.common.exception.GlobalExceptionHandler;
 import com.smartrobor.backend.common.exception.UnauthorizedException;
@@ -105,17 +106,28 @@ class Feature01WebSecurityTest {
     }
 
     @Test
-    void blocksProviderAndAdminFromOwnerProjectsWith403WhileAllowingMe() throws Exception {
+    void allowsProviderOwnProjectsPerFr01AndBlocksAdminFromOwnerProjectsWith403() throws Exception {
         User provider = buildUser(UserRole.PROVIDER, AccountStatus.ACTIVE);
         User admin = buildUser(UserRole.ADMIN, AccountStatus.ACTIVE);
+        UUID otherProjectId = UUID.randomUUID();
         when(userRepository.findById(provider.getId())).thenReturn(Optional.of(provider));
         when(userRepository.findById(admin.getId())).thenReturn(Optional.of(admin));
         when(authService.getCurrentUser(admin.getId())).thenReturn(UserProfileResponse.from(admin));
+        when(projectService.listMyProjects(provider.getId())).thenReturn(List.of());
+        when(projectService.getMyProject(provider.getId(), otherProjectId))
+                .thenThrow(new ForbiddenException("You do not have access to this business project"));
 
         String providerToken = jwtService.generateToken(provider);
         String adminToken = jwtService.generateToken(admin);
 
+        // FR-01: Provider/dual-role account retains access to its own private projects.
         mockMvc.perform(get("/api/v1/projects")
+                        .header(HttpHeaders.AUTHORIZATION, "Bearer " + providerToken))
+                .andExpect(status().isOk())
+                .andExpect(jsonPath("$.data.length()").value(0));
+
+        // Another owner's private project remains blocked with 403.
+        mockMvc.perform(get("/api/v1/projects/" + otherProjectId)
                         .header(HttpHeaders.AUTHORIZATION, "Bearer " + providerToken))
                 .andExpect(status().isForbidden())
                 .andExpect(jsonPath("$.status").value(403));
@@ -137,8 +149,8 @@ class Feature01WebSecurityTest {
         User tokenSnapshot = buildUser(UserRole.ENTREPRENEUR, AccountStatus.ACTIVE);
         String staleRoleToken = jwtService.generateToken(tokenSnapshot);
 
-        // Database now shows user's role is PROVIDER
-        User liveDbUser = buildUser(UserRole.PROVIDER, AccountStatus.ACTIVE);
+        // Database now shows user's role is ADMIN (excluded from owner project endpoints)
+        User liveDbUser = buildUser(UserRole.ADMIN, AccountStatus.ACTIVE);
         liveDbUser.setId(tokenSnapshot.getId());
         when(userRepository.findById(tokenSnapshot.getId())).thenReturn(Optional.of(liveDbUser));
 
@@ -212,6 +224,8 @@ class Feature01WebSecurityTest {
                                   "entryMode": "NEW",
                                   "province": "Phnom Penh",
                                   "budgetAmount": 2000.00,
+                                  "skills": "Barista",
+                                  "goals": "Open shop",
                                   "latitude": 11.5564,
                                   "longitude": 104.9282
                                 }
@@ -319,11 +333,134 @@ class Feature01WebSecurityTest {
                                   "title": "Bad Budget Shop",
                                   "entryMode": "NEW",
                                   "province": "Phnom Penh",
-                                  "budgetAmount": 120.123
+                                  "budgetAmount": 120.123,
+                                  "skills": "Sales",
+                                  "goals": "Grow"
                                 }
                                 """))
                 .andExpect(status().isBadRequest())
                 .andExpect(jsonPath("$.fieldErrors.budgetAmount").exists());
+    }
+
+    @Test
+    void returns400WithConsistentFieldErrorsForProjectValidationRegressionsAndAllowsZeroCapital() throws Exception {
+        User owner = buildUser(UserRole.ENTREPRENEUR, AccountStatus.ACTIVE);
+        when(userRepository.findById(owner.getId())).thenReturn(Optional.of(owner));
+        String token = jwtService.generateToken(owner);
+        UUID projectId = UUID.randomUUID();
+
+        // 1. NEW missing budgetAmount, skills, and goals -> 400 with all three field errors
+        mockMvc.perform(post("/api/v1/projects")
+                        .header(HttpHeaders.AUTHORIZATION, "Bearer " + token)
+                        .contentType(MediaType.APPLICATION_JSON)
+                        .content("""
+                                {
+                                  "title": "Incomplete Shop",
+                                  "entryMode": "NEW",
+                                  "province": "Phnom Penh"
+                                }
+                                """))
+                .andExpect(status().isBadRequest())
+                .andExpect(jsonPath("$.status").value(400))
+                .andExpect(jsonPath("$.fieldErrors.budgetAmount").exists())
+                .andExpect(jsonPath("$.fieldErrors.skills").exists())
+                .andExpect(jsonPath("$.fieldErrors.goals").exists());
+
+        // 2. NEW negative budget, blank skills/goals, unpaired latitude -> 400 with exact field errors
+        mockMvc.perform(post("/api/v1/projects")
+                        .header(HttpHeaders.AUTHORIZATION, "Bearer " + token)
+                        .contentType(MediaType.APPLICATION_JSON)
+                        .content("""
+                                {
+                                  "title": "Invalid Shop",
+                                  "entryMode": "NEW",
+                                  "province": "Phnom Penh",
+                                  "budgetAmount": -50.00,
+                                  "skills": "   ",
+                                  "goals": "",
+                                  "latitude": 11.5564
+                                }
+                                """))
+                .andExpect(status().isBadRequest())
+                .andExpect(jsonPath("$.fieldErrors.budgetAmount").exists())
+                .andExpect(jsonPath("$.fieldErrors.skills").exists())
+                .andExpect(jsonPath("$.fieldErrors.goals").exists())
+                .andExpect(jsonPath("$.fieldErrors.longitude").exists());
+
+        // 3. EXISTING missing openedOn -> 400 with fieldErrors.openedOn
+        mockMvc.perform(post("/api/v1/projects")
+                        .header(HttpHeaders.AUTHORIZATION, "Bearer " + token)
+                        .contentType(MediaType.APPLICATION_JSON)
+                        .content("""
+                                {
+                                  "title": "Existing Shop",
+                                  "entryMode": "EXISTING",
+                                  "province": "Siem Reap"
+                                }
+                                """))
+                .andExpect(status().isBadRequest())
+                .andExpect(jsonPath("$.fieldErrors.openedOn").exists());
+
+        // 4. NEW with zero capital -> 201 Created
+        BusinessProjectResponse zeroBudgetResponse = new BusinessProjectResponse(
+                projectId, owner.getId(), null, "Zero Capital Service", BigDecimal.ZERO, "USD",
+                "Phnom Penh", null, null, "Design", "Get first clients", ProjectStatus.DRAFT, EntryMode.NEW, null, Instant.now()
+        );
+        when(projectService.createProject(eq(owner.getId()), any())).thenReturn(zeroBudgetResponse);
+        mockMvc.perform(post("/api/v1/projects")
+                        .header(HttpHeaders.AUTHORIZATION, "Bearer " + token)
+                        .contentType(MediaType.APPLICATION_JSON)
+                        .content("""
+                                {
+                                  "title": "Zero Capital Service",
+                                  "entryMode": "NEW",
+                                  "province": "Phnom Penh",
+                                  "budgetAmount": 0.00,
+                                  "skills": "Design",
+                                  "goals": "Get first clients"
+                                }
+                                """))
+                .andExpect(status().isCreated())
+                .andExpect(jsonPath("$.data.budgetAmount").value(0));
+
+        // 5. PATCH blank skills/goals -> 400 with fieldErrors.skills and fieldErrors.goals
+        mockMvc.perform(patch("/api/v1/projects/" + projectId)
+                        .header(HttpHeaders.AUTHORIZATION, "Bearer " + token)
+                        .contentType(MediaType.APPLICATION_JSON)
+                        .content("""
+                                {
+                                  "skills": "   ",
+                                  "goals": ""
+                                }
+                                """))
+                .andExpect(status().isBadRequest())
+                .andExpect(jsonPath("$.fieldErrors.skills").exists())
+                .andExpect(jsonPath("$.fieldErrors.goals").exists());
+
+        // 6. PATCH clearLocation=true + coordinates -> 400 with fieldErrors.clearLocation
+        mockMvc.perform(patch("/api/v1/projects/" + projectId)
+                        .header(HttpHeaders.AUTHORIZATION, "Bearer " + token)
+                        .contentType(MediaType.APPLICATION_JSON)
+                        .content("""
+                                {
+                                  "clearLocation": true,
+                                  "latitude": 11.5564,
+                                  "longitude": 104.9282
+                                }
+                                """))
+                .andExpect(status().isBadRequest())
+                .andExpect(jsonPath("$.fieldErrors.clearLocation").exists());
+
+        // 7. Service-layer BadRequestException with fieldErrors (e.g., OPERATING without openedOn) -> 400 with fieldErrors
+        when(projectService.updateMyProject(eq(owner.getId()), eq(projectId), any()))
+                .thenThrow(new BadRequestException("Validation failed",
+                        java.util.Map.of("openedOn", "openedOn date is required when project status is OPERATING")));
+        mockMvc.perform(patch("/api/v1/projects/" + projectId)
+                        .header(HttpHeaders.AUTHORIZATION, "Bearer " + token)
+                        .contentType(MediaType.APPLICATION_JSON)
+                        .content("{\"status\": \"OPERATING\"}"))
+                .andExpect(status().isBadRequest())
+                .andExpect(jsonPath("$.fieldErrors.openedOn").exists());
     }
 
     @Test
