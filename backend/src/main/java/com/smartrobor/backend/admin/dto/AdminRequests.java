@@ -9,6 +9,7 @@ import jakarta.validation.constraints.NotNull;
 import jakarta.validation.constraints.Size;
 import java.math.BigDecimal;
 import java.time.LocalDate;
+import java.util.UUID;
 
 public final class AdminRequests {
 
@@ -45,6 +46,7 @@ public final class AdminRequests {
     }
 
     public record UpsertBenchmarkRequest(
+            @NotNull UUID categoryId,
             @NotBlank @Size(max = 200) String itemName,
             @NotBlank @Size(max = 30) String benchmarkType,
             @NotBlank @Size(max = 100) String province,
@@ -53,6 +55,15 @@ public final class AdminRequests {
             @NotBlank @Size(max = 40) String unitLabel,
             @NotBlank @Size(max = 200) String sourceOrg,
             @NotNull LocalDate lastVerifiedAt
+    ) {
+    }
+
+    public record UpsertCategoryRequest(
+            UUID parentId,
+            @NotBlank @Size(max = 120) String nameKm,
+            @NotBlank @Size(max = 120) String nameEn,
+            @NotBlank @Size(max = 20) String listingType,
+            Boolean isActive
     ) {
     }
 

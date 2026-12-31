@@ -114,6 +114,21 @@ export const liveAdminApi = {
     return unwrap(res);
   },
 
+  async getCategories() {
+    const res = await apiClient.get('/api/v1/admin/categories');
+    return unwrap(res);
+  },
+
+  async createCategory(payload) {
+    const res = await apiClient.post('/api/v1/admin/categories', payload);
+    return unwrap(res);
+  },
+
+  async updateCategory(categoryId, payload) {
+    const res = await apiClient.patch(`/api/v1/admin/categories/${categoryId}`, payload);
+    return unwrap(res);
+  },
+
   async getReports(params) {
     const res = await apiClient.get('/api/v1/admin/reports', { params });
     return unwrap(res);

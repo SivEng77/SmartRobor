@@ -34,6 +34,49 @@ import {
 
 const PAGE_SIZE = 6;
 
+const KHMER_DIGITS = {
+  '០': '0',
+  '១': '1',
+  '២': '2',
+  '៣': '3',
+  '៤': '4',
+  '៥': '5',
+  '៦': '6',
+  '៧': '7',
+  '៨': '8',
+  '៩': '9',
+};
+
+function normalizeDecimalInput(raw) {
+  return raw
+    .replace(/[០-៩]/g, (ch) => KHMER_DIGITS[ch] || ch)
+    .replace(/[^0-9.]/g, '');
+}
+
+const INITIAL_DEMO_CATEGORIES = [
+  {
+    id: 'demo-cat-food',
+    nameEn: 'Food & Beverage',
+    nameKm: 'ម្ហូបអាហារ និងភេសជ្ជៈ',
+    listingType: 'PRODUCT',
+    isActive: true,
+  },
+  {
+    id: 'demo-cat-retail',
+    nameEn: 'Retail & Consumer Goods',
+    nameKm: 'ទំនិញលក់រាយ',
+    listingType: 'PRODUCT',
+    isActive: true,
+  },
+  {
+    id: 'demo-cat-service',
+    nameEn: 'Business Services & Permits',
+    nameKm: 'សេវាកម្ម និងអាជ្ញាប័ណ្ណ',
+    listingType: 'SERVICE',
+    isActive: true,
+  },
+];
+
 function BenchmarkTypeBadge({ type }) {
   const isReg = type === 'REGULATORY_FEE';
   return (
@@ -61,6 +104,7 @@ export function MarketBenchmarksPage() {
   const [viewingBenchmark, setViewingBenchmark] = useState(null);
   const [formError, setFormError] = useState('');
   const [form, setForm] = useState({
+    categoryId: '',
     itemName: '',
     itemNameKm: '',
     categoryName: '',
@@ -74,6 +118,33 @@ export function MarketBenchmarksPage() {
     lastVerifiedAt: '2026-12-28',
     notes: '',
   });
+
+  const [categoryModalOpen, setCategoryModalOpen] = useState(false);
+  const [categoryError, setCategoryError] = useState('');
+  const [demoCategories, setDemoCategories] = useState(INITIAL_DEMO_CATEGORIES);
+  const [categoryForm, setCategoryForm] = useState({
+    nameEn: '',
+    nameKm: '',
+    listingType: 'PRODUCT',
+    parentId: '',
+    isActive: true,
+  });
+
+  const categoriesQuery = useQuery({
+    queryKey: ['admin-categories'],
+    queryFn: () => liveAdminApi.getCategories(),
+    enabled: !isDemo,
+    retry: 1,
+  });
+
+  const categories = useMemo(
+    () => (isDemo ? demoCategories : categoriesQuery.data || []),
+    [isDemo, demoCategories, categoriesQuery.data]
+  );
+  const activeCategories = useMemo(
+    () => categories.filter((c) => c.isActive !== false),
+    [categories]
+  );
 
   const liveQuery = useQuery({
     queryKey: ['admin-benchmarks', { search, provinceFilter, typeFilter, page }],
@@ -98,6 +169,19 @@ export function MarketBenchmarksPage() {
       setModalOpen(false);
     },
     onError: (err) => setFormError(extractApiError(err)),
+  });
+
+  const categoryMutation = useMutation({
+    mutationFn: (payload) => liveAdminApi.createCategory(payload),
+    onSuccess: (created) => {
+      queryClient.invalidateQueries({ queryKey: ['admin-categories'] });
+      toast.success('Category added successfully');
+      if (created?.id) {
+        setForm((f) => ({ ...f, categoryId: created.id }));
+      }
+      setCategoryModalOpen(false);
+    },
+    onError: (err) => setCategoryError(extractApiError(err)),
   });
 
   const demoFiltered = useMemo(() => {
@@ -129,6 +213,7 @@ export function MarketBenchmarksPage() {
     setEditing(null);
     setFormError('');
     setForm({
+      categoryId: activeCategories[0]?.id || '',
       itemName: '',
       itemNameKm: '',
       categoryName: '',
@@ -145,13 +230,26 @@ export function MarketBenchmarksPage() {
     setModalOpen(true);
   }
 
+  function openAddCategory() {
+    setCategoryError('');
+    setCategoryForm({
+      nameEn: '',
+      nameKm: '',
+      listingType: 'PRODUCT',
+      parentId: '',
+      isActive: true,
+    });
+    setCategoryModalOpen(true);
+  }
+
   function openEdit(item) {
     setEditing(item);
     setFormError('');
     setForm({
+      categoryId: item.categoryId || '',
       itemName: item.itemName || '',
       itemNameKm: item.itemNameKm || '',
-      categoryName: item.categoryName || '',
+      categoryName: item.categoryName || item.categoryNameEn || '',
       benchmarkType: item.benchmarkType || 'MARKET_PRICE',
       province: item.province || 'Phnom Penh',
       minCostUsd: String(item.minCostUsd ?? ''),
@@ -172,6 +270,10 @@ export function MarketBenchmarksPage() {
     const minVal = Number(form.minCostUsd);
     const maxVal = Number(form.maxCostUsd);
 
+    if (!isDemo && !form.categoryId) {
+      setFormError('Category is required so AI Idea lookup can match this benchmark.');
+      return;
+    }
     if (!form.itemName.trim()) {
       setFormError('Item name (English) is required.');
       return;
@@ -205,10 +307,12 @@ export function MarketBenchmarksPage() {
       return;
     }
 
+    const selectedCategory = categories.find((c) => c.id === form.categoryId);
     const payload = {
+      categoryId: form.categoryId || null,
       itemName: form.itemName.trim(),
       itemNameKm: form.itemNameKm.trim() || null,
-      categoryName: form.categoryName.trim() || null,
+      categoryName: selectedCategory?.nameEn || form.categoryName.trim() || null,
       benchmarkType: form.benchmarkType,
       province: form.province,
       minCostUsd: minVal,
@@ -232,20 +336,66 @@ export function MarketBenchmarksPage() {
     saveMutation.mutate({ id: editing?.id || null, payload });
   }
 
+  function handleCategorySubmit(e) {
+    e.preventDefault();
+    setCategoryError('');
+
+    if (!categoryForm.nameEn.trim()) {
+      setCategoryError('Category name (English) is required.');
+      return;
+    }
+    if (!categoryForm.nameKm.trim()) {
+      setCategoryError('Category name (Khmer) is required.');
+      return;
+    }
+
+    const payload = {
+      parentId: categoryForm.parentId || null,
+      nameEn: categoryForm.nameEn.trim(),
+      nameKm: categoryForm.nameKm.trim(),
+      listingType: categoryForm.listingType,
+      isActive: categoryForm.isActive,
+    };
+
+    if (isDemo) {
+      const createdDemo = {
+        id: `demo-cat-${Date.now()}`,
+        ...payload,
+      };
+      setDemoCategories((prev) => [...prev, createdDemo]);
+      setForm((f) => ({ ...f, categoryId: createdDemo.id }));
+      toast.success('Category added in Demo mode');
+      setCategoryModalOpen(false);
+      return;
+    }
+
+    categoryMutation.mutate(payload);
+  }
+
   return (
     <div>
       <PageHeader
         title={t('benchmarks.title')}
         subtitle={t('benchmarks.subtitle')}
         action={
-          <button
-            type="button"
-            onClick={openAdd}
-            className="sr-btn-primary inline-flex h-10 items-center gap-1.5 px-4 text-[13.5px] cursor-pointer"
-          >
-            <Plus className="h-4 w-4" strokeWidth={2.5} />
-            {t('benchmarks.addBenchmark')}
-          </button>
+          <div className="flex flex-wrap items-center gap-2">
+            <button
+              type="button"
+              onClick={openAddCategory}
+              className="sr-btn-outline inline-flex h-10 items-center gap-1.5 px-4 text-[13.5px] cursor-pointer"
+            >
+              <Plus className="h-4 w-4" strokeWidth={2.5} />
+              Add Category
+            </button>
+            <button
+              type="button"
+              onClick={openAdd}
+              className="sr-btn-primary inline-flex h-10 items-center gap-1.5 px-4 text-[13.5px] cursor-pointer"
+            >
+              <Plus className="h-4 w-4" strokeWidth={2.5} />
+              {t('benchmarks.addBenchmark')}
+            </button>
+          </div>
         }
       />
 
@@ -358,7 +508,12 @@ export function MarketBenchmarksPage() {
                     <td className="py-3.5 pl-4 pr-3">
                       <div className="flex items-center gap-3" title={b.sourceOrg || undefined}>
                         <EntityIcon name={b.icon || 'store'} />
-                        <span className="font-bold text-[#07143D]">{b.itemName}</span>
+                        <div>
+                          <div className="font-bold text-[#07143D]">{b.itemName}</div>
+                          <div className="text-[12px] text-[#64748B]">
+                            {b.categoryNameEn || b.categoryName || 'Uncategorized'}
+                          </div>
+                        </div>
                       </div>
                     </td>
                     <td className="px-3 py-3.5">
@@ -448,6 +603,33 @@ export function MarketBenchmarksPage() {
             </div>
           )}
 
+          <div>
+            <div className="flex items-center justify-between">
+              <label className="block text-[13px] font-semibold text-[#07143D]">
+                Category *
+              </label>
+              <button
+                type="button"
+                onClick={openAddCategory}
+                className="text-[12px] font-semibold text-[#0057E7] hover:underline cursor-pointer"
+              >
+                + New Category
+              </button>
+            </div>
+            <select
+              value={form.categoryId}
+              onChange={(e) => setForm((f) => ({ ...f, categoryId: e.target.value }))}
+              className="sr-input mt-1.5 h-10 w-full px-3 text-[14px]"
+            >
+              <option value="">Select category...</option>
+              {activeCategories.map((c) => (
+                <option key={c.id} value={c.id}>
+                  {c.nameEn} ({c.nameKm}) — {c.listingType}
+                </option>
+              ))}
+            </select>
+          </div>
+
           <div className="grid grid-cols-1 gap-4 sm:grid-cols-2">
             <div>
               <label className="block text-[13px] font-semibold text-[#07143D]">
@@ -512,11 +694,12 @@ export function MarketBenchmarksPage() {
                 Min price (USD) *
               </label>
               <input
-                type="number"
-                step="0.01"
-                min="0"
+                type="text"
+                inputMode="decimal"
                 value={form.minCostUsd}
-                onChange={(e) => setForm((f) => ({ ...f, minCostUsd: e.target.value }))}
+                onChange={(e) =>
+                  setForm((f) => ({ ...f, minCostUsd: normalizeDecimalInput(e.target.value) }))
+                }
                 placeholder="8"
                 className="sr-input mt-1.5 h-10 w-full px-3 text-[14px]"
               />
@@ -526,11 +709,12 @@ export function MarketBenchmarksPage() {
                 Max price (USD) *
               </label>
               <input
-                type="number"
-                step="0.01"
-                min="0"
+                type="text"
+                inputMode="decimal"
                 value={form.maxCostUsd}
-                onChange={(e) => setForm((f) => ({ ...f, maxCostUsd: e.target.value }))}
+                onChange={(e) =>
+                  setForm((f) => ({ ...f, maxCostUsd: normalizeDecimalInput(e.target.value) }))
+                }
                 placeholder="12"
                 className="sr-input mt-1.5 h-10 w-full px-3 text-[14px]"
               />
@@ -666,10 +850,12 @@ export function MarketBenchmarksPage() {
                 <span className="font-semibold text-[#07143D]">Data Source:</span>{' '}
                 <span className="text-[#334155]">{viewingBenchmark.sourceOrg || '—'}</span>
               </p>
-              {viewingBenchmark.categoryName && (
+              {(viewingBenchmark.categoryNameEn || viewingBenchmark.categoryName) && (
                 <p>
                   <span className="font-semibold text-[#07143D]">Category:</span>{' '}
-                  <span className="text-[#334155]">{viewingBenchmark.categoryName}</span>
+                  <span className="text-[#334155]">
+                    {viewingBenchmark.categoryNameEn || viewingBenchmark.categoryName}
+                  </span>
                 </p>
               )}
               {viewingBenchmark.sourceUrl && (
@@ -692,6 +878,113 @@ export function MarketBenchmarksPage() {
           </div>
         )}
       </DetailDrawer>
+
+      {/* Add Category Modal */}
+      <Modal
+        open={categoryModalOpen}
+        onClose={() => setCategoryModalOpen(false)}
+        title="Add Product Category"
+        subtitle="Create a category so market benchmarks link properly to AI Idea lookup."
+        maxWidth="max-w-lg"
+        footer={
+          <>
+            <button
+              type="button"
+              onClick={() => setCategoryModalOpen(false)}
+              className="sr-btn-outline h-9 px-4 text-[13.5px] cursor-pointer"
+            >
+              {t('common.cancel')}
+            </button>
+            <button
+              type="submit"
+              form="category-form"
+              disabled={categoryMutation.isPending}
+              className="sr-btn-primary h-9 px-4 text-[13.5px] cursor-pointer disabled:opacity-60"
+            >
+              Save Category
+            </button>
+          </>
+        }
+      >
+        <form id="category-form" onSubmit={handleCategorySubmit} className="space-y-4">
+          {categoryError && (
+            <div className="rounded-xl border border-[#FECACA] bg-[#FEF2F2] px-3.5 py-2.5 text-[13px] text-[#B91C1C]">
+              {categoryError}
+            </div>
+          )}
+
+          <div className="grid grid-cols-1 gap-4 sm:grid-cols-2">
+            <div>
+              <label className="block text-[13px] font-semibold text-[#07143D]">
+                Name (English) *
+              </label>
+              <input
+                type="text"
+                value={categoryForm.nameEn}
+                onChange={(e) => setCategoryForm((f) => ({ ...f, nameEn: e.target.value }))}
+                placeholder="e.g. Beverages"
+                className="sr-input mt-1.5 h-10 w-full px-3 text-[14px]"
+              />
+            </div>
+            <div>
+              <label className="block text-[13px] font-semibold text-[#07143D]">
+                Name (Khmer) *
+              </label>
+              <input
+                type="text"
+                value={categoryForm.nameKm}
+                onChange={(e) => setCategoryForm((f) => ({ ...f, nameKm: e.target.value }))}
+                placeholder="ឧ. ភេសជ្ជៈ"
+                className="sr-input mt-1.5 h-10 w-full px-3 text-[14px]"
+              />
+            </div>
+          </div>
+
+          <div className="grid grid-cols-1 gap-4 sm:grid-cols-2">
+            <div>
+              <label className="block text-[13px] font-semibold text-[#07143D]">
+                Listing type *
+              </label>
+              <select
+                value={categoryForm.listingType}
+                onChange={(e) => setCategoryForm((f) => ({ ...f, listingType: e.target.value }))}
+                className="sr-input mt-1.5 h-10 w-full px-3 text-[14px]"
+              >
+                <option value="PRODUCT">Product</option>
+                <option value="SERVICE">Service</option>
+                <option value="RENTAL">Rental</option>
+              </select>
+            </div>
+            <div>
+              <label className="block text-[13px] font-semibold text-[#07143D]">
+                Parent category (optional)
+              </label>
+              <select
+                value={categoryForm.parentId}
+                onChange={(e) => setCategoryForm((f) => ({ ...f, parentId: e.target.value }))}
+                className="sr-input mt-1.5 h-10 w-full px-3 text-[14px]"
+              >
+                <option value="">None (Root category)</option>
+                {categories.map((c) => (
+                  <option key={c.id} value={c.id}>
+                    {c.nameEn}
+                  </option>
+                ))}
+              </select>
+            </div>
+          </div>
+
+          <label className="inline-flex items-center gap-2 text-[13.5px] font-medium text-[#334155] cursor-pointer">
+            <input
+              type="checkbox"
+              checked={categoryForm.isActive}
+              onChange={(e) => setCategoryForm((f) => ({ ...f, isActive: e.target.checked }))}
+              className="h-4 w-4 rounded border-[#CBD5E1]"
+            />
+            Active category
+          </label>
+        </form>
+      </Modal>
     </div>
   );
 }
