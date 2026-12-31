@@ -138,7 +138,9 @@ class AiBusinessIdeaIntegrationTest extends AbstractPostgisIntegrationTest {
                   "title": "Siem Reap Bakery Concept",
                   "entryMode": "NEW",
                   "province": "Siem Reap",
-                  "budgetAmount": 3500.00
+                  "budgetAmount": 3500.00,
+                  "skills": "Baking",
+                  "goals": "Serve breakfast pastries"
                 }
                 """);
 
@@ -156,7 +158,9 @@ class AiBusinessIdeaIntegrationTest extends AbstractPostgisIntegrationTest {
                   "title": "Owner B Grocery",
                   "entryMode": "NEW",
                   "province": "Phnom Penh",
-                  "budgetAmount": 4000.00
+                  "budgetAmount": 4000.00,
+                  "skills": "Retail",
+                  "goals": "Steady monthly profit"
                 }
                 """);
 
@@ -269,14 +273,15 @@ class AiBusinessIdeaIntegrationTest extends AbstractPostgisIntegrationTest {
                         .header(HttpHeaders.AUTHORIZATION, "Bearer " + ownerAToken))
                 .andExpect(status().isNotFound());
 
-        // Confirm P2's idea survived untouched and P1 still points to Idea 1
+        // Confirm P2's idea survived untouched and P1 kept both selectedIdeaId and status unchanged
         assertThat(ideaRepository.findById(UUID.fromString(ideaOnProjectA2Id))).isPresent();
         mockMvc.perform(get("/api/v1/projects/" + projectA1Id)
                         .header(HttpHeaders.AUTHORIZATION, "Bearer " + ownerAToken))
                 .andExpect(status().isOk())
-                .andExpect(jsonPath("$.data.selectedIdeaId").value(ideaA1FirstId));
+                .andExpect(jsonPath("$.data.selectedIdeaId").value(ideaA1FirstId))
+                .andExpect(jsonPath("$.data.status").value("PLANNING"));
 
-        // 6. Cross-owner and RBAC isolation: Owner B, Provider, and Admin are blocked (403 Forbidden)
+        // 6. Cross-owner and RBAC isolation: Owner B and Admin are blocked (403); Provider cannot access Owner A's project (403)
         mockMvc.perform(get("/api/v1/projects/" + projectA1Id + "/ideas")
                         .header(HttpHeaders.AUTHORIZATION, "Bearer " + ownerBToken))
                 .andExpect(status().isForbidden());
@@ -314,7 +319,8 @@ class AiBusinessIdeaIntegrationTest extends AbstractPostgisIntegrationTest {
         mockMvc.perform(get("/api/v1/projects/" + projectA1Id)
                         .header(HttpHeaders.AUTHORIZATION, "Bearer " + ownerAToken))
                 .andExpect(status().isOk())
-                .andExpect(jsonPath("$.data.selectedIdeaId").value(ideaA1FirstId));
+                .andExpect(jsonPath("$.data.selectedIdeaId").value(ideaA1FirstId))
+                .andExpect(jsonPath("$.data.status").value("PLANNING"));
 
         mockMvc.perform(delete("/api/v1/projects/" + UUID.randomUUID() + "/selected-idea")
                         .header(HttpHeaders.AUTHORIZATION, "Bearer " + ownerAToken))
@@ -371,7 +377,10 @@ class AiBusinessIdeaIntegrationTest extends AbstractPostgisIntegrationTest {
                 {
                   "title": "Atomic Batch Test",
                   "entryMode": "NEW",
-                  "province": "Phnom Penh"
+                  "province": "Phnom Penh",
+                  "budgetAmount": 1500.00,
+                  "skills": "Sales",
+                  "goals": "Test atomic batch save"
                 }
                 """);
 
@@ -408,7 +417,9 @@ class AiBusinessIdeaIntegrationTest extends AbstractPostgisIntegrationTest {
                   "title": "Protected Scenario Project",
                   "entryMode": "NEW",
                   "province": "Phnom Penh",
-                  "budgetAmount": 2000.00
+                  "budgetAmount": 2000.00,
+                  "skills": "Coffee roasting",
+                  "goals": "Validate scenario link"
                 }
                 """);
 
@@ -478,7 +489,7 @@ class AiBusinessIdeaIntegrationTest extends AbstractPostgisIntegrationTest {
                     ownerAId,
                     new CreateProjectRequest(
                             "Lock Test", EntryMode.NEW, "Phnom Penh", new BigDecimal("1000.00"),
-                            null, null, null, null, null, null
+                            "Sales", "Verify owner lock", null, null, null, null
                     )
             ).id());
             projectId = createdProjectId;

@@ -155,14 +155,26 @@ class CorsWebSecurityTest {
                 .andExpect(status().isOk())
                 .andExpect(header().string(HttpHeaders.ACCESS_CONTROL_ALLOW_ORIGIN, allowedOrigin));
 
-        // With PROVIDER JWT on entrepreneur-only /api/v1/projects -> 403 Forbidden (RBAC intact).
+        // FR-01: PROVIDER JWT can access own /api/v1/projects -> 200 OK with CORS header.
         User provider = buildUser(UserRole.PROVIDER, AccountStatus.ACTIVE);
         when(userRepository.findById(provider.getId())).thenReturn(Optional.of(provider));
+        when(projectService.listMyProjects(provider.getId())).thenReturn(List.of());
         String providerToken = jwtService.generateToken(provider);
 
         mockMvc.perform(get("/api/v1/projects")
                         .header(HttpHeaders.ORIGIN, allowedOrigin)
                         .header(HttpHeaders.AUTHORIZATION, "Bearer " + providerToken))
+                .andExpect(status().isOk())
+                .andExpect(header().string(HttpHeaders.ACCESS_CONTROL_ALLOW_ORIGIN, allowedOrigin));
+
+        // With ADMIN JWT on owner-only /api/v1/projects -> 403 Forbidden (role separation intact).
+        User admin = buildUser(UserRole.ADMIN, AccountStatus.ACTIVE);
+        when(userRepository.findById(admin.getId())).thenReturn(Optional.of(admin));
+        String adminToken = jwtService.generateToken(admin);
+
+        mockMvc.perform(get("/api/v1/projects")
+                        .header(HttpHeaders.ORIGIN, allowedOrigin)
+                        .header(HttpHeaders.AUTHORIZATION, "Bearer " + adminToken))
                 .andExpect(status().isForbidden())
                 .andExpect(header().string(HttpHeaders.ACCESS_CONTROL_ALLOW_ORIGIN, allowedOrigin));
     }

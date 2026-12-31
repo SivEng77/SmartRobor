@@ -2,6 +2,7 @@ package com.smartrobor.backend.planning.project.dto;
 
 import com.smartrobor.backend.planning.project.model.EntryMode;
 import com.smartrobor.backend.planning.project.model.ProjectStatus;
+import com.smartrobor.backend.planning.project.validation.ValidCreateProjectRequest;
 import jakarta.validation.constraints.DecimalMax;
 import jakarta.validation.constraints.DecimalMin;
 import jakarta.validation.constraints.Digits;
@@ -11,6 +12,7 @@ import jakarta.validation.constraints.Size;
 import java.math.BigDecimal;
 import java.time.LocalDate;
 
+@ValidCreateProjectRequest
 public record CreateProjectRequest(
         @NotBlank(message = "Project title is required")
         @Size(max = 200, message = "Title must not exceed 200 characters")

@@ -138,19 +138,29 @@ All endpoints return the standard `ApiResponse<T>` envelope (`{ "success": true,
 | `POST` | `/api/v1/auth/login` | Public | Authenticate email/password and issue HS256 Bearer JWT |
 | `GET` | `/api/v1/auth/me` | Authenticated JWT | Retrieve live profile for the authenticated user (rejects suspended accounts) |
 | `GET` | `/api/v1/ai/health` | Authenticated JWT | Check FastAPI AI bridge status (`UP`, `DEGRADED`, `DOWN`, or `DISABLED`) |
-| `POST` | `/api/v1/projects` | JWT + `ENTREPRENEUR` | Create a `NEW` or `EXISTING` business project (optional PostGIS coordinates) |
-| `GET` | `/api/v1/projects` | JWT + `ENTREPRENEUR` | List projects owned by the authenticated entrepreneur |
-| `GET` | `/api/v1/projects/{projectId}` | JWT + `ENTREPRENEUR` | Retrieve a single owned project by UUID |
-| `PATCH` | `/api/v1/projects/{projectId}` | JWT + `ENTREPRENEUR` | Partially update an owned project, coordinates, status, or clear location |
-| `DELETE` | `/api/v1/projects/{projectId}` | JWT + `ENTREPRENEUR` | Delete an owned project (returns `409` if protected dependent records exist) |
-| `POST` | `/api/v1/projects/{projectId}/ideas/generate` | JWT + `ENTREPRENEUR` | Generate and persist AI business ideas via FastAPI V7.5 (`201` if saved, `200` if empty guidance) |
-| `POST` | `/api/v1/projects/{projectId}/ideas` | JWT + `ENTREPRENEUR` | Manually save a single business idea under an owned project |
-| `POST` | `/api/v1/projects/{projectId}/ideas/batch` | JWT + `ENTREPRENEUR` | Atomically save a batch of business ideas under an owned project |
-| `GET` | `/api/v1/projects/{projectId}/ideas` | JWT + `ENTREPRENEUR` | List business ideas belonging to an owned project |
-| `GET` | `/api/v1/projects/{projectId}/ideas/{ideaId}` | JWT + `ENTREPRENEUR` | Retrieve a single business idea under an owned project |
-| `DELETE` | `/api/v1/projects/{projectId}/ideas/{ideaId}` | JWT + `ENTREPRENEUR` | Delete a business idea (clears `selectedIdeaId` cleanly if needed) |
-| `PUT` | `/api/v1/projects/{projectId}/selected-idea` | JWT + `ENTREPRENEUR` | Select a persisted business idea for the owned project |
-| `DELETE` | `/api/v1/projects/{projectId}/selected-idea` | JWT + `ENTREPRENEUR` | Clear the currently selected business idea |
+| `POST` | `/api/v1/projects` | JWT + `ENTREPRENEUR` or `PROVIDER` | Create a `NEW` or `EXISTING` business project (validates mode-specific fields and optional PostGIS coordinates) |
+| `GET` | `/api/v1/projects` | JWT + `ENTREPRENEUR` or `PROVIDER` | List projects owned by the authenticated user |
+| `GET` | `/api/v1/projects/{projectId}` | JWT + `ENTREPRENEUR` or `PROVIDER` | Retrieve a single owned project by UUID |
+| `PATCH` | `/api/v1/projects/{projectId}` | JWT + `ENTREPRENEUR` or `PROVIDER` | Partially update an owned project, coordinates, status, or clear location |
+| `DELETE` | `/api/v1/projects/{projectId}` | JWT + `ENTREPRENEUR` or `PROVIDER` | Delete an owned project (returns `409` if protected dependent records exist) |
+| `POST` | `/api/v1/projects/{projectId}/ideas/generate` | JWT + `ENTREPRENEUR` or `PROVIDER` | Generate and persist AI business ideas via FastAPI V7.5 (`201` if saved, `200` if empty guidance) |
+| `POST` | `/api/v1/projects/{projectId}/ideas` | JWT + `ENTREPRENEUR` or `PROVIDER` | Manually save a single business idea under an owned project |
+| `POST` | `/api/v1/projects/{projectId}/ideas/batch` | JWT + `ENTREPRENEUR` or `PROVIDER` | Atomically save a batch of business ideas under an owned project |
+| `GET` | `/api/v1/projects/{projectId}/ideas` | JWT + `ENTREPRENEUR` or `PROVIDER` | List business ideas belonging to an owned project |
+| `GET` | `/api/v1/projects/{projectId}/ideas/{ideaId}` | JWT + `ENTREPRENEUR` or `PROVIDER` | Retrieve a single business idea under an owned project |
+| `DELETE` | `/api/v1/projects/{projectId}/ideas/{ideaId}` | JWT + `ENTREPRENEUR` or `PROVIDER` | Delete a business idea (clears `selectedIdeaId` cleanly if needed) |
+| `PUT` | `/api/v1/projects/{projectId}/selected-idea` | JWT + `ENTREPRENEUR` or `PROVIDER` | Select a persisted business idea for the owned project |
+| `DELETE` | `/api/v1/projects/{projectId}/selected-idea` | JWT + `ENTREPRENEUR` or `PROVIDER` | Clear the currently selected business idea |
+
+**Authorization & Validation Notes (FST-06 FR-01 / FR-02):**
+
+- **One sign-in, strict ownership (`FR-01`):** Both `ENTREPRENEUR` and `PROVIDER` accounts may manage only their own projects and business ideas. Cross-owner access is always rejected with `403 Forbidden`.
+- **Admin separation:** `/api/v1/admin/**` endpoints require the `ADMIN` role (`ENTREPRENEUR` and `PROVIDER` receive `403 Forbidden`). `ADMIN` accounts cannot access owner `/api/v1/projects/**` endpoints (`403 Forbidden`).
+- **Project validation (`FR-02` / WBS `1.2.2`):**
+  - `entryMode: "NEW"` requires non-blank `title`, `province`, `skills`, `goals`, and `budgetAmount >= 0` (`0` is allowed; negative values rejected).
+  - `entryMode: "EXISTING"` requires non-blank `title`, `province`, and `openedOn` when effective status is `OPERATING` (the default for `EXISTING`). `budgetAmount`, `skills`, and `goals` may be omitted (`null`), but negative capital and blank/whitespace-only strings (including Unicode whitespace such as `U+2003`) are rejected.
+  - Optional GPS coordinates must be provided as a valid, finite `latitude`/`longitude` pair within bounds.
+  - `PATCH /api/v1/projects/{projectId}` preserves omitted (`null`) fields and rejects blank/whitespace-only `title`, `province`, `skills`, or `goals` instead of erasing stored data.
 
 ---
 
@@ -303,9 +313,9 @@ Automated tests load `src/test/resources/application-test.properties` (isolated 
 
 | HTTP Status | Meaning | Typical Cause |
 | --- | --- | --- |
-| `400 Bad Request` | Validation or malformed payload | Missing/invalid DTO field, invalid province/GPS bounds, password > 72 UTF-8 bytes |
+| `400 Bad Request` | Validation or malformed payload (`fieldErrors`) | Missing required `NEW` fields (`budgetAmount`, `skills`, `goals`), negative capital, blank/Unicode-whitespace strings, missing `openedOn` for `OPERATING`, invalid province/GPS bounds, or password > 72 UTF-8 bytes |
 | `401 Unauthorized` | Missing, expired, or invalid JWT | No `Authorization: Bearer ...` header or suspended/non-existent user |
-| `403 Forbidden` | Role, ownership, or CORS denial | `PROVIDER` calling `/api/v1/projects/**`, accessing another entrepreneur's project/idea, `ADMIN` self-registration, or unapproved CORS origin |
+| `403 Forbidden` | Role, ownership, or CORS denial | `ADMIN` calling `/api/v1/projects/**`, non-`ADMIN` (`ENTREPRENEUR`/`PROVIDER`) calling `/api/v1/admin/**`, accessing another owner's project/idea, `ADMIN` self-registration, or unapproved CORS origin |
 | `404 Not Found` | Missing resource | Unknown project or idea UUID |
 | `409 Conflict` | Business/DB integrity conflict | Duplicate email, deleting project with protected children, or stale project snapshot during AI generation |
 | `502 Bad Gateway` | Invalid upstream AI payload | FastAPI returned malformed JSON or violated V7.5 scientific invariants |
