@@ -11,6 +11,7 @@ import '../repositories/login_repository.dart';
 
 /// Register screen state routing OTP automatically to email or PlasGate SMS
 /// based on the single "Email or phone number" input.
+/// TextEditingControllers and FocusNodes are owned by RegisterView's State.
 class RegisterViewModel extends GetxController {
   RegisterViewModel({
     required this._repository,
@@ -23,17 +24,6 @@ class RegisterViewModel extends GetxController {
   static const int minPasswordLength = 8;
   static const int maxPasswordBytes = 72;
 
-  final TextEditingController fullNameController = TextEditingController();
-  final TextEditingController identifierController = TextEditingController();
-  final TextEditingController passwordController = TextEditingController();
-
-  final FocusNode fullNameFocusNode = FocusNode();
-  final FocusNode identifierFocusNode = FocusNode();
-  final FocusNode passwordFocusNode = FocusNode();
-
-  final RxBool isFullNameFocused = false.obs;
-  final RxBool isIdentifierFocused = false.obs;
-  final RxBool isPasswordFocused = false.obs;
   final RxBool obscurePassword = true.obs;
   final RxBool agreedToTerms = false.obs;
   final RxBool isLoading = false.obs;
@@ -42,26 +32,6 @@ class RegisterViewModel extends GetxController {
   final RxnString identifierError = RxnString();
   final RxnString passwordError = RxnString();
   final RxnString termsError = RxnString();
-
-  @override
-  void onInit() {
-    super.onInit();
-    fullNameFocusNode.addListener(_onFullNameFocusChanged);
-    identifierFocusNode.addListener(_onIdentifierFocusChanged);
-    passwordFocusNode.addListener(_onPasswordFocusChanged);
-  }
-
-  void _onFullNameFocusChanged() {
-    isFullNameFocused.value = fullNameFocusNode.hasFocus;
-  }
-
-  void _onIdentifierFocusChanged() {
-    isIdentifierFocused.value = identifierFocusNode.hasFocus;
-  }
-
-  void _onPasswordFocusChanged() {
-    isPasswordFocused.value = passwordFocusNode.hasFocus;
-  }
 
   void onFullNameChanged(String _) {
     if (fullNameError.value != null) {
@@ -92,10 +62,13 @@ class RegisterViewModel extends GetxController {
     }
   }
 
-  bool validateForm() {
-    final fullName = fullNameController.text.trim();
-    final identifier = identifierController.text.trim();
-    final password = passwordController.text;
+  bool validateForm({
+    required String fullName,
+    required String rawIdentifier,
+    required String password,
+  }) {
+    final trimmedName = fullName.trim();
+    final identifier = rawIdentifier.trim();
     final passwordBytes = utf8.encode(password).length;
 
     String? nextFullNameError;
@@ -103,9 +76,9 @@ class RegisterViewModel extends GetxController {
     String? nextPasswordError;
     String? nextTermsError;
 
-    if (fullName.isEmpty) {
+    if (trimmedName.isEmpty) {
       nextFullNameError = 'register_error_name_required';
-    } else if (fullName.length < 2) {
+    } else if (trimmedName.length < 2) {
       nextFullNameError = 'register_error_name_short';
     }
 
@@ -139,29 +112,37 @@ class RegisterViewModel extends GetxController {
         nextTermsError == null;
   }
 
-  Future<void> submitRegister() async {
+  Future<void> submitRegister({
+    required String fullName,
+    required String rawIdentifier,
+    required String password,
+  }) async {
     if (isLoading.value) return;
     FocusManager.instance.primaryFocus?.unfocus();
 
-    if (!validateForm()) {
+    if (!validateForm(
+      fullName: fullName,
+      rawIdentifier: rawIdentifier,
+      password: password,
+    )) {
       return;
     }
 
-    final rawIdentifier = identifierController.text.trim();
-    final isPhone = PhoneValidator.isValid(rawIdentifier);
+    final trimmedIdentifier = rawIdentifier.trim();
+    final isPhone = PhoneValidator.isValid(trimmedIdentifier);
     final channel = isPhone ? OtpChannel.sms : OtpChannel.email;
     final normalizedTarget = isPhone
-        ? PhoneValidator.normalize(rawIdentifier)!
-        : rawIdentifier.toLowerCase();
+        ? PhoneValidator.normalize(trimmedIdentifier)!
+        : trimmedIdentifier.toLowerCase();
     final lang = _preferencesService.languageCode.value == 'km' ? 'km' : 'en';
     isLoading.value = true;
     try {
       final result = await _repository.requestRegistrationOtp(
         RegisterRequestModel(
-          fullName: fullNameController.text.trim(),
+          fullName: fullName.trim(),
           identifier: normalizedTarget,
           phone: isPhone ? normalizedTarget : null,
-          password: passwordController.text,
+          password: password,
           agreedToTerms: agreedToTerms.value,
           languagePreference: lang,
           verificationChannel: channel,
@@ -243,7 +224,9 @@ class RegisterViewModel extends GetxController {
       Get.back<void>();
       return;
     }
-    Get.offNamed<void>(AppRoutes.login);
+    // Clear auth stack so returning after Register -> Verification -> Back
+    // never pushes a duplicate /login route above an existing one.
+    Get.offAllNamed<void>(AppRoutes.login);
   }
 
   void _showFeedback(String title, String message) {
@@ -255,22 +238,5 @@ class RegisterViewModel extends GetxController {
       margin: const EdgeInsets.all(16),
       duration: const Duration(seconds: 3),
     );
-  }
-
-  @override
-  void onClose() {
-    fullNameFocusNode
-      ..removeListener(_onFullNameFocusChanged)
-      ..dispose();
-    identifierFocusNode
-      ..removeListener(_onIdentifierFocusChanged)
-      ..dispose();
-    passwordFocusNode
-      ..removeListener(_onPasswordFocusChanged)
-      ..dispose();
-    fullNameController.dispose();
-    identifierController.dispose();
-    passwordController.dispose();
-    super.onClose();
   }
 }

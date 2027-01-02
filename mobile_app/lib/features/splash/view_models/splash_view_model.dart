@@ -6,9 +6,9 @@ import '../../../core/services/app_preferences_service.dart';
 /// ViewModel for the Splash screen. Routes to Onboarding after [splashDuration].
 class SplashViewModel extends GetxController {
   SplashViewModel({
-    required AppPreferencesService preferencesService,
+    required this._preferencesService,
     this.splashDuration = const Duration(milliseconds: 1800),
-  }) : _preferencesService = preferencesService;
+  });
 
   // Retained for future routing decisions once post-onboarding screens are added.
   // ignore: unused_field

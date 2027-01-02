@@ -1,8 +1,5 @@
 import 'package:get/get.dart';
-import '../../../core/services/app_preferences_service.dart';
-import '../../../core/services/auth_session_service.dart';
 import '../repositories/login_repository.dart';
-import '../view_models/login_view_model.dart';
 
 class LoginBinding extends Bindings {
   @override
@@ -10,12 +7,7 @@ class LoginBinding extends Bindings {
     if (!Get.isRegistered<LoginRepository>()) {
       Get.lazyPut<LoginRepository>(() => LoginRepository());
     }
-    Get.lazyPut<LoginViewModel>(
-      () => LoginViewModel(
-        repository: Get.find<LoginRepository>(),
-        preferencesService: Get.find<AppPreferencesService>(),
-        sessionService: Get.find<AuthSessionService>(),
-      ),
-    );
+    // LoginView owns a unique tagged LoginViewModel so GetX route disposal on an
+    // older /login route cannot close the live controller of a newer /login route.
   }
 }

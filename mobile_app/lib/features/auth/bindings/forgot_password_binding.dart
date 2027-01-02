@@ -1,7 +1,5 @@
 import 'package:get/get.dart';
-import '../../../core/services/app_preferences_service.dart';
 import '../repositories/login_repository.dart';
-import '../view_models/forgot_password_view_model.dart';
 
 class ForgotPasswordBinding extends Bindings {
   @override
@@ -9,11 +7,6 @@ class ForgotPasswordBinding extends Bindings {
     if (!Get.isRegistered<LoginRepository>()) {
       Get.lazyPut<LoginRepository>(() => LoginRepository());
     }
-    Get.lazyPut<ForgotPasswordViewModel>(
-      () => ForgotPasswordViewModel(
-        repository: Get.find<LoginRepository>(),
-        preferencesService: Get.find<AppPreferencesService>(),
-      ),
-    );
+    // ForgotPasswordView owns a unique tagged ForgotPasswordViewModel scoped to its State.
   }
 }

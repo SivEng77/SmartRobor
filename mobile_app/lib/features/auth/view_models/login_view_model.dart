@@ -8,7 +8,9 @@ import '../../../core/validation/phone_validator.dart';
 import '../models/login_request_model.dart';
 import '../repositories/login_repository.dart';
 
-/// ViewModel managing Login screen state, focus styling, validation, and actions.
+/// ViewModel managing Login screen state, validation, and actions.
+/// TextEditingControllers and FocusNodes are owned by LoginView's State so
+/// disposal always happens after Flutter unmounts the TextFields.
 class LoginViewModel extends GetxController {
   LoginViewModel({
     required this._repository,
@@ -20,13 +22,6 @@ class LoginViewModel extends GetxController {
   final AppPreferencesService _preferencesService;
   final AuthSessionService _sessionService;
 
-  final TextEditingController identifierController = TextEditingController();
-  final TextEditingController passwordController = TextEditingController();
-  final FocusNode identifierFocusNode = FocusNode();
-  final FocusNode passwordFocusNode = FocusNode();
-
-  final RxBool isIdentifierFocused = false.obs;
-  final RxBool isPasswordFocused = false.obs;
   final RxBool obscurePassword = true.obs;
   final RxBool rememberMe = true.obs;
   final RxBool isLoading = false.obs;
@@ -37,27 +32,20 @@ class LoginViewModel extends GetxController {
 
   bool get isBusy => isLoading.value || socialLoadingProvider.value != null;
 
+  /// Prefill value for the identifier field when valid email or Cambodian phone.
+  String get initialRememberedIdentifier {
+    final remembered = _preferencesService.rememberedIdentifier.value.trim();
+    if (EmailValidator.isValid(remembered) ||
+        PhoneValidator.isValid(remembered)) {
+      return remembered;
+    }
+    return '';
+  }
+
   @override
   void onInit() {
     super.onInit();
     rememberMe.value = _preferencesService.rememberMe.value;
-    // Prefill valid remembered email or canonical Cambodian phone number.
-    final remembered = _preferencesService.rememberedIdentifier.value.trim();
-    if (EmailValidator.isValid(remembered) ||
-        PhoneValidator.isValid(remembered)) {
-      identifierController.text = remembered;
-    }
-
-    identifierFocusNode.addListener(_onIdentifierFocusChanged);
-    passwordFocusNode.addListener(_onPasswordFocusChanged);
-  }
-
-  void _onIdentifierFocusChanged() {
-    isIdentifierFocused.value = identifierFocusNode.hasFocus;
-  }
-
-  void _onPasswordFocusChanged() {
-    isPasswordFocused.value = passwordFocusNode.hasFocus;
   }
 
   void onIdentifierChanged(String _) {
@@ -80,9 +68,8 @@ class LoginViewModel extends GetxController {
     rememberMe.toggle();
   }
 
-  bool validateForm() {
-    final identifier = identifierController.text.trim();
-    final password = passwordController.text;
+  bool validateForm({required String rawIdentifier, required String password}) {
+    final identifier = rawIdentifier.trim();
 
     String? nextIdentifierError;
     String? nextPasswordError;
@@ -107,25 +94,28 @@ class LoginViewModel extends GetxController {
     return nextIdentifierError == null && nextPasswordError == null;
   }
 
-  Future<void> submitLogin() async {
+  Future<void> submitLogin({
+    required String rawIdentifier,
+    required String password,
+  }) async {
     if (isBusy) return;
     FocusManager.instance.primaryFocus?.unfocus();
 
-    if (!validateForm()) {
+    if (!validateForm(rawIdentifier: rawIdentifier, password: password)) {
       return;
     }
 
-    final rawIdentifier = identifierController.text.trim();
-    final isPhone = PhoneValidator.isValid(rawIdentifier);
+    final trimmedIdentifier = rawIdentifier.trim();
+    final isPhone = PhoneValidator.isValid(trimmedIdentifier);
     final normalizedIdentifier = isPhone
-        ? PhoneValidator.normalize(rawIdentifier)!
-        : rawIdentifier;
+        ? PhoneValidator.normalize(trimmedIdentifier)!
+        : trimmedIdentifier;
     isLoading.value = true;
     try {
       final result = await _repository.login(
         LoginRequestModel(
           identifier: normalizedIdentifier,
-          password: passwordController.text,
+          password: password,
           rememberMe: rememberMe.value,
           isPhone: isPhone,
         ),
@@ -144,7 +134,7 @@ class LoginViewModel extends GetxController {
         _sessionService.saveSession(session);
         _preferencesService.saveRememberedLogin(
           remember: rememberMe.value,
-          identifier: rawIdentifier,
+          identifier: trimmedIdentifier,
         );
         Get.offAllNamed<void>(AppRoutes.home);
       } else {
@@ -208,18 +198,5 @@ class LoginViewModel extends GetxController {
       margin: const EdgeInsets.all(16),
       duration: const Duration(seconds: 2),
     );
-  }
-
-  @override
-  void onClose() {
-    identifierFocusNode
-      ..removeListener(_onIdentifierFocusChanged)
-      ..dispose();
-    passwordFocusNode
-      ..removeListener(_onPasswordFocusChanged)
-      ..dispose();
-    identifierController.dispose();
-    passwordController.dispose();
-    super.onClose();
   }
 }

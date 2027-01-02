@@ -1,5 +1,6 @@
 import 'package:flutter/material.dart';
 import '../../../core/theme/app_colors.dart';
+import '../../../core/widgets/fade_slide_entrance.dart';
 
 /// Curved blue gradient header shared by the Login and Register screens.
 class LoginWaveHeader extends StatelessWidget {
@@ -56,33 +57,41 @@ class LoginWaveHeader extends StatelessWidget {
                 ),
                 child: SizedBox(
                   width: double.infinity,
-                  child: Column(
-                    mainAxisSize: MainAxisSize.min,
-                    crossAxisAlignment: crossAxisAlignment,
-                    children: [
-                      Text(
-                        title,
-                        textAlign: textAlign,
-                        style: TextStyle(
-                          fontSize: 26,
-                          fontWeight: FontWeight.w800,
-                          color: AppColors.surfaceWhite,
-                          height: isKhmer ? 1.42 : 1.25,
-                          letterSpacing: isKhmer ? 0 : -0.3,
+                  // Animate only header copy so the curved blue gradient stays full-bleed during route transitions.
+                  child: FadeSlideEntrance(
+                    delay: const Duration(milliseconds: 70),
+                    duration: const Duration(milliseconds: 380),
+                    offsetY: 12,
+                    child: Column(
+                      mainAxisSize: MainAxisSize.min,
+                      crossAxisAlignment: crossAxisAlignment,
+                      children: [
+                        Text(
+                          title,
+                          textAlign: textAlign,
+                          style: TextStyle(
+                            fontSize: 26,
+                            fontWeight: FontWeight.w800,
+                            color: AppColors.surfaceWhite,
+                            height: isKhmer ? 1.42 : 1.25,
+                            letterSpacing: isKhmer ? 0 : -0.3,
+                          ),
                         ),
-                      ),
-                      const SizedBox(height: 10),
-                      Text(
-                        subtitle,
-                        textAlign: textAlign,
-                        style: TextStyle(
-                          fontSize: 15.5,
-                          fontWeight: FontWeight.w400,
-                          color: AppColors.surfaceWhite.withValues(alpha: 0.88),
-                          height: isKhmer ? 1.6 : 1.5,
+                        const SizedBox(height: 10),
+                        Text(
+                          subtitle,
+                          textAlign: textAlign,
+                          style: TextStyle(
+                            fontSize: 15.5,
+                            fontWeight: FontWeight.w400,
+                            color: AppColors.surfaceWhite.withValues(
+                              alpha: 0.88,
+                            ),
+                            height: isKhmer ? 1.6 : 1.5,
+                          ),
                         ),
-                      ),
-                    ],
+                      ],
+                    ),
                   ),
                 ),
               ),
@@ -102,22 +111,8 @@ class _LoginWaveClipper extends CustomClipper<Path> {
 
     return Path()
       ..lineTo(0, h * 0.86)
-      ..cubicTo(
-        w * 0.28,
-        h * 0.72,
-        w * 0.48,
-        h * 0.84,
-        w * 0.66,
-        h * 0.89,
-      )
-      ..cubicTo(
-        w * 0.80,
-        h * 0.93,
-        w * 0.91,
-        h * 0.89,
-        w,
-        h * 0.82,
-      )
+      ..cubicTo(w * 0.28, h * 0.72, w * 0.48, h * 0.84, w * 0.66, h * 0.89)
+      ..cubicTo(w * 0.80, h * 0.93, w * 0.91, h * 0.89, w, h * 0.82)
       ..lineTo(w, 0)
       ..close();
   }

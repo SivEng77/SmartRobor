@@ -9,9 +9,65 @@ import '../widgets/check_email_banner.dart';
 import '../widgets/otp_code_input.dart';
 
 /// OTP Verification View covering the default, wrong-code error, and top
-/// "Check your email" banner states.
-class VerificationView extends GetView<VerificationViewModel> {
+/// "Check your email" banner states. Owns its FocusNode and
+/// TextEditingController so route exit transitions never use disposed nodes.
+class VerificationView extends StatefulWidget {
   const VerificationView({super.key});
+
+  @override
+  State<VerificationView> createState() => _VerificationViewState();
+}
+
+class _VerificationViewState extends State<VerificationView> {
+  // Keep untagged lookup so existing tests using Get.find<VerificationViewModel>() continue working.
+  late final VerificationViewModel controller;
+  late final TextEditingController _codeController;
+  late final FocusNode _codeFocusNode;
+  late final Worker _codeSyncWorker;
+  bool _isCodeFocused = false;
+
+  @override
+  void initState() {
+    super.initState();
+    controller = Get.find<VerificationViewModel>();
+    _codeController = TextEditingController(text: controller.code.value);
+    _codeFocusNode = FocusNode()..addListener(_onFocusChanged);
+    _codeSyncWorker = ever<String>(controller.code, _syncCodeController);
+  }
+
+  void _onFocusChanged() {
+    if (!mounted) return;
+    setState(() => _isCodeFocused = _codeFocusNode.hasFocus);
+  }
+
+  void _syncCodeController(String value) {
+    if (!mounted || _codeController.text == value) return;
+    _codeController.value = TextEditingValue(
+      text: value,
+      selection: TextSelection.collapsed(offset: value.length),
+    );
+  }
+
+  void _handleCodeChanged(String rawValue) {
+    controller.onCodeChanged(rawValue);
+    _syncCodeController(controller.code.value);
+  }
+
+  void _focusOtpInput() {
+    if (mounted && !_codeFocusNode.hasFocus) {
+      _codeFocusNode.requestFocus();
+    }
+  }
+
+  @override
+  void dispose() {
+    _codeSyncWorker.dispose();
+    _codeFocusNode
+      ..removeListener(_onFocusChanged)
+      ..dispose();
+    _codeController.dispose();
+    super.dispose();
+  }
 
   @override
   Widget build(BuildContext context) {
@@ -139,13 +195,13 @@ class VerificationView extends GetView<VerificationViewModel> {
                                   duration: const Duration(milliseconds: 360),
                                   child: Obx(
                                     () => OtpCodeInput(
-                                      controller: controller.codeController,
-                                      focusNode: controller.codeFocusNode,
+                                      controller: _codeController,
+                                      focusNode: _codeFocusNode,
                                       code: controller.code.value,
-                                      isFocused: controller.isCodeFocused.value,
+                                      isFocused: _isCodeFocused,
                                       hasError: controller.hasError.value,
-                                      onChanged: controller.onCodeChanged,
-                                      onTap: controller.focusOtpInput,
+                                      onChanged: _handleCodeChanged,
+                                      onTap: _focusOtpInput,
                                       length: VerificationViewModel.codeLength,
                                     ),
                                   ),
@@ -256,8 +312,9 @@ class VerificationView extends GetView<VerificationViewModel> {
                   ),
                 ),
               ),
+              // Offset below the back-button row so the floating banner never blocks Back taps.
               Positioned(
-                top: 8,
+                top: 60,
                 left: 0,
                 right: 0,
                 child: Center(

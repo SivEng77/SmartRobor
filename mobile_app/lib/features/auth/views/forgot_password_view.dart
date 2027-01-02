@@ -1,15 +1,69 @@
 import 'package:flutter/material.dart';
 import 'package:get/get.dart';
+import '../../../core/services/app_preferences_service.dart';
 import '../../../core/theme/app_colors.dart';
 import '../../../core/widgets/fade_slide_entrance.dart';
 import '../../../core/widgets/gradient_background.dart';
+import '../repositories/login_repository.dart';
 import '../view_models/forgot_password_view_model.dart';
 import '../widgets/auth_security_illustrations.dart';
 import '../widgets/login_gradient_button.dart';
 
-/// Forgot Password View observing [ForgotPasswordViewModel] via GetX.
-class ForgotPasswordView extends GetView<ForgotPasswordViewModel> {
+/// Forgot Password View owning its FocusNode, TextEditingController, and
+/// tagged [ForgotPasswordViewModel] so exit transitions stay crash-free.
+class ForgotPasswordView extends StatefulWidget {
   const ForgotPasswordView({super.key});
+
+  @override
+  State<ForgotPasswordView> createState() => _ForgotPasswordViewState();
+}
+
+class _ForgotPasswordViewState extends State<ForgotPasswordView> {
+  late final String _controllerTag;
+  late final ForgotPasswordViewModel controller;
+  late final TextEditingController _identifierController;
+  late final FocusNode _identifierFocusNode;
+  bool _isIdentifierFocused = false;
+
+  @override
+  void initState() {
+    super.initState();
+    if (!Get.isRegistered<LoginRepository>()) {
+      Get.lazyPut<LoginRepository>(() => LoginRepository());
+    }
+    _controllerTag = 'forgot_password_${identityHashCode(this)}';
+    controller = Get.put<ForgotPasswordViewModel>(
+      ForgotPasswordViewModel(
+        repository: Get.find<LoginRepository>(),
+        preferencesService: Get.find<AppPreferencesService>(),
+      ),
+      tag: _controllerTag,
+      permanent: true,
+    );
+    _identifierController = TextEditingController();
+    _identifierFocusNode = FocusNode()..addListener(_onFocusChanged);
+  }
+
+  void _onFocusChanged() {
+    if (!mounted) return;
+    setState(() => _isIdentifierFocused = _identifierFocusNode.hasFocus);
+  }
+
+  void _sendCode() {
+    controller.sendCode(_identifierController.text);
+  }
+
+  @override
+  void dispose() {
+    _identifierFocusNode
+      ..removeListener(_onFocusChanged)
+      ..dispose();
+    _identifierController.dispose();
+    if (Get.isRegistered<ForgotPasswordViewModel>(tag: _controllerTag)) {
+      Get.delete<ForgotPasswordViewModel>(tag: _controllerTag, force: true);
+    }
+    super.dispose();
+  }
 
   @override
   Widget build(BuildContext context) {
@@ -110,8 +164,7 @@ class ForgotPasswordView extends GetView<ForgotPasswordViewModel> {
                               delay: const Duration(milliseconds: 110),
                               duration: const Duration(milliseconds: 360),
                               child: Obx(() {
-                                final isFocused =
-                                    controller.isIdentifierFocused.value;
+                                final isFocused = _isIdentifierFocused;
                                 final errorKey =
                                     controller.identifierError.value;
                                 final serverError =
@@ -167,10 +220,8 @@ class ForgotPasswordView extends GetView<ForgotPasswordViewModel> {
                                           const SizedBox(width: 12),
                                           Expanded(
                                             child: TextField(
-                                              controller: controller
-                                                  .identifierController,
-                                              focusNode: controller
-                                                  .identifierFocusNode,
+                                              controller: _identifierController,
+                                              focusNode: _identifierFocusNode,
                                               keyboardType: TextInputType.text,
                                               textInputAction:
                                                   TextInputAction.done,
@@ -181,8 +232,7 @@ class ForgotPasswordView extends GetView<ForgotPasswordViewModel> {
                                               ],
                                               onChanged: controller
                                                   .onIdentifierChanged,
-                                              onSubmitted: (_) =>
-                                                  controller.sendCode(),
+                                              onSubmitted: (_) => _sendCode(),
                                               cursorColor:
                                                   AppColors.primaryBlue,
                                               style: TextStyle(
@@ -245,7 +295,7 @@ class ForgotPasswordView extends GetView<ForgotPasswordViewModel> {
                                   isLoading: controller.isLoading.value,
                                   onPressed: controller.isLoading.value
                                       ? null
-                                      : controller.sendCode,
+                                      : _sendCode,
                                 ),
                               ),
                             ),

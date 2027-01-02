@@ -9,6 +9,7 @@ import '../models/forgot_password_models.dart';
 import '../repositories/login_repository.dart';
 
 /// 6-digit OTP verification state (signup & password reset).
+/// TextEditingController and FocusNode are owned by VerificationView's State.
 class VerificationViewModel extends GetxController {
   VerificationViewModel({
     required this._repository,
@@ -24,9 +25,6 @@ class VerificationViewModel extends GetxController {
   static const int initialExpirySeconds = 180;
   static const int defaultResendCooldownSeconds = 30;
 
-  final TextEditingController codeController = TextEditingController();
-  final FocusNode codeFocusNode = FocusNode();
-
   final RxString destination = ''.obs;
   final Rx<OtpChannel> channel = OtpChannel.email.obs;
   final RxnString phone = RxnString();
@@ -34,7 +32,6 @@ class VerificationViewModel extends GetxController {
   final RxnString registrationId = RxnString();
   final RxnString resetId = RxnString();
   final RxString code = ''.obs;
-  final RxBool isCodeFocused = false.obs;
   final RxBool isVerifying = false.obs;
   final RxBool isResending = false.obs;
   final RxBool hasError = false.obs;
@@ -111,13 +108,8 @@ class VerificationViewModel extends GetxController {
       _resendCooldownSeconds = 0;
     }
 
-    codeFocusNode.addListener(_onFocusChanged);
     _startCountdown(_expirySeconds);
     _startResendCooldown(_resendCooldownSeconds);
-  }
-
-  void _onFocusChanged() {
-    isCodeFocused.value = codeFocusNode.hasFocus;
   }
 
   void _startCountdown(int seconds) {
@@ -158,25 +150,12 @@ class VerificationViewModel extends GetxController {
     });
   }
 
-  void focusOtpInput() {
-    if (!codeFocusNode.hasFocus) {
-      codeFocusNode.requestFocus();
-    }
-  }
-
   void onCodeChanged(String rawValue) {
     if (isBusy) return;
     final digitsOnly = rawValue.replaceAll(RegExp(r'[^0-9]'), '');
     final clamped = digitsOnly.length > codeLength
         ? digitsOnly.substring(0, codeLength)
         : digitsOnly;
-
-    if (codeController.text != clamped) {
-      codeController.value = TextEditingValue(
-        text: clamped,
-        selection: TextSelection.collapsed(offset: clamped.length),
-      );
-    }
 
     code.value = clamped;
     if (hasError.value) {
@@ -337,7 +316,6 @@ class VerificationViewModel extends GetxController {
         _resendCooldownSeconds = result.resendCooldownSeconds!;
       }
 
-      codeController.clear();
       code.value = '';
       hasError.value = false;
       errorKey.value = null;
@@ -363,10 +341,6 @@ class VerificationViewModel extends GetxController {
   void onClose() {
     _countdownTimer?.cancel();
     _resendCooldownTimer?.cancel();
-    codeFocusNode
-      ..removeListener(_onFocusChanged)
-      ..dispose();
-    codeController.dispose();
     super.onClose();
   }
 }

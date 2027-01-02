@@ -1,6 +1,5 @@
 import 'package:get/get.dart';
 import '../repositories/login_repository.dart';
-import '../view_models/reset_password_view_model.dart';
 
 class ResetPasswordBinding extends Bindings {
   @override
@@ -8,8 +7,6 @@ class ResetPasswordBinding extends Bindings {
     if (!Get.isRegistered<LoginRepository>()) {
       Get.lazyPut<LoginRepository>(() => LoginRepository());
     }
-    Get.lazyPut<ResetPasswordViewModel>(
-      () => ResetPasswordViewModel(repository: Get.find<LoginRepository>()),
-    );
+    // ResetPasswordView owns a unique tagged ResetPasswordViewModel scoped to its State.
   }
 }

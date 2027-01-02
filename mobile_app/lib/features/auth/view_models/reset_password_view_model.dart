@@ -8,6 +8,7 @@ import '../models/forgot_password_models.dart';
 import '../repositories/login_repository.dart';
 
 /// Set New Password state and reset confirmation.
+/// TextEditingControllers and FocusNodes are owned by ResetPasswordView's State.
 class ResetPasswordViewModel extends GetxController {
   ResetPasswordViewModel({required this._repository});
 
@@ -16,14 +17,6 @@ class ResetPasswordViewModel extends GetxController {
   static const int minPasswordLength = 8;
   static const int maxPasswordBytes = 72;
 
-  final TextEditingController newPasswordController = TextEditingController();
-  final TextEditingController confirmPasswordController =
-      TextEditingController();
-  final FocusNode newPasswordFocusNode = FocusNode();
-  final FocusNode confirmPasswordFocusNode = FocusNode();
-
-  final RxBool isNewPasswordFocused = false.obs;
-  final RxBool isConfirmPasswordFocused = false.obs;
   final RxBool obscureNewPassword = true.obs;
   final RxBool obscureConfirmPassword = true.obs;
   final RxBool isLoading = false.obs;
@@ -51,17 +44,6 @@ class ResetPasswordViewModel extends GetxController {
     } else if (args is String) {
       _destination = args;
     }
-
-    newPasswordFocusNode.addListener(_onNewPasswordFocusChanged);
-    confirmPasswordFocusNode.addListener(_onConfirmPasswordFocusChanged);
-  }
-
-  void _onNewPasswordFocusChanged() {
-    isNewPasswordFocused.value = newPasswordFocusNode.hasFocus;
-  }
-
-  void _onConfirmPasswordFocusChanged() {
-    isConfirmPasswordFocused.value = confirmPasswordFocusNode.hasFocus;
   }
 
   void onNewPasswordChanged(String _) {
@@ -88,9 +70,10 @@ class ResetPasswordViewModel extends GetxController {
   void toggleNewPasswordVisibility() => obscureNewPassword.toggle();
   void toggleConfirmPasswordVisibility() => obscureConfirmPassword.toggle();
 
-  bool validateForm() {
-    final newPassword = newPasswordController.text;
-    final confirmPassword = confirmPasswordController.text;
+  bool validateForm({
+    required String newPassword,
+    required String confirmPassword,
+  }) {
     final byteLength = utf8.encode(newPassword).length;
 
     String? nextNewError;
@@ -116,11 +99,19 @@ class ResetPasswordViewModel extends GetxController {
     return nextNewError == null && nextConfirmError == null;
   }
 
-  Future<void> submitResetPassword() async {
+  Future<void> submitResetPassword({
+    required String newPassword,
+    required String confirmPassword,
+  }) async {
     if (isLoading.value) return;
     FocusManager.instance.primaryFocus?.unfocus();
 
-    if (!validateForm()) return;
+    if (!validateForm(
+      newPassword: newPassword,
+      confirmPassword: confirmPassword,
+    )) {
+      return;
+    }
 
     final target = _destination.trim();
     final isValidTarget = _channel == OtpChannel.sms
@@ -141,7 +132,7 @@ class ResetPasswordViewModel extends GetxController {
             : target,
         channel: _channel,
         resetToken: _resetToken,
-        newPassword: newPasswordController.text,
+        newPassword: newPassword,
       );
       if (isClosed) return;
 
@@ -160,17 +151,4 @@ class ResetPasswordViewModel extends GetxController {
   void backToSignIn() => Get.offAllNamed<void>(AppRoutes.login);
 
   void goBack() => Get.back<void>();
-
-  @override
-  void onClose() {
-    newPasswordFocusNode
-      ..removeListener(_onNewPasswordFocusChanged)
-      ..dispose();
-    confirmPasswordFocusNode
-      ..removeListener(_onConfirmPasswordFocusChanged)
-      ..dispose();
-    newPasswordController.dispose();
-    confirmPasswordController.dispose();
-    super.onClose();
-  }
 }

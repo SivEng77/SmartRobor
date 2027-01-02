@@ -1,16 +1,102 @@
 import 'package:flutter/material.dart';
 import 'package:flutter/services.dart';
 import 'package:get/get.dart';
+import '../../../core/services/app_preferences_service.dart';
 import '../../../core/theme/app_colors.dart';
 import '../../../core/widgets/fade_slide_entrance.dart';
+import '../repositories/login_repository.dart';
 import '../view_models/register_view_model.dart';
 import '../widgets/login_gradient_button.dart';
 import '../widgets/login_text_field.dart';
 import '../widgets/login_wave_header.dart';
 
-/// Create Account / Register View observing [RegisterViewModel] via GetX.
-class RegisterView extends GetView<RegisterViewModel> {
+/// Create Account / Register View owning its FocusNodes, TextEditingControllers,
+/// and tagged [RegisterViewModel] so route exit transitions stay crash-free.
+class RegisterView extends StatefulWidget {
   const RegisterView({super.key});
+
+  @override
+  State<RegisterView> createState() => _RegisterViewState();
+}
+
+class _RegisterViewState extends State<RegisterView> {
+  late final String _controllerTag;
+  late final RegisterViewModel controller;
+  late final TextEditingController _fullNameController;
+  late final TextEditingController _identifierController;
+  late final TextEditingController _passwordController;
+  late final FocusNode _fullNameFocusNode;
+  late final FocusNode _identifierFocusNode;
+  late final FocusNode _passwordFocusNode;
+  bool _isFullNameFocused = false;
+  bool _isIdentifierFocused = false;
+  bool _isPasswordFocused = false;
+
+  @override
+  void initState() {
+    super.initState();
+    if (!Get.isRegistered<LoginRepository>()) {
+      Get.lazyPut<LoginRepository>(() => LoginRepository());
+    }
+    _controllerTag = 'register_${identityHashCode(this)}';
+    controller = Get.put<RegisterViewModel>(
+      RegisterViewModel(
+        repository: Get.find<LoginRepository>(),
+        preferencesService: Get.find<AppPreferencesService>(),
+      ),
+      tag: _controllerTag,
+      permanent: true,
+    );
+    _fullNameController = TextEditingController();
+    _identifierController = TextEditingController();
+    _passwordController = TextEditingController();
+    _fullNameFocusNode = FocusNode()..addListener(_onFullNameFocusChanged);
+    _identifierFocusNode = FocusNode()..addListener(_onIdentifierFocusChanged);
+    _passwordFocusNode = FocusNode()..addListener(_onPasswordFocusChanged);
+  }
+
+  void _onFullNameFocusChanged() {
+    if (!mounted) return;
+    setState(() => _isFullNameFocused = _fullNameFocusNode.hasFocus);
+  }
+
+  void _onIdentifierFocusChanged() {
+    if (!mounted) return;
+    setState(() => _isIdentifierFocused = _identifierFocusNode.hasFocus);
+  }
+
+  void _onPasswordFocusChanged() {
+    if (!mounted) return;
+    setState(() => _isPasswordFocused = _passwordFocusNode.hasFocus);
+  }
+
+  void _submitRegister() {
+    controller.submitRegister(
+      fullName: _fullNameController.text,
+      rawIdentifier: _identifierController.text,
+      password: _passwordController.text,
+    );
+  }
+
+  @override
+  void dispose() {
+    _fullNameFocusNode
+      ..removeListener(_onFullNameFocusChanged)
+      ..dispose();
+    _identifierFocusNode
+      ..removeListener(_onIdentifierFocusChanged)
+      ..dispose();
+    _passwordFocusNode
+      ..removeListener(_onPasswordFocusChanged)
+      ..dispose();
+    _fullNameController.dispose();
+    _identifierController.dispose();
+    _passwordController.dispose();
+    if (Get.isRegistered<RegisterViewModel>(tag: _controllerTag)) {
+      Get.delete<RegisterViewModel>(tag: _controllerTag, force: true);
+    }
+    super.dispose();
+  }
 
   @override
   Widget build(BuildContext context) {
@@ -60,11 +146,10 @@ class RegisterView extends GetView<RegisterViewModel> {
                                   () => LoginTextField(
                                     label: 'register_name_label'.tr,
                                     hintText: 'register_name_hint'.tr,
-                                    controller: controller.fullNameController,
-                                    focusNode: controller.fullNameFocusNode,
+                                    controller: _fullNameController,
+                                    focusNode: _fullNameFocusNode,
                                     prefixIcon: Icons.person_outline_rounded,
-                                    isFocused:
-                                        controller.isFullNameFocused.value,
+                                    isFocused: _isFullNameFocused,
                                     isKhmer: isKhmer,
                                     errorText:
                                         controller.fullNameError.value?.tr,
@@ -72,9 +157,11 @@ class RegisterView extends GetView<RegisterViewModel> {
                                     textInputAction: TextInputAction.next,
                                     autofillHints: const [AutofillHints.name],
                                     onChanged: controller.onFullNameChanged,
-                                    onSubmitted: (_) => controller
-                                        .identifierFocusNode
-                                        .requestFocus(),
+                                    onSubmitted: (_) {
+                                      if (mounted) {
+                                        _identifierFocusNode.requestFocus();
+                                      }
+                                    },
                                   ),
                                 ),
                               ),
@@ -86,11 +173,10 @@ class RegisterView extends GetView<RegisterViewModel> {
                                   () => LoginTextField(
                                     label: 'register_identifier_label'.tr,
                                     hintText: 'register_identifier_hint'.tr,
-                                    controller: controller.identifierController,
-                                    focusNode: controller.identifierFocusNode,
+                                    controller: _identifierController,
+                                    focusNode: _identifierFocusNode,
                                     prefixIcon: Icons.mail_outline_rounded,
-                                    isFocused:
-                                        controller.isIdentifierFocused.value,
+                                    isFocused: _isIdentifierFocused,
                                     isKhmer: isKhmer,
                                     errorText:
                                         controller.identifierError.value?.tr,
@@ -102,9 +188,11 @@ class RegisterView extends GetView<RegisterViewModel> {
                                       AutofillHints.telephoneNumber,
                                     ],
                                     onChanged: controller.onIdentifierChanged,
-                                    onSubmitted: (_) => controller
-                                        .passwordFocusNode
-                                        .requestFocus(),
+                                    onSubmitted: (_) {
+                                      if (mounted) {
+                                        _passwordFocusNode.requestFocus();
+                                      }
+                                    },
                                   ),
                                 ),
                               ),
@@ -116,11 +204,10 @@ class RegisterView extends GetView<RegisterViewModel> {
                                   () => LoginTextField(
                                     label: 'login_password_label'.tr,
                                     hintText: 'register_password_hint'.tr,
-                                    controller: controller.passwordController,
-                                    focusNode: controller.passwordFocusNode,
+                                    controller: _passwordController,
+                                    focusNode: _passwordFocusNode,
                                     prefixIcon: Icons.lock_outline_rounded,
-                                    isFocused:
-                                        controller.isPasswordFocused.value,
+                                    isFocused: _isPasswordFocused,
                                     isKhmer: isKhmer,
                                     errorText:
                                         controller.passwordError.value?.tr,
@@ -131,8 +218,7 @@ class RegisterView extends GetView<RegisterViewModel> {
                                       AutofillHints.newPassword,
                                     ],
                                     onChanged: controller.onPasswordChanged,
-                                    onSubmitted: (_) =>
-                                        controller.submitRegister(),
+                                    onSubmitted: (_) => _submitRegister(),
                                     suffix: IconButton(
                                       tooltip: controller.obscurePassword.value
                                           ? 'login_show_password'.tr
@@ -174,7 +260,7 @@ class RegisterView extends GetView<RegisterViewModel> {
                                     isLoading: controller.isLoading.value,
                                     onPressed: controller.isLoading.value
                                         ? null
-                                        : controller.submitRegister,
+                                        : _submitRegister,
                                   ),
                                 ),
                               ),
