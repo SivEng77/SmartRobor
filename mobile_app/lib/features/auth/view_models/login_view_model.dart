@@ -129,8 +129,7 @@ class LoginViewModel extends GetxController {
           remember: rememberMe.value,
           identifier: identifier,
         );
-        // TODO: Navigate to Home route once implemented.
-        _showFeedback('login_title'.tr, result.messageKey.tr);
+        Get.offAllNamed<void>(AppRoutes.home);
       } else {
         _showFeedback('login_error_title'.tr, result.messageKey.tr);
       }

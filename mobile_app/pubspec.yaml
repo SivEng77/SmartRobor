@@ -65,6 +65,8 @@ flutter:
     - assets/images/onboarding3.png
     - assets/images/onboarding4.png
     - assets/images/onboarding5.png
+    - assets/images/rumdol_coffee.jpg
+    - assets/images/home_ai_banner.jpg
 
   # To add assets to your application, add an assets section, like this:
   # assets:

@@ -9,4 +9,5 @@ abstract final class AppRoutes {
   static const String verification = '/verification';
   static const String resetPassword = '/reset-password';
   static const String passwordChanged = '/password-changed';
+  static const String home = '/home';
 }

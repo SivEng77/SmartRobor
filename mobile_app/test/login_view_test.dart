@@ -99,10 +99,7 @@ void main() {
 
       expect(prefs.rememberMe.value, isTrue);
       expect(prefs.rememberedIdentifier.value, 'owner@smartrobor.com');
-
-      // Advance past Get.snackbar auto-dismiss timer so test tears down cleanly.
-      await tester.pump(const Duration(seconds: 3));
-      await tester.pumpAndSettle();
+      expect(find.text('Let’s build your business.'), findsOneWidget);
       expect(tester.takeException(), isNull);
     },
   );
