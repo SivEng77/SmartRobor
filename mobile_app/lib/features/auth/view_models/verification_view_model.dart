@@ -4,6 +4,7 @@ import 'package:get/get.dart';
 import '../../../app/routes/app_routes.dart';
 import '../../../core/services/app_preferences_service.dart';
 import '../../../core/services/auth_session_service.dart';
+import '../../../core/validation/phone_validator.dart';
 import '../models/forgot_password_models.dart';
 import '../repositories/login_repository.dart';
 
@@ -27,6 +28,8 @@ class VerificationViewModel extends GetxController {
   final FocusNode codeFocusNode = FocusNode();
 
   final RxString destination = ''.obs;
+  final Rx<OtpChannel> channel = OtpChannel.email.obs;
+  final RxnString phone = RxnString();
   final Rx<VerificationPurpose> purpose = VerificationPurpose.passwordReset.obs;
   final RxnString registrationId = RxnString();
   final RxnString resetId = RxnString();
@@ -49,6 +52,17 @@ class VerificationViewModel extends GetxController {
 
   bool get isExpired => remainingSeconds.value <= 0;
   bool get isRegistration => purpose.value == VerificationPurpose.registration;
+  bool get isSms => channel.value == OtpChannel.sms;
+
+  String get displayTarget {
+    if (isSms && (phone.value?.isNotEmpty ?? false)) {
+      return PhoneValidator.formatDisplay(phone.value!);
+    }
+    if (isSms && destination.value.isNotEmpty) {
+      return PhoneValidator.formatDisplay(destination.value);
+    }
+    return destination.value;
+  }
 
   // Read both Rx flags unconditionally so Obx always tracks them.
   bool get isBusy {
@@ -77,6 +91,8 @@ class VerificationViewModel extends GetxController {
     final args = Get.arguments;
     if (args is VerificationRouteArgs) {
       destination.value = args.destination;
+      channel.value = args.channel;
+      phone.value = args.phone;
       purpose.value = args.purpose;
       registrationId.value = args.registrationId;
       resetId.value = args.resetId;
@@ -195,15 +211,20 @@ class VerificationViewModel extends GetxController {
 
     isVerifying.value = true;
     try {
+      final targetDestination = isSms
+          ? (phone.value ?? destination.value)
+          : destination.value;
       final result = isRegistration
           ? await _repository.verifyRegistrationOtp(
               registrationId: activeId,
-              email: destination.value,
+              destination: targetDestination,
+              channel: channel.value,
               code: code.value,
             )
           : await _repository.verifyResetCode(
               resetId: activeId,
-              destination: destination.value,
+              destination: targetDestination,
+              channel: channel.value,
               code: code.value,
             );
       if (isClosed) return;
@@ -216,12 +237,16 @@ class VerificationViewModel extends GetxController {
         _resendCooldownTimer?.cancel();
 
         if (isRegistration) {
-          if (result.session != null) {
-            _sessionService.saveSession(result.session!);
+          final session = result.session;
+          if (session == null) {
+            hasError.value = true;
+            errorKey.value = 'auth_error_unexpected_response';
+            return;
           }
+          _sessionService.saveSession(session);
           _preferencesService.saveRememberedLogin(
             remember: true,
-            identifier: destination.value,
+            identifier: targetDestination,
           );
           Get.offAllNamed<void>(AppRoutes.home);
         } else {
@@ -234,9 +259,13 @@ class VerificationViewModel extends GetxController {
           Get.offNamed<void>(
             AppRoutes.resetPassword,
             arguments: VerificationRouteArgs(
-              destination: destination.value,
+              destination: isSms
+                  ? (phone.value ?? destination.value)
+                  : destination.value,
               showSentBanner: false,
               purpose: VerificationPurpose.passwordReset,
+              channel: channel.value,
+              phone: phone.value,
               resetId: result.resetId ?? activeId,
               resetToken: verifiedToken,
               expiresInSeconds: result.expiresInSeconds ?? 300,
@@ -267,14 +296,19 @@ class VerificationViewModel extends GetxController {
 
     isResending.value = true;
     try {
+      final targetDestination = isSms
+          ? (phone.value ?? destination.value)
+          : destination.value;
       final result = isRegistration
           ? await _repository.resendRegistrationOtp(
               registrationId: activeId,
-              email: destination.value,
+              destination: targetDestination,
+              channel: channel.value,
             )
           : await _repository.resendPasswordResetCode(
               resetId: activeId,
-              email: destination.value,
+              email: targetDestination,
+              channel: channel.value,
             );
       if (isClosed) return;
 

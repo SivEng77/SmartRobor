@@ -85,7 +85,7 @@ class RegisterView extends GetView<RegisterViewModel> {
                                 child: Obx(
                                   () => LoginTextField(
                                     label: 'register_identifier_label'.tr,
-                                    hintText: 'login_identifier_hint'.tr,
+                                    hintText: 'register_identifier_hint'.tr,
                                     controller: controller.identifierController,
                                     focusNode: controller.identifierFocusNode,
                                     prefixIcon: Icons.mail_outline_rounded,
@@ -94,9 +94,13 @@ class RegisterView extends GetView<RegisterViewModel> {
                                     isKhmer: isKhmer,
                                     errorText:
                                         controller.identifierError.value?.tr,
-                                    keyboardType: TextInputType.emailAddress,
+                                    keyboardType: TextInputType.text,
                                     textInputAction: TextInputAction.next,
-                                    autofillHints: const [AutofillHints.email],
+                                    autofillHints: const [
+                                      AutofillHints.username,
+                                      AutofillHints.email,
+                                      AutofillHints.telephoneNumber,
+                                    ],
                                     onChanged: controller.onIdentifierChanged,
                                     onSubmitted: (_) => controller
                                         .passwordFocusNode

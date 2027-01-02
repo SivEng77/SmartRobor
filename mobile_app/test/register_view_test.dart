@@ -23,7 +23,7 @@ void main() {
 
   tearDown(Get.reset);
 
-  testWidgets('Register renders all elements matching the reference layout', (
+  testWidgets('Register renders 3 inputs with single email or phone field', (
     tester,
   ) async {
     tester.view.physicalSize = const Size(412, 892);
@@ -39,9 +39,12 @@ void main() {
     expect(find.text('Create your\naccount'), findsOneWidget);
     expect(find.text('Start planning or selling in\nminutes.'), findsOneWidget);
     expect(find.text('Full name'), findsOneWidget);
-    expect(find.text('Your full name'), findsOneWidget);
-    expect(find.text('Business email'), findsOneWidget);
-    expect(find.text('you@business.com'), findsOneWidget);
+    expect(find.text('Enter your full name'), findsOneWidget);
+    expect(find.text('Email or phone number'), findsOneWidget);
+    expect(find.text('Enter email or phone'), findsOneWidget);
+    expect(find.text('Email OTP'), findsNothing);
+    expect(find.text('SMS OTP'), findsNothing);
+    expect(find.byType(TextField), findsNWidgets(3));
     expect(find.text('Password'), findsOneWidget);
     expect(find.text('At least 8 characters'), findsOneWidget);
     expect(
@@ -58,7 +61,7 @@ void main() {
   });
 
   testWidgets(
-    'Register validates email-only input, 72-byte Khmer limit, and navigates through OTP to Home and Sign Out',
+    'Register auto-routes email signup through Email OTP to Home and Sign Out',
     (tester) async {
       tester.view.physicalSize = const Size(412, 892);
       tester.view.devicePixelRatio = 1.0;
@@ -77,17 +80,20 @@ void main() {
       await tester.pumpAndSettle();
 
       expect(find.text('Please enter your full name.'), findsOneWidget);
-      expect(find.text('Please enter your email address.'), findsOneWidget);
+      expect(
+        find.text('Please enter your email or phone number.'),
+        findsOneWidget,
+      );
       expect(find.text('Please enter your password.'), findsOneWidget);
       expect(
         find.text('Please agree to the Terms and Privacy Policy.'),
         findsOneWidget,
       );
 
-      // Reject phone-only email and >72B Khmer password.
+      // Reject malformed identifier and >72B Khmer password.
       final fields = find.byType(TextField);
       await tester.enterText(fields.at(0), 'S');
-      await tester.enterText(fields.at(1), '012345678');
+      await tester.enterText(fields.at(1), 'not-valid');
       await tester.enterText(fields.at(2), 'ក' * 25);
       await tester.ensureVisible(find.text('Create Account'));
       await tester.pumpAndSettle();
@@ -98,7 +104,10 @@ void main() {
         find.text('Full name must be at least 2 characters.'),
         findsOneWidget,
       );
-      expect(find.text('Enter a valid email address.'), findsOneWidget);
+      expect(
+        find.text('Enter a valid email or Cambodian phone number.'),
+        findsOneWidget,
+      );
       expect(
         find.text('Password must not exceed 72 UTF-8 bytes.'),
         findsOneWidget,
@@ -112,7 +121,7 @@ void main() {
       await tester.pumpAndSettle();
       expect(tester.widget<TextField>(fields.at(2)).obscureText, isFalse);
 
-      // Fill valid values, check terms, and request OTP.
+      // Fill valid email values, check terms, and request Email OTP.
       await tester.enterText(fields.at(0), 'Sokha Chan');
       await tester.enterText(fields.at(1), 'sokha@smartrobor.com');
       await tester.enterText(fields.at(2), 'securepass8');
@@ -130,6 +139,10 @@ void main() {
       await tester.pumpAndSettle();
 
       expect(fakeRepo.requestOtpCalls, 1);
+      expect(
+        fakeRepo.lastRegisterRequest?.verificationChannel,
+        OtpChannel.email,
+      );
       expect(find.text('Check your email'), findsOneWidget);
       expect(
         find.text('We sent a 6-digit verification code to confirm your email.'),
@@ -188,6 +201,74 @@ void main() {
     },
   );
 
+  testWidgets(
+    'Register auto-routes Cambodian phone signup through PlasGate SMS OTP to phone-only Home',
+    (tester) async {
+      tester.view.physicalSize = const Size(412, 892);
+      tester.view.devicePixelRatio = 1.0;
+      addTearDown(tester.view.resetPhysicalSize);
+      addTearDown(tester.view.resetDevicePixelRatio);
+
+      await tester.pumpWidget(
+        const SmartRoborApp(initialRoute: AppRoutes.register),
+      );
+      await tester.pumpAndSettle();
+
+      final fields = find.byType(TextField);
+      await tester.enterText(fields.at(0), 'Sokha SMS');
+      await tester.enterText(fields.at(1), '012 345 678');
+      await tester.enterText(fields.at(2), 'StrongPass8');
+      await tester.ensureVisible(
+        find.text('I agree to the Terms and Privacy Policy'),
+      );
+      await tester.pumpAndSettle();
+      await tester.tap(find.text('I agree to the Terms and Privacy Policy'));
+      await tester.pumpAndSettle();
+
+      await tester.ensureVisible(find.text('Create Account'));
+      await tester.pumpAndSettle();
+      await tester.tap(find.text('Create Account'));
+      await tester.pump(const Duration(milliseconds: 100));
+      await tester.pumpAndSettle();
+
+      expect(fakeRepo.requestOtpCalls, 1);
+      expect(fakeRepo.lastRegisterRequest?.verificationChannel, OtpChannel.sms);
+      expect(fakeRepo.lastRegisterRequest?.phone, '85512345678');
+      expect(find.text('Check your SMS'), findsOneWidget);
+      expect(
+        find.text(
+          'We sent a 6-digit verification code via SMS to confirm your phone number.',
+        ),
+        findsOneWidget,
+      );
+      expect(find.textContaining('+855 12 345 678'), findsOneWidget);
+
+      // Resend via SMS works after cooldown.
+      final vm = Get.find<VerificationViewModel>();
+      await tester.pump(Duration(seconds: vm.resendCooldownRemaining.value));
+      await tester.pump();
+      await tester.tap(find.text('Send Again'));
+      await tester.pump(const Duration(milliseconds: 100));
+      await tester.pumpAndSettle();
+      expect(fakeRepo.resendOtpCalls, 1);
+
+      // Verify SMS OTP saves phone-only session and hides empty email row on Home.
+      await tester.enterText(find.byType(TextField), '654321');
+      await tester.pump(const Duration(milliseconds: 100));
+      await tester.pumpAndSettle();
+
+      expect(find.text('Welcome to SmartRobor'), findsOneWidget);
+      expect(find.text('Verified email'), findsNothing);
+      expect(find.text('Phone number (Verified)'), findsOneWidget);
+      expect(find.text('+855 12 345 678'), findsOneWidget);
+      expect(
+        Get.find<AppPreferencesService>().rememberedIdentifier.value,
+        '85512345678',
+      );
+      expect(tester.takeException(), isNull);
+    },
+  );
+
   testWidgets('Login and Register navigate cleanly back and forth', (
     tester,
   ) async {
@@ -203,6 +284,8 @@ void main() {
     await tester.pumpAndSettle();
     expect(find.text('Create your\naccount'), findsOneWidget);
 
+    await tester.ensureVisible(find.text('Log in'));
+    await tester.pumpAndSettle();
     await tester.tap(find.text('Log in'));
     await tester.pumpAndSettle();
     expect(find.text('Welcome back'), findsOneWidget);
@@ -358,6 +441,63 @@ void main() {
       await resendFuture;
       await tester.pumpAndSettle();
       expect(gatedRepo.resendOtpCalls, 1);
+    },
+  );
+
+  testWidgets(
+    'Register accepts apostrophe email and rejects 65-char local part and 256-char email',
+    (tester) async {
+      await tester.pumpWidget(
+        const SmartRoborApp(initialRoute: AppRoutes.register),
+      );
+      await tester.pumpAndSettle();
+
+      final fields = find.byType(TextField);
+      await tester.enterText(fields.at(0), 'Sokha Chan');
+      await tester.enterText(fields.at(2), 'StrongPass8');
+      await tester.ensureVisible(
+        find.text('I agree to the Terms and Privacy Policy'),
+      );
+      await tester.pumpAndSettle();
+      await tester.tap(find.text('I agree to the Terms and Privacy Policy'));
+      await tester.pumpAndSettle();
+
+      await tester.enterText(fields.at(1), '${'a' * 65}@example.com');
+      await tester.ensureVisible(find.text('Create Account'));
+      await tester.pumpAndSettle();
+      await tester.tap(find.text('Create Account'));
+      await tester.pumpAndSettle();
+      expect(
+        find.text('Enter a valid email or Cambodian phone number.'),
+        findsOneWidget,
+      );
+      expect(fakeRepo.requestOtpCalls, 0);
+
+      final total256 =
+          '${'a' * 64}@${'b' * 60}.${'c' * 60}.${'d' * 60}.efgh.com';
+      await tester.enterText(fields.at(1), total256);
+      await tester.ensureVisible(find.text('Create Account'));
+      await tester.pumpAndSettle();
+      await tester.tap(find.text('Create Account'));
+      await tester.pumpAndSettle();
+      expect(
+        find.text('Enter a valid email or Cambodian phone number.'),
+        findsOneWidget,
+      );
+      expect(fakeRepo.requestOtpCalls, 0);
+
+      await tester.enterText(fields.at(1), "o'connor@example.com");
+      await tester.ensureVisible(find.text('Create Account'));
+      await tester.pumpAndSettle();
+      await tester.tap(find.text('Create Account'));
+      await tester.pump(const Duration(milliseconds: 100));
+      await tester.pumpAndSettle();
+      expect(fakeRepo.requestOtpCalls, 1);
+      expect(fakeRepo.lastRegisterRequest?.identifier, "o'connor@example.com");
+      expect(
+        fakeRepo.lastRegisterRequest?.verificationChannel,
+        OtpChannel.email,
+      );
     },
   );
 }

@@ -47,6 +47,33 @@ class JwtServiceTest {
     }
 
     @Test
+    void generateAndExtractWorksForPhoneOnlyUserAndRejectsMissingBothEmailAndPhone() {
+        JwtService jwtService = new JwtService(validProperties(60_000L), Clock.fixed(BASE_TIME, ZoneOffset.UTC));
+        User phoneOnlyUser = new User();
+        phoneOnlyUser.setId(UUID.randomUUID());
+        phoneOnlyUser.setEmail(null);
+        phoneOnlyUser.setPhone("85512345678");
+        phoneOnlyUser.setPhoneVerifiedAt(BASE_TIME);
+        phoneOnlyUser.setRole(UserRole.ENTREPRENEUR);
+        phoneOnlyUser.setAccountStatus(AccountStatus.ACTIVE);
+        phoneOnlyUser.setTokenVersion(1L);
+
+        String token = jwtService.generateToken(phoneOnlyUser);
+        assertThat(jwtService.extractTokenClaims(token))
+                .contains(new JwtService.VerifiedToken(phoneOnlyUser.getId(), 1L));
+
+        String missingBoth = signRawJwt(VALID_SECRET, new JWTClaimsSet.Builder()
+                .issuer("smartrobor-backend")
+                .issueTime(Date.from(BASE_TIME))
+                .expirationTime(Date.from(BASE_TIME.plusSeconds(60)))
+                .subject(phoneOnlyUser.getId().toString())
+                .claim("role", "ENTREPRENEUR")
+                .claim("ver", 1L)
+                .build());
+        assertThat(jwtService.extractTokenClaims(missingBoth)).isEmpty();
+    }
+
+    @Test
     void rejectsExpiredToken() {
         JwtService issuerService = new JwtService(validProperties(60_000L), Clock.fixed(BASE_TIME, ZoneOffset.UTC));
         JwtService laterVerifier = new JwtService(

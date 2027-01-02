@@ -116,8 +116,8 @@ class VerificationView extends GetView<VerificationViewModel> {
                                   duration: const Duration(milliseconds: 360),
                                   child: Obx(() {
                                     final target =
-                                        controller.destination.value.isNotEmpty
-                                        ? controller.destination.value
+                                        controller.displayTarget.isNotEmpty
+                                        ? controller.displayTarget
                                         : 'verification_default_target'.tr;
                                     return Text(
                                       'verification_sent_to'.trParams({
@@ -285,10 +285,18 @@ class VerificationView extends GetView<VerificationViewModel> {
                                   : const Duration(milliseconds: 200),
                               opacity: visible ? 1.0 : 0.0,
                               child: CheckEmailBanner(
-                                title: 'verification_banner_title'.tr,
-                                message: controller.isRegistration
-                                    ? 'verification_register_banner_body'.tr
-                                    : 'verification_banner_body'.tr,
+                                title: controller.isSms
+                                    ? 'verification_sms_banner_title'.tr
+                                    : 'verification_banner_title'.tr,
+                                message: controller.isSms
+                                    ? (controller.isRegistration
+                                          ? 'verification_sms_register_banner_body'
+                                                .tr
+                                          : 'verification_sms_banner_body'.tr)
+                                    : (controller.isRegistration
+                                          ? 'verification_register_banner_body'
+                                                .tr
+                                          : 'verification_banner_body'.tr),
                                 isKhmer: isKhmer,
                                 onDismiss: controller.dismissBanner,
                               ),

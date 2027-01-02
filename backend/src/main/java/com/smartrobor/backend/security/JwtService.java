@@ -120,25 +120,32 @@ public class JwtService {
     }
 
     public String generateToken(User user) {
-        if (user == null || user.getId() == null || user.getEmail() == null || user.getRole() == null) {
-            throw new IllegalArgumentException("User id, email, and role are required to issue a JWT");
+        boolean hasEmail = user != null && user.getEmail() != null && !user.getEmail().isBlank();
+        boolean hasPhone = user != null && user.getPhone() != null && !user.getPhone().isBlank();
+        if (user == null || user.getId() == null || user.getRole() == null || (!hasEmail && !hasPhone)) {
+            throw new IllegalArgumentException("User id, role, and email or phone are required to issue a JWT");
         }
 
         Instant now = Instant.now(clock);
         Instant expiresAt = now.plusMillis(properties.getExpirationMs());
 
-        JwtClaimsSet claims = JwtClaimsSet.builder()
+        JwtClaimsSet.Builder claimsBuilder = JwtClaimsSet.builder()
                 .issuer(issuer)
                 .issuedAt(now)
                 .expiresAt(expiresAt)
                 .subject(user.getId().toString())
-                .claim("email", user.getEmail())
                 .claim("role", user.getRole().name())
-                .claim("ver", user.getTokenVersion())
-                .build();
+                .claim("ver", user.getTokenVersion());
+        // Include whichever verified contact identifiers exist so phone-only accounts get valid JWTs.
+        if (hasEmail) {
+            claimsBuilder.claim("email", user.getEmail());
+        }
+        if (hasPhone) {
+            claimsBuilder.claim("phone", user.getPhone());
+        }
 
         JwsHeader header = JwsHeader.with(MacAlgorithm.HS256).build();
-        return jwtEncoder.encode(JwtEncoderParameters.from(header, claims)).getTokenValue();
+        return jwtEncoder.encode(JwtEncoderParameters.from(header, claimsBuilder.build())).getTokenValue();
     }
 
     /** Parses and verifies HS256 JWT, returning subject UUID and token version. */
@@ -191,8 +198,11 @@ public class JwtService {
         }
 
         String email = jwt.getClaimAsString("email");
+        String phone = jwt.getClaimAsString("phone");
         String role = jwt.getClaimAsString("role");
-        if (email == null || email.isBlank() || role == null || role.isBlank()) {
+        boolean hasEmail = email != null && !email.isBlank();
+        boolean hasPhone = phone != null && !phone.isBlank();
+        if ((!hasEmail && !hasPhone) || role == null || role.isBlank()) {
             return OAuth2TokenValidatorResult.failure(INVALID_CLAIMS_ERROR);
         }
         try {

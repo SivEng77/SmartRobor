@@ -2,6 +2,8 @@ package com.smartrobor.backend.auth.model;
 
 import jakarta.persistence.Column;
 import jakarta.persistence.Entity;
+import jakarta.persistence.EnumType;
+import jakarta.persistence.Enumerated;
 import jakarta.persistence.GeneratedValue;
 import jakarta.persistence.GenerationType;
 import jakarta.persistence.Id;
@@ -33,8 +35,16 @@ public class PasswordResetOtp {
     @Column(name = "user_id")
     private UUID userId;
 
-    @Column(name = "email", nullable = false, length = 255)
+    // Nullable when otpChannel is SMS (email resets require normalized email; SMS resets require canonical phone).
+    @Column(name = "email", length = 255)
     private String email;
+
+    @Column(name = "phone", length = 30)
+    private String phone;
+
+    @Enumerated(EnumType.STRING)
+    @Column(name = "otp_channel", nullable = false, length = 10)
+    private OtpChannel otpChannel = OtpChannel.EMAIL;
 
     @Column(name = "otp_hash", nullable = false, length = 255)
     private String otpHash;

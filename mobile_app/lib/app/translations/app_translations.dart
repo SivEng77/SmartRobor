@@ -29,7 +29,7 @@ class AppTranslations extends Translations {
       'login_title': 'Welcome back',
       'login_subtitle': 'Log in to manage your plan, shop and sales.',
       'login_identifier_label': 'Email or phone number',
-      'login_identifier_hint': 'you@business.com',
+      'login_identifier_hint': 'Enter email or phone',
       'login_password_label': 'Password',
       'login_password_hint': 'Enter your password',
       'login_show_password': 'Show password',
@@ -46,18 +46,18 @@ class AppTranslations extends Translations {
       'login_error_identifier_required':
           'Please enter your email or phone number.',
       'login_error_identifier_invalid':
-          'Enter a valid email address or phone number.',
+          'Enter a valid email or Cambodian phone number.',
       'login_error_password_required': 'Please enter your password.',
-      'login_error_password_short': 'Password must be at least 6 characters.',
-      'login_success_message': 'Signed in successfully (demo mode).',
+      'login_success_message': 'Signed in successfully.',
       'login_google_success': 'Google sign-in ready (demo mode).',
       'login_telegram_success': 'Telegram sign-in ready (demo mode).',
       'login_coming_soon': 'This screen will be available soon.',
       'register_title': 'Create your\naccount',
       'register_subtitle': 'Start planning or selling in\nminutes.',
       'register_name_label': 'Full name',
-      'register_name_hint': 'Your full name',
-      'register_identifier_label': 'Business email',
+      'register_name_hint': 'Enter your full name',
+      'register_identifier_label': 'Email or phone number',
+      'register_identifier_hint': 'Enter email or phone',
       'register_password_hint': 'At least 8 characters',
       'register_terms_label': 'I agree to the Terms and Privacy Policy',
       'register_button': 'Create Account',
@@ -65,10 +65,16 @@ class AppTranslations extends Translations {
       'register_error_title': 'Registration failed',
       'register_error_name_required': 'Please enter your full name.',
       'register_error_name_short': 'Full name must be at least 2 characters.',
+      'register_error_identifier_required':
+          'Please enter your email or phone number.',
+      'register_error_identifier_invalid':
+          'Enter a valid email or Cambodian phone number.',
       'register_error_email_required': 'Please enter your email address.',
       'register_error_email_invalid': 'Enter a valid email address.',
       'register_error_email_exists':
           'An account with this email already exists.',
+      'register_error_phone_exists':
+          'An account with this phone number already exists.',
       'register_error_server':
           'Could not send verification code. Please try again.',
       'register_error_password_short':
@@ -76,15 +82,20 @@ class AppTranslations extends Translations {
       'register_error_terms_required':
           'Please agree to the Terms and Privacy Policy.',
       'register_success_message': 'Account verified and created.',
-      'login_error_invalid_credentials': 'Invalid email or password.',
+      'login_error_invalid_credentials':
+          'Invalid email, phone number, or password.',
       'auth_error_network':
           'Cannot connect to SmartRobor server. Please check your network.',
+      'auth_error_timeout': 'Request timed out. Please try again.',
+      'auth_error_session_expired':
+          'Your session has expired. Please sign in again.',
       'auth_error_forbidden': 'This account is not permitted to sign in.',
       'auth_error_service_unavailable':
-          'Email service is temporarily unavailable. Please try again.',
+          'Verification service is temporarily unavailable. Please try again.',
       'auth_error_unexpected_response': 'Unexpected response from the server.',
       'forgot_password_title': 'Forgot password?',
       'forgot_password_subtitle': 'No worries, we got you.',
+      'forgot_password_identifier_hint': 'Email or phone number',
       'forgot_password_send_code': 'Send code',
       'forgot_password_error_server':
           'Could not send reset code. Please try again.',
@@ -94,7 +105,7 @@ class AppTranslations extends Translations {
           'Your reset session has expired. Please request a new code.',
       'verification_title': 'Verification',
       'verification_subtitle': 'Enter the code to continue',
-      'verification_default_target': 'YourEmail@gmail.com or your SMS',
+      'verification_default_target': 'your email address',
       'verification_sent_to': 'We sent a code to\n@target',
       'verification_expires_in': 'Code expires in @time',
       'verification_expired': 'Code expired',
@@ -113,7 +124,12 @@ class AppTranslations extends Translations {
           'If an account exists for this email, the code is on its way.',
       'verification_register_banner_body':
           'We sent a 6-digit verification code to confirm your email.',
-      'verification_success_message': 'Code verified successfully (demo mode).',
+      'verification_sms_banner_title': 'Check your SMS',
+      'verification_sms_banner_body':
+          'If a verified account matches this phone number, the SMS code is on its way.',
+      'verification_sms_register_banner_body':
+          'We sent a 6-digit verification code via SMS to confirm your phone number.',
+      'verification_success_message': 'Code verified successfully.',
       'reset_password_title': 'Set new password',
       'reset_password_subtitle': 'Choose a strong password for your account',
       'reset_new_password_hint': 'New Password',
@@ -132,6 +148,8 @@ class AppTranslations extends Translations {
       'home_subtitle': 'Your account is verified and signed in.',
       'home_label_name': 'Full name',
       'home_label_email': 'Verified email',
+      'home_label_phone': 'Phone number',
+      'home_phone_verified_tag': 'Verified',
       'home_label_role': 'Account role',
       'home_label_status': 'Status',
       'home_refresh_profile': 'Refresh profile',
@@ -165,7 +183,7 @@ class AppTranslations extends Translations {
       'login_title': 'សូមស្វាគមន៍ត្រឡប់មកវិញ',
       'login_subtitle': 'ចូលគណនីដើម្បីគ្រប់គ្រងផែនការ ហាង និងការលក់របស់អ្នក។',
       'login_identifier_label': 'អ៊ីមែល ឬលេខទូរស័ព្ទ',
-      'login_identifier_hint': 'you@business.com',
+      'login_identifier_hint': 'បញ្ចូលអ៊ីមែល ឬលេខទូរស័ព្ទ',
       'login_password_label': 'ពាក្យសម្ងាត់',
       'login_password_hint': 'បញ្ចូលពាក្យសម្ងាត់របស់អ្នក',
       'login_show_password': 'បង្ហាញពាក្យសម្ងាត់',
@@ -182,10 +200,9 @@ class AppTranslations extends Translations {
       'login_error_identifier_required':
           'សូមបញ្ចូលអ៊ីមែល ឬលេខទូរស័ព្ទរបស់អ្នក។',
       'login_error_identifier_invalid':
-          'សូមបញ្ចូលអ៊ីមែល ឬលេខទូរស័ព្ទឱ្យបានត្រឹមត្រូវ។',
+          'សូមបញ្ចូលអ៊ីមែល ឬលេខទូរស័ព្ទកម្ពុជាឱ្យបានត្រឹមត្រូវ។',
       'login_error_password_required': 'សូមបញ្ចូលពាក្យសម្ងាត់របស់អ្នក។',
-      'login_error_password_short': 'ពាក្យសម្ងាត់ត្រូវមានយ៉ាងតិច ៦ តួអក្សរ។',
-      'login_success_message': 'បានចូលគណនីដោយជោគជ័យ (សាកល្បង)។',
+      'login_success_message': 'បានចូលគណនីដោយជោគជ័យ។',
       'login_google_success': 'Google រួចរាល់សម្រាប់ចូលគណនី (សាកល្បង)។',
       'login_telegram_success': 'Telegram រួចរាល់សម្រាប់ចូលគណនី (សាកល្បង)។',
       'login_coming_soon': 'ទំព័រនេះនឹងមានឆាប់ៗនេះ។',
@@ -193,8 +210,9 @@ class AppTranslations extends Translations {
       'register_subtitle':
           'ចាប់ផ្តើមរៀបចំផែនការ ឬលក់\nក្នុងរយៈពេលប៉ុន្មាននាទី។',
       'register_name_label': 'ឈ្មោះពេញ',
-      'register_name_hint': 'ឈ្មោះពេញរបស់អ្នក',
-      'register_identifier_label': 'អ៊ីមែលអាជីវកម្ម',
+      'register_name_hint': 'បញ្ចូលឈ្មោះពេញរបស់អ្នក',
+      'register_identifier_label': 'អ៊ីមែល ឬលេខទូរស័ព្ទ',
+      'register_identifier_hint': 'បញ្ចូលអ៊ីមែល ឬលេខទូរស័ព្ទ',
       'register_password_hint': 'យ៉ាងតិច ៨ តួអក្សរ',
       'register_terms_label': 'ខ្ញុំយល់ព្រមតាមលក្ខខណ្ឌ និងគោលការណ៍ឯកជនភាព',
       'register_button': 'បង្កើតគណនី',
@@ -202,25 +220,35 @@ class AppTranslations extends Translations {
       'register_error_title': 'ការបង្កើតគណនីបរាជ័យ',
       'register_error_name_required': 'សូមបញ្ចូលឈ្មោះពេញរបស់អ្នក។',
       'register_error_name_short': 'ឈ្មោះពេញត្រូវមានយ៉ាងតិច ២ តួអក្សរ។',
+      'register_error_identifier_required':
+          'សូមបញ្ចូលអ៊ីមែល ឬលេខទូរស័ព្ទរបស់អ្នក។',
+      'register_error_identifier_invalid':
+          'សូមបញ្ចូលអ៊ីមែល ឬលេខទូរស័ព្ទកម្ពុជាឱ្យបានត្រឹមត្រូវ។',
       'register_error_email_required': 'សូមបញ្ចូលអ៊ីមែលរបស់អ្នក។',
       'register_error_email_invalid': 'សូមបញ្ចូលអ៊ីមែលឱ្យបានត្រឹមត្រូវ។',
       'register_error_email_exists': 'អ៊ីមែលនេះមានគណនីរួចហើយ។',
+      'register_error_phone_exists': 'លេខទូរស័ព្ទនេះមានគណនីរួចហើយ។',
       'register_error_server':
           'មិនអាចផ្ញើលេខកូដផ្ទៀងផ្ទាត់បានទេ។ សូមព្យាយាមម្តងទៀត។',
       'register_error_password_short': 'ពាក្យសម្ងាត់ត្រូវមានយ៉ាងតិច ៨ តួអក្សរ។',
       'register_error_terms_required':
           'សូមយល់ព្រមតាមលក្ខខណ្ឌ និងគោលការណ៍ឯកជនភាព។',
       'register_success_message': 'បានផ្ទៀងផ្ទាត់ និងបង្កើតគណនីដោយជោគជ័យ។',
-      'login_error_invalid_credentials': 'អ៊ីមែល ឬពាក្យសម្ងាត់មិនត្រឹមត្រូវ។',
+      'login_error_invalid_credentials':
+          'អ៊ីមែល លេខទូរស័ព្ទ ឬពាក្យសម្ងាត់មិនត្រឹមត្រូវ។',
       'auth_error_network':
           'មិនអាចភ្ជាប់ទៅម៉ាស៊ីនបម្រើ SmartRobor បានទេ។ សូមពិនិត្យបណ្តាញរបស់អ្នក។',
+      'auth_error_timeout': 'ការតភ្ជាប់អស់ពេលកំណត់។ សូមព្យាយាមម្តងទៀត។',
+      'auth_error_session_expired':
+          'វគ្គចូលប្រើរបស់អ្នកបានផុតកំណត់។ សូមចូលគណនីម្តងទៀត។',
       'auth_error_forbidden': 'គណនីនេះមិនអនុញ្ញាតឱ្យចូលប្រើប្រាស់ទេ។',
       'auth_error_service_unavailable':
-          'សេវាផ្ញើអ៊ីមែលកំពុងមានបញ្ហា។ សូមព្យាយាមម្តងទៀត។',
+          'សេវាផ្ញើលេខកូដផ្ទៀងផ្ទាត់កំពុងមានបញ្ហា។ សូមព្យាយាមម្តងទៀត។',
       'auth_error_unexpected_response':
           'ទទួលបានការឆ្លើយតបមិនត្រឹមត្រូវពីម៉ាស៊ីនបម្រើ។',
       'forgot_password_title': 'ភ្លេចពាក្យសម្ងាត់?',
       'forgot_password_subtitle': 'កុំបារម្ភ យើងជួយអ្នកបាន។',
+      'forgot_password_identifier_hint': 'អ៊ីមែល ឬលេខទូរស័ព្ទ',
       'forgot_password_send_code': 'ផ្ញើលេខកូដ',
       'forgot_password_error_server':
           'មិនអាចផ្ញើលេខកូដកំណត់ពាក្យសម្ងាត់បានទេ។ សូមព្យាយាមម្តងទៀត។',
@@ -230,7 +258,7 @@ class AppTranslations extends Translations {
           'វគ្គកំណត់ពាក្យសម្ងាត់បានផុតកំណត់។ សូមស្នើសុំលេខកូដថ្មី។',
       'verification_title': 'ផ្ទៀងផ្ទាត់',
       'verification_subtitle': 'បញ្ចូលលេខកូដដើម្បីបន្ត',
-      'verification_default_target': 'អ៊ីមែល ឬសារ SMS របស់អ្នក',
+      'verification_default_target': 'អ៊ីមែលរបស់អ្នក',
       'verification_sent_to': 'យើងបានផ្ញើលេខកូដទៅ\n@target',
       'verification_expires_in': 'លេខកូដផុតកំណត់ក្នុង @time',
       'verification_expired': 'លេខកូដបានផុតកំណត់',
@@ -248,7 +276,12 @@ class AppTranslations extends Translations {
           'ប្រសិនបើមានគណនីសម្រាប់អ៊ីមែលនេះ លេខកូដកំពុងផ្ញើទៅអ្នកហើយ។',
       'verification_register_banner_body':
           'យើងបានផ្ញើលេខកូដ ៦ ខ្ទង់ដើម្បីបញ្ជាក់អ៊ីមែលរបស់អ្នក។',
-      'verification_success_message': 'ផ្ទៀងផ្ទាត់លេខកូដដោយជោគជ័យ (សាកល្បង)។',
+      'verification_sms_banner_title': 'ពិនិត្យសារ SMS របស់អ្នក',
+      'verification_sms_banner_body':
+          'ប្រសិនបើមានគណនីដែលបានផ្ទៀងផ្ទាត់លេខនេះ លេខកូដ SMS កំពុងផ្ញើទៅអ្នកហើយ។',
+      'verification_sms_register_banner_body':
+          'យើងបានផ្ញើលេខកូដ ៦ ខ្ទង់តាម SMS ដើម្បីបញ្ជាក់លេខទូរស័ព្ទរបស់អ្នក។',
+      'verification_success_message': 'ផ្ទៀងផ្ទាត់លេខកូដដោយជោគជ័យ។',
       'reset_password_title': 'កំណត់ពាក្យសម្ងាត់ថ្មី',
       'reset_password_subtitle':
           'ជ្រើសរើសពាក្យសម្ងាត់រឹងមាំសម្រាប់គណនីរបស់អ្នក',
@@ -269,6 +302,8 @@ class AppTranslations extends Translations {
       'home_subtitle': 'គណនីរបស់អ្នកត្រូវបានផ្ទៀងផ្ទាត់ និងចូលប្រើរួចហើយ។',
       'home_label_name': 'ឈ្មោះពេញ',
       'home_label_email': 'អ៊ីមែលដែលបានផ្ទៀងផ្ទាត់',
+      'home_label_phone': 'លេខទូរស័ព្ទ',
+      'home_phone_verified_tag': 'បានផ្ទៀងផ្ទាត់',
       'home_label_role': 'តួនាទីគណនី',
       'home_label_status': 'ស្ថានភាព',
       'home_refresh_profile': 'ទាញព័ត៌មានគណនីឡើងវិញ',

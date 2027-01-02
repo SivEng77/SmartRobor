@@ -32,7 +32,7 @@ public class RegistrationEmailOtp {
     @Column(name = "registration_id", nullable = false, unique = true, length = 64)
     private String registrationId;
 
-    @Column(name = "email", nullable = false, length = 255)
+    @Column(name = "email", length = 255)
     private String email;
 
     @Column(name = "password_hash", nullable = false, length = 255)
@@ -43,6 +43,10 @@ public class RegistrationEmailOtp {
 
     @Column(name = "phone", length = 30)
     private String phone;
+
+    @Enumerated(EnumType.STRING)
+    @Column(name = "otp_channel", nullable = false, length = 10)
+    private OtpChannel otpChannel = OtpChannel.EMAIL;
 
     @Enumerated(EnumType.STRING)
     @Column(name = "role", nullable = false, length = 20)

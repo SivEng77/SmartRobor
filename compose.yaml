@@ -28,6 +28,7 @@ services:
       - ./backend/src/main/resources/db/migration/V2__v8_ai_integration_tables.sql:/migrations/V2__v8_ai_integration_tables.sql:ro
       - ./backend/src/main/resources/db/migration/V3__registration_email_otp.sql:/migrations/V3__registration_email_otp.sql:ro
       - ./backend/src/main/resources/db/migration/V4__password_reset_otps.sql:/migrations/V4__password_reset_otps.sql:ro
+      - ./backend/src/main/resources/db/migration/V5__phone_otp_plasgate.sql:/migrations/V5__phone_otp_plasgate.sql:ro
     healthcheck:
       # pg_isready alone only checks TCP acceptance (even if 'smartrobor' DB or schema is missing);
       # also verify SQL login to 'smartrobor', extensions.postgis, and all 14 approved tables.
@@ -174,6 +175,7 @@ services:
       - ./backend/src/main/resources/db/migration/V2__v8_ai_integration_tables.sql:/migrations/V2__v8_ai_integration_tables.sql:ro
       - ./backend/src/main/resources/db/migration/V3__registration_email_otp.sql:/migrations/V3__registration_email_otp.sql:ro
       - ./backend/src/main/resources/db/migration/V4__password_reset_otps.sql:/migrations/V4__password_reset_otps.sql:ro
+      - ./backend/src/main/resources/db/migration/V5__phone_otp_plasgate.sql:/migrations/V5__phone_otp_plasgate.sql:ro
 
   mailpit-test:
     # Test SMTP catcher (UI/API: http://127.0.0.1:18025).

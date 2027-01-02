@@ -7,3 +7,4 @@ CREATE DATABASE smartrobor TEMPLATE template0 ENCODING 'UTF8';
 \i /migrations/V2__v8_ai_integration_tables.sql
 \i /migrations/V3__registration_email_otp.sql
 \i /migrations/V4__password_reset_otps.sql
+\i /migrations/V5__phone_otp_plasgate.sql

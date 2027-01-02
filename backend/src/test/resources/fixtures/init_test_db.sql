@@ -8,3 +8,4 @@ CREATE DATABASE smartrobor_test TEMPLATE template0 ENCODING 'UTF8';
 \i /fixtures/V2__v8_ai_integration_tables.sql
 \i /fixtures/V3__registration_email_otp.sql
 \i /fixtures/V4__password_reset_otps.sql
+\i /fixtures/V5__phone_otp_plasgate.sql

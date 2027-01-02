@@ -23,27 +23,35 @@ class LoginRepository {
 
   Future<LoginResult> resendRegistrationOtp({
     required String registrationId,
-    required String email,
+    String? email,
+    String? destination,
+    OtpChannel channel = OtpChannel.email,
   }) {
     return _apiClient.resendRegistrationOtp(
       registrationId: registrationId,
       email: email,
+      destination: destination,
+      channel: channel,
     );
   }
 
   Future<OtpVerificationResult> verifyRegistrationOtp({
     required String registrationId,
-    required String email,
+    String? email,
+    String? destination,
+    OtpChannel channel = OtpChannel.email,
     required String code,
   }) {
     return _apiClient.verifyRegistrationOtp(
       registrationId: registrationId,
       email: email,
+      destination: destination,
+      channel: channel,
       code: code,
     );
   }
 
-  Future<UserProfileModel?> getCurrentUser(String authorizationHeader) {
+  Future<ProfileFetchResult> getCurrentUser(String authorizationHeader) {
     return _apiClient.getCurrentUser(authorizationHeader);
   }
 
@@ -54,9 +62,11 @@ class LoginRepository {
   Future<LoginResult> requestPasswordResetCode(
     String destination, {
     String? languagePreference,
+    OtpChannel channel = OtpChannel.email,
   }) {
     return _apiClient.requestPasswordResetOtp(
-      email: destination,
+      destination: destination,
+      channel: channel,
       languagePreference: languagePreference,
     );
   }
@@ -64,18 +74,25 @@ class LoginRepository {
   Future<LoginResult> resendPasswordResetCode({
     required String resetId,
     required String email,
+    OtpChannel channel = OtpChannel.email,
   }) {
-    return _apiClient.resendPasswordResetOtp(resetId: resetId, email: email);
+    return _apiClient.resendPasswordResetOtp(
+      resetId: resetId,
+      destination: email,
+      channel: channel,
+    );
   }
 
   Future<OtpVerificationResult> verifyResetCode({
     required String resetId,
     required String destination,
     required String code,
+    OtpChannel channel = OtpChannel.email,
   }) {
     return _apiClient.verifyPasswordResetOtp(
       resetId: resetId,
-      email: destination,
+      destination: destination,
+      channel: channel,
       code: code,
     );
   }
@@ -85,10 +102,12 @@ class LoginRepository {
     required String destination,
     required String resetToken,
     required String newPassword,
+    OtpChannel channel = OtpChannel.email,
   }) {
     return _apiClient.confirmPasswordReset(
       resetId: resetId,
-      email: destination,
+      destination: destination,
+      channel: channel,
       resetToken: resetToken,
       newPassword: newPassword,
     );

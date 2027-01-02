@@ -2,6 +2,8 @@ import 'package:flutter/widgets.dart';
 import 'package:get/get.dart';
 import '../../../app/routes/app_routes.dart';
 import '../../../core/services/app_preferences_service.dart';
+import '../../../core/validation/email_validator.dart';
+import '../../../core/validation/phone_validator.dart';
 import '../models/forgot_password_models.dart';
 import '../repositories/login_repository.dart';
 
@@ -23,10 +25,6 @@ class ForgotPasswordViewModel extends GetxController {
   final RxnString identifierError = RxnString();
   final RxnString serverErrorMessage = RxnString();
 
-  static final RegExp _emailPattern = RegExp(
-    r'^[A-Za-z0-9._%+\-]+@[A-Za-z0-9.\-]+\.[A-Za-z]{2,}$',
-  );
-
   @override
   void onInit() {
     super.onInit();
@@ -47,13 +45,14 @@ class ForgotPasswordViewModel extends GetxController {
   }
 
   bool validateForm() {
-    final email = identifierController.text.trim();
-    if (email.isEmpty) {
-      identifierError.value = 'register_error_email_required';
+    final identifier = identifierController.text.trim();
+    if (identifier.isEmpty) {
+      identifierError.value = 'login_error_identifier_required';
       return false;
     }
-    if (!_emailPattern.hasMatch(email)) {
-      identifierError.value = 'register_error_email_invalid';
+    if (!EmailValidator.isValid(identifier) &&
+        !PhoneValidator.isValid(identifier)) {
+      identifierError.value = 'login_error_identifier_invalid';
       return false;
     }
     identifierError.value = null;
@@ -66,13 +65,17 @@ class ForgotPasswordViewModel extends GetxController {
 
     if (!validateForm()) return;
 
-    final email = identifierController.text.trim().toLowerCase();
+    final raw = identifierController.text.trim();
+    final isSms = PhoneValidator.isValid(raw);
+    final channel = isSms ? OtpChannel.sms : OtpChannel.email;
+    final target = isSms ? PhoneValidator.normalize(raw)! : raw.toLowerCase();
     final lang = _preferencesService.languageCode.value == 'km' ? 'km' : 'en';
     isLoading.value = true;
     serverErrorMessage.value = null;
     try {
       final result = await _repository.requestPasswordResetCode(
-        email,
+        target,
+        channel: channel,
         languagePreference: lang,
       );
       if (isClosed) return;
@@ -83,12 +86,17 @@ class ForgotPasswordViewModel extends GetxController {
           serverErrorMessage.value = 'auth_error_unexpected_response'.tr;
           return;
         }
+        final resolvedChannel = result.channel ?? channel;
         Get.toNamed<void>(
           AppRoutes.verification,
           arguments: VerificationRouteArgs(
-            destination: result.userId ?? email,
+            destination: resolvedChannel == OtpChannel.sms
+                ? (result.phone ?? target)
+                : (result.userId ?? target),
             showSentBanner: true,
             purpose: VerificationPurpose.passwordReset,
+            channel: resolvedChannel,
+            phone: result.phone ?? (isSms ? target : null),
             resetId: resetId,
             expiresInSeconds: result.expiresInSeconds ?? 180,
             resendCooldownSeconds: result.resendCooldownSeconds ?? 30,

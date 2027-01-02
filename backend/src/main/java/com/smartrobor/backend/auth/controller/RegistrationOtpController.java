@@ -31,7 +31,10 @@ public class RegistrationOtpController {
             @Valid @RequestBody RegisterRequest request
     ) {
         RegisterOtpResponse response = registrationOtpService.requestOtp(request);
-        return ResponseEntity.ok(ApiResponse.ok(response, "Verification code sent to your email"));
+        String msg = response.channel() == com.smartrobor.backend.auth.model.OtpChannel.SMS
+                ? "Verification code sent to your phone via SMS"
+                : "Verification code sent to your email";
+        return ResponseEntity.ok(ApiResponse.ok(response, msg));
     }
 
     @PostMapping("/resend-otp")
@@ -39,7 +42,10 @@ public class RegistrationOtpController {
             @Valid @RequestBody ResendRegistrationOtpRequest request
     ) {
         RegisterOtpResponse response = registrationOtpService.resendOtp(request);
-        return ResponseEntity.ok(ApiResponse.ok(response, "New verification code sent to your email"));
+        String msg = response.channel() == com.smartrobor.backend.auth.model.OtpChannel.SMS
+                ? "New verification code sent to your phone via SMS"
+                : "New verification code sent to your email";
+        return ResponseEntity.ok(ApiResponse.ok(response, msg));
     }
 
     @PostMapping("/verify-otp")

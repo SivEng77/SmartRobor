@@ -1,6 +1,7 @@
 import 'package:flutter/material.dart';
 import 'package:get/get.dart';
 import '../../../core/theme/app_colors.dart';
+import '../../../core/validation/phone_validator.dart';
 import '../../../core/widgets/gradient_background.dart';
 import '../view_models/home_view_model.dart';
 
@@ -81,12 +82,28 @@ class HomeView extends GetView<HomeViewModel> {
                               value: user?.fullName ?? '-',
                               isKhmer: isKhmer,
                             ),
-                            const Divider(height: 24),
-                            _InfoRow(
-                              label: 'home_label_email'.tr,
-                              value: user?.email ?? '-',
-                              isKhmer: isKhmer,
-                            ),
+                            if (user?.email != null &&
+                                user!.email!.isNotEmpty) ...[
+                              const Divider(height: 24),
+                              _InfoRow(
+                                label: 'home_label_email'.tr,
+                                value: user.email!,
+                                isKhmer: isKhmer,
+                              ),
+                            ],
+                            if (user?.phone != null &&
+                                user!.phone!.isNotEmpty) ...[
+                              const Divider(height: 24),
+                              _InfoRow(
+                                label: user.phoneVerified
+                                    ? '${'home_label_phone'.tr} (${'home_phone_verified_tag'.tr})'
+                                    : 'home_label_phone'.tr,
+                                value: PhoneValidator.formatDisplay(
+                                  user.phone!,
+                                ),
+                                isKhmer: isKhmer,
+                              ),
+                            ],
                             const Divider(height: 24),
                             _InfoRow(
                               label: 'home_label_role'.tr,

@@ -243,6 +243,43 @@ class AuthServiceTest {
                 .isInstanceOf(ResourceNotFoundException.class);
     }
 
+    @Test
+    void loginSupportsVerifiedPhoneOnlyAccountAndRejectsUnverifiedPhone() {
+        User phoneOnlyUser = new User();
+        phoneOnlyUser.setId(UUID.randomUUID());
+        phoneOnlyUser.setEmail(null);
+        phoneOnlyUser.setPhone("85512345678");
+        phoneOnlyUser.setPhoneVerifiedAt(Instant.now());
+        phoneOnlyUser.setPasswordHash(passwordEncoder.encode("StrongPass123"));
+        phoneOnlyUser.setFullName("Phone Owner");
+        phoneOnlyUser.setRole(UserRole.ENTREPRENEUR);
+        phoneOnlyUser.setAccountStatus(AccountStatus.ACTIVE);
+        phoneOnlyUser.setLanguagePreference("km");
+        phoneOnlyUser.setCreatedAt(Instant.now());
+
+        when(userRepository.findByPhoneAndPhoneVerifiedAtIsNotNull("85512345678"))
+                .thenReturn(Optional.of(phoneOnlyUser));
+        when(userRepository.findByPhoneAndPhoneVerifiedAtIsNotNull("855961234567"))
+                .thenReturn(Optional.empty());
+        when(userRepository.findById(phoneOnlyUser.getId())).thenReturn(Optional.of(phoneOnlyUser));
+        when(jwtService.generateToken(phoneOnlyUser)).thenReturn("phone-jwt");
+        when(jwtService.getExpirationMs()).thenReturn(86_400_000L);
+
+        AuthResponse response = authService.login(new LoginRequest(null, "012 345 678", "StrongPass123"));
+        assertThat(response.accessToken()).isEqualTo("phone-jwt");
+        assertThat(response.user().email()).isNull();
+        assertThat(response.user().phone()).isEqualTo("85512345678");
+        assertThat(response.user().phoneVerified()).isTrue();
+
+        UserProfileResponse profile = authService.getCurrentUser(phoneOnlyUser.getId());
+        assertThat(profile.email()).isNull();
+        assertThat(profile.phoneVerified()).isTrue();
+
+        // Unverified optional contact phone cannot authenticate.
+        assertThatThrownBy(() -> authService.login(new LoginRequest(null, "096 123 4567", "StrongPass123")))
+                .isInstanceOf(UnauthorizedException.class);
+    }
+
     private User buildActiveUser(String email, String rawPassword) {
         User user = new User();
         user.setId(UUID.randomUUID());

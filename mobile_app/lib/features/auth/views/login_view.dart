@@ -60,8 +60,7 @@ class LoginView extends GetView<LoginViewModel> {
                                   () => LoginTextField(
                                     label: 'login_identifier_label'.tr,
                                     hintText: 'login_identifier_hint'.tr,
-                                    controller:
-                                        controller.identifierController,
+                                    controller: controller.identifierController,
                                     focusNode: controller.identifierFocusNode,
                                     prefixIcon: Icons.mail_outline_rounded,
                                     isFocused:
@@ -69,7 +68,7 @@ class LoginView extends GetView<LoginViewModel> {
                                     isKhmer: isKhmer,
                                     errorText:
                                         controller.identifierError.value?.tr,
-                                    keyboardType: TextInputType.emailAddress,
+                                    keyboardType: TextInputType.text,
                                     textInputAction: TextInputAction.next,
                                     autofillHints: const [
                                       AutofillHints.username,
@@ -390,11 +389,7 @@ class _OrContinueDivider extends StatelessWidget {
     return Row(
       children: [
         const Expanded(
-          child: Divider(
-            height: 1,
-            thickness: 1,
-            color: AppColors.cardBorder,
-          ),
+          child: Divider(height: 1, thickness: 1, color: AppColors.cardBorder),
         ),
         Padding(
           padding: const EdgeInsets.symmetric(horizontal: 14),
@@ -409,11 +404,7 @@ class _OrContinueDivider extends StatelessWidget {
           ),
         ),
         const Expanded(
-          child: Divider(
-            height: 1,
-            thickness: 1,
-            color: AppColors.cardBorder,
-          ),
+          child: Divider(height: 1, thickness: 1, color: AppColors.cardBorder),
         ),
       ],
     );

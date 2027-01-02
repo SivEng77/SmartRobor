@@ -1,3 +1,4 @@
+import 'dart:async';
 import 'dart:convert';
 import 'package:get/get.dart';
 import '../../../core/config/api_config.dart';
@@ -37,12 +38,15 @@ class AuthApiClient extends GetConnect {
 
   Future<LoginResult> resendRegistrationOtp({
     required String registrationId,
-    required String email,
+    String? email,
+    String? destination,
+    OtpChannel channel = OtpChannel.email,
   }) async {
     try {
+      final target = (destination ?? email ?? '').trim();
       final response = await post<dynamic>('/api/v1/auth/register/resend-otp', {
         'registrationId': registrationId.trim(),
-        'email': email.trim(),
+        if (channel == OtpChannel.sms) 'phone': target else 'email': target,
       });
       return parseOtpDispatchResponse(
         statusCode: response.statusCode,
@@ -60,14 +64,17 @@ class AuthApiClient extends GetConnect {
 
   Future<OtpVerificationResult> verifyRegistrationOtp({
     required String registrationId,
-    required String email,
+    String? email,
+    String? destination,
+    OtpChannel channel = OtpChannel.email,
     required String code,
   }) async {
     try {
+      final target = (destination ?? email ?? '').trim();
       final response = await post<dynamic>('/api/v1/auth/register/verify-otp', {
         'registrationId': registrationId.trim(),
-        'email': email.trim(),
         'otpCode': code.trim(),
+        if (channel == OtpChannel.sms) 'phone': target else 'email': target,
       });
       return parseVerifyOtpResponse(
         statusCode: response.statusCode,
@@ -103,32 +110,52 @@ class AuthApiClient extends GetConnect {
     }
   }
 
-  Future<UserProfileModel?> getCurrentUser(String authorizationHeader) async {
+  Future<ProfileFetchResult> getCurrentUser(String authorizationHeader) async {
     try {
       final response = await get<dynamic>(
         '/api/v1/auth/me',
         headers: {'Authorization': authorizationHeader},
       );
+      final statusText = (response.statusText ?? '').toLowerCase();
+      final isTimeout =
+          statusText.contains('timeout') || statusText.contains('timed out');
       return parseProfileResponse(
         statusCode: response.statusCode,
         body: response.body,
+        hasConnectionError: response.status.connectionError,
+        isTimeout: isTimeout,
+      );
+    } on TimeoutException {
+      return const ProfileFetchResult(
+        status: ProfileFetchStatus.timeout,
+        messageKey: 'auth_error_timeout',
       );
     } catch (_) {
-      return null;
+      return const ProfileFetchResult(
+        status: ProfileFetchStatus.networkError,
+        messageKey: 'auth_error_network',
+      );
     }
   }
 
   Future<LoginResult> requestPasswordResetOtp({
-    required String email,
+    String? email,
+    String? destination,
+    OtpChannel channel = OtpChannel.email,
     String? languagePreference,
   }) async {
     try {
       final lang = (languagePreference == 'km' || languagePreference == 'en')
           ? languagePreference
           : 'km';
+      final target = (destination ?? email ?? '').trim();
+      final body = <String, dynamic>{
+        'languagePreference': lang,
+        if (channel == OtpChannel.sms) 'phone': target else 'email': target,
+      };
       final response = await post<dynamic>(
         '/api/v1/auth/password-reset/request-otp',
-        {'email': email.trim(), 'languagePreference': lang},
+        body,
       );
       return parsePasswordResetDispatchResponse(
         statusCode: response.statusCode,
@@ -146,12 +173,19 @@ class AuthApiClient extends GetConnect {
 
   Future<LoginResult> resendPasswordResetOtp({
     required String resetId,
-    required String email,
+    String? email,
+    String? destination,
+    OtpChannel channel = OtpChannel.email,
   }) async {
     try {
+      final target = (destination ?? email ?? '').trim();
+      final body = <String, dynamic>{
+        'resetId': resetId.trim(),
+        if (channel == OtpChannel.sms) 'phone': target else 'email': target,
+      };
       final response = await post<dynamic>(
         '/api/v1/auth/password-reset/resend-otp',
-        {'resetId': resetId.trim(), 'email': email.trim()},
+        body,
       );
       return parsePasswordResetDispatchResponse(
         statusCode: response.statusCode,
@@ -169,17 +203,21 @@ class AuthApiClient extends GetConnect {
 
   Future<OtpVerificationResult> verifyPasswordResetOtp({
     required String resetId,
-    required String email,
+    String? email,
+    String? destination,
+    OtpChannel channel = OtpChannel.email,
     required String code,
   }) async {
     try {
+      final target = (destination ?? email ?? '').trim();
+      final body = <String, dynamic>{
+        'resetId': resetId.trim(),
+        'otpCode': code.trim(),
+        if (channel == OtpChannel.sms) 'phone': target else 'email': target,
+      };
       final response = await post<dynamic>(
         '/api/v1/auth/password-reset/verify-otp',
-        {
-          'resetId': resetId.trim(),
-          'email': email.trim(),
-          'otpCode': code.trim(),
-        },
+        body,
       );
       return parseVerifyPasswordResetOtpResponse(
         statusCode: response.statusCode,
@@ -196,18 +234,24 @@ class AuthApiClient extends GetConnect {
 
   Future<OtpVerificationResult> confirmPasswordReset({
     required String resetId,
-    required String email,
+    String? email,
+    String? destination,
+    OtpChannel channel = OtpChannel.email,
     required String resetToken,
     required String newPassword,
   }) async {
     try {
-      final response =
-          await post<dynamic>('/api/v1/auth/password-reset/confirm', {
-            'resetId': resetId.trim(),
-            'email': email.trim(),
-            'resetToken': resetToken.trim(),
-            'newPassword': newPassword,
-          });
+      final target = (destination ?? email ?? '').trim();
+      final body = <String, dynamic>{
+        'resetId': resetId.trim(),
+        'resetToken': resetToken.trim(),
+        'newPassword': newPassword,
+        if (channel == OtpChannel.sms) 'phone': target else 'email': target,
+      };
+      final response = await post<dynamic>(
+        '/api/v1/auth/password-reset/confirm',
+        body,
+      );
       return parseConfirmPasswordResetResponse(
         statusCode: response.statusCode,
         body: response.body,
@@ -244,10 +288,16 @@ class AuthApiClient extends GetConnect {
           messageKey: 'auth_error_unexpected_response',
         );
       }
+      final channel = _parseOtpChannel(data?['channel']);
+      final phone = data?['phone']?.toString().trim();
       return LoginResult(
         success: true,
-        messageKey: 'verification_banner_body',
+        messageKey: channel == OtpChannel.sms
+            ? 'verification_sms_banner_body'
+            : 'verification_banner_body',
         userId: data?['email']?.toString(),
+        phone: (phone != null && phone.isNotEmpty) ? phone : null,
+        channel: channel,
         resetId: resetId,
         statusCode: statusCode,
         expiresInSeconds: parseInt(data?['expiresInSeconds']) ?? 180,
@@ -362,10 +412,16 @@ class AuthApiClient extends GetConnect {
           messageKey: 'auth_error_unexpected_response',
         );
       }
+      final channel = _parseOtpChannel(data?['channel']);
+      final phone = data?['phone']?.toString().trim();
       return LoginResult(
         success: true,
-        messageKey: 'verification_register_banner_body',
+        messageKey: channel == OtpChannel.sms
+            ? 'verification_sms_register_banner_body'
+            : 'verification_register_banner_body',
         userId: data?['email']?.toString(),
+        phone: (phone != null && phone.isNotEmpty) ? phone : null,
+        channel: channel,
         registrationId: registrationId,
         statusCode: statusCode,
         expiresInSeconds: parseInt(data?['expiresInSeconds']) ?? 180,
@@ -462,7 +518,8 @@ class AuthApiClient extends GetConnect {
         return LoginResult(
           success: true,
           messageKey: successMessageKey,
-          userId: session.user.email,
+          userId: session.user.email ?? session.user.phone,
+          phone: session.user.phone,
           session: session,
           statusCode: statusCode,
         );
@@ -483,18 +540,75 @@ class AuthApiClient extends GetConnect {
     );
   }
 
-  static UserProfileModel? parseProfileResponse({
+  static ProfileFetchResult parseProfileResponse({
     required int? statusCode,
     required dynamic body,
+    bool hasConnectionError = false,
+    bool isTimeout = false,
   }) {
-    if (statusCode == null || statusCode < 200 || statusCode >= 300) {
-      return null;
+    if (isTimeout) {
+      return const ProfileFetchResult(
+        status: ProfileFetchStatus.timeout,
+        messageKey: 'auth_error_timeout',
+      );
     }
-    final data = extractDataMap(decodeMap(body));
+    if (hasConnectionError || statusCode == null) {
+      return const ProfileFetchResult(
+        status: ProfileFetchStatus.networkError,
+        messageKey: 'auth_error_network',
+      );
+    }
+
+    final map = decodeMap(body);
+    if (statusCode == 401) {
+      return ProfileFetchResult(
+        status: ProfileFetchStatus.unauthorized,
+        statusCode: statusCode,
+        messageKey: 'auth_error_session_expired',
+        serverMessage: extractErrorMessage(map),
+      );
+    }
+    if (statusCode == 403) {
+      return ProfileFetchResult(
+        status: ProfileFetchStatus.forbidden,
+        statusCode: statusCode,
+        messageKey: 'auth_error_forbidden',
+        serverMessage: extractErrorMessage(map),
+      );
+    }
+    if (statusCode < 200 || statusCode >= 300) {
+      return ProfileFetchResult(
+        status: ProfileFetchStatus.serverError,
+        statusCode: statusCode,
+        messageKey: statusCode == 503
+            ? 'auth_error_service_unavailable'
+            : 'home_profile_refresh_failed',
+        serverMessage: extractErrorMessage(map),
+      );
+    }
+
+    final data = extractDataMap(map);
     if (data == null) {
-      return null;
+      return ProfileFetchResult(
+        status: ProfileFetchStatus.malformedResponse,
+        statusCode: statusCode,
+        messageKey: 'auth_error_unexpected_response',
+      );
     }
-    return UserProfileModel.fromJson(data);
+    // Never accept incomplete or wrongly typed payloads with fabricated defaults.
+    try {
+      return ProfileFetchResult(
+        status: ProfileFetchStatus.success,
+        statusCode: statusCode,
+        profile: UserProfileModel.fromJson(data),
+      );
+    } on FormatException {
+      return ProfileFetchResult(
+        status: ProfileFetchStatus.malformedResponse,
+        statusCode: statusCode,
+        messageKey: 'auth_error_unexpected_response',
+      );
+    }
   }
 
   static Map<String, dynamic>? decodeMap(dynamic body) {
@@ -543,6 +657,13 @@ class AuthApiClient extends GetConnect {
     if (value is num) return value.toInt();
     if (value is String) return int.tryParse(value);
     return null;
+  }
+
+  static OtpChannel _parseOtpChannel(dynamic raw) {
+    if (raw is String && raw.trim().toUpperCase() == 'SMS') {
+      return OtpChannel.sms;
+    }
+    return OtpChannel.email;
   }
 
   static String _mapErrorKey(int statusCode, String fallbackKey) {

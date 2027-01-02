@@ -28,7 +28,7 @@ public class User {
     @Column(name = "id", nullable = false, updatable = false)
     private UUID id;
 
-    @Column(name = "email", nullable = false, unique = true, length = 255)
+    @Column(name = "email", unique = true, length = 255)
     private String email;
 
     @Column(name = "password_hash", nullable = false, length = 255)
@@ -39,6 +39,14 @@ public class User {
 
     @Column(name = "phone", length = 30)
     private String phone;
+
+    // Non-null only after PlasGate SMS OTP verification; enables phone login and SMS reset.
+    @Column(name = "phone_verified_at")
+    private Instant phoneVerifiedAt;
+
+    public boolean isPhoneVerified() {
+        return phoneVerifiedAt != null;
+    }
 
     @Enumerated(EnumType.STRING)
     @Column(name = "role", nullable = false, length = 20)

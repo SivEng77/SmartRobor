@@ -31,10 +31,10 @@ public class PasswordResetOtpController {
             @Valid @RequestBody RequestPasswordResetOtpRequest request
     ) {
         PasswordResetOtpResponse response = passwordResetOtpService.requestOtp(request);
-        return ResponseEntity.ok(ApiResponse.ok(
-                response,
-                "If an account exists for this email, a verification code is on its way"
-        ));
+        String msg = response.channel() == com.smartrobor.backend.auth.model.OtpChannel.SMS
+                ? "If an account exists for this phone number, a verification code is on its way"
+                : "If an account exists for this email, a verification code is on its way";
+        return ResponseEntity.ok(ApiResponse.ok(response, msg));
     }
 
     @PostMapping("/resend-otp")
@@ -42,10 +42,10 @@ public class PasswordResetOtpController {
             @Valid @RequestBody ResendPasswordResetOtpRequest request
     ) {
         PasswordResetOtpResponse response = passwordResetOtpService.resendOtp(request);
-        return ResponseEntity.ok(ApiResponse.ok(
-                response,
-                "If an account exists for this email, a new verification code is on its way"
-        ));
+        String msg = response.channel() == com.smartrobor.backend.auth.model.OtpChannel.SMS
+                ? "If an account exists for this phone number, a new verification code is on its way"
+                : "If an account exists for this email, a new verification code is on its way";
+        return ResponseEntity.ok(ApiResponse.ok(response, msg));
     }
 
     @PostMapping("/verify-otp")

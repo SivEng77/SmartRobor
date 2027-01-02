@@ -2,7 +2,7 @@
     <!-- Required for release builds to call the SmartRobor backend API (debug/profile manifests already include it). -->
     <uses-permission android:name="android.permission.INTERNET"/>
     <application
-        android:label="mobile_app"
+        android:label="SmartRobor"
         android:name="${applicationName}"
         android:icon="@mipmap/ic_launcher">
         <activity

@@ -161,7 +161,7 @@ public class AdminQueryRepository {
         StringBuilder where = new StringBuilder(" WHERE 1=1 ");
         Map<String, Object> params = new LinkedHashMap<>();
         if (hasText(search)) {
-            where.append(" AND (lower(full_name) LIKE :search OR lower(email) LIKE :search) ");
+            where.append(" AND (lower(full_name) LIKE :search OR lower(coalesce(email, '')) LIKE :search OR coalesce(phone, '') LIKE :search) ");
             params.put("search", "%" + search.trim().toLowerCase() + "%");
         }
         if (hasText(role)) {
