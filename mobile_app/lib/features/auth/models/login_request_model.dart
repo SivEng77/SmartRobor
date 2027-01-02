@@ -1,15 +1,18 @@
 import '../../../core/validation/email_validator.dart';
+import '../../../core/validation/phone_validator.dart';
+import 'forgot_password_models.dart';
 
 /// Authenticated user profile matching backend `UserProfileResponse`.
 class UserProfileModel {
   const UserProfileModel({
     required this.id,
-    required this.email,
+    this.email,
     required this.fullName,
     required this.role,
     required this.accountStatus,
     this.languagePreference,
     this.phone,
+    this.phoneVerified = false,
     this.createdAt,
   });
 
@@ -36,13 +39,17 @@ class UserProfileModel {
   static bool isValidEmail(String value) => EmailValidator.isValid(value);
 
   final String id;
-  final String email;
+  final String? email;
   final String fullName;
   final String? phone;
+  final bool phoneVerified;
   final String role;
   final String accountStatus;
   final String? languagePreference;
   final DateTime? createdAt;
+
+  String get primaryIdentifier =>
+      (email != null && email!.isNotEmpty) ? email! : (phone ?? '');
 
   // Enforce exact backend types, enums, UUID, email, and Instant formats;
   // throw FormatException instead of coercing invalid JSON or inventing defaults.
@@ -52,10 +59,7 @@ class UserProfileModel {
       throw const FormatException('Invalid UUID for "id" in profile response.');
     }
 
-    final emailRaw = _requireExactString(json, 'email');
-    if (emailRaw != emailRaw.trim() || !isValidEmail(emailRaw)) {
-      throw const FormatException('Invalid email in profile response.');
-    }
+    final emailRaw = _parseOptionalEmail(json);
 
     final fullName = _requireNonBlankString(json, 'fullName');
     final role = _requireExactString(json, 'role');
@@ -72,6 +76,20 @@ class UserProfileModel {
 
     final createdAt = _parseStrictInstant(json, 'createdAt');
     final phone = _parseOptionalString(json, 'phone');
+    final phoneVerifiedRaw = json['phoneVerified'];
+    if (phoneVerifiedRaw != null && phoneVerifiedRaw is! bool) {
+      throw const FormatException(
+        'Expected bool or null for "phoneVerified" in profile response.',
+      );
+    }
+    final phoneVerified = phoneVerifiedRaw == true;
+    // Mirror V5 chk_users_has_contact_identity: missing email is valid only for verified phones.
+    if (emailRaw == null &&
+        (phone == null || !PhoneValidator.isValid(phone) || !phoneVerified)) {
+      throw const FormatException(
+        'Profile must include a valid email or verified phone.',
+      );
+    }
     final languagePreference = _parseOptionalLanguage(json);
 
     return UserProfileModel(
@@ -79,11 +97,28 @@ class UserProfileModel {
       email: emailRaw,
       fullName: fullName,
       phone: phone,
+      phoneVerified: phoneVerified,
       role: role,
       accountStatus: accountStatus,
       languagePreference: languagePreference,
       createdAt: createdAt,
     );
+  }
+
+  static String? _parseOptionalEmail(Map<String, dynamic> json) {
+    final raw = json['email'];
+    if (raw == null) {
+      return null;
+    }
+    if (raw is! String || raw.isEmpty) {
+      throw const FormatException(
+        'Expected non-empty string or null for "email" in profile response.',
+      );
+    }
+    if (raw != raw.trim() || !isValidEmail(raw)) {
+      throw const FormatException('Invalid email in profile response.');
+    }
+    return raw;
   }
 
   static String _requireExactString(Map<String, dynamic> json, String key) {
@@ -255,22 +290,29 @@ class AuthSessionModel {
   }
 }
 
-/// Immutable payload sent when authenticating with email and password.
+/// Immutable payload sent when authenticating with email or verified phone.
 class LoginRequestModel {
   const LoginRequestModel({
     required this.identifier,
     required this.password,
     required this.rememberMe,
+    this.isPhone = false,
   });
 
   final String identifier;
   final String password;
   final bool rememberMe;
+  final bool isPhone;
 
-  Map<String, dynamic> toJson() => {
-    'email': identifier.trim(),
-    'password': password,
-  };
+  Map<String, dynamic> toJson() {
+    if (isPhone) {
+      return {
+        'phone': PhoneValidator.normalize(identifier) ?? identifier.trim(),
+        'password': password,
+      };
+    }
+    return {'email': identifier.trim(), 'password': password};
+  }
 }
 
 /// Outcome category for `GET /api/v1/auth/me` so callers can clear revoked
@@ -314,6 +356,8 @@ class LoginResult {
     required this.success,
     required this.messageKey,
     this.userId,
+    this.phone,
+    this.channel,
     this.registrationId,
     this.resetId,
     this.session,
@@ -327,6 +371,8 @@ class LoginResult {
   final bool success;
   final String messageKey;
   final String? userId;
+  final String? phone;
+  final OtpChannel? channel;
   final String? registrationId;
   final String? resetId;
   final AuthSessionModel? session;

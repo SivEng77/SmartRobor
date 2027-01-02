@@ -46,15 +46,21 @@ void main() {
         greaterThanOrEqualTo(54.0),
       );
 
-      // Reject empty and phone-only inputs (email-only reset).
+      // Reject empty and invalid inputs (accepts valid email or Cambodian phone).
       await tester.tap(find.text('Send code'));
       await tester.pumpAndSettle();
-      expect(find.text('Please enter your email address.'), findsOneWidget);
+      expect(
+        find.text('Please enter your email or phone number.'),
+        findsOneWidget,
+      );
 
-      await tester.enterText(find.byType(TextField), '012345678');
+      await tester.enterText(find.byType(TextField), '12345');
       await tester.tap(find.text('Send code'));
       await tester.pumpAndSettle();
-      expect(find.text('Enter a valid email address.'), findsOneWidget);
+      expect(
+        find.text('Enter a valid email or Cambodian phone number.'),
+        findsOneWidget,
+      );
 
       // Valid email navigates to Verification with top banner visible.
       await tester.enterText(find.byType(TextField), 'owner@smartrobor.com');
@@ -337,7 +343,10 @@ void main() {
       await tester.enterText(emailField, '${'a' * 65}@example.com');
       await tester.tap(find.text('Send code'));
       await tester.pumpAndSettle();
-      expect(find.text('Enter a valid email address.'), findsOneWidget);
+      expect(
+        find.text('Enter a valid email or Cambodian phone number.'),
+        findsOneWidget,
+      );
       expect(fakeRepo.requestResetCalls, 0);
 
       final total256 =
@@ -345,7 +354,10 @@ void main() {
       await tester.enterText(emailField, total256);
       await tester.tap(find.text('Send code'));
       await tester.pumpAndSettle();
-      expect(find.text('Enter a valid email address.'), findsOneWidget);
+      expect(
+        find.text('Enter a valid email or Cambodian phone number.'),
+        findsOneWidget,
+      );
       expect(fakeRepo.requestResetCalls, 0);
 
       await tester.enterText(emailField, "o'connor@example.com");
@@ -357,6 +369,25 @@ void main() {
         find.text("We sent a code to\no'connor@example.com"),
         findsOneWidget,
       );
+    },
+  );
+
+  testWidgets(
+    'ForgotPassword supports Cambodian phone SMS OTP verification banner',
+    (tester) async {
+      await tester.pumpWidget(
+        const SmartRoborApp(initialRoute: AppRoutes.forgotPassword),
+      );
+      await tester.pumpAndSettle();
+
+      await tester.enterText(find.byType(TextField), '012 345 678');
+      await tester.tap(find.text('Send code'));
+      await tester.pump(const Duration(milliseconds: 100));
+      await tester.pumpAndSettle();
+
+      expect(fakeRepo.requestResetCalls, 1);
+      expect(find.text('Check your SMS'), findsOneWidget);
+      expect(find.text('We sent a code to\n+855 12 345 678'), findsOneWidget);
     },
   );
 }

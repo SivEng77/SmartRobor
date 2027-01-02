@@ -171,12 +171,13 @@ class ForgotPasswordView extends GetView<ForgotPasswordViewModel> {
                                                   .identifierController,
                                               focusNode: controller
                                                   .identifierFocusNode,
-                                              keyboardType:
-                                                  TextInputType.emailAddress,
+                                              keyboardType: TextInputType.text,
                                               textInputAction:
                                                   TextInputAction.done,
                                               autofillHints: const [
+                                                AutofillHints.username,
                                                 AutofillHints.email,
+                                                AutofillHints.telephoneNumber,
                                               ],
                                               onChanged: controller
                                                   .onIdentifierChanged,
@@ -193,7 +194,7 @@ class ForgotPasswordView extends GetView<ForgotPasswordViewModel> {
                                               decoration: InputDecoration(
                                                 isDense: true,
                                                 hintText:
-                                                    'register_identifier_label'
+                                                    'forgot_password_identifier_hint'
                                                         .tr,
                                                 hintStyle: TextStyle(
                                                   fontSize: 16,

@@ -38,12 +38,15 @@ class AuthApiClient extends GetConnect {
 
   Future<LoginResult> resendRegistrationOtp({
     required String registrationId,
-    required String email,
+    String? email,
+    String? destination,
+    OtpChannel channel = OtpChannel.email,
   }) async {
     try {
+      final target = (destination ?? email ?? '').trim();
       final response = await post<dynamic>('/api/v1/auth/register/resend-otp', {
         'registrationId': registrationId.trim(),
-        'email': email.trim(),
+        if (channel == OtpChannel.sms) 'phone': target else 'email': target,
       });
       return parseOtpDispatchResponse(
         statusCode: response.statusCode,
@@ -61,14 +64,17 @@ class AuthApiClient extends GetConnect {
 
   Future<OtpVerificationResult> verifyRegistrationOtp({
     required String registrationId,
-    required String email,
+    String? email,
+    String? destination,
+    OtpChannel channel = OtpChannel.email,
     required String code,
   }) async {
     try {
+      final target = (destination ?? email ?? '').trim();
       final response = await post<dynamic>('/api/v1/auth/register/verify-otp', {
         'registrationId': registrationId.trim(),
-        'email': email.trim(),
         'otpCode': code.trim(),
+        if (channel == OtpChannel.sms) 'phone': target else 'email': target,
       });
       return parseVerifyOtpResponse(
         statusCode: response.statusCode,
@@ -133,16 +139,23 @@ class AuthApiClient extends GetConnect {
   }
 
   Future<LoginResult> requestPasswordResetOtp({
-    required String email,
+    String? email,
+    String? destination,
+    OtpChannel channel = OtpChannel.email,
     String? languagePreference,
   }) async {
     try {
       final lang = (languagePreference == 'km' || languagePreference == 'en')
           ? languagePreference
           : 'km';
+      final target = (destination ?? email ?? '').trim();
+      final body = <String, dynamic>{
+        'languagePreference': lang,
+        if (channel == OtpChannel.sms) 'phone': target else 'email': target,
+      };
       final response = await post<dynamic>(
         '/api/v1/auth/password-reset/request-otp',
-        {'email': email.trim(), 'languagePreference': lang},
+        body,
       );
       return parsePasswordResetDispatchResponse(
         statusCode: response.statusCode,
@@ -160,12 +173,19 @@ class AuthApiClient extends GetConnect {
 
   Future<LoginResult> resendPasswordResetOtp({
     required String resetId,
-    required String email,
+    String? email,
+    String? destination,
+    OtpChannel channel = OtpChannel.email,
   }) async {
     try {
+      final target = (destination ?? email ?? '').trim();
+      final body = <String, dynamic>{
+        'resetId': resetId.trim(),
+        if (channel == OtpChannel.sms) 'phone': target else 'email': target,
+      };
       final response = await post<dynamic>(
         '/api/v1/auth/password-reset/resend-otp',
-        {'resetId': resetId.trim(), 'email': email.trim()},
+        body,
       );
       return parsePasswordResetDispatchResponse(
         statusCode: response.statusCode,
@@ -183,17 +203,21 @@ class AuthApiClient extends GetConnect {
 
   Future<OtpVerificationResult> verifyPasswordResetOtp({
     required String resetId,
-    required String email,
+    String? email,
+    String? destination,
+    OtpChannel channel = OtpChannel.email,
     required String code,
   }) async {
     try {
+      final target = (destination ?? email ?? '').trim();
+      final body = <String, dynamic>{
+        'resetId': resetId.trim(),
+        'otpCode': code.trim(),
+        if (channel == OtpChannel.sms) 'phone': target else 'email': target,
+      };
       final response = await post<dynamic>(
         '/api/v1/auth/password-reset/verify-otp',
-        {
-          'resetId': resetId.trim(),
-          'email': email.trim(),
-          'otpCode': code.trim(),
-        },
+        body,
       );
       return parseVerifyPasswordResetOtpResponse(
         statusCode: response.statusCode,
@@ -210,18 +234,24 @@ class AuthApiClient extends GetConnect {
 
   Future<OtpVerificationResult> confirmPasswordReset({
     required String resetId,
-    required String email,
+    String? email,
+    String? destination,
+    OtpChannel channel = OtpChannel.email,
     required String resetToken,
     required String newPassword,
   }) async {
     try {
-      final response =
-          await post<dynamic>('/api/v1/auth/password-reset/confirm', {
-            'resetId': resetId.trim(),
-            'email': email.trim(),
-            'resetToken': resetToken.trim(),
-            'newPassword': newPassword,
-          });
+      final target = (destination ?? email ?? '').trim();
+      final body = <String, dynamic>{
+        'resetId': resetId.trim(),
+        'resetToken': resetToken.trim(),
+        'newPassword': newPassword,
+        if (channel == OtpChannel.sms) 'phone': target else 'email': target,
+      };
+      final response = await post<dynamic>(
+        '/api/v1/auth/password-reset/confirm',
+        body,
+      );
       return parseConfirmPasswordResetResponse(
         statusCode: response.statusCode,
         body: response.body,
@@ -258,10 +288,16 @@ class AuthApiClient extends GetConnect {
           messageKey: 'auth_error_unexpected_response',
         );
       }
+      final channel = _parseOtpChannel(data?['channel']);
+      final phone = data?['phone']?.toString().trim();
       return LoginResult(
         success: true,
-        messageKey: 'verification_banner_body',
+        messageKey: channel == OtpChannel.sms
+            ? 'verification_sms_banner_body'
+            : 'verification_banner_body',
         userId: data?['email']?.toString(),
+        phone: (phone != null && phone.isNotEmpty) ? phone : null,
+        channel: channel,
         resetId: resetId,
         statusCode: statusCode,
         expiresInSeconds: parseInt(data?['expiresInSeconds']) ?? 180,
@@ -376,10 +412,16 @@ class AuthApiClient extends GetConnect {
           messageKey: 'auth_error_unexpected_response',
         );
       }
+      final channel = _parseOtpChannel(data?['channel']);
+      final phone = data?['phone']?.toString().trim();
       return LoginResult(
         success: true,
-        messageKey: 'verification_register_banner_body',
+        messageKey: channel == OtpChannel.sms
+            ? 'verification_sms_register_banner_body'
+            : 'verification_register_banner_body',
         userId: data?['email']?.toString(),
+        phone: (phone != null && phone.isNotEmpty) ? phone : null,
+        channel: channel,
         registrationId: registrationId,
         statusCode: statusCode,
         expiresInSeconds: parseInt(data?['expiresInSeconds']) ?? 180,
@@ -476,7 +518,8 @@ class AuthApiClient extends GetConnect {
         return LoginResult(
           success: true,
           messageKey: successMessageKey,
-          userId: session.user.email,
+          userId: session.user.email ?? session.user.phone,
+          phone: session.user.phone,
           session: session,
           statusCode: statusCode,
         );
@@ -614,6 +657,13 @@ class AuthApiClient extends GetConnect {
     if (value is num) return value.toInt();
     if (value is String) return int.tryParse(value);
     return null;
+  }
+
+  static OtpChannel _parseOtpChannel(dynamic raw) {
+    if (raw is String && raw.trim().toUpperCase() == 'SMS') {
+      return OtpChannel.sms;
+    }
+    return OtpChannel.email;
   }
 
   static String _mapErrorKey(int statusCode, String fallbackKey) {

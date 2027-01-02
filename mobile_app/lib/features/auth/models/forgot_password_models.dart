@@ -1,5 +1,8 @@
 import 'login_request_model.dart';
 
+/// OTP delivery channel matching backend `OtpChannel`.
+enum OtpChannel { email, sms }
+
 /// OTP flow type (forgot password vs registration).
 enum VerificationPurpose { passwordReset, registration }
 
@@ -9,6 +12,8 @@ class VerificationRouteArgs {
     required this.destination,
     this.showSentBanner = true,
     this.purpose = VerificationPurpose.passwordReset,
+    this.channel = OtpChannel.email,
+    this.phone,
     this.registrationId,
     this.resetId,
     this.resetToken,
@@ -19,6 +24,8 @@ class VerificationRouteArgs {
   final String destination;
   final bool showSentBanner;
   final VerificationPurpose purpose;
+  final OtpChannel channel;
+  final String? phone;
   final String? registrationId;
   final String? resetId;
   final String? resetToken;

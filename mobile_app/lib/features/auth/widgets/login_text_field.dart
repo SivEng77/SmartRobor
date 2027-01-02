@@ -50,8 +50,8 @@ class LoginTextField extends StatelessWidget {
     final Color borderColor = hasError
         ? AppColors.errorRed
         : isFocused
-            ? AppColors.inputFocusBorder
-            : AppColors.cardBorder;
+        ? AppColors.inputFocusBorder
+        : AppColors.cardBorder;
     final double borderWidth = isFocused || hasError ? 1.4 : 1.0;
 
     return Column(
@@ -86,14 +86,14 @@ class LoginTextField extends StatelessWidget {
                     ),
                   ]
                 : hasError && isFocused
-                    ? [
-                        BoxShadow(
-                          color: AppColors.errorRed.withValues(alpha: 0.18),
-                          spreadRadius: 3.0,
-                          blurRadius: 0,
-                        ),
-                      ]
-                    : null,
+                ? [
+                    BoxShadow(
+                      color: AppColors.errorRed.withValues(alpha: 0.18),
+                      spreadRadius: 3.0,
+                      blurRadius: 0,
+                    ),
+                  ]
+                : null,
           ),
           child: Row(
             children: [
@@ -137,8 +137,9 @@ class LoginTextField extends StatelessWidget {
                   decoration: InputDecoration(
                     isDense: true,
                     hintText: hintText,
+                    hintMaxLines: 1,
                     hintStyle: TextStyle(
-                      fontSize: 16,
+                      fontSize: 15,
                       fontWeight: FontWeight.w400,
                       color: AppColors.textSecondary,
                       height: isKhmer ? 1.45 : 1.25,
@@ -153,10 +154,7 @@ class LoginTextField extends StatelessWidget {
                   ),
                 ),
               ),
-              if (suffix != null)
-                suffix!
-              else
-                const SizedBox(width: 14),
+              if (suffix != null) suffix! else const SizedBox(width: 14),
             ],
           ),
         ),

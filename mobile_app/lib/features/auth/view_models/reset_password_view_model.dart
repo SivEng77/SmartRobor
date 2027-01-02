@@ -3,6 +3,7 @@ import 'package:flutter/widgets.dart';
 import 'package:get/get.dart';
 import '../../../app/routes/app_routes.dart';
 import '../../../core/validation/email_validator.dart';
+import '../../../core/validation/phone_validator.dart';
 import '../models/forgot_password_models.dart';
 import '../repositories/login_repository.dart';
 
@@ -32,6 +33,7 @@ class ResetPasswordViewModel extends GetxController {
   final RxnString serverErrorMessage = RxnString();
 
   String _destination = '';
+  OtpChannel _channel = OtpChannel.email;
   String _resetId = '';
   String _resetToken = '';
 
@@ -40,7 +42,10 @@ class ResetPasswordViewModel extends GetxController {
     super.onInit();
     final args = Get.arguments;
     if (args is VerificationRouteArgs) {
-      _destination = args.destination;
+      _destination = args.channel == OtpChannel.sms
+          ? (args.phone ?? args.destination)
+          : args.destination;
+      _channel = args.channel;
       _resetId = args.resetId ?? '';
       _resetToken = args.resetToken ?? '';
     } else if (args is String) {
@@ -117,10 +122,11 @@ class ResetPasswordViewModel extends GetxController {
 
     if (!validateForm()) return;
 
-    final email = _destination.trim();
-    if (_resetId.isEmpty ||
-        _resetToken.isEmpty ||
-        !EmailValidator.isValid(email)) {
+    final target = _destination.trim();
+    final isValidTarget = _channel == OtpChannel.sms
+        ? PhoneValidator.isValid(target)
+        : EmailValidator.isValid(target);
+    if (_resetId.isEmpty || _resetToken.isEmpty || !isValidTarget) {
       serverErrorMessage.value = 'reset_password_error_session_expired'.tr;
       return;
     }
@@ -130,7 +136,10 @@ class ResetPasswordViewModel extends GetxController {
     try {
       final result = await _repository.resetPassword(
         resetId: _resetId,
-        destination: email,
+        destination: _channel == OtpChannel.sms
+            ? PhoneValidator.normalize(target)!
+            : target,
+        channel: _channel,
         resetToken: _resetToken,
         newPassword: newPasswordController.text,
       );

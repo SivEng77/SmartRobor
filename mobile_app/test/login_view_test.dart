@@ -21,7 +21,7 @@ void main() {
   tearDown(Get.reset);
 
   testWidgets(
-    'Login renders email-only elements matching the backend contract',
+    'Login renders dual email-or-phone elements matching the backend contract',
     (tester) async {
       tester.view.physicalSize = const Size(412, 892);
       tester.view.devicePixelRatio = 1.0;
@@ -38,9 +38,8 @@ void main() {
         find.text('Log in to manage your plan, shop and sales.'),
         findsOneWidget,
       );
-      expect(find.text('Email address'), findsOneWidget);
-      expect(find.text('Email or phone number'), findsNothing);
-      expect(find.text('you@business.com'), findsOneWidget);
+      expect(find.text('Email or phone number'), findsOneWidget);
+      expect(find.text('Enter email or phone'), findsOneWidget);
       expect(find.text('Password'), findsOneWidget);
       expect(find.text('Enter your password'), findsOneWidget);
       expect(find.text('Remember me'), findsOneWidget);
@@ -52,14 +51,11 @@ void main() {
       expect(find.text('New to SmartRobor?'), findsOneWidget);
       expect(find.text('Create account'), findsOneWidget);
 
-      final emailField = tester.widget<TextField>(find.byType(TextField).first);
-      expect(emailField.keyboardType, TextInputType.emailAddress);
-      expect(emailField.autofillHints, contains(AutofillHints.email));
-      expect(
-        emailField.autofillHints,
-        isNot(contains(AutofillHints.telephoneNumber)),
-      );
-      expect(emailField.autofillHints, isNot(contains(AutofillHints.username)));
+      final idField = tester.widget<TextField>(find.byType(TextField).first);
+      expect(idField.keyboardType, TextInputType.text);
+      expect(idField.autofillHints, contains(AutofillHints.email));
+      expect(idField.autofillHints, contains(AutofillHints.telephoneNumber));
+      expect(idField.autofillHints, contains(AutofillHints.username));
 
       final ctaSize = tester.getSize(find.byType(LoginGradientButton));
       expect(ctaSize.height, greaterThanOrEqualTo(54.0));
@@ -75,7 +71,7 @@ void main() {
   );
 
   testWidgets(
-    'Login validates email-only input, whitespace, password visibility, and remembers trimmed email',
+    'Login validates email-or-phone input, whitespace, password visibility, and remembers trimmed identifier',
     (tester) async {
       await tester.pumpWidget(
         const SmartRoborApp(initialRoute: AppRoutes.login),
@@ -85,7 +81,10 @@ void main() {
       // Empty submit shows inline validation errors and makes zero API calls.
       await tester.tap(find.text('Log in'));
       await tester.pumpAndSettle();
-      expect(find.text('Please enter your email address.'), findsOneWidget);
+      expect(
+        find.text('Please enter your email or phone number.'),
+        findsOneWidget,
+      );
       expect(find.text('Please enter your password.'), findsOneWidget);
       expect(fakeRepo.loginCalls, 0);
 
@@ -95,23 +94,32 @@ void main() {
       await tester.enterText(fields.at(1), '   ');
       await tester.tap(find.text('Log in'));
       await tester.pumpAndSettle();
-      expect(find.text('Please enter your email address.'), findsOneWidget);
+      expect(
+        find.text('Please enter your email or phone number.'),
+        findsOneWidget,
+      );
       expect(find.text('Please enter your password.'), findsOneWidget);
       expect(fakeRepo.loginCalls, 0);
 
-      // Invalid email + overlong (>255) email are rejected with zero API calls.
+      // Invalid identifier + overlong (>255) email are rejected with zero API calls.
       await tester.enterText(fields.at(0), 'abc');
       await tester.enterText(fields.at(1), 'pw');
       await tester.tap(find.text('Log in'));
       await tester.pumpAndSettle();
-      expect(find.text('Enter a valid email address.'), findsOneWidget);
+      expect(
+        find.text('Enter a valid email or Cambodian phone number.'),
+        findsOneWidget,
+      );
       expect(find.text('Please enter your password.'), findsNothing);
       expect(fakeRepo.loginCalls, 0);
 
       await tester.enterText(fields.at(0), '${'a' * 246}@gmail.com');
       await tester.tap(find.text('Log in'));
       await tester.pumpAndSettle();
-      expect(find.text('Enter a valid email address.'), findsOneWidget);
+      expect(
+        find.text('Enter a valid email or Cambodian phone number.'),
+        findsOneWidget,
+      );
       expect(fakeRepo.loginCalls, 0);
 
       // Password field obscures by default and toggles via eye icon.
@@ -130,6 +138,7 @@ void main() {
 
       expect(fakeRepo.loginCalls, 1);
       expect(fakeRepo.lastLoginRequest?.identifier, 'owner@smartrobor.com');
+      expect(fakeRepo.lastLoginRequest?.isPhone, isFalse);
       expect(fakeRepo.lastLoginRequest?.password, '  secret123  ');
       expect(prefs.rememberMe.value, isTrue);
       expect(prefs.rememberedIdentifier.value, 'owner@smartrobor.com');
@@ -139,24 +148,25 @@ void main() {
     },
   );
 
-  testWidgets('Login rejects phone-only inputs in EN with zero API calls', (
+  testWidgets('Login accepts valid Cambodian phone numbers in EN', (
     tester,
   ) async {
     await tester.pumpWidget(const SmartRoborApp(initialRoute: AppRoutes.login));
     await tester.pumpAndSettle();
 
     final fields = find.byType(TextField);
-    for (final phone in ['012345678', '+855 12 345 678']) {
-      await tester.enterText(fields.at(0), phone);
-      await tester.enterText(fields.at(1), 'secret123');
-      await tester.tap(find.text('Log in'));
-      await tester.pumpAndSettle();
-      expect(find.text('Enter a valid email address.'), findsOneWidget);
-      expect(fakeRepo.loginCalls, 0);
-    }
+    await tester.enterText(fields.at(0), '+855 12 345 678');
+    await tester.enterText(fields.at(1), 'secret123');
+    await tester.tap(find.text('Log in'));
+    await tester.pump(const Duration(milliseconds: 100));
+    await tester.pumpAndSettle();
+    expect(fakeRepo.loginCalls, 1);
+    expect(fakeRepo.lastLoginRequest?.isPhone, isTrue);
+    expect(fakeRepo.lastLoginRequest?.identifier, '85512345678');
+    expect(Get.currentRoute, AppRoutes.home);
   });
 
-  testWidgets('Login rejects phone-only inputs in KM with zero API calls', (
+  testWidgets('Login rejects invalid phone inputs in KM with zero API calls', (
     tester,
   ) async {
     tester.view.physicalSize = const Size(412, 892);
@@ -178,16 +188,18 @@ void main() {
     await tester.tap(find.text('រំលង'));
     await tester.pumpAndSettle();
 
-    expect(find.text('អ៊ីមែល'), findsOneWidget);
-    expect(find.text('អ៊ីមែល ឬលេខទូរស័ព្ទ'), findsNothing);
+    expect(find.text('អ៊ីមែល ឬលេខទូរស័ព្ទ'), findsOneWidget);
 
     final fields = find.byType(TextField);
-    await tester.enterText(fields.at(0), '012345678');
+    await tester.enterText(fields.at(0), '12345');
     await tester.enterText(fields.at(1), 'secret123');
     await tester.tap(find.text('ចូលគណនី'));
     await tester.pumpAndSettle();
 
-    expect(find.text('សូមបញ្ចូលអ៊ីមែលឱ្យបានត្រឹមត្រូវ។'), findsOneWidget);
+    expect(
+      find.text('សូមបញ្ចូលអ៊ីមែល ឬលេខទូរស័ព្ទកម្ពុជាឱ្យបានត្រឹមត្រូវ។'),
+      findsOneWidget,
+    );
     expect(fakeRepo.loginCalls, 0);
   });
 
@@ -223,7 +235,7 @@ void main() {
     },
   );
 
-  testWidgets('Login does not prefill legacy remembered phone numbers', (
+  testWidgets('Login prefills valid remembered Cambodian phone numbers', (
     tester,
   ) async {
     final prefs = Get.put<AppPreferencesService>(
@@ -235,8 +247,8 @@ void main() {
     await tester.pumpWidget(const SmartRoborApp(initialRoute: AppRoutes.login));
     await tester.pumpAndSettle();
 
-    final emailField = tester.widget<TextField>(find.byType(TextField).first);
-    expect(emailField.controller?.text, isEmpty);
+    final idField = tester.widget<TextField>(find.byType(TextField).first);
+    expect(idField.controller?.text, '012345678');
   });
 
   testWidgets(
@@ -267,7 +279,10 @@ void main() {
       await tester.enterText(fields.at(1), 'secret123');
       await tester.tap(find.text('Log in'));
       await tester.pumpAndSettle();
-      expect(find.text('Enter a valid email address.'), findsOneWidget);
+      expect(
+        find.text('Enter a valid email or Cambodian phone number.'),
+        findsOneWidget,
+      );
       expect(fakeRepo.loginCalls, 0);
 
       final total256 =
@@ -275,7 +290,10 @@ void main() {
       await tester.enterText(fields.at(0), total256);
       await tester.tap(find.text('Log in'));
       await tester.pumpAndSettle();
-      expect(find.text('Enter a valid email address.'), findsOneWidget);
+      expect(
+        find.text('Enter a valid email or Cambodian phone number.'),
+        findsOneWidget,
+      );
       expect(fakeRepo.loginCalls, 0);
 
       // Apostrophe email succeeds and navigates to Home.

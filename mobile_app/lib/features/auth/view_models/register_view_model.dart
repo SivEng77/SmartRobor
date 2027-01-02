@@ -4,11 +4,13 @@ import 'package:get/get.dart';
 import '../../../app/routes/app_routes.dart';
 import '../../../core/services/app_preferences_service.dart';
 import '../../../core/validation/email_validator.dart';
+import '../../../core/validation/phone_validator.dart';
 import '../models/forgot_password_models.dart';
 import '../models/register_request_model.dart';
 import '../repositories/login_repository.dart';
 
-/// Register screen state and email OTP request.
+/// Register screen state routing OTP automatically to email or PlasGate SMS
+/// based on the single "Email or phone number" input.
 class RegisterViewModel extends GetxController {
   RegisterViewModel({
     required this._repository,
@@ -92,7 +94,7 @@ class RegisterViewModel extends GetxController {
 
   bool validateForm() {
     final fullName = fullNameController.text.trim();
-    final email = identifierController.text.trim();
+    final identifier = identifierController.text.trim();
     final password = passwordController.text;
     final passwordBytes = utf8.encode(password).length;
 
@@ -107,11 +109,11 @@ class RegisterViewModel extends GetxController {
       nextFullNameError = 'register_error_name_short';
     }
 
-    // Valid email required for OTP signup.
-    if (email.isEmpty) {
-      nextIdentifierError = 'register_error_email_required';
-    } else if (!EmailValidator.isValid(email)) {
-      nextIdentifierError = 'register_error_email_invalid';
+    if (identifier.isEmpty) {
+      nextIdentifierError = 'register_error_identifier_required';
+    } else if (!EmailValidator.isValid(identifier) &&
+        !PhoneValidator.isValid(identifier)) {
+      nextIdentifierError = 'register_error_identifier_invalid';
     }
 
     if (password.isEmpty) {
@@ -145,17 +147,24 @@ class RegisterViewModel extends GetxController {
       return;
     }
 
-    final email = identifierController.text.trim().toLowerCase();
+    final rawIdentifier = identifierController.text.trim();
+    final isPhone = PhoneValidator.isValid(rawIdentifier);
+    final channel = isPhone ? OtpChannel.sms : OtpChannel.email;
+    final normalizedTarget = isPhone
+        ? PhoneValidator.normalize(rawIdentifier)!
+        : rawIdentifier.toLowerCase();
     final lang = _preferencesService.languageCode.value == 'km' ? 'km' : 'en';
     isLoading.value = true;
     try {
       final result = await _repository.requestRegistrationOtp(
         RegisterRequestModel(
           fullName: fullNameController.text.trim(),
-          identifier: email,
+          identifier: normalizedTarget,
+          phone: isPhone ? normalizedTarget : null,
           password: passwordController.text,
           agreedToTerms: agreedToTerms.value,
           languagePreference: lang,
+          verificationChannel: channel,
         ),
       );
       if (isClosed) return;
@@ -169,19 +178,32 @@ class RegisterViewModel extends GetxController {
           );
           return;
         }
+        final resolvedChannel = result.channel ?? channel;
+        final resolvedPhone = resolvedChannel == OtpChannel.sms
+            ? (result.phone ?? normalizedTarget)
+            : null;
+        final resolvedDestination = resolvedChannel == OtpChannel.sms
+            ? resolvedPhone!
+            : (result.userId ?? normalizedTarget);
         Get.toNamed<void>(
           AppRoutes.verification,
           arguments: VerificationRouteArgs(
-            destination: result.userId ?? email,
+            destination: resolvedDestination,
             showSentBanner: true,
             purpose: VerificationPurpose.registration,
+            channel: resolvedChannel,
+            phone: resolvedPhone,
             registrationId: registrationId,
             expiresInSeconds: result.expiresInSeconds ?? 180,
             resendCooldownSeconds: result.resendCooldownSeconds ?? 30,
           ),
         );
       } else {
-        _applyServerErrors(result.fieldErrors, result.statusCode);
+        _applyServerErrors(
+          result.fieldErrors,
+          result.statusCode,
+          isPhone: isPhone,
+        );
         final message = result.serverMessage ?? result.messageKey.tr;
         _showFeedback('register_error_title'.tr, message);
       }
@@ -192,15 +214,21 @@ class RegisterViewModel extends GetxController {
     }
   }
 
-  void _applyServerErrors(Map<String, String>? fieldErrors, int? statusCode) {
+  void _applyServerErrors(
+    Map<String, String>? fieldErrors,
+    int? statusCode, {
+    required bool isPhone,
+  }) {
     if (statusCode == 409) {
-      identifierError.value = 'register_error_email_exists';
+      identifierError.value = isPhone
+          ? 'register_error_phone_exists'
+          : 'register_error_email_exists';
       return;
     }
     if (fieldErrors == null || fieldErrors.isEmpty) return;
 
-    if (fieldErrors.containsKey('email')) {
-      identifierError.value = 'register_error_email_invalid';
+    if (fieldErrors.containsKey('email') || fieldErrors.containsKey('phone')) {
+      identifierError.value = 'register_error_identifier_invalid';
     }
     if (fieldErrors.containsKey('fullName')) {
       fullNameError.value = 'register_error_name_required';

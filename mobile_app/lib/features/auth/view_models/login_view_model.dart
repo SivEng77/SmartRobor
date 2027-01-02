@@ -4,6 +4,7 @@ import '../../../app/routes/app_routes.dart';
 import '../../../core/services/app_preferences_service.dart';
 import '../../../core/services/auth_session_service.dart';
 import '../../../core/validation/email_validator.dart';
+import '../../../core/validation/phone_validator.dart';
 import '../models/login_request_model.dart';
 import '../repositories/login_repository.dart';
 
@@ -40,10 +41,10 @@ class LoginViewModel extends GetxController {
   void onInit() {
     super.onInit();
     rememberMe.value = _preferencesService.rememberMe.value;
-    // Only prefill valid remembered emails so legacy saved phone numbers
-    // never populate the email-only login input.
+    // Prefill valid remembered email or canonical Cambodian phone number.
     final remembered = _preferencesService.rememberedIdentifier.value.trim();
-    if (EmailValidator.isValid(remembered)) {
+    if (EmailValidator.isValid(remembered) ||
+        PhoneValidator.isValid(remembered)) {
       identifierController.text = remembered;
     }
 
@@ -80,16 +81,17 @@ class LoginViewModel extends GetxController {
   }
 
   bool validateForm() {
-    final email = identifierController.text.trim();
+    final identifier = identifierController.text.trim();
     final password = passwordController.text;
 
     String? nextIdentifierError;
     String? nextPasswordError;
 
-    // Match backend LoginRequest (@NotBlank, @Email, @Size(max = 255)).
-    if (email.isEmpty) {
+    // Accept either a valid email or a valid Cambodian phone number (verified via PlasGate SMS).
+    if (identifier.isEmpty) {
       nextIdentifierError = 'login_error_identifier_required';
-    } else if (!EmailValidator.isValid(email)) {
+    } else if (!EmailValidator.isValid(identifier) &&
+        !PhoneValidator.isValid(identifier)) {
       nextIdentifierError = 'login_error_identifier_invalid';
     }
 
@@ -113,14 +115,19 @@ class LoginViewModel extends GetxController {
       return;
     }
 
-    final email = identifierController.text.trim();
+    final rawIdentifier = identifierController.text.trim();
+    final isPhone = PhoneValidator.isValid(rawIdentifier);
+    final normalizedIdentifier = isPhone
+        ? PhoneValidator.normalize(rawIdentifier)!
+        : rawIdentifier;
     isLoading.value = true;
     try {
       final result = await _repository.login(
         LoginRequestModel(
-          identifier: email,
+          identifier: normalizedIdentifier,
           password: passwordController.text,
           rememberMe: rememberMe.value,
+          isPhone: isPhone,
         ),
       );
       if (isClosed) return;
@@ -137,7 +144,7 @@ class LoginViewModel extends GetxController {
         _sessionService.saveSession(session);
         _preferencesService.saveRememberedLogin(
           remember: rememberMe.value,
-          identifier: email,
+          identifier: rawIdentifier,
         );
         Get.offAllNamed<void>(AppRoutes.home);
       } else {
@@ -154,7 +161,7 @@ class LoginViewModel extends GetxController {
 
   void _applyServerErrors(Map<String, String>? fieldErrors) {
     if (fieldErrors == null || fieldErrors.isEmpty) return;
-    if (fieldErrors.containsKey('email')) {
+    if (fieldErrors.containsKey('email') || fieldErrors.containsKey('phone')) {
       identifierError.value = 'login_error_identifier_invalid';
     }
     if (fieldErrors.containsKey('password')) {

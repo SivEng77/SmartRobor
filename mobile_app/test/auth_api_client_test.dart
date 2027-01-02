@@ -1,6 +1,7 @@
 import 'package:flutter_test/flutter_test.dart';
 import 'package:mobile_app/core/services/auth_session_service.dart';
 import 'package:mobile_app/core/validation/email_validator.dart';
+import 'package:mobile_app/features/auth/models/forgot_password_models.dart';
 import 'package:mobile_app/features/auth/models/login_request_model.dart';
 import 'package:mobile_app/features/auth/models/register_request_model.dart';
 import 'package:mobile_app/features/auth/services/auth_api_client.dart';
@@ -57,9 +58,92 @@ void main() {
     expect(json['fullName'], 'Sokha Chan');
     // Keep raw password untrimmed.
     expect(json['password'], '  Pass1234  ');
-    expect(json['phone'], '012345678');
+    expect(json['phone'], '85512345678');
     expect(json['languagePreference'], 'km');
   });
+
+  test(
+    'RegisterRequestModel serializes phone-only SMS signup without email',
+    () {
+      const request = RegisterRequestModel(
+        fullName: '  Sokha SMS  ',
+        identifier: '+855 12 345 678',
+        phone: '+855 12 345 678',
+        password: '  Pass1234  ',
+        agreedToTerms: true,
+        languagePreference: 'km',
+        verificationChannel: OtpChannel.sms,
+      );
+
+      final json = request.toJson();
+      expect(json.containsKey('email'), isFalse);
+      expect(json['phone'], '85512345678');
+      expect(json['verificationChannel'], 'SMS');
+      expect(json['password'], '  Pass1234  ');
+    },
+  );
+
+  test(
+    'UserProfileModel accepts verified phone-only user and rejects unverified null email',
+    () {
+      final validPhoneOnly = AuthApiClient.parseProfileResponse(
+        statusCode: 200,
+        body: {
+          'data': {
+            'id': _validUuid,
+            'email': null,
+            'fullName': 'Sokha Phone',
+            'phone': '85512345678',
+            'phoneVerified': true,
+            'role': 'ENTREPRENEUR',
+            'accountStatus': 'ACTIVE',
+            'languagePreference': 'km',
+            'createdAt': '2026-12-31T08:00:00Z',
+          },
+        },
+      );
+      expect(validPhoneOnly.isSuccess, isTrue);
+      expect(validPhoneOnly.profile?.email, isNull);
+      expect(validPhoneOnly.profile?.phoneVerified, isTrue);
+      expect(validPhoneOnly.profile?.primaryIdentifier, '85512345678');
+
+      final unverifiedPhoneOnly = AuthApiClient.parseProfileResponse(
+        statusCode: 200,
+        body: {
+          'data': {
+            'id': _validUuid,
+            'email': null,
+            'fullName': 'Unverified Phone',
+            'phone': '85512345678',
+            'phoneVerified': false,
+            'role': 'ENTREPRENEUR',
+            'accountStatus': 'ACTIVE',
+            'languagePreference': 'km',
+            'createdAt': '2026-12-31T08:00:00Z',
+          },
+        },
+      );
+      expect(unverifiedPhoneOnly.status, ProfileFetchStatus.malformedResponse);
+
+      final invalidPhoneOnly = AuthApiClient.parseProfileResponse(
+        statusCode: 200,
+        body: {
+          'data': {
+            'id': _validUuid,
+            'email': null,
+            'fullName': 'Bad Phone',
+            'phone': '12345',
+            'phoneVerified': true,
+            'role': 'ENTREPRENEUR',
+            'accountStatus': 'ACTIVE',
+            'languagePreference': 'km',
+            'createdAt': '2026-12-31T08:00:00Z',
+          },
+        },
+      );
+      expect(invalidPhoneOnly.status, ProfileFetchStatus.malformedResponse);
+    },
+  );
 
   test(
     'parseOtpDispatchResponse parses success and 409/429/503/network errors',

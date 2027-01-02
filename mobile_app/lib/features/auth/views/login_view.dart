@@ -68,9 +68,13 @@ class LoginView extends GetView<LoginViewModel> {
                                     isKhmer: isKhmer,
                                     errorText:
                                         controller.identifierError.value?.tr,
-                                    keyboardType: TextInputType.emailAddress,
+                                    keyboardType: TextInputType.text,
                                     textInputAction: TextInputAction.next,
-                                    autofillHints: const [AutofillHints.email],
+                                    autofillHints: const [
+                                      AutofillHints.username,
+                                      AutofillHints.email,
+                                      AutofillHints.telephoneNumber,
+                                    ],
                                     onChanged: controller.onIdentifierChanged,
                                     onSubmitted: (_) => controller
                                         .passwordFocusNode
