@@ -8,11 +8,13 @@ import com.smartrobor.backend.auth.dto.ResendPasswordResetOtpRequest;
 import com.smartrobor.backend.auth.dto.VerifyPasswordResetOtpRequest;
 import com.smartrobor.backend.auth.dto.VerifyPasswordResetOtpResponse;
 import com.smartrobor.backend.auth.model.AccountStatus;
+import com.smartrobor.backend.auth.model.OtpChannel;
 import com.smartrobor.backend.auth.model.PasswordResetOtp;
 import com.smartrobor.backend.auth.model.User;
 import com.smartrobor.backend.auth.repository.PasswordResetOtpRepository;
 import com.smartrobor.backend.auth.repository.UserRepository;
 import com.smartrobor.backend.auth.validation.PasswordPolicy;
+import com.smartrobor.backend.auth.validation.PhoneNumberNormalizer;
 import com.smartrobor.backend.common.exception.BadRequestException;
 import com.smartrobor.backend.common.exception.ForbiddenException;
 import com.smartrobor.backend.common.exception.TooManyRequestsException;
@@ -45,6 +47,7 @@ public class PasswordResetOtpService {
     private final UserRepository userRepository;
     private final PasswordEncoder passwordEncoder;
     private final EmailOtpSender emailOtpSender;
+    private final SmsOtpSender smsOtpSender;
     private final AuthOtpProperties otpProperties;
     private final Clock clock;
     private final Executor mailExecutor;
@@ -55,10 +58,11 @@ public class PasswordResetOtpService {
             UserRepository userRepository,
             PasswordEncoder passwordEncoder,
             EmailOtpSender emailOtpSender,
+            SmsOtpSender smsOtpSender,
             AuthOtpProperties otpProperties,
             @Qualifier("passwordResetMailExecutor") Executor mailExecutor
     ) {
-        this(resetOtpRepository, userRepository, passwordEncoder, emailOtpSender, otpProperties, Clock.systemUTC(), mailExecutor);
+        this(resetOtpRepository, userRepository, passwordEncoder, emailOtpSender, smsOtpSender, otpProperties, Clock.systemUTC(), mailExecutor);
     }
 
     PasswordResetOtpService(
@@ -69,7 +73,7 @@ public class PasswordResetOtpService {
             AuthOtpProperties otpProperties,
             Clock clock
     ) {
-        this(resetOtpRepository, userRepository, passwordEncoder, emailOtpSender, otpProperties, clock, Runnable::run);
+        this(resetOtpRepository, userRepository, passwordEncoder, emailOtpSender, new MockSmsOtpSender(), otpProperties, clock, Runnable::run);
     }
 
     PasswordResetOtpService(
@@ -81,10 +85,24 @@ public class PasswordResetOtpService {
             Clock clock,
             Executor mailExecutor
     ) {
+        this(resetOtpRepository, userRepository, passwordEncoder, emailOtpSender, new MockSmsOtpSender(), otpProperties, clock, mailExecutor);
+    }
+
+    PasswordResetOtpService(
+            PasswordResetOtpRepository resetOtpRepository,
+            UserRepository userRepository,
+            PasswordEncoder passwordEncoder,
+            EmailOtpSender emailOtpSender,
+            SmsOtpSender smsOtpSender,
+            AuthOtpProperties otpProperties,
+            Clock clock,
+            Executor mailExecutor
+    ) {
         this.resetOtpRepository = resetOtpRepository;
         this.userRepository = userRepository;
         this.passwordEncoder = passwordEncoder;
         this.emailOtpSender = emailOtpSender;
+        this.smsOtpSender = smsOtpSender;
         this.otpProperties = otpProperties;
         this.clock = clock;
         this.mailExecutor = mailExecutor;
@@ -101,8 +119,16 @@ public class PasswordResetOtpService {
 
     @Transactional
     public PasswordResetOtpResponse requestOtp(RequestPasswordResetOtpRequest request) {
-        String normalizedEmail = normalizeEmail(request.email());
-        resetOtpRepository.acquireEmailDispatchLock(normalizedEmail);
+        boolean isSms = request.phone() != null && !request.phone().isBlank();
+        OtpChannel channel = isSms ? OtpChannel.SMS : OtpChannel.EMAIL;
+        String normalizedEmail = isSms ? null : normalizeEmail(request.email());
+        String canonicalPhone = isSms ? PhoneNumberNormalizer.normalize(request.phone()) : null;
+
+        if (isSms) {
+            resetOtpRepository.acquirePhoneDispatchLock(canonicalPhone);
+        } else {
+            resetOtpRepository.acquireEmailDispatchLock(normalizedEmail);
+        }
 
         Instant now = Instant.now(clock);
         // Keep expired rows until cooldown ends.
@@ -111,11 +137,18 @@ public class PasswordResetOtpService {
                 now.minusSeconds(otpProperties.getResendCooldownSeconds())
         );
 
-        // Enforce cooldown before checking account state to match responses.
-        resetOtpRepository.findTopByEmailIgnoreCaseOrderByLastSentAtDesc(normalizedEmail)
-                .ifPresent(latest -> enforceResendCooldown(latest, now));
+        // Enforce channel-scoped cooldown before checking account state to match responses.
+        if (isSms) {
+            resetOtpRepository.findTopByPhoneAndOtpChannelOrderByLastSentAtDesc(canonicalPhone, OtpChannel.SMS)
+                    .ifPresent(latest -> enforceResendCooldown(latest, now));
+        } else {
+            resetOtpRepository.findTopByEmailIgnoreCaseAndOtpChannelOrderByLastSentAtDesc(normalizedEmail, OtpChannel.EMAIL)
+                    .ifPresent(latest -> enforceResendCooldown(latest, now));
+        }
 
-        User user = userRepository.findByEmailIgnoreCase(normalizedEmail).orElse(null);
+        User user = isSms
+                ? userRepository.findByPhoneAndPhoneVerifiedAtIsNotNull(canonicalPhone).orElse(null)
+                : userRepository.findByEmailIgnoreCase(normalizedEmail).orElse(null);
         boolean activeAccount = user != null && user.getAccountStatus() == AccountStatus.ACTIVE;
         String language = resolveLanguage(
                 request.languagePreference(),
@@ -128,11 +161,13 @@ public class PasswordResetOtpService {
         Instant otpExpiresAt = minInstant(now.plusSeconds(otpProperties.getExpirySeconds()), requestExpiresAt);
         int effectiveExpirySeconds = (int) Math.max(1L, Duration.between(now, otpExpiresAt).toSeconds());
 
-        // Store row with null user_id for unknown/suspended accounts for uniform behavior.
+        // Store row with null user_id for unknown/unverified/suspended accounts for uniform behavior.
         PasswordResetOtp pending = new PasswordResetOtp();
         pending.setResetId(resetId);
         pending.setUserId(activeAccount ? user.getId() : null);
+        pending.setOtpChannel(channel);
         pending.setEmail(normalizedEmail);
+        pending.setPhone(canonicalPhone);
         pending.setOtpHash(passwordEncoder.encode(otpCode));
         pending.setAttemptCount(0);
         pending.setMaxAttempts(otpProperties.getMaxAttempts());
@@ -146,8 +181,10 @@ public class PasswordResetOtpService {
         resetOtpRepository.saveAndFlush(pending);
 
         if (activeAccount) {
-            schedulePasswordResetEmail(
+            schedulePasswordResetDelivery(
+                    channel,
                     normalizedEmail,
+                    canonicalPhone,
                     user.getFullName(),
                     otpCode,
                     language,
@@ -158,6 +195,8 @@ public class PasswordResetOtpService {
         return new PasswordResetOtpResponse(
                 resetId,
                 normalizedEmail,
+                canonicalPhone,
+                channel,
                 effectiveExpirySeconds,
                 otpProperties.getResendCooldownSeconds()
         );
@@ -165,13 +204,21 @@ public class PasswordResetOtpService {
 
     @Transactional(noRollbackFor = BadRequestException.class)
     public PasswordResetOtpResponse resendOtp(ResendPasswordResetOtpRequest request) {
-        String normalizedEmail = normalizeEmail(request.email());
+        boolean isSms = request.phone() != null && !request.phone().isBlank();
+        OtpChannel channel = isSms ? OtpChannel.SMS : OtpChannel.EMAIL;
+        String normalizedEmail = isSms ? null : normalizeEmail(request.email());
+        String canonicalPhone = isSms ? PhoneNumberNormalizer.normalize(request.phone()) : null;
         String resetId = normalizeToken(request.resetId(), "Reset ID is required");
 
-        resetOtpRepository.acquireEmailDispatchLock(normalizedEmail);
+        if (isSms) {
+            resetOtpRepository.acquirePhoneDispatchLock(canonicalPhone);
+        } else {
+            resetOtpRepository.acquireEmailDispatchLock(normalizedEmail);
+        }
 
-        PasswordResetOtp pending = resetOtpRepository
-                .findByResetIdAndEmailForUpdate(resetId, normalizedEmail)
+        PasswordResetOtp pending = (isSms
+                ? resetOtpRepository.findByResetIdAndPhoneAndOtpChannelForUpdate(resetId, canonicalPhone, OtpChannel.SMS)
+                : resetOtpRepository.findByResetIdAndEmailAndOtpChannelForUpdate(resetId, normalizedEmail, OtpChannel.EMAIL))
                 .orElseThrow(() -> new BadRequestException(
                         "Password reset session is invalid or expired. Please request a new code."
                 ));
@@ -192,8 +239,13 @@ public class PasswordResetOtpService {
         }
 
         enforceResendCooldown(pending, now);
-        resetOtpRepository.findTopByEmailIgnoreCaseOrderByLastSentAtDesc(normalizedEmail)
-                .ifPresent(latest -> enforceResendCooldown(latest, now));
+        if (isSms) {
+            resetOtpRepository.findTopByPhoneAndOtpChannelOrderByLastSentAtDesc(canonicalPhone, OtpChannel.SMS)
+                    .ifPresent(latest -> enforceResendCooldown(latest, now));
+        } else {
+            resetOtpRepository.findTopByEmailIgnoreCaseAndOtpChannelOrderByLastSentAtDesc(normalizedEmail, OtpChannel.EMAIL)
+                    .ifPresent(latest -> enforceResendCooldown(latest, now));
+        }
 
         Instant newOtpExpiresAt = minInstant(
                 now.plusSeconds(otpProperties.getExpirySeconds()),
@@ -212,11 +264,13 @@ public class PasswordResetOtpService {
 
         resetOtpRepository.saveAndFlush(pending);
 
-        // Return the same 200 even if user is missing/suspended; only email active users.
+        // Return the same 200 even if user is missing/suspended; only notify active users.
         User user = pending.getUserId() != null ? userRepository.findById(pending.getUserId()).orElse(null) : null;
         if (user != null && user.getAccountStatus() == AccountStatus.ACTIVE) {
-            schedulePasswordResetEmail(
+            schedulePasswordResetDelivery(
+                    channel,
                     normalizedEmail,
+                    canonicalPhone,
                     user.getFullName(),
                     otpCode,
                     resolveLanguage(null, user.getLanguagePreference()),
@@ -227,6 +281,8 @@ public class PasswordResetOtpService {
         return new PasswordResetOtpResponse(
                 resetId,
                 normalizedEmail,
+                canonicalPhone,
+                channel,
                 effectiveExpirySeconds,
                 otpProperties.getResendCooldownSeconds()
         );
@@ -234,13 +290,21 @@ public class PasswordResetOtpService {
 
     @Transactional(noRollbackFor = BadRequestException.class)
     public VerifyPasswordResetOtpResponse verifyOtp(VerifyPasswordResetOtpRequest request) {
-        String normalizedEmail = normalizeEmail(request.email());
+        boolean isSms = request.phone() != null && !request.phone().isBlank();
+        OtpChannel channel = isSms ? OtpChannel.SMS : OtpChannel.EMAIL;
+        String normalizedEmail = isSms ? null : normalizeEmail(request.email());
+        String canonicalPhone = isSms ? PhoneNumberNormalizer.normalize(request.phone()) : null;
         String resetId = normalizeToken(request.resetId(), "Reset ID is required");
 
-        resetOtpRepository.acquireEmailDispatchLock(normalizedEmail);
+        if (isSms) {
+            resetOtpRepository.acquirePhoneDispatchLock(canonicalPhone);
+        } else {
+            resetOtpRepository.acquireEmailDispatchLock(normalizedEmail);
+        }
 
-        PasswordResetOtp pending = resetOtpRepository
-                .findByResetIdAndEmailForUpdate(resetId, normalizedEmail)
+        PasswordResetOtp pending = (isSms
+                ? resetOtpRepository.findByResetIdAndPhoneAndOtpChannelForUpdate(resetId, canonicalPhone, OtpChannel.SMS)
+                : resetOtpRepository.findByResetIdAndEmailAndOtpChannelForUpdate(resetId, normalizedEmail, OtpChannel.EMAIL))
                 .orElseThrow(() -> new BadRequestException("Verification code is invalid or expired"));
 
         if (pending.getOtpVerifiedAt() != null) {
@@ -296,6 +360,8 @@ public class PasswordResetOtpService {
         return new VerifyPasswordResetOtpResponse(
                 resetId,
                 normalizedEmail,
+                canonicalPhone,
+                channel,
                 resetToken,
                 effectiveTokenExpirySeconds
         );
@@ -305,14 +371,21 @@ public class PasswordResetOtpService {
     public void confirmReset(ConfirmPasswordResetRequest request) {
         PasswordPolicy.validateForRegistration(request.newPassword());
 
-        String normalizedEmail = normalizeEmail(request.email());
+        boolean isSms = request.phone() != null && !request.phone().isBlank();
+        String normalizedEmail = isSms ? null : normalizeEmail(request.email());
+        String canonicalPhone = isSms ? PhoneNumberNormalizer.normalize(request.phone()) : null;
         String resetId = normalizeToken(request.resetId(), "Reset ID is required");
         String resetToken = normalizeToken(request.resetToken(), "Reset token is required");
 
-        resetOtpRepository.acquireEmailDispatchLock(normalizedEmail);
+        if (isSms) {
+            resetOtpRepository.acquirePhoneDispatchLock(canonicalPhone);
+        } else {
+            resetOtpRepository.acquireEmailDispatchLock(normalizedEmail);
+        }
 
-        PasswordResetOtp pending = resetOtpRepository
-                .findByResetIdAndEmailForUpdate(resetId, normalizedEmail)
+        PasswordResetOtp pending = (isSms
+                ? resetOtpRepository.findByResetIdAndPhoneAndOtpChannelForUpdate(resetId, canonicalPhone, OtpChannel.SMS)
+                : resetOtpRepository.findByResetIdAndEmailAndOtpChannelForUpdate(resetId, normalizedEmail, OtpChannel.EMAIL))
                 .orElseThrow(() -> new BadRequestException("Password reset session is invalid or expired"));
 
         if (pending.getUserId() == null
@@ -347,15 +420,22 @@ public class PasswordResetOtpService {
         user.setTokenVersion(user.getTokenVersion() + 1L);
         userRepository.saveAndFlush(user);
 
-        // Clear all reset sessions for this user to block replay.
+        // Clear all reset sessions for this user across both channels to block replay.
         resetOtpRepository.deleteByUserId(user.getId());
-        resetOtpRepository.deleteByEmailIgnoreCase(normalizedEmail);
+        if (normalizedEmail != null) {
+            resetOtpRepository.deleteByEmailIgnoreCaseAndOtpChannel(normalizedEmail, OtpChannel.EMAIL);
+        }
+        if (canonicalPhone != null) {
+            resetOtpRepository.deleteByPhoneAndOtpChannel(canonicalPhone, OtpChannel.SMS);
+        }
         resetOtpRepository.flush();
     }
 
-    // Dispatch SMTP after commit on background executor to avoid timing leaks.
-    private void schedulePasswordResetEmail(
+    // Dispatch SMTP/SMS after commit on background executor to avoid timing leaks.
+    private void schedulePasswordResetDelivery(
+            OtpChannel channel,
             String recipientEmail,
+            String canonicalPhone,
             String fullName,
             String otpCode,
             String language,
@@ -363,9 +443,13 @@ public class PasswordResetOtpService {
     ) {
         Runnable task = () -> {
             try {
-                emailOtpSender.sendPasswordResetOtp(recipientEmail, fullName, otpCode, language, expirySeconds);
+                if (channel == OtpChannel.SMS) {
+                    smsOtpSender.sendPasswordResetOtp(canonicalPhone, fullName, otpCode, language, expirySeconds);
+                } else {
+                    emailOtpSender.sendPasswordResetOtp(recipientEmail, fullName, otpCode, language, expirySeconds);
+                }
             } catch (RuntimeException ex) {
-                log.warn("Async password reset OTP delivery failed ({})", ex.getClass().getSimpleName());
+                log.warn("Async password reset {} OTP delivery failed ({})", channel, ex.getClass().getSimpleName());
             }
         };
 

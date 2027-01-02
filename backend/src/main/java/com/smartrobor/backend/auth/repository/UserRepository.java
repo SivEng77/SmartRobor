@@ -16,6 +16,11 @@ public interface UserRepository extends JpaRepository<User, UUID> {
     // Matches the case-insensitive unique index idx_users_email_lower.
     Optional<User> findByEmailIgnoreCase(String email);
 
+    // Matches the partial unique index uq_users_verified_phone.
+    Optional<User> findByPhoneAndPhoneVerifiedAtIsNotNull(String phone);
+
+    boolean existsByPhoneAndPhoneVerifiedAtIsNotNull(String phone);
+
     // Row lock serializing password resets with admin user updates.
     @Lock(LockModeType.PESSIMISTIC_WRITE)
     @Query("select u from User u where u.id = :id")

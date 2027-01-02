@@ -10,6 +10,7 @@ import com.smartrobor.backend.auth.dto.ResendPasswordResetOtpRequest;
 import com.smartrobor.backend.auth.dto.ResendRegistrationOtpRequest;
 import com.smartrobor.backend.auth.dto.VerifyPasswordResetOtpRequest;
 import com.smartrobor.backend.auth.dto.VerifyRegistrationOtpRequest;
+import com.smartrobor.backend.auth.model.OtpChannel;
 import com.smartrobor.backend.auth.model.UserRole;
 import jakarta.validation.ConstraintViolation;
 import jakarta.validation.Validation;
@@ -151,6 +152,37 @@ class AuthEmailValidationCompatibilityTest {
         for (String email : BACKEND_ONLY_ACCEPTED) {
             assertNoEmailViolation("LoginRequest", email, new LoginRequest(email, "StrongPass123!"));
         }
+    }
+
+    @Test
+    void rejectsMixedEmailAndSmsRegistrationAndAllowsPhoneOnlyOrEmailWithOptionalPhone() {
+        RegisterRequest mixedSms = new RegisterRequest(
+                "unverified@example.com", "StrongPass123!", "Sokha SMS", "+855 12 345 678",
+                UserRole.ENTREPRENEUR, "km", OtpChannel.SMS
+        );
+        Set<ConstraintViolation<RegisterRequest>> mixedViolations = validator.validate(mixedSms);
+        assertThat(mixedViolations).anyMatch(v -> v.getPropertyPath().toString().equals("email"));
+
+        RegisterRequest mixedSmsMissingPhone = new RegisterRequest(
+                "unverified@example.com", "StrongPass123!", "Sokha SMS", null,
+                UserRole.ENTREPRENEUR, "km", OtpChannel.SMS
+        );
+        Set<ConstraintViolation<RegisterRequest>> missingPhoneViolations = validator.validate(mixedSmsMissingPhone);
+        assertThat(missingPhoneViolations).anyMatch(v -> v.getPropertyPath().toString().equals("email"));
+        assertThat(missingPhoneViolations).anyMatch(v -> v.getPropertyPath().toString().equals("phone"));
+
+        assertNoEmailViolation("PhoneOnlySMS", null, new RegisterRequest(
+                null, "StrongPass123!", "Sokha SMS", "+855 12 345 678",
+                UserRole.ENTREPRENEUR, "km", OtpChannel.SMS
+        ));
+        assertNoEmailViolation("PhoneOnlyNullChannel", null, new RegisterRequest(
+                null, "StrongPass123!", "Sokha SMS", "012 345 678",
+                UserRole.ENTREPRENEUR, "km", null
+        ));
+        assertNoEmailViolation("EmailWithOptionalPhone", "owner@example.com", new RegisterRequest(
+                "owner@example.com", "StrongPass123!", "Sokha Email", "012345678",
+                UserRole.ENTREPRENEUR, "km", OtpChannel.EMAIL
+        ));
     }
 
     private <T> void assertNoEmailViolation(String dtoName, String email, T dto) {

@@ -1,6 +1,7 @@
 package com.smartrobor.backend.auth.controller;
 
 import static org.mockito.ArgumentMatchers.any;
+import static org.mockito.Mockito.verifyNoInteractions;
 import static org.mockito.Mockito.when;
 import static org.springframework.test.web.servlet.request.MockMvcRequestBuilders.post;
 import static org.springframework.test.web.servlet.result.MockMvcResultMatchers.jsonPath;
@@ -159,5 +160,105 @@ class RegistrationOtpWebSecurityTest {
                 .andExpect(status().isBadRequest())
                 .andExpect(jsonPath("$.status").value(400))
                 .andExpect(jsonPath("$.fieldErrors.email").exists());
+    }
+
+    @Test
+    void phoneOnlyOtpEndpointsAcceptValidCambodianPhoneWithoutEmail() throws Exception {
+        when(registrationOtpService.requestOtp(any()))
+                .thenReturn(new RegisterOtpResponse(
+                        "opaque-sms-id-1",
+                        null,
+                        "85512345678",
+                        com.smartrobor.backend.auth.model.OtpChannel.SMS,
+                        180,
+                        30
+                ));
+        when(registrationOtpService.resendOtp(any()))
+                .thenReturn(new RegisterOtpResponse(
+                        "opaque-sms-id-1",
+                        null,
+                        "85512345678",
+                        com.smartrobor.backend.auth.model.OtpChannel.SMS,
+                        180,
+                        30
+                ));
+        when(registrationOtpService.verifyOtp(any()))
+                .thenReturn(AuthResponse.bearer(
+                        "jwt-sms-token",
+                        60_000L,
+                        new UserProfileResponse(
+                                UUID.randomUUID(),
+                                null,
+                                "Sokha SMS",
+                                "85512345678",
+                                true,
+                                UserRole.ENTREPRENEUR,
+                                AccountStatus.ACTIVE,
+                                "km",
+                                Instant.now()
+                        )
+                ));
+
+        mockMvc.perform(post("/api/v1/auth/register/request-otp")
+                        .contentType(MediaType.APPLICATION_JSON)
+                        .content("""
+                                {
+                                  "phone": "+855 12 345 678",
+                                  "password": "StrongPassword123",
+                                  "fullName": "Sokha SMS",
+                                  "languagePreference": "km",
+                                  "verificationChannel": "SMS"
+                                }
+                                """))
+                .andExpect(status().isOk())
+                .andExpect(jsonPath("$.data.registrationId").value("opaque-sms-id-1"))
+                .andExpect(jsonPath("$.data.phone").value("85512345678"))
+                .andExpect(jsonPath("$.data.channel").value("SMS"));
+
+        mockMvc.perform(post("/api/v1/auth/register/resend-otp")
+                        .contentType(MediaType.APPLICATION_JSON)
+                        .content("""
+                                {
+                                  "registrationId": "opaque-sms-id-1",
+                                  "phone": "012 345 678"
+                                }
+                                """))
+                .andExpect(status().isOk())
+                .andExpect(jsonPath("$.data.phone").value("85512345678"))
+                .andExpect(jsonPath("$.data.channel").value("SMS"));
+
+        mockMvc.perform(post("/api/v1/auth/register/verify-otp")
+                        .contentType(MediaType.APPLICATION_JSON)
+                        .content("""
+                                {
+                                  "registrationId": "opaque-sms-id-1",
+                                  "phone": "85512345678",
+                                  "otpCode": "123456"
+                                }
+                                """))
+                .andExpect(status().isCreated())
+                .andExpect(jsonPath("$.data.accessToken").value("jwt-sms-token"))
+                .andExpect(jsonPath("$.data.user.phoneVerified").value(true));
+    }
+
+    @Test
+    void requestOtpRejectsMixedEmailAndPhoneWhenSmsChannelSelectedWithoutCallingService() throws Exception {
+        mockMvc.perform(post("/api/v1/auth/register/request-otp")
+                        .contentType(MediaType.APPLICATION_JSON)
+                        .content("""
+                                {
+                                  "email": "unverified@example.com",
+                                  "phone": "+855 12 345 678",
+                                  "password": "StrongPassword123",
+                                  "fullName": "Sokha Mixed",
+                                  "languagePreference": "km",
+                                  "verificationChannel": "SMS"
+                                }
+                                """))
+                .andExpect(status().isBadRequest())
+                .andExpect(jsonPath("$.status").value(400))
+                .andExpect(jsonPath("$.fieldErrors.email").exists());
+
+        verifyNoInteractions(registrationOtpService);
     }
 }

@@ -10,6 +10,7 @@ import com.smartrobor.backend.auth.model.User;
 import com.smartrobor.backend.auth.model.UserRole;
 import com.smartrobor.backend.auth.repository.UserRepository;
 import com.smartrobor.backend.auth.validation.PasswordPolicy;
+import com.smartrobor.backend.auth.validation.PhoneNumberNormalizer;
 import com.smartrobor.backend.common.exception.BadRequestException;
 import com.smartrobor.backend.common.exception.ConflictException;
 import com.smartrobor.backend.common.exception.ForbiddenException;
@@ -101,17 +102,27 @@ public class AuthService {
     @Transactional(readOnly = true)
     public AuthResponse login(LoginRequest request) {
         String rawPassword = request.password();
+        boolean isPhoneLogin = request.phone() != null && !request.phone().isBlank();
+        String invalidMessage = isPhoneLogin ? "Invalid phone number or password" : "Invalid email or password";
         // Reject missing or >72 UTF-8 byte passwords before BCrypt to prevent 500s and keep invalid-credential responses uniform.
         if (rawPassword == null || rawPassword.isBlank() || PasswordPolicy.exceedsMaxUtf8Bytes(rawPassword)) {
-            throw new UnauthorizedException("Invalid email or password");
+            throw new UnauthorizedException(invalidMessage);
         }
 
-        String normalizedEmail = normalizeEmail(request.email());
-        User user = userRepository.findByEmailIgnoreCase(normalizedEmail)
-                .orElseThrow(() -> new UnauthorizedException("Invalid email or password"));
+        User user;
+        if (isPhoneLogin) {
+            String canonicalPhone = PhoneNumberNormalizer.normalize(request.phone());
+            // Only SMS-verified phones can sign in so unverified optional contact numbers never hijack accounts.
+            user = userRepository.findByPhoneAndPhoneVerifiedAtIsNotNull(canonicalPhone)
+                    .orElseThrow(() -> new UnauthorizedException(invalidMessage));
+        } else {
+            String normalizedEmail = normalizeEmail(request.email());
+            user = userRepository.findByEmailIgnoreCase(normalizedEmail)
+                    .orElseThrow(() -> new UnauthorizedException(invalidMessage));
+        }
 
         if (!passwordEncoder.matches(rawPassword, user.getPasswordHash())) {
-            throw new UnauthorizedException("Invalid email or password");
+            throw new UnauthorizedException(invalidMessage);
         }
 
         // Reject suspended accounts explicitly only after verifying credentials.

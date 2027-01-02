@@ -8,12 +8,14 @@ import com.smartrobor.backend.auth.dto.ResendRegistrationOtpRequest;
 import com.smartrobor.backend.auth.dto.UserProfileResponse;
 import com.smartrobor.backend.auth.dto.VerifyRegistrationOtpRequest;
 import com.smartrobor.backend.auth.model.AccountStatus;
+import com.smartrobor.backend.auth.model.OtpChannel;
 import com.smartrobor.backend.auth.model.RegistrationEmailOtp;
 import com.smartrobor.backend.auth.model.User;
 import com.smartrobor.backend.auth.model.UserRole;
 import com.smartrobor.backend.auth.repository.RegistrationEmailOtpRepository;
 import com.smartrobor.backend.auth.repository.UserRepository;
 import com.smartrobor.backend.auth.validation.PasswordPolicy;
+import com.smartrobor.backend.auth.validation.PhoneNumberNormalizer;
 import com.smartrobor.backend.common.exception.BadRequestException;
 import com.smartrobor.backend.common.exception.ConflictException;
 import com.smartrobor.backend.common.exception.ForbiddenException;
@@ -25,6 +27,7 @@ import java.time.Duration;
 import java.time.Instant;
 import java.util.Base64;
 import java.util.Locale;
+import java.util.Map;
 import org.springframework.beans.factory.annotation.Autowired;
 import org.springframework.dao.DataIntegrityViolationException;
 import org.springframework.security.crypto.password.PasswordEncoder;
@@ -43,6 +46,7 @@ public class RegistrationOtpService {
     private final PasswordEncoder passwordEncoder;
     private final JwtService jwtService;
     private final EmailOtpSender emailOtpSender;
+    private final SmsOtpSender smsOtpSender;
     private final AuthOtpProperties otpProperties;
     private final Clock clock;
 
@@ -53,9 +57,10 @@ public class RegistrationOtpService {
             PasswordEncoder passwordEncoder,
             JwtService jwtService,
             EmailOtpSender emailOtpSender,
+            SmsOtpSender smsOtpSender,
             AuthOtpProperties otpProperties
     ) {
-        this(otpRepository, userRepository, passwordEncoder, jwtService, emailOtpSender, otpProperties, Clock.systemUTC());
+        this(otpRepository, userRepository, passwordEncoder, jwtService, emailOtpSender, smsOtpSender, otpProperties, Clock.systemUTC());
     }
 
     RegistrationOtpService(
@@ -67,11 +72,25 @@ public class RegistrationOtpService {
             AuthOtpProperties otpProperties,
             Clock clock
     ) {
+        this(otpRepository, userRepository, passwordEncoder, jwtService, emailOtpSender, new MockSmsOtpSender(), otpProperties, clock);
+    }
+
+    RegistrationOtpService(
+            RegistrationEmailOtpRepository otpRepository,
+            UserRepository userRepository,
+            PasswordEncoder passwordEncoder,
+            JwtService jwtService,
+            EmailOtpSender emailOtpSender,
+            SmsOtpSender smsOtpSender,
+            AuthOtpProperties otpProperties,
+            Clock clock
+    ) {
         this.otpRepository = otpRepository;
         this.userRepository = userRepository;
         this.passwordEncoder = passwordEncoder;
         this.jwtService = jwtService;
         this.emailOtpSender = emailOtpSender;
+        this.smsOtpSender = smsOtpSender;
         this.otpProperties = otpProperties;
         this.clock = clock;
     }
@@ -89,7 +108,12 @@ public class RegistrationOtpService {
     public RegisterOtpResponse requestOtp(RegisterRequest request) {
         PasswordPolicy.validateForRegistration(request.password());
 
-        String normalizedEmail = normalizeEmail(request.email());
+        boolean hasEmail = request.email() != null && !request.email().isBlank();
+        boolean hasPhone = request.phone() != null && !request.phone().isBlank();
+        // Auto-detect SMS when only a phone number is supplied; keep EMAIL default otherwise.
+        OtpChannel channel = request.verificationChannel() != null
+                ? request.verificationChannel()
+                : (!hasEmail && hasPhone ? OtpChannel.SMS : OtpChannel.EMAIL);
         UserRole requestedRole = request.role() != null ? request.role() : UserRole.ENTREPRENEUR;
         // Block self-registration as ADMIN.
         if (requestedRole == UserRole.ADMIN) {
@@ -101,11 +125,38 @@ public class RegistrationOtpService {
             throw new BadRequestException("Full name is required");
         }
 
-        // Serialize per-email dispatch to enforce cooldown.
-        otpRepository.acquireEmailDispatchLock(normalizedEmail);
+        String normalizedEmail;
+        String storedPhone;
+        if (channel == OtpChannel.SMS) {
+            // Defense-in-depth: direct service callers cannot bind an unverified email to an SMS signup.
+            if (hasEmail) {
+                throw new BadRequestException(
+                        "Validation failed",
+                        Map.of("email", "Email cannot be included when registering with SMS verification")
+                );
+            }
+            if (!hasPhone) {
+                throw new BadRequestException("Phone number is required for SMS verification");
+            }
+            storedPhone = PhoneNumberNormalizer.normalize(request.phone());
+            normalizedEmail = null;
+        } else {
+            normalizedEmail = normalizeEmail(request.email());
+            storedPhone = trimToNull(request.phone());
+        }
 
-        if (userRepository.existsByEmailIgnoreCase(normalizedEmail)) {
+        // Single-channel advisory lock: EMAIL locks normalized email, SMS locks canonical phone.
+        if (channel == OtpChannel.EMAIL) {
+            otpRepository.acquireEmailDispatchLock(normalizedEmail);
+        } else {
+            otpRepository.acquirePhoneDispatchLock(storedPhone);
+        }
+
+        if (channel == OtpChannel.EMAIL && userRepository.existsByEmailIgnoreCase(normalizedEmail)) {
             throw new ConflictException("An account with this email already exists");
+        }
+        if (channel == OtpChannel.SMS && userRepository.existsByPhoneAndPhoneVerifiedAtIsNotNull(storedPhone)) {
+            throw new ConflictException("An account with this phone number already exists");
         }
 
         Instant now = Instant.now(clock);
@@ -115,8 +166,14 @@ public class RegistrationOtpService {
                 now.minusSeconds(otpProperties.getResendCooldownSeconds())
         );
 
-        otpRepository.findTopByEmailIgnoreCaseOrderByLastSentAtDesc(normalizedEmail)
-                .ifPresent(latest -> enforceResendCooldown(latest, now));
+        // Cooldown checks are scoped by channel so optional EMAIL contact phones never block SMS OTPs.
+        if (channel == OtpChannel.EMAIL) {
+            otpRepository.findTopByEmailIgnoreCaseAndOtpChannelOrderByLastSentAtDesc(normalizedEmail, OtpChannel.EMAIL)
+                    .ifPresent(latest -> enforceResendCooldown(latest, now));
+        } else {
+            otpRepository.findTopByPhoneAndOtpChannelOrderByLastSentAtDesc(storedPhone, OtpChannel.SMS)
+                    .ifPresent(latest -> enforceResendCooldown(latest, now));
+        }
 
         String normalizedLanguage = normalizeLanguage(request.languagePreference());
         String otpCode = generateSixDigitCode();
@@ -133,7 +190,8 @@ public class RegistrationOtpService {
         // Store BCrypt hashes only (never raw password or OTP).
         pending.setPasswordHash(passwordEncoder.encode(request.password()));
         pending.setFullName(normalizedFullName);
-        pending.setPhone(trimToNull(request.phone()));
+        pending.setPhone(storedPhone);
+        pending.setOtpChannel(channel);
         pending.setRole(requestedRole);
         pending.setLanguagePreference(normalizedLanguage);
         pending.setOtpHash(passwordEncoder.encode(otpCode));
@@ -152,18 +210,14 @@ public class RegistrationOtpService {
             throw new TooManyRequestsException("A verification code was just requested. Please try again shortly.");
         }
 
-        // Send inside tx so SMTP failure rolls back the row.
-        emailOtpSender.sendRegistrationOtp(
-                normalizedEmail,
-                normalizedFullName,
-                otpCode,
-                normalizedLanguage,
-                effectiveExpirySeconds
-        );
+        // Send inside tx so SMTP/SMS gateway failure rolls back the pending row.
+        dispatchOtp(channel, normalizedEmail, storedPhone, normalizedFullName, otpCode, normalizedLanguage, effectiveExpirySeconds);
 
         return new RegisterOtpResponse(
                 registrationId,
                 normalizedEmail,
+                channel == OtpChannel.SMS ? storedPhone : null,
+                channel,
                 effectiveExpirySeconds,
                 otpProperties.getResendCooldownSeconds()
         );
@@ -171,24 +225,57 @@ public class RegistrationOtpService {
 
     @Transactional(noRollbackFor = {BadRequestException.class, ConflictException.class})
     public RegisterOtpResponse resendOtp(ResendRegistrationOtpRequest request) {
-        String normalizedEmail = normalizeEmail(request.email());
+        boolean byPhone = request.phone() != null && !request.phone().isBlank();
         String registrationId = normalizeRegistrationId(request.registrationId());
+        String normalizedEmail = byPhone ? null : normalizeEmail(request.email());
+        String canonicalPhone = byPhone ? PhoneNumberNormalizer.normalize(request.phone()) : null;
 
-        // Acquire same per-email tx lock before checking state/cooldown.
-        otpRepository.acquireEmailDispatchLock(normalizedEmail);
-
-        if (userRepository.existsByEmailIgnoreCase(normalizedEmail)) {
-            otpRepository.deleteByEmailIgnoreCase(normalizedEmail);
-            throw new ConflictException("An account with this email already exists");
+        // Lock strictly on the identifier being resent so phone-only resends never acquire email locks.
+        // Duplicate-account cleanup is channel-scoped so an EMAIL signup holding the same optional
+        // contact phone survives SMS conflicts (and vice versa).
+        if (byPhone) {
+            otpRepository.acquirePhoneDispatchLock(canonicalPhone);
+            if (userRepository.existsByPhoneAndPhoneVerifiedAtIsNotNull(canonicalPhone)) {
+                otpRepository.deleteByPhoneAndOtpChannel(canonicalPhone, OtpChannel.SMS);
+                throw new ConflictException("An account with this phone number already exists");
+            }
+        } else {
+            otpRepository.acquireEmailDispatchLock(normalizedEmail);
+            if (userRepository.existsByEmailIgnoreCase(normalizedEmail)) {
+                otpRepository.deleteByEmailIgnoreCaseAndOtpChannel(normalizedEmail, OtpChannel.EMAIL);
+                throw new ConflictException("An account with this email already exists");
+            }
         }
 
-        RegistrationEmailOtp pending = otpRepository
-                .findByRegistrationIdAndEmailForUpdate(registrationId, normalizedEmail)
+        RegistrationEmailOtp pending = (byPhone
+                ? otpRepository.findByRegistrationIdAndPhoneAndOtpChannelForUpdate(
+                        registrationId, canonicalPhone, OtpChannel.SMS)
+                : otpRepository.findByRegistrationIdAndEmailAndOtpChannelForUpdate(
+                        registrationId, normalizedEmail, OtpChannel.EMAIL))
                 .orElseThrow(() -> new BadRequestException(
-                        "No pending registration found for this email. Please start registration again."
+                        byPhone
+                                ? "No pending registration found for this phone number. Please start registration again."
+                                : "No pending registration found for this email. Please start registration again."
                 ));
 
         Instant now = Instant.now(clock);
+        OtpChannel channel = pending.getOtpChannel() != null ? pending.getOtpChannel() : OtpChannel.EMAIL;
+        // Verify channel ownership and block legacy mixed-contact SMS rows before any expiry delete
+        // so cross-channel callers cannot leak expiry state or remove the other channel's row.
+        if (byPhone && channel != OtpChannel.SMS) {
+            throw new BadRequestException(
+                    "No pending registration found for this phone number. Please start registration again."
+            );
+        }
+        if (!byPhone && channel != OtpChannel.EMAIL) {
+            throw new BadRequestException(
+                    "No pending registration found for this email. Please start registration again."
+            );
+        }
+        if (isLegacyMixedSmsRegistration(pending, channel)) {
+            rejectLegacyMixedSmsRegistration(pending, now);
+        }
+
         if (!now.isBefore(pending.getRegistrationExpiresAt())) {
             // Keep expired row until cooldown ends.
             if (!isWithinCooldown(pending, now)) {
@@ -198,10 +285,15 @@ public class RegistrationOtpService {
             throw new BadRequestException("Pending registration has expired. Please start registration again.");
         }
 
-        // Enforce cooldown on this attempt and latest email dispatch.
+        // Enforce cooldown strictly within the active OTP channel.
         enforceResendCooldown(pending, now);
-        otpRepository.findTopByEmailIgnoreCaseOrderByLastSentAtDesc(normalizedEmail)
-                .ifPresent(latest -> enforceResendCooldown(latest, now));
+        if (byPhone) {
+            otpRepository.findTopByPhoneAndOtpChannelOrderByLastSentAtDesc(canonicalPhone, OtpChannel.SMS)
+                    .ifPresent(latest -> enforceResendCooldown(latest, now));
+        } else {
+            otpRepository.findTopByEmailIgnoreCaseAndOtpChannelOrderByLastSentAtDesc(normalizedEmail, OtpChannel.EMAIL)
+                    .ifPresent(latest -> enforceResendCooldown(latest, now));
+        }
 
         // Cap OTP expiry to registration_expires_at.
         Instant newOtpExpiresAt = minInstant(
@@ -221,17 +313,15 @@ public class RegistrationOtpService {
 
         otpRepository.saveAndFlush(pending);
 
-        emailOtpSender.sendRegistrationOtp(
-                normalizedEmail,
-                pending.getFullName(),
-                otpCode,
-                pending.getLanguagePreference(),
-                effectiveExpirySeconds
-        );
+        String targetEmail = pending.getEmail();
+        String targetPhone = byPhone ? canonicalPhone : pending.getPhone();
+        dispatchOtp(channel, targetEmail, targetPhone, pending.getFullName(), otpCode, pending.getLanguagePreference(), effectiveExpirySeconds);
 
         return new RegisterOtpResponse(
                 registrationId,
-                normalizedEmail,
+                targetEmail,
+                channel == OtpChannel.SMS ? targetPhone : null,
+                channel,
                 effectiveExpirySeconds,
                 otpProperties.getResendCooldownSeconds()
         );
@@ -240,17 +330,35 @@ public class RegistrationOtpService {
     // Keep attemptCount and cleanup writes on BadRequestException.
     @Transactional(noRollbackFor = {BadRequestException.class, ConflictException.class})
     public AuthResponse verifyOtp(VerifyRegistrationOtpRequest request) {
-        String normalizedEmail = normalizeEmail(request.email());
+        boolean byPhone = request.phone() != null && !request.phone().isBlank();
         String registrationId = normalizeRegistrationId(request.registrationId());
+        String normalizedEmail = byPhone ? null : normalizeEmail(request.email());
+        String canonicalPhone = byPhone ? PhoneNumberNormalizer.normalize(request.phone()) : null;
 
         // Match lock order with request/resend to avoid deadlocks.
-        otpRepository.acquireEmailDispatchLock(normalizedEmail);
+        if (byPhone) {
+            otpRepository.acquirePhoneDispatchLock(canonicalPhone);
+        } else {
+            otpRepository.acquireEmailDispatchLock(normalizedEmail);
+        }
 
-        RegistrationEmailOtp pending = otpRepository
-                .findByRegistrationIdAndEmailForUpdate(registrationId, normalizedEmail)
+        RegistrationEmailOtp pending = (byPhone
+                ? otpRepository.findByRegistrationIdAndPhoneAndOtpChannelForUpdate(
+                        registrationId, canonicalPhone, OtpChannel.SMS)
+                : otpRepository.findByRegistrationIdAndEmailAndOtpChannelForUpdate(
+                        registrationId, normalizedEmail, OtpChannel.EMAIL))
                 .orElseThrow(() -> new BadRequestException("Verification code is invalid or expired"));
 
         Instant now = Instant.now(clock);
+        OtpChannel channel = pending.getOtpChannel() != null ? pending.getOtpChannel() : OtpChannel.EMAIL;
+        // Verify channel ownership and block legacy mixed-contact SMS rows before expiry/attempt checks.
+        if ((byPhone && channel != OtpChannel.SMS) || (!byPhone && channel != OtpChannel.EMAIL)) {
+            throw new BadRequestException("Verification code is invalid or expired");
+        }
+        if (isLegacyMixedSmsRegistration(pending, channel)) {
+            rejectLegacyMixedSmsRegistration(pending, now);
+        }
+
         if (!now.isBefore(pending.getRegistrationExpiresAt())) {
             if (!isWithinCooldown(pending, now)) {
                 otpRepository.delete(pending);
@@ -274,18 +382,30 @@ public class RegistrationOtpService {
             throw new BadRequestException("Invalid verification code");
         }
 
-        if (userRepository.existsByEmailIgnoreCase(normalizedEmail)) {
-            otpRepository.deleteByEmailIgnoreCase(normalizedEmail);
+        String pendingEmail = pending.getEmail();
+        if (channel == OtpChannel.EMAIL && pendingEmail != null && userRepository.existsByEmailIgnoreCase(pendingEmail)) {
+            otpRepository.deleteByEmailIgnoreCaseAndOtpChannel(pendingEmail, OtpChannel.EMAIL);
             otpRepository.flush();
             throw new ConflictException("An account with this email already exists");
         }
 
+        String targetPhone = byPhone ? canonicalPhone : pending.getPhone();
+        if (channel == OtpChannel.SMS && targetPhone != null) {
+            if (userRepository.existsByPhoneAndPhoneVerifiedAtIsNotNull(targetPhone)) {
+                otpRepository.deleteByPhoneAndOtpChannel(targetPhone, OtpChannel.SMS);
+                otpRepository.flush();
+                throw new ConflictException("An account with this phone number already exists");
+            }
+        }
+
         User user = new User();
-        user.setEmail(normalizedEmail);
+        // Defense-in-depth: SMS verification never binds an email; EMAIL verification never sets phoneVerifiedAt.
+        user.setEmail(channel == OtpChannel.SMS ? null : pendingEmail);
         // Copy existing BCrypt hash directly (no double-hashing).
         user.setPasswordHash(pending.getPasswordHash());
         user.setFullName(pending.getFullName());
-        user.setPhone(pending.getPhone());
+        user.setPhone(targetPhone);
+        user.setPhoneVerifiedAt(channel == OtpChannel.SMS && targetPhone != null ? now : null);
         user.setRole(pending.getRole());
         user.setAccountStatus(AccountStatus.ACTIVE);
         user.setLanguagePreference(pending.getLanguagePreference());
@@ -294,15 +414,55 @@ public class RegistrationOtpService {
         try {
             saved = userRepository.saveAndFlush(user);
         } catch (DataIntegrityViolationException ex) {
-            throw new ConflictException("An account with this email already exists");
+            String conflictMsg = channel == OtpChannel.SMS
+                    ? "An account with this phone number already exists"
+                    : "An account with this email already exists";
+            throw new ConflictException(conflictMsg);
         }
 
-        // Clear all pending signups for this email once activated.
-        otpRepository.deleteByEmailIgnoreCase(normalizedEmail);
+        // Clear only pending signups on the verified channel so the other channel survives intact.
+        if (channel == OtpChannel.EMAIL && pendingEmail != null) {
+            otpRepository.deleteByEmailIgnoreCaseAndOtpChannel(pendingEmail, OtpChannel.EMAIL);
+        }
+        if (channel == OtpChannel.SMS && targetPhone != null) {
+            otpRepository.deleteByPhoneAndOtpChannel(targetPhone, OtpChannel.SMS);
+        }
         otpRepository.flush();
 
         String token = jwtService.generateToken(saved);
         return AuthResponse.bearer(token, jwtService.getExpirationMs(), UserProfileResponse.from(saved));
+    }
+
+    private void dispatchOtp(
+            OtpChannel channel,
+            String email,
+            String phone,
+            String fullName,
+            String otpCode,
+            String language,
+            int expirySeconds
+    ) {
+        if (channel == OtpChannel.SMS) {
+            smsOtpSender.sendRegistrationOtp(phone, fullName, otpCode, language, expirySeconds);
+            return;
+        }
+        emailOtpSender.sendRegistrationOtp(email, fullName, otpCode, language, expirySeconds);
+    }
+
+    private boolean isLegacyMixedSmsRegistration(RegistrationEmailOtp pending, OtpChannel channel) {
+        return channel == OtpChannel.SMS && pending.getEmail() != null && !pending.getEmail().isBlank();
+    }
+
+    // Delete invalid legacy mixed rows only after cooldown ends so callers cannot bypass resend throttling.
+    private void rejectLegacyMixedSmsRegistration(RegistrationEmailOtp pending, Instant now) {
+        if (!isWithinCooldown(pending, now)) {
+            otpRepository.delete(pending);
+            otpRepository.flush();
+        }
+        throw new BadRequestException(
+                "This pending SMS registration includes an unverified email and can no longer be completed. "
+                        + "Please register again with either email or phone number."
+        );
     }
 
     private boolean isWithinCooldown(RegistrationEmailOtp row, Instant now) {

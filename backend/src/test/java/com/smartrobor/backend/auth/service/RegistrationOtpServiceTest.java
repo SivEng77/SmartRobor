@@ -20,6 +20,7 @@ import com.smartrobor.backend.auth.dto.RegisterRequest;
 import com.smartrobor.backend.auth.dto.ResendRegistrationOtpRequest;
 import com.smartrobor.backend.auth.dto.VerifyRegistrationOtpRequest;
 import com.smartrobor.backend.auth.model.AccountStatus;
+import com.smartrobor.backend.auth.model.OtpChannel;
 import com.smartrobor.backend.auth.model.RegistrationEmailOtp;
 import com.smartrobor.backend.auth.model.User;
 import com.smartrobor.backend.auth.model.UserRole;
@@ -67,6 +68,9 @@ class RegistrationOtpServiceTest {
     @Mock
     private EmailOtpSender emailOtpSender;
 
+    @Mock
+    private SmsOtpSender smsOtpSender;
+
     private PasswordEncoder passwordEncoder;
     private AuthOtpProperties otpProperties;
     private MutableClock clock;
@@ -89,6 +93,7 @@ class RegistrationOtpServiceTest {
                 passwordEncoder,
                 jwtService,
                 emailOtpSender,
+                smsOtpSender,
                 otpProperties,
                 clock
         );
@@ -97,7 +102,7 @@ class RegistrationOtpServiceTest {
     @Test
     void requestOtpHashesPasswordAndOtpWithoutCreatingUser() {
         when(userRepository.existsByEmailIgnoreCase("visal@example.com")).thenReturn(false);
-        when(otpRepository.findTopByEmailIgnoreCaseOrderByLastSentAtDesc("visal@example.com"))
+        when(otpRepository.findTopByEmailIgnoreCaseAndOtpChannelOrderByLastSentAtDesc("visal@example.com", OtpChannel.EMAIL))
                 .thenReturn(Optional.empty());
         when(otpRepository.saveAndFlush(any(RegistrationEmailOtp.class))).thenAnswer(inv -> inv.getArgument(0));
 
@@ -156,19 +161,22 @@ class RegistrationOtpServiceTest {
             store.put(row.getRegistrationId(), row);
             return row;
         });
-        lenient().when(otpRepository.findTopByEmailIgnoreCaseOrderByLastSentAtDesc("shared@example.com"))
+        lenient().when(otpRepository.findTopByEmailIgnoreCaseAndOtpChannelOrderByLastSentAtDesc("shared@example.com", OtpChannel.EMAIL))
                 .thenAnswer(inv -> store.values().stream()
-                        .filter(o -> o.getEmail().equalsIgnoreCase("shared@example.com"))
+                        .filter(o -> o.getOtpChannel() == OtpChannel.EMAIL && "shared@example.com".equalsIgnoreCase(o.getEmail()))
                         .max(Comparator.comparing(RegistrationEmailOtp::getLastSentAt)));
-        lenient().when(otpRepository.findByRegistrationIdAndEmailForUpdate(anyString(), eq("shared@example.com")))
+        lenient().when(otpRepository.findByRegistrationIdAndEmailAndOtpChannelForUpdate(anyString(), eq("shared@example.com"), eq(OtpChannel.EMAIL)))
                 .thenAnswer(inv -> {
                     String regId = inv.getArgument(0);
-                    return Optional.ofNullable(store.get(regId));
+                    RegistrationEmailOtp row = store.get(regId);
+                    return row != null && row.getOtpChannel() == OtpChannel.EMAIL ? Optional.of(row) : Optional.empty();
                 });
         doAnswer(inv -> {
-            store.values().removeIf(o -> o.getEmail().equalsIgnoreCase(inv.getArgument(0)));
+            String email = inv.getArgument(0);
+            OtpChannel ch = inv.getArgument(1);
+            store.values().removeIf(o -> o.getOtpChannel() == ch && email.equalsIgnoreCase(o.getEmail()));
             return null;
-        }).when(otpRepository).deleteByEmailIgnoreCase(anyString());
+        }).when(otpRepository).deleteByEmailIgnoreCaseAndOtpChannel(anyString(), any(OtpChannel.class));
         doAnswer(inv -> {
             lastOtp.set(inv.getArgument(2, String.class));
             return null;
@@ -237,9 +245,9 @@ class RegistrationOtpServiceTest {
                 START.plusSeconds(900)
         );
         when(userRepository.existsByEmailIgnoreCase("life@example.com")).thenReturn(false);
-        when(otpRepository.findByRegistrationIdAndEmailForUpdate("reg-life-1", "life@example.com"))
+        when(otpRepository.findByRegistrationIdAndEmailAndOtpChannelForUpdate("reg-life-1", "life@example.com", OtpChannel.EMAIL))
                 .thenReturn(Optional.of(pending));
-        lenient().when(otpRepository.findTopByEmailIgnoreCaseOrderByLastSentAtDesc("life@example.com"))
+        lenient().when(otpRepository.findTopByEmailIgnoreCaseAndOtpChannelOrderByLastSentAtDesc("life@example.com", OtpChannel.EMAIL))
                 .thenReturn(Optional.of(pending));
         when(otpRepository.saveAndFlush(any(RegistrationEmailOtp.class))).thenAnswer(inv -> inv.getArgument(0));
         doAnswer(inv -> {
@@ -298,11 +306,11 @@ class RegistrationOtpServiceTest {
             store.put(row.getRegistrationId(), row);
             return row;
         });
-        lenient().when(otpRepository.findTopByEmailIgnoreCaseOrderByLastSentAtDesc("edge@example.com"))
+        lenient().when(otpRepository.findTopByEmailIgnoreCaseAndOtpChannelOrderByLastSentAtDesc("edge@example.com", OtpChannel.EMAIL))
                 .thenAnswer(inv -> store.values().stream()
-                        .filter(o -> o.getEmail().equalsIgnoreCase("edge@example.com"))
+                        .filter(o -> o.getOtpChannel() == OtpChannel.EMAIL && "edge@example.com".equalsIgnoreCase(o.getEmail()))
                         .max(Comparator.comparing(RegistrationEmailOtp::getLastSentAt)));
-        lenient().when(otpRepository.findByRegistrationIdAndEmailForUpdate(anyString(), eq("edge@example.com")))
+        lenient().when(otpRepository.findByRegistrationIdAndEmailAndOtpChannelForUpdate(anyString(), eq("edge@example.com"), eq(OtpChannel.EMAIL)))
                 .thenAnswer(inv -> Optional.ofNullable(store.get(inv.getArgument(0))));
         lenient().when(otpRepository.deleteExpiredOutsideCooldown(any(Instant.class), any(Instant.class)))
                 .thenAnswer(inv -> {
@@ -362,9 +370,9 @@ class RegistrationOtpServiceTest {
         );
 
         when(userRepository.existsByEmailIgnoreCase("shared@example.com")).thenReturn(false);
-        when(otpRepository.findByRegistrationIdAndEmailForUpdate("reg-a", "shared@example.com"))
+        when(otpRepository.findByRegistrationIdAndEmailAndOtpChannelForUpdate("reg-a", "shared@example.com", OtpChannel.EMAIL))
                 .thenReturn(Optional.of(regA));
-        when(otpRepository.findTopByEmailIgnoreCaseOrderByLastSentAtDesc("shared@example.com"))
+        when(otpRepository.findTopByEmailIgnoreCaseAndOtpChannelOrderByLastSentAtDesc("shared@example.com", OtpChannel.EMAIL))
                 .thenReturn(Optional.of(regB));
 
         assertThatThrownBy(() -> service.resendOtp(new ResendRegistrationOtpRequest("reg-a", "shared@example.com")))
@@ -405,9 +413,9 @@ class RegistrationOtpServiceTest {
                 START.plusSeconds(890)
         );
         when(userRepository.existsByEmailIgnoreCase("cooldown@example.com")).thenReturn(false);
-        when(otpRepository.findTopByEmailIgnoreCaseOrderByLastSentAtDesc("cooldown@example.com"))
+        when(otpRepository.findTopByEmailIgnoreCaseAndOtpChannelOrderByLastSentAtDesc("cooldown@example.com", OtpChannel.EMAIL))
                 .thenReturn(Optional.of(pending));
-        when(otpRepository.findByRegistrationIdAndEmailForUpdate("reg-cd-1", "cooldown@example.com"))
+        when(otpRepository.findByRegistrationIdAndEmailAndOtpChannelForUpdate("reg-cd-1", "cooldown@example.com", OtpChannel.EMAIL))
                 .thenReturn(Optional.of(pending));
 
         assertThatThrownBy(() -> service.requestOtp(new RegisterRequest(
@@ -424,7 +432,7 @@ class RegistrationOtpServiceTest {
     @Test
     void requestOtpPropagatesMailFailureAsServiceUnavailable() {
         when(userRepository.existsByEmailIgnoreCase("fail@example.com")).thenReturn(false);
-        when(otpRepository.findTopByEmailIgnoreCaseOrderByLastSentAtDesc("fail@example.com"))
+        when(otpRepository.findTopByEmailIgnoreCaseAndOtpChannelOrderByLastSentAtDesc("fail@example.com", OtpChannel.EMAIL))
                 .thenReturn(Optional.empty());
         when(otpRepository.saveAndFlush(any(RegistrationEmailOtp.class))).thenAnswer(inv -> inv.getArgument(0));
         doThrow(new ServiceUnavailableException("SMTP down"))
@@ -445,7 +453,7 @@ class RegistrationOtpServiceTest {
                 START.plusSeconds(140),
                 START.plusSeconds(860)
         );
-        when(otpRepository.findByRegistrationIdAndEmailForUpdate("reg-ok-1", "ok@example.com"))
+        when(otpRepository.findByRegistrationIdAndEmailAndOtpChannelForUpdate("reg-ok-1", "ok@example.com", OtpChannel.EMAIL))
                 .thenReturn(Optional.of(pending));
         when(userRepository.existsByEmailIgnoreCase("ok@example.com")).thenReturn(false);
         when(userRepository.saveAndFlush(any(User.class))).thenAnswer(inv -> {
@@ -471,7 +479,7 @@ class RegistrationOtpServiceTest {
         assertThat(passwordEncoder.matches("StrongPass123", createdUser.getPasswordHash())).isTrue();
         assertThat(response.accessToken()).isEqualTo("issued-jwt");
         assertThat(response.user().email()).isEqualTo("ok@example.com");
-        verify(otpRepository).deleteByEmailIgnoreCase("ok@example.com");
+        verify(otpRepository).deleteByEmailIgnoreCaseAndOtpChannel("ok@example.com", OtpChannel.EMAIL);
         verify(otpRepository).flush();
     }
 
@@ -485,7 +493,7 @@ class RegistrationOtpServiceTest {
                 START.plusSeconds(140),
                 START.plusSeconds(860)
         );
-        when(otpRepository.findByRegistrationIdAndEmailForUpdate("reg-wrong-1", "wrong@example.com"))
+        when(otpRepository.findByRegistrationIdAndEmailAndOtpChannelForUpdate("reg-wrong-1", "wrong@example.com", OtpChannel.EMAIL))
                 .thenReturn(Optional.of(wrongPending));
 
         assertThatThrownBy(() -> service.verifyOtp(new VerifyRegistrationOtpRequest(
@@ -503,7 +511,7 @@ class RegistrationOtpServiceTest {
                 START.minusSeconds(1),
                 START.plusSeconds(600)
         );
-        when(otpRepository.findByRegistrationIdAndEmailForUpdate("reg-exp-1", "expired@example.com"))
+        when(otpRepository.findByRegistrationIdAndEmailAndOtpChannelForUpdate("reg-exp-1", "expired@example.com", OtpChannel.EMAIL))
                 .thenReturn(Optional.of(expiredPending));
         assertThatThrownBy(() -> service.verifyOtp(new VerifyRegistrationOtpRequest(
                 "reg-exp-1", "expired@example.com", "123456"
@@ -519,7 +527,7 @@ class RegistrationOtpServiceTest {
                 START.plusSeconds(860)
         );
         lockedPending.setAttemptCount(5);
-        when(otpRepository.findByRegistrationIdAndEmailForUpdate("reg-lock-1", "locked@example.com"))
+        when(otpRepository.findByRegistrationIdAndEmailAndOtpChannelForUpdate("reg-lock-1", "locked@example.com", OtpChannel.EMAIL))
                 .thenReturn(Optional.of(lockedPending));
         assertThatThrownBy(() -> service.verifyOtp(new VerifyRegistrationOtpRequest(
                 "reg-lock-1", "locked@example.com", "123456"
@@ -538,6 +546,465 @@ class RegistrationOtpServiceTest {
                 .hasMessageContaining("request-otp");
 
         verify(userRepository, never()).saveAndFlush(any());
+    }
+
+    @Test
+    void requestOtpRejectsMixedEmailAndPhoneOnSmsChannelWithoutDispatchingSms() {
+        assertThatThrownBy(() -> service.requestOtp(new RegisterRequest(
+                "unverified@example.com",
+                "StrongPass123",
+                "Mixed User",
+                "+855 12 345 678",
+                UserRole.ENTREPRENEUR,
+                "km",
+                OtpChannel.SMS
+        )))
+                .isInstanceOf(BadRequestException.class)
+                .satisfies(ex -> assertThat(((BadRequestException) ex).getFieldErrors()).containsKey("email"));
+
+        verify(otpRepository, never()).acquireEmailDispatchLock(anyString());
+        verify(otpRepository, never()).acquirePhoneDispatchLock(anyString());
+        verify(otpRepository, never()).saveAndFlush(any());
+        verify(smsOtpSender, never()).sendRegistrationOtp(anyString(), anyString(), anyString(), anyString(), anyInt());
+        verify(emailOtpSender, never()).sendRegistrationOtp(anyString(), anyString(), anyString(), anyString(), anyInt());
+    }
+
+    @Test
+    void phoneOnlyRegistrationLifecycleVerifiesPhoneWithoutEmailAndEnforcesCooldownAndErrors() {
+        AtomicReference<String> sentOtp = new AtomicReference<>();
+        Map<String, RegistrationEmailOtp> store = new HashMap<>();
+
+        when(userRepository.existsByPhoneAndPhoneVerifiedAtIsNotNull("85512345678")).thenReturn(false);
+        when(otpRepository.saveAndFlush(any(RegistrationEmailOtp.class))).thenAnswer(inv -> {
+            RegistrationEmailOtp row = inv.getArgument(0);
+            store.put(row.getRegistrationId(), row);
+            return row;
+        });
+        when(otpRepository.findTopByPhoneAndOtpChannelOrderByLastSentAtDesc("85512345678", OtpChannel.SMS)).thenAnswer(inv ->
+                store.values().stream()
+                        .filter(r -> r.getOtpChannel() == OtpChannel.SMS && "85512345678".equals(r.getPhone()))
+                        .max(Comparator.comparing(RegistrationEmailOtp::getLastSentAt)));
+        when(otpRepository.findByRegistrationIdAndPhoneAndOtpChannelForUpdate(anyString(), eq("85512345678"), eq(OtpChannel.SMS)))
+                .thenAnswer(inv -> {
+                    RegistrationEmailOtp row = store.get(inv.getArgument(0));
+                    return row != null && row.getOtpChannel() == OtpChannel.SMS ? Optional.of(row) : Optional.empty();
+                });
+        doAnswer(inv -> {
+            sentOtp.set(inv.getArgument(2, String.class));
+            return null;
+        }).when(smsOtpSender).sendRegistrationOtp(eq("85512345678"), anyString(), anyString(), eq("km"), anyInt());
+        when(userRepository.saveAndFlush(any(User.class))).thenAnswer(inv -> {
+            User user = inv.getArgument(0);
+            user.setId(UUID.randomUUID());
+            user.setCreatedAt(clock.instant());
+            return user;
+        });
+        when(jwtService.generateToken(any(User.class))).thenReturn("phone-only-jwt");
+        when(jwtService.getExpirationMs()).thenReturn(86_400_000L);
+
+        RegisterOtpResponse requested = service.requestOtp(new RegisterRequest(
+                null, "StrongPass123", "Sokha SMS", "012 345 678", UserRole.ENTREPRENEUR, "km", null
+        ));
+        assertThat(requested.channel()).isEqualTo(OtpChannel.SMS);
+        assertThat(requested.email()).isNull();
+        assertThat(requested.phone()).isEqualTo("85512345678");
+
+        // Resend cooldown enforced.
+        assertThatThrownBy(() -> service.resendOtp(new ResendRegistrationOtpRequest(
+                requested.registrationId(), null, "012 345 678"
+        ))).isInstanceOf(TooManyRequestsException.class);
+
+        // Wrong code increments attempts without creating user.
+        assertThatThrownBy(() -> service.verifyOtp(new VerifyRegistrationOtpRequest(
+                requested.registrationId(), null, "85512345678", "000000"
+        ))).isInstanceOf(BadRequestException.class);
+        assertThat(store.get(requested.registrationId()).getAttemptCount()).isEqualTo(1);
+        verify(userRepository, never()).saveAndFlush(any());
+
+        // Valid OTP activates phone-only account with phoneVerifiedAt set and email null.
+        AuthResponse verified = service.verifyOtp(new VerifyRegistrationOtpRequest(
+                requested.registrationId(), null, "+855 12 345 678", sentOtp.get()
+        ));
+        assertThat(verified.accessToken()).isEqualTo("phone-only-jwt");
+        assertThat(verified.user().email()).isNull();
+        assertThat(verified.user().phone()).isEqualTo("85512345678");
+        assertThat(verified.user().phoneVerified()).isTrue();
+        verify(otpRepository).deleteByPhoneAndOtpChannel("85512345678", OtpChannel.SMS);
+        verify(otpRepository, never()).deleteByEmailIgnoreCaseAndOtpChannel(anyString(), any(OtpChannel.class));
+    }
+
+    @Test
+    void legacyMixedContactPendingSmsRowCannotResendOrActivateUnverifiedEmail() {
+        RegistrationEmailOtp legacyCooldown = buildPending(
+                "reg-legacy-cd", "unverified@example.com", "654321",
+                START.minusSeconds(10), START.plusSeconds(170), START.plusSeconds(890)
+        );
+        legacyCooldown.setPhone("85512345678");
+        legacyCooldown.setOtpChannel(OtpChannel.SMS);
+
+        when(userRepository.existsByPhoneAndPhoneVerifiedAtIsNotNull("85512345678")).thenReturn(false);
+        when(userRepository.existsByEmailIgnoreCase("unverified@example.com")).thenReturn(false);
+        when(otpRepository.findByRegistrationIdAndPhoneAndOtpChannelForUpdate("reg-legacy-cd", "85512345678", OtpChannel.SMS))
+                .thenReturn(Optional.of(legacyCooldown));
+        // Channel-scoped email lookup cannot even match a legacy SMS row.
+        when(otpRepository.findByRegistrationIdAndEmailAndOtpChannelForUpdate("reg-legacy-cd", "unverified@example.com", OtpChannel.EMAIL))
+                .thenReturn(Optional.empty());
+
+        // Inside cooldown: reject on both phone and email paths without deleting row or sending OTP.
+        assertThatThrownBy(() -> service.verifyOtp(new VerifyRegistrationOtpRequest(
+                "reg-legacy-cd", null, "85512345678", "654321"
+        ))).isInstanceOf(BadRequestException.class);
+        assertThatThrownBy(() -> service.verifyOtp(new VerifyRegistrationOtpRequest(
+                "reg-legacy-cd", "unverified@example.com", "654321"
+        ))).isInstanceOf(BadRequestException.class);
+        assertThatThrownBy(() -> service.resendOtp(new ResendRegistrationOtpRequest(
+                "reg-legacy-cd", null, "85512345678"
+        ))).isInstanceOf(BadRequestException.class);
+        assertThatThrownBy(() -> service.resendOtp(new ResendRegistrationOtpRequest(
+                "reg-legacy-cd", "unverified@example.com"
+        ))).isInstanceOf(BadRequestException.class);
+        verify(otpRepository, never()).delete(legacyCooldown);
+
+        // Outside cooldown: reject and purge legacy row cleanly without activating account or dispatching.
+        clock.set(START.plusSeconds(60));
+        assertThatThrownBy(() -> service.verifyOtp(new VerifyRegistrationOtpRequest(
+                "reg-legacy-cd", null, "85512345678", "654321"
+        ))).isInstanceOf(BadRequestException.class);
+        verify(otpRepository).delete(legacyCooldown);
+        verify(userRepository, never()).saveAndFlush(any());
+        verify(smsOtpSender, never()).sendRegistrationOtp(anyString(), anyString(), anyString(), anyString(), anyInt());
+        verify(emailOtpSender, never()).sendRegistrationOtp(anyString(), anyString(), anyString(), anyString(), anyInt());
+    }
+
+    @Test
+    void emailRegistrationWithOptionalPhoneKeepsPhoneUnverifiedAndIsolatesChannels() {
+        RegistrationEmailOtp pendingEmail = buildPending(
+                "reg-email-opt", "owner@example.com", "654321",
+                START.minusSeconds(40), START.plusSeconds(140), START.plusSeconds(860)
+        );
+        pendingEmail.setOtpChannel(OtpChannel.EMAIL);
+        pendingEmail.setPhone("85512345678");
+
+        when(otpRepository.findByRegistrationIdAndPhoneAndOtpChannelForUpdate("reg-email-opt", "85512345678", OtpChannel.SMS))
+                .thenReturn(Optional.empty());
+        when(otpRepository.findByRegistrationIdAndEmailAndOtpChannelForUpdate("reg-email-opt", "owner@example.com", OtpChannel.EMAIL))
+                .thenReturn(Optional.of(pendingEmail));
+        when(userRepository.existsByPhoneAndPhoneVerifiedAtIsNotNull("85512345678")).thenReturn(false);
+        when(userRepository.existsByEmailIgnoreCase("owner@example.com")).thenReturn(false);
+        when(userRepository.saveAndFlush(any(User.class))).thenAnswer(inv -> {
+            User user = inv.getArgument(0);
+            user.setId(UUID.randomUUID());
+            user.setCreatedAt(START);
+            return user;
+        });
+        when(jwtService.generateToken(any(User.class))).thenReturn("email-jwt");
+        when(jwtService.getExpirationMs()).thenReturn(86_400_000L);
+
+        // Phone-addressed resend/verify must not operate on an EMAIL registration.
+        assertThatThrownBy(() -> service.resendOtp(new ResendRegistrationOtpRequest(
+                "reg-email-opt", null, "012345678"
+        ))).isInstanceOf(BadRequestException.class);
+        assertThatThrownBy(() -> service.verifyOtp(new VerifyRegistrationOtpRequest(
+                "reg-email-opt", null, "012345678", "654321"
+        ))).isInstanceOf(BadRequestException.class);
+
+        AuthResponse verified = service.verifyOtp(new VerifyRegistrationOtpRequest(
+                "reg-email-opt", "owner@example.com", "654321"
+        ));
+        ArgumentCaptor<User> userCaptor = ArgumentCaptor.forClass(User.class);
+        verify(userRepository).saveAndFlush(userCaptor.capture());
+        assertThat(userCaptor.getValue().getEmail()).isEqualTo("owner@example.com");
+        assertThat(userCaptor.getValue().getPhone()).isEqualTo("85512345678");
+        assertThat(userCaptor.getValue().getPhoneVerifiedAt()).isNull();
+        assertThat(verified.user().phoneVerified()).isFalse();
+    }
+
+    @Test
+    void smsGatewayFailurePropagatesWithoutRetrySoTransactionRollsBack() {
+        when(userRepository.existsByPhoneAndPhoneVerifiedAtIsNotNull("85512345678")).thenReturn(false);
+        when(otpRepository.findTopByPhoneAndOtpChannelOrderByLastSentAtDesc("85512345678", OtpChannel.SMS))
+                .thenReturn(Optional.empty());
+        when(otpRepository.saveAndFlush(any(RegistrationEmailOtp.class))).thenAnswer(inv -> inv.getArgument(0));
+        doThrow(new ServiceUnavailableException("Unable to send verification SMS right now. Please try again."))
+                .when(smsOtpSender).sendRegistrationOtp(anyString(), anyString(), anyString(), anyString(), anyInt());
+
+        assertThatThrownBy(() -> service.requestOtp(new RegisterRequest(
+                null, "StrongPass123", "SMS Fail", "012345678", UserRole.ENTREPRENEUR, "km", OtpChannel.SMS
+        ))).isInstanceOf(ServiceUnavailableException.class);
+
+        // Single attempt only so failed/ambiguous gateway calls cannot spend duplicate credits.
+        verify(smsOtpSender, org.mockito.Mockito.times(1))
+                .sendRegistrationOtp(eq("85512345678"), eq("SMS Fail"), anyString(), eq("km"), anyInt());
+    }
+
+    @Test
+    void scenarioA_emailPendingWithOptionalPhoneDoesNotBlockOrGetDeletedBySmsRegistration() {
+        Map<String, RegistrationEmailOtp> store = new HashMap<>();
+        AtomicReference<String> lastEmailOtp = new AtomicReference<>();
+        AtomicReference<String> lastSmsOtp = new AtomicReference<>();
+        wireChannelAwareStore(store, lastEmailOtp, lastSmsOtp);
+
+        // 1. EMAIL registration holds optional unverified contact phone 85512345678.
+        RegisterOtpResponse emailReq = service.requestOtp(new RegisterRequest(
+                "email.a@example.com", "EmailPass123", "Email A", "85512345678", UserRole.ENTREPRENEUR, "en", OtpChannel.EMAIL
+        ));
+        String emailOtp = lastEmailOtp.get();
+
+        // 2. Immediately (0s elapsed, inside EMAIL cooldown), SMS registration on same phone succeeds.
+        RegisterOtpResponse smsReq = service.requestOtp(new RegisterRequest(
+                null, "SmsPass123", "SMS A", "012 345 678", UserRole.ENTREPRENEUR, "km", OtpChannel.SMS
+        ));
+        String smsOtp = lastSmsOtp.get();
+        assertThat(store).hasSize(2);
+
+        // 3. Verifying SMS creates phone-only account and preserves pending EMAIL row.
+        AuthResponse smsAuth = service.verifyOtp(new VerifyRegistrationOtpRequest(
+                smsReq.registrationId(), null, "85512345678", smsOtp
+        ));
+        assertThat(smsAuth.user().email()).isNull();
+        assertThat(smsAuth.user().phoneVerified()).isTrue();
+        assertThat(store).containsOnlyKeys(emailReq.registrationId());
+
+        // 4. Original EMAIL registration still completes with optional phone kept unverified.
+        AuthResponse emailAuth = service.verifyOtp(new VerifyRegistrationOtpRequest(
+                emailReq.registrationId(), "email.a@example.com", emailOtp
+        ));
+        assertThat(emailAuth.user().email()).isEqualTo("email.a@example.com");
+        assertThat(emailAuth.user().phone()).isEqualTo("85512345678");
+        assertThat(emailAuth.user().phoneVerified()).isFalse();
+        assertThat(store).isEmpty();
+    }
+
+    @Test
+    void scenarioB_smsPendingFirstSurvivesEmailVerificationWithSameOptionalPhone() {
+        Map<String, RegistrationEmailOtp> store = new HashMap<>();
+        AtomicReference<String> lastEmailOtp = new AtomicReference<>();
+        AtomicReference<String> lastSmsOtp = new AtomicReference<>();
+        wireChannelAwareStore(store, lastEmailOtp, lastSmsOtp);
+
+        // 1. SMS registration pending first.
+        RegisterOtpResponse smsReq = service.requestOtp(new RegisterRequest(
+                null, "SmsPass123", "SMS B", "+855 12 345 678", UserRole.ENTREPRENEUR, "km", OtpChannel.SMS
+        ));
+        String smsOtp = lastSmsOtp.get();
+
+        // 2. Immediately (0s elapsed, inside SMS cooldown), EMAIL registration with same optional phone succeeds.
+        RegisterOtpResponse emailReq = service.requestOtp(new RegisterRequest(
+                "email.b@example.com", "EmailPass123", "Email B", "85512345678", UserRole.ENTREPRENEUR, "en", OtpChannel.EMAIL
+        ));
+        String emailOtp = lastEmailOtp.get();
+        assertThat(store).hasSize(2);
+
+        // 3. Completing EMAIL leaves pending SMS row untouched.
+        AuthResponse emailAuth = service.verifyOtp(new VerifyRegistrationOtpRequest(
+                emailReq.registrationId(), "email.b@example.com", emailOtp
+        ));
+        assertThat(emailAuth.user().phoneVerified()).isFalse();
+        assertThat(store).containsOnlyKeys(smsReq.registrationId());
+
+        // 4. Original SMS registration still completes as verified phone-only account.
+        AuthResponse smsAuth = service.verifyOtp(new VerifyRegistrationOtpRequest(
+                smsReq.registrationId(), null, "012345678", smsOtp
+        ));
+        assertThat(smsAuth.user().email()).isNull();
+        assertThat(smsAuth.user().phoneVerified()).isTrue();
+        assertThat(store).isEmpty();
+    }
+
+    @Test
+    void scenarioC_sameChannelCooldownEnforcedAcrossCambodianPhoneFormatsAndEmailCase() {
+        Map<String, RegistrationEmailOtp> store = new HashMap<>();
+        wireChannelAwareStore(store, new AtomicReference<>(), new AtomicReference<>());
+
+        service.requestOtp(new RegisterRequest(
+                null, "SmsPass123", "SMS C", "012 345 678", UserRole.ENTREPRENEUR, "km", OtpChannel.SMS
+        ));
+        assertThatThrownBy(() -> service.requestOtp(new RegisterRequest(
+                null, "SmsPass123", "SMS C", "+855-12-345-678", UserRole.ENTREPRENEUR, "en", OtpChannel.SMS
+        ))).isInstanceOf(TooManyRequestsException.class);
+        assertThatThrownBy(() -> service.requestOtp(new RegisterRequest(
+                null, "SmsPass123", "SMS C", "85512345678", UserRole.ENTREPRENEUR, "km", OtpChannel.SMS
+        ))).isInstanceOf(TooManyRequestsException.class);
+
+        service.requestOtp(new RegisterRequest(
+                "Same@Example.com", "EmailPass123", "Email C", null, UserRole.ENTREPRENEUR, "en", OtpChannel.EMAIL
+        ));
+        assertThatThrownBy(() -> service.requestOtp(new RegisterRequest(
+                "same@example.com", "EmailPass123", "Email C", null, UserRole.ENTREPRENEUR, "en", OtpChannel.EMAIL
+        ))).isInstanceOf(TooManyRequestsException.class);
+    }
+
+    @Test
+    void scenarioD_resendIsolationPreservesOtherChannelCooldownAndOtp() {
+        Map<String, RegistrationEmailOtp> store = new HashMap<>();
+        AtomicReference<String> lastEmailOtp = new AtomicReference<>();
+        AtomicReference<String> lastSmsOtp = new AtomicReference<>();
+        wireChannelAwareStore(store, lastEmailOtp, lastSmsOtp);
+
+        RegisterOtpResponse emailReq = service.requestOtp(new RegisterRequest(
+                "resend@example.com", "EmailPass123", "Email D", "85512345678", UserRole.ENTREPRENEUR, "en", OtpChannel.EMAIL
+        ));
+        RegisterOtpResponse smsReq = service.requestOtp(new RegisterRequest(
+                null, "SmsPass123", "SMS D", "012 345 678", UserRole.ENTREPRENEUR, "km", OtpChannel.SMS
+        ));
+        String originalSmsOtp = lastSmsOtp.get();
+        String originalEmailOtp = lastEmailOtp.get();
+        String originalSmsHash = store.get(smsReq.registrationId()).getOtpHash();
+
+        // Advance past cooldown: resend EMAIL must not update SMS OTP hash or trigger SMS cooldown.
+        clock.advanceSeconds(31);
+        service.resendOtp(new ResendRegistrationOtpRequest(emailReq.registrationId(), "resend@example.com"));
+        assertThat(store.get(smsReq.registrationId()).getOtpHash()).isEqualTo(originalSmsHash);
+        String resentEmailOtp = lastEmailOtp.get();
+        String resentEmailHash = store.get(emailReq.registrationId()).getOtpHash();
+
+        // SMS resend succeeds immediately (EMAIL resend did not touch SMS cooldown).
+        service.resendOtp(new ResendRegistrationOtpRequest(smsReq.registrationId(), null, "85512345678"));
+        assertThat(store.get(emailReq.registrationId()).getOtpHash()).isEqualTo(resentEmailHash);
+        String resentSmsOtp = lastSmsOtp.get();
+
+        // Advance past cooldown again: SMS resend does not block EMAIL resend.
+        clock.advanceSeconds(31);
+        service.resendOtp(new ResendRegistrationOtpRequest(emailReq.registrationId(), "resend@example.com"));
+        assertThat(lastEmailOtp.get()).isNotNull();
+        assertThat(lastSmsOtp.get()).isEqualTo(resentSmsOtp);
+        assertThat(originalEmailOtp).isNotNull();
+        assertThat(originalSmsOtp).isNotNull();
+        assertThat(resentEmailOtp).isNotNull();
+    }
+
+    @Test
+    void scenarioE_conflictCleanupAndFailedAttemptsStayChannelIsolated() {
+        Map<String, RegistrationEmailOtp> store = new HashMap<>();
+        AtomicReference<String> lastEmailOtp = new AtomicReference<>();
+        AtomicReference<String> lastSmsOtp = new AtomicReference<>();
+        wireChannelAwareStore(store, lastEmailOtp, lastSmsOtp);
+
+        RegisterOtpResponse emailReq = service.requestOtp(new RegisterRequest(
+                "conflict@example.com", "EmailPass123", "Email E", "85512345678", UserRole.ENTREPRENEUR, "en", OtpChannel.EMAIL
+        ));
+        RegisterOtpResponse smsReq = service.requestOtp(new RegisterRequest(
+                null, "SmsPass123", "SMS E", "012 345 678", UserRole.ENTREPRENEUR, "km", OtpChannel.SMS
+        ));
+
+        // Failed verification attempt on SMS must not increment EMAIL attemptCount.
+        assertThatThrownBy(() -> service.verifyOtp(new VerifyRegistrationOtpRequest(
+                smsReq.registrationId(), null, "85512345678", "000000"
+        ))).isInstanceOf(BadRequestException.class);
+        assertThat(store.get(smsReq.registrationId()).getAttemptCount()).isEqualTo(1);
+        assertThat(store.get(emailReq.registrationId()).getAttemptCount()).isZero();
+
+        // Duplicate verified phone conflict on SMS resend deletes only SMS row; EMAIL row survives.
+        when(userRepository.existsByPhoneAndPhoneVerifiedAtIsNotNull("85512345678")).thenReturn(true);
+        assertThatThrownBy(() -> service.resendOtp(new ResendRegistrationOtpRequest(
+                smsReq.registrationId(), null, "85512345678"
+        ))).isInstanceOf(ConflictException.class);
+        assertThat(store).containsOnlyKeys(emailReq.registrationId());
+
+        // Re-create SMS row, then trigger duplicate EMAIL conflict on verify: SMS row must survive.
+        when(userRepository.existsByPhoneAndPhoneVerifiedAtIsNotNull("85512345678")).thenReturn(false);
+        RegisterOtpResponse smsReq2 = service.requestOtp(new RegisterRequest(
+                null, "SmsPass123", "SMS E2", "012 345 678", UserRole.ENTREPRENEUR, "km", OtpChannel.SMS
+        ));
+        when(userRepository.existsByEmailIgnoreCase("conflict@example.com")).thenReturn(true);
+        assertThatThrownBy(() -> service.verifyOtp(new VerifyRegistrationOtpRequest(
+                emailReq.registrationId(), "conflict@example.com", lastEmailOtp.get()
+        ))).isInstanceOf(ConflictException.class);
+        assertThat(store).containsOnlyKeys(smsReq2.registrationId());
+
+        // Expired OTP cleanup outside cooldown removes stale rows cleanly.
+        clock.advanceSeconds(931);
+        int purged = service.purgeExpiredRegistrations();
+        assertThat(purged).isEqualTo(1);
+        assertThat(store).isEmpty();
+    }
+
+    private void wireChannelAwareStore(
+            Map<String, RegistrationEmailOtp> store,
+            AtomicReference<String> lastEmailOtp,
+            AtomicReference<String> lastSmsOtp
+    ) {
+        lenient().when(userRepository.existsByEmailIgnoreCase(anyString())).thenReturn(false);
+        lenient().when(userRepository.existsByPhoneAndPhoneVerifiedAtIsNotNull(anyString())).thenReturn(false);
+        lenient().when(userRepository.saveAndFlush(any(User.class))).thenAnswer(inv -> {
+            User user = inv.getArgument(0);
+            user.setId(UUID.randomUUID());
+            user.setCreatedAt(clock.instant());
+            return user;
+        });
+        lenient().when(jwtService.generateToken(any(User.class))).thenReturn("jwt-channel-test");
+        lenient().when(jwtService.getExpirationMs()).thenReturn(86_400_000L);
+        lenient().when(otpRepository.saveAndFlush(any(RegistrationEmailOtp.class))).thenAnswer(inv -> {
+            RegistrationEmailOtp row = inv.getArgument(0);
+            store.put(row.getRegistrationId(), row);
+            return row;
+        });
+        lenient().when(otpRepository.findTopByEmailIgnoreCaseAndOtpChannelOrderByLastSentAtDesc(anyString(), any(OtpChannel.class)))
+                .thenAnswer(inv -> {
+                    String email = inv.getArgument(0);
+                    OtpChannel channel = inv.getArgument(1);
+                    return store.values().stream()
+                            .filter(o -> o.getOtpChannel() == channel && email.equalsIgnoreCase(o.getEmail()))
+                            .max(Comparator.comparing(RegistrationEmailOtp::getLastSentAt));
+                });
+        lenient().when(otpRepository.findTopByPhoneAndOtpChannelOrderByLastSentAtDesc(anyString(), any(OtpChannel.class)))
+                .thenAnswer(inv -> {
+                    String phone = inv.getArgument(0);
+                    OtpChannel channel = inv.getArgument(1);
+                    return store.values().stream()
+                            .filter(o -> o.getOtpChannel() == channel && phone.equals(o.getPhone()))
+                            .max(Comparator.comparing(RegistrationEmailOtp::getLastSentAt));
+                });
+        lenient().when(otpRepository.findByRegistrationIdAndEmailAndOtpChannelForUpdate(anyString(), anyString(), any(OtpChannel.class)))
+                .thenAnswer(inv -> {
+                    String regId = inv.getArgument(0);
+                    String email = inv.getArgument(1);
+                    OtpChannel channel = inv.getArgument(2);
+                    RegistrationEmailOtp row = store.get(regId);
+                    return row != null && row.getOtpChannel() == channel && email.equalsIgnoreCase(row.getEmail())
+                            ? Optional.of(row)
+                            : Optional.empty();
+                });
+        lenient().when(otpRepository.findByRegistrationIdAndPhoneAndOtpChannelForUpdate(anyString(), anyString(), any(OtpChannel.class)))
+                .thenAnswer(inv -> {
+                    String regId = inv.getArgument(0);
+                    String phone = inv.getArgument(1);
+                    OtpChannel channel = inv.getArgument(2);
+                    RegistrationEmailOtp row = store.get(regId);
+                    return row != null && row.getOtpChannel() == channel && phone.equals(row.getPhone())
+                            ? Optional.of(row)
+                            : Optional.empty();
+                });
+        lenient().doAnswer(inv -> {
+            String email = inv.getArgument(0);
+            OtpChannel channel = inv.getArgument(1);
+            store.values().removeIf(o -> o.getOtpChannel() == channel && email.equalsIgnoreCase(o.getEmail()));
+            return null;
+        }).when(otpRepository).deleteByEmailIgnoreCaseAndOtpChannel(anyString(), any(OtpChannel.class));
+        lenient().doAnswer(inv -> {
+            String phone = inv.getArgument(0);
+            OtpChannel channel = inv.getArgument(1);
+            store.values().removeIf(o -> o.getOtpChannel() == channel && phone.equals(o.getPhone()));
+            return null;
+        }).when(otpRepository).deleteByPhoneAndOtpChannel(anyString(), any(OtpChannel.class));
+        lenient().when(otpRepository.deleteExpiredOutsideCooldown(any(Instant.class), any(Instant.class)))
+                .thenAnswer(inv -> {
+                    Instant regCutoff = inv.getArgument(0);
+                    Instant cooldownCutoff = inv.getArgument(1);
+                    int before = store.size();
+                    store.values().removeIf(o ->
+                            !o.getRegistrationExpiresAt().isAfter(regCutoff)
+                                    && !o.getLastSentAt().isAfter(cooldownCutoff));
+                    return before - store.size();
+                });
+        lenient().doAnswer(inv -> {
+            lastEmailOtp.set(inv.getArgument(2, String.class));
+            return null;
+        }).when(emailOtpSender).sendRegistrationOtp(anyString(), anyString(), anyString(), anyString(), anyInt());
+        lenient().doAnswer(inv -> {
+            lastSmsOtp.set(inv.getArgument(2, String.class));
+            return null;
+        }).when(smsOtpSender).sendRegistrationOtp(anyString(), anyString(), anyString(), anyString(), anyInt());
     }
 
     private RegistrationEmailOtp buildPending(

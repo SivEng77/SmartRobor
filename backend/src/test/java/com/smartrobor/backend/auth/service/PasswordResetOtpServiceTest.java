@@ -20,6 +20,7 @@ import com.smartrobor.backend.auth.dto.ResendPasswordResetOtpRequest;
 import com.smartrobor.backend.auth.dto.VerifyPasswordResetOtpRequest;
 import com.smartrobor.backend.auth.dto.VerifyPasswordResetOtpResponse;
 import com.smartrobor.backend.auth.model.AccountStatus;
+import com.smartrobor.backend.auth.model.OtpChannel;
 import com.smartrobor.backend.auth.model.PasswordResetOtp;
 import com.smartrobor.backend.auth.model.User;
 import com.smartrobor.backend.auth.model.UserRole;
@@ -64,6 +65,9 @@ class PasswordResetOtpServiceTest {
     @Mock
     private EmailOtpSender emailOtpSender;
 
+    @Mock
+    private SmsOtpSender smsOtpSender;
+
     private PasswordEncoder passwordEncoder;
     private AuthOtpProperties otpProperties;
     private MutableClock clock;
@@ -85,8 +89,10 @@ class PasswordResetOtpServiceTest {
                 userRepository,
                 passwordEncoder,
                 emailOtpSender,
+                smsOtpSender,
                 otpProperties,
-                clock
+                clock,
+                Runnable::run
         );
     }
 
@@ -106,17 +112,18 @@ class PasswordResetOtpServiceTest {
             store.put(row.getResetId(), row);
             return row;
         });
-        lenient().when(resetOtpRepository.findTopByEmailIgnoreCaseOrderByLastSentAtDesc(anyString()))
+        lenient().when(resetOtpRepository.findTopByEmailIgnoreCaseAndOtpChannelOrderByLastSentAtDesc(anyString(), eq(OtpChannel.EMAIL)))
                 .thenAnswer(inv -> {
                     String email = inv.getArgument(0, String.class);
                     return store.values().stream()
-                            .filter(o -> o.getEmail().equalsIgnoreCase(email))
+                            .filter(o -> o.getOtpChannel() == OtpChannel.EMAIL && email.equalsIgnoreCase(o.getEmail()))
                             .max(Comparator.comparing(PasswordResetOtp::getLastSentAt));
                 });
-        lenient().when(resetOtpRepository.findByResetIdAndEmailForUpdate(anyString(), anyString()))
+        lenient().when(resetOtpRepository.findByResetIdAndEmailAndOtpChannelForUpdate(anyString(), anyString(), eq(OtpChannel.EMAIL)))
                 .thenAnswer(inv -> {
                     PasswordResetOtp row = store.get(inv.getArgument(0, String.class));
-                    if (row == null || !row.getEmail().equalsIgnoreCase(inv.getArgument(1, String.class))) {
+                    if (row == null || row.getOtpChannel() != OtpChannel.EMAIL
+                            || !inv.getArgument(1, String.class).equalsIgnoreCase(row.getEmail())) {
                         return Optional.empty();
                     }
                     return Optional.of(row);
@@ -219,10 +226,11 @@ class PasswordResetOtpServiceTest {
             store.put(row.getResetId(), row);
             return row;
         });
-        lenient().when(resetOtpRepository.findTopByEmailIgnoreCaseOrderByLastSentAtDesc("owner@example.com"))
+        lenient().when(resetOtpRepository.findTopByEmailIgnoreCaseAndOtpChannelOrderByLastSentAtDesc("owner@example.com", OtpChannel.EMAIL))
                 .thenAnswer(inv -> store.values().stream()
+                        .filter(o -> o.getOtpChannel() == OtpChannel.EMAIL)
                         .max(Comparator.comparing(PasswordResetOtp::getLastSentAt)));
-        lenient().when(resetOtpRepository.findByResetIdAndEmailForUpdate(anyString(), eq("owner@example.com")))
+        lenient().when(resetOtpRepository.findByResetIdAndEmailAndOtpChannelForUpdate(anyString(), eq("owner@example.com"), eq(OtpChannel.EMAIL)))
                 .thenAnswer(inv -> Optional.ofNullable(store.get(inv.getArgument(0))));
         doAnswer(inv -> {
             UUID uid = inv.getArgument(0);
@@ -298,10 +306,11 @@ class PasswordResetOtpServiceTest {
             store.put(row.getResetId(), row);
             return row;
         });
-        lenient().when(resetOtpRepository.findTopByEmailIgnoreCaseOrderByLastSentAtDesc("edge@example.com"))
+        lenient().when(resetOtpRepository.findTopByEmailIgnoreCaseAndOtpChannelOrderByLastSentAtDesc("edge@example.com", OtpChannel.EMAIL))
                 .thenAnswer(inv -> store.values().stream()
+                        .filter(o -> o.getOtpChannel() == OtpChannel.EMAIL)
                         .max(Comparator.comparing(PasswordResetOtp::getLastSentAt)));
-        lenient().when(resetOtpRepository.findByResetIdAndEmailForUpdate(anyString(), eq("edge@example.com")))
+        lenient().when(resetOtpRepository.findByResetIdAndEmailAndOtpChannelForUpdate(anyString(), eq("edge@example.com"), eq(OtpChannel.EMAIL)))
                 .thenAnswer(inv -> Optional.ofNullable(store.get(inv.getArgument(0))));
         lenient().when(resetOtpRepository.deleteExpiredOutsideCooldown(any(Instant.class), any(Instant.class)))
                 .thenAnswer(inv -> {
@@ -334,6 +343,107 @@ class PasswordResetOtpServiceTest {
         PasswordResetOtpResponse next = service.requestOtp(new RequestPasswordResetOtpRequest("edge@example.com", "km"));
         assertThat(next.resetId()).isNotEqualTo(first.resetId());
         assertThat(store).hasSize(1).containsKey(next.resetId());
+    }
+
+    @Test
+    void unverifiedPhoneNeverDispatchesSmsAndGatewayFailurePreservesAntiEnumeration() {
+        User verifiedPhoneUser = buildUser(null, "OldPass123", AccountStatus.ACTIVE);
+        verifiedPhoneUser.setPhone("85512345678");
+        verifiedPhoneUser.setPhoneVerifiedAt(START);
+
+        when(resetOtpRepository.saveAndFlush(any(PasswordResetOtp.class))).thenAnswer(inv -> inv.getArgument(0));
+        when(resetOtpRepository.findTopByPhoneAndOtpChannelOrderByLastSentAtDesc(anyString(), eq(OtpChannel.SMS)))
+                .thenReturn(Optional.empty());
+        when(userRepository.findByPhoneAndPhoneVerifiedAtIsNotNull("855961234567")).thenReturn(Optional.empty());
+        when(userRepository.findByPhoneAndPhoneVerifiedAtIsNotNull("85512345678"))
+                .thenReturn(Optional.of(verifiedPhoneUser));
+        doAnswer(inv -> {
+            throw new ServiceUnavailableException("Unable to send verification SMS right now. Please try again.");
+        }).when(smsOtpSender).sendPasswordResetOtp(eq("85512345678"), anyString(), anyString(), anyString(), anyInt());
+
+        PasswordResetOtpResponse unverifiedResp = service.requestOtp(
+                new RequestPasswordResetOtpRequest(null, "096 123 4567", "km")
+        );
+        assertThat(unverifiedResp.channel()).isEqualTo(OtpChannel.SMS);
+        assertThat(unverifiedResp.phone()).isEqualTo("855961234567");
+        verify(smsOtpSender, never()).sendPasswordResetOtp(eq("855961234567"), anyString(), anyString(), anyString(), anyInt());
+
+        PasswordResetOtpResponse failedDeliveryResp = service.requestOtp(
+                new RequestPasswordResetOtpRequest(null, "012 345 678", "en")
+        );
+        assertThat(failedDeliveryResp.channel()).isEqualTo(OtpChannel.SMS);
+        assertThat(failedDeliveryResp.phone()).isEqualTo("85512345678");
+        assertThat(failedDeliveryResp.expiresInSeconds()).isEqualTo(180);
+        verify(smsOtpSender).sendPasswordResetOtp(eq("85512345678"), anyString(), anyString(), eq("en"), eq(180));
+    }
+
+    @Test
+    void confirmResetInvalidatesPendingSessionsAcrossBothChannelsAndRevokesTokens() {
+        User user = buildUser("both@example.com", "OldPass123", AccountStatus.ACTIVE);
+        user.setPhone("85512345678");
+        user.setPhoneVerifiedAt(START);
+
+        Map<String, PasswordResetOtp> store = new HashMap<>();
+        AtomicReference<String> lastEmailOtp = new AtomicReference<>();
+        AtomicReference<String> lastSmsOtp = new AtomicReference<>();
+
+        lenient().when(userRepository.findByEmailIgnoreCase("both@example.com")).thenReturn(Optional.of(user));
+        lenient().when(userRepository.findByPhoneAndPhoneVerifiedAtIsNotNull("85512345678")).thenReturn(Optional.of(user));
+        lenient().when(userRepository.findById(user.getId())).thenReturn(Optional.of(user));
+        lenient().when(userRepository.findByIdForUpdate(user.getId())).thenReturn(Optional.of(user));
+        lenient().when(userRepository.saveAndFlush(any(User.class))).thenAnswer(inv -> inv.getArgument(0));
+        lenient().when(resetOtpRepository.saveAndFlush(any(PasswordResetOtp.class))).thenAnswer(inv -> {
+            PasswordResetOtp row = inv.getArgument(0);
+            store.put(row.getResetId(), row);
+            return row;
+        });
+        lenient().when(resetOtpRepository.findTopByEmailIgnoreCaseAndOtpChannelOrderByLastSentAtDesc("both@example.com", OtpChannel.EMAIL))
+                .thenAnswer(inv -> store.values().stream()
+                        .filter(o -> o.getOtpChannel() == OtpChannel.EMAIL && "both@example.com".equalsIgnoreCase(o.getEmail()))
+                        .max(Comparator.comparing(PasswordResetOtp::getLastSentAt)));
+        lenient().when(resetOtpRepository.findTopByPhoneAndOtpChannelOrderByLastSentAtDesc("85512345678", OtpChannel.SMS))
+                .thenAnswer(inv -> store.values().stream()
+                        .filter(o -> o.getOtpChannel() == OtpChannel.SMS && "85512345678".equals(o.getPhone()))
+                        .max(Comparator.comparing(PasswordResetOtp::getLastSentAt)));
+        lenient().when(resetOtpRepository.findByResetIdAndPhoneAndOtpChannelForUpdate(anyString(), eq("85512345678"), eq(OtpChannel.SMS)))
+                .thenAnswer(inv -> {
+                    PasswordResetOtp row = store.get(inv.getArgument(0, String.class));
+                    return row != null && row.getOtpChannel() == OtpChannel.SMS ? Optional.of(row) : Optional.empty();
+                });
+        doAnswer(inv -> {
+            UUID uid = inv.getArgument(0);
+            store.values().removeIf(r -> uid.equals(r.getUserId()));
+            return null;
+        }).when(resetOtpRepository).deleteByUserId(user.getId());
+        doAnswer(inv -> {
+            lastEmailOtp.set(inv.getArgument(2, String.class));
+            return null;
+        }).when(emailOtpSender).sendPasswordResetOtp(anyString(), anyString(), anyString(), anyString(), anyInt());
+        doAnswer(inv -> {
+            lastSmsOtp.set(inv.getArgument(2, String.class));
+            return null;
+        }).when(smsOtpSender).sendPasswordResetOtp(anyString(), anyString(), anyString(), anyString(), anyInt());
+
+        // Start EMAIL and SMS reset sessions at the same instant (channel cooldowns are independent).
+        PasswordResetOtpResponse emailReq = service.requestOtp(new RequestPasswordResetOtpRequest("both@example.com", "en"));
+        PasswordResetOtpResponse smsReq = service.requestOtp(new RequestPasswordResetOtpRequest(null, "012 345 678", "km"));
+        assertThat(store).hasSize(2).containsKeys(emailReq.resetId(), smsReq.resetId());
+        assertThat(lastEmailOtp.get()).matches("\\d{6}");
+        assertThat(lastSmsOtp.get()).matches("\\d{6}");
+
+        // Confirm password reset on SMS: must wipe BOTH EMAIL and SMS sessions for this user and bump tokenVersion.
+        VerifyPasswordResetOtpResponse smsVerified = service.verifyOtp(
+                new VerifyPasswordResetOtpRequest(smsReq.resetId(), null, "85512345678", lastSmsOtp.get())
+        );
+        service.confirmReset(new ConfirmPasswordResetRequest(
+                smsReq.resetId(), null, "012345678", smsVerified.resetToken(), "BrandNewPass123!"
+        ));
+
+        verify(resetOtpRepository).deleteByUserId(user.getId());
+        verify(resetOtpRepository).deleteByPhoneAndOtpChannel("85512345678", OtpChannel.SMS);
+        assertThat(store).isEmpty();
+        assertThat(user.getTokenVersion()).isEqualTo(1L);
+        assertThat(passwordEncoder.matches("BrandNewPass123!", user.getPasswordHash())).isTrue();
     }
 
     private User buildUser(String email, String rawPassword, AccountStatus status) {

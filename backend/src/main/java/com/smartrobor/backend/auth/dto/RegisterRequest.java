@@ -1,15 +1,17 @@
 package com.smartrobor.backend.auth.dto;
 
+import com.smartrobor.backend.auth.model.OtpChannel;
 import com.smartrobor.backend.auth.model.UserRole;
 import com.smartrobor.backend.auth.validation.MaxUtf8Bytes;
 import com.smartrobor.backend.auth.validation.PasswordPolicy;
+import com.smartrobor.backend.auth.validation.ValidRegisterContact;
 import jakarta.validation.constraints.Email;
 import jakarta.validation.constraints.NotBlank;
 import jakarta.validation.constraints.Pattern;
 import jakarta.validation.constraints.Size;
 
+@ValidRegisterContact
 public record RegisterRequest(
-        @NotBlank(message = "Email is required")
         @Email(message = "Email must be valid")
         @Size(max = 255, message = "Email must not exceed 255 characters")
         String email,
@@ -30,6 +32,20 @@ public record RegisterRequest(
         UserRole role,
 
         @Pattern(regexp = "^(km|en)$", message = "Language preference must be 'km' or 'en'")
-        String languagePreference
+        String languagePreference,
+
+        OtpChannel verificationChannel
 ) {
+
+    /** Backwards-compatible constructor defaulting verificationChannel to EMAIL. */
+    public RegisterRequest(
+            String email,
+            String password,
+            String fullName,
+            String phone,
+            UserRole role,
+            String languagePreference
+    ) {
+        this(email, password, fullName, phone, role, languagePreference, OtpChannel.EMAIL);
+    }
 }

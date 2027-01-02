@@ -1,5 +1,6 @@
 package com.smartrobor.backend.auth.repository;
 
+import com.smartrobor.backend.auth.model.OtpChannel;
 import com.smartrobor.backend.auth.model.PasswordResetOtp;
 import jakarta.persistence.LockModeType;
 import java.time.Instant;
@@ -20,18 +21,48 @@ public interface PasswordResetOtpRepository extends JpaRepository<PasswordResetO
     )
     Integer acquireEmailDispatchLock(@Param("email") String email);
 
-    Optional<PasswordResetOtp> findTopByEmailIgnoreCaseOrderByLastSentAtDesc(String email);
+    // Dedicated per-phone tx lock isolated from registration OTP.
+    @Query(
+            value = "select 1 from (select pg_advisory_xact_lock(hashtextextended('smartrobor:pwd_reset_phone:' || :phone, 0))) as phone_lock",
+            nativeQuery = true
+    )
+    Integer acquirePhoneDispatchLock(@Param("phone") String phone);
 
-    @Lock(LockModeType.PESSIMISTIC_WRITE)
-    @Query("select o from PasswordResetOtp o where o.resetId = :resetId and lower(o.email) = lower(:email)")
-    Optional<PasswordResetOtp> findByResetIdAndEmailForUpdate(
-            @Param("resetId") String resetId,
-            @Param("email") String email
+    // Channel-scoped cooldown lookups keep EMAIL and SMS reset targets isolated.
+    Optional<PasswordResetOtp> findTopByEmailIgnoreCaseAndOtpChannelOrderByLastSentAtDesc(
+            String email,
+            OtpChannel otpChannel
     );
 
+    Optional<PasswordResetOtp> findTopByPhoneAndOtpChannelOrderByLastSentAtDesc(
+            String phone,
+            OtpChannel otpChannel
+    );
+
+    @Lock(LockModeType.PESSIMISTIC_WRITE)
+    @Query("select o from PasswordResetOtp o "
+            + "where o.resetId = :resetId and lower(o.email) = lower(:email) and o.otpChannel = :otpChannel")
+    Optional<PasswordResetOtp> findByResetIdAndEmailAndOtpChannelForUpdate(
+            @Param("resetId") String resetId,
+            @Param("email") String email,
+            @Param("otpChannel") OtpChannel otpChannel
+    );
+
+    @Lock(LockModeType.PESSIMISTIC_WRITE)
+    @Query("select o from PasswordResetOtp o "
+            + "where o.resetId = :resetId and o.phone = :phone and o.otpChannel = :otpChannel")
+    Optional<PasswordResetOtp> findByResetIdAndPhoneAndOtpChannelForUpdate(
+            @Param("resetId") String resetId,
+            @Param("phone") String phone,
+            @Param("otpChannel") OtpChannel otpChannel
+    );
+
+    // Intentionally unscoped by channel so a confirmed password reset invalidates all reset sessions for the user.
     void deleteByUserId(UUID userId);
 
-    void deleteByEmailIgnoreCase(String email);
+    void deleteByEmailIgnoreCaseAndOtpChannel(String email, OtpChannel otpChannel);
+
+    void deleteByPhoneAndOtpChannel(String phone, OtpChannel otpChannel);
 
     @Modifying
     @Query("delete from PasswordResetOtp o "
