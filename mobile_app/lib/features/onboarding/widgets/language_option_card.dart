@@ -44,9 +44,10 @@ class _LanguageOptionCardState extends State<LanguageOptionCard> {
           },
           borderRadius: BorderRadius.circular(16),
           child: AnimatedContainer(
+            // Respect reduced-motion accessibility setting by bypassing implicit transitions.
             duration: disableAnimations
                 ? Duration.zero
-                : const Duration(milliseconds: 180),
+                : const Duration(milliseconds: 220),
             curve: Curves.easeOutCubic,
             constraints: const BoxConstraints(minHeight: 72),
             padding: const EdgeInsets.symmetric(horizontal: 16, vertical: 14),
@@ -63,15 +64,20 @@ class _LanguageOptionCardState extends State<LanguageOptionCard> {
               ),
               boxShadow: [
                 BoxShadow(
-                  color: Colors.black.withValues(alpha: 0.04),
-                  blurRadius: 8,
-                  offset: const Offset(0, 2),
+                  color: isSelected
+                      ? AppColors.primaryBlue.withValues(alpha: 0.14)
+                      : Colors.black.withValues(alpha: 0.04),
+                  blurRadius: isSelected ? 14 : 8,
+                  offset: Offset(0, isSelected ? 4 : 2),
                 ),
               ],
             ),
             child: Row(
               children: [
-                _LanguageCodeBadge(languageCode: language.code),
+                _LanguageCodeBadge(
+                  languageCode: language.code,
+                  isSelected: isSelected,
+                ),
                 const SizedBox(width: 14),
                 Expanded(
                   child: Column(
@@ -152,27 +158,40 @@ class _SelectionIndicator extends StatelessWidget {
 }
 
 class _LanguageCodeBadge extends StatelessWidget {
-  const _LanguageCodeBadge({required this.languageCode});
+  const _LanguageCodeBadge({
+    required this.languageCode,
+    required this.isSelected,
+  });
 
   final String languageCode;
+  final bool isSelected;
 
   @override
   Widget build(BuildContext context) {
-    return Container(
+    final disableAnimations = MediaQuery.disableAnimationsOf(context);
+    // Bypass color transition when the platform requests reduced motion.
+    final animDuration = disableAnimations
+        ? Duration.zero
+        : const Duration(milliseconds: 220);
+    return AnimatedContainer(
+      duration: animDuration,
+      curve: Curves.easeOutCubic,
       width: 44,
       height: 44,
-      decoration: const BoxDecoration(
+      decoration: BoxDecoration(
         shape: BoxShape.circle,
-        color: AppColors.skyMid,
+        color: isSelected ? AppColors.primaryBlue : AppColors.skyMid,
       ),
       alignment: Alignment.center,
-      child: Text(
-        languageCode.toUpperCase(),
-        style: const TextStyle(
+      child: AnimatedDefaultTextStyle(
+        duration: animDuration,
+        curve: Curves.easeOutCubic,
+        style: TextStyle(
           fontSize: 13.5,
           fontWeight: FontWeight.w700,
-          color: AppColors.primaryBlue,
+          color: isSelected ? Colors.white : AppColors.primaryBlue,
         ),
+        child: Text(languageCode.toUpperCase()),
       ),
     );
   }

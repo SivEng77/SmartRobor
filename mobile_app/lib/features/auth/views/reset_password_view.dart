@@ -3,13 +3,84 @@ import 'package:get/get.dart';
 import '../../../core/theme/app_colors.dart';
 import '../../../core/widgets/fade_slide_entrance.dart';
 import '../../../core/widgets/gradient_background.dart';
+import '../repositories/login_repository.dart';
 import '../view_models/reset_password_view_model.dart';
 import '../widgets/auth_security_illustrations.dart';
 import '../widgets/login_gradient_button.dart';
 
-/// Set New Password View matching both the default and mismatch-error states.
-class ResetPasswordView extends GetView<ResetPasswordViewModel> {
+/// Set New Password View owning its FocusNodes, TextEditingControllers, and
+/// tagged [ResetPasswordViewModel] so exit transitions stay crash-free.
+class ResetPasswordView extends StatefulWidget {
   const ResetPasswordView({super.key});
+
+  @override
+  State<ResetPasswordView> createState() => _ResetPasswordViewState();
+}
+
+class _ResetPasswordViewState extends State<ResetPasswordView> {
+  late final String _controllerTag;
+  late final ResetPasswordViewModel controller;
+  late final TextEditingController _newPasswordController;
+  late final TextEditingController _confirmPasswordController;
+  late final FocusNode _newPasswordFocusNode;
+  late final FocusNode _confirmPasswordFocusNode;
+  bool _isNewPasswordFocused = false;
+  bool _isConfirmPasswordFocused = false;
+
+  @override
+  void initState() {
+    super.initState();
+    if (!Get.isRegistered<LoginRepository>()) {
+      Get.lazyPut<LoginRepository>(() => LoginRepository());
+    }
+    _controllerTag = 'reset_password_${identityHashCode(this)}';
+    controller = Get.put<ResetPasswordViewModel>(
+      ResetPasswordViewModel(repository: Get.find<LoginRepository>()),
+      tag: _controllerTag,
+      permanent: true,
+    );
+    _newPasswordController = TextEditingController();
+    _confirmPasswordController = TextEditingController();
+    _newPasswordFocusNode = FocusNode()
+      ..addListener(_onNewPasswordFocusChanged);
+    _confirmPasswordFocusNode = FocusNode()
+      ..addListener(_onConfirmPasswordFocusChanged);
+  }
+
+  void _onNewPasswordFocusChanged() {
+    if (!mounted) return;
+    setState(() => _isNewPasswordFocused = _newPasswordFocusNode.hasFocus);
+  }
+
+  void _onConfirmPasswordFocusChanged() {
+    if (!mounted) return;
+    setState(
+      () => _isConfirmPasswordFocused = _confirmPasswordFocusNode.hasFocus,
+    );
+  }
+
+  void _submitResetPassword() {
+    controller.submitResetPassword(
+      newPassword: _newPasswordController.text,
+      confirmPassword: _confirmPasswordController.text,
+    );
+  }
+
+  @override
+  void dispose() {
+    _newPasswordFocusNode
+      ..removeListener(_onNewPasswordFocusChanged)
+      ..dispose();
+    _confirmPasswordFocusNode
+      ..removeListener(_onConfirmPasswordFocusChanged)
+      ..dispose();
+    _newPasswordController.dispose();
+    _confirmPasswordController.dispose();
+    if (Get.isRegistered<ResetPasswordViewModel>(tag: _controllerTag)) {
+      Get.delete<ResetPasswordViewModel>(tag: _controllerTag, force: true);
+    }
+    super.dispose();
+  }
 
   @override
   Widget build(BuildContext context) {
@@ -112,10 +183,9 @@ class ResetPasswordView extends GetView<ResetPasswordViewModel> {
                               child: Obx(
                                 () => _ResetPasswordField(
                                   hintText: 'reset_new_password_hint'.tr,
-                                  controller: controller.newPasswordController,
-                                  focusNode: controller.newPasswordFocusNode,
-                                  isFocused:
-                                      controller.isNewPasswordFocused.value,
+                                  controller: _newPasswordController,
+                                  focusNode: _newPasswordFocusNode,
+                                  isFocused: _isNewPasswordFocused,
                                   obscureText:
                                       controller.obscureNewPassword.value,
                                   hasError:
@@ -125,9 +195,11 @@ class ResetPasswordView extends GetView<ResetPasswordViewModel> {
                                   disableAnimations: disableAnimations,
                                   textInputAction: TextInputAction.next,
                                   onChanged: controller.onNewPasswordChanged,
-                                  onSubmitted: (_) => controller
-                                      .confirmPasswordFocusNode
-                                      .requestFocus(),
+                                  onSubmitted: (_) {
+                                    if (mounted) {
+                                      _confirmPasswordFocusNode.requestFocus();
+                                    }
+                                  },
                                   onToggleObscure:
                                       controller.toggleNewPasswordVisibility,
                                   toggleTooltip:
@@ -144,12 +216,9 @@ class ResetPasswordView extends GetView<ResetPasswordViewModel> {
                               child: Obx(
                                 () => _ResetPasswordField(
                                   hintText: 'reset_confirm_password_hint'.tr,
-                                  controller:
-                                      controller.confirmPasswordController,
-                                  focusNode:
-                                      controller.confirmPasswordFocusNode,
-                                  isFocused:
-                                      controller.isConfirmPasswordFocused.value,
+                                  controller: _confirmPasswordController,
+                                  focusNode: _confirmPasswordFocusNode,
+                                  isFocused: _isConfirmPasswordFocused,
                                   obscureText:
                                       controller.obscureConfirmPassword.value,
                                   hasError:
@@ -162,8 +231,7 @@ class ResetPasswordView extends GetView<ResetPasswordViewModel> {
                                   textInputAction: TextInputAction.done,
                                   onChanged:
                                       controller.onConfirmPasswordChanged,
-                                  onSubmitted: (_) =>
-                                      controller.submitResetPassword(),
+                                  onSubmitted: (_) => _submitResetPassword(),
                                   onToggleObscure: controller
                                       .toggleConfirmPasswordVisibility,
                                   toggleTooltip:
@@ -209,7 +277,7 @@ class ResetPasswordView extends GetView<ResetPasswordViewModel> {
                                   isLoading: controller.isLoading.value,
                                   onPressed: controller.isLoading.value
                                       ? null
-                                      : controller.submitResetPassword,
+                                      : _submitResetPassword,
                                 ),
                               ),
                             ),

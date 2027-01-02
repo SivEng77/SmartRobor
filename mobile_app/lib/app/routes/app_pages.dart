@@ -1,3 +1,4 @@
+import 'package:flutter/widgets.dart';
 import 'package:get/get.dart';
 import '../../features/auth/bindings/forgot_password_binding.dart';
 import '../../features/auth/bindings/login_binding.dart';
@@ -19,6 +20,7 @@ import '../../features/onboarding/views/onboarding_view.dart';
 import '../../features/splash/bindings/splash_binding.dart';
 import '../../features/splash/views/splash_view.dart';
 import 'app_routes.dart';
+import 'smooth_page_transition.dart';
 
 /// Central GetX page registry linking routes, views, and bindings.
 abstract final class AppPages {
@@ -27,28 +29,38 @@ abstract final class AppPages {
       name: AppRoutes.splash,
       page: () => const SplashView(),
       binding: SplashBinding(),
+      customTransition: SmoothPageTransition(SmoothTransitionStyle.fadeLift),
+      curve: Curves.easeOutCubic,
+      transitionDuration: const Duration(milliseconds: 420),
     ),
     GetPage<void>(
       name: AppRoutes.onboarding,
       page: () => const OnboardingView(),
       binding: OnboardingBinding(),
       // Blends the shared GradientBackground smoothly from Splash into Onboarding.
-      transition: Transition.fadeIn,
-      transitionDuration: const Duration(milliseconds: 350),
+      customTransition: SmoothPageTransition(SmoothTransitionStyle.fadeLift),
+      curve: Curves.easeOutCubic,
+      transitionDuration: const Duration(milliseconds: 460),
     ),
     GetPage<void>(
       name: AppRoutes.onboardingTour,
       page: () => const OnboardingTourView(),
       binding: OnboardingTourBinding(),
-      transition: Transition.rightToLeftWithFade,
-      transitionDuration: const Duration(milliseconds: 320),
+      customTransition: SmoothPageTransition(
+        SmoothTransitionStyle.horizontalFade,
+      ),
+      curve: Curves.easeOutCubic,
+      transitionDuration: const Duration(milliseconds: 420),
     ),
     GetPage<void>(
       name: AppRoutes.login,
       page: () => const LoginView(),
       binding: LoginBinding(),
-      transition: Transition.rightToLeftWithFade,
-      transitionDuration: const Duration(milliseconds: 320),
+      customTransition: SmoothPageTransition(
+        SmoothTransitionStyle.horizontalFade,
+      ),
+      curve: Curves.easeOutCubic,
+      transitionDuration: const Duration(milliseconds: 440),
     ),
     GetPage<void>(
       name: AppRoutes.register,

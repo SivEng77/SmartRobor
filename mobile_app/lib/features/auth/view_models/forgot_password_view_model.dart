@@ -8,6 +8,7 @@ import '../models/forgot_password_models.dart';
 import '../repositories/login_repository.dart';
 
 /// Forgot Password state and OTP request.
+/// TextEditingController and FocusNode are owned by ForgotPasswordView's State.
 class ForgotPasswordViewModel extends GetxController {
   ForgotPasswordViewModel({
     required this._repository,
@@ -17,23 +18,9 @@ class ForgotPasswordViewModel extends GetxController {
   final LoginRepository _repository;
   final AppPreferencesService _preferencesService;
 
-  final TextEditingController identifierController = TextEditingController();
-  final FocusNode identifierFocusNode = FocusNode();
-
-  final RxBool isIdentifierFocused = false.obs;
   final RxBool isLoading = false.obs;
   final RxnString identifierError = RxnString();
   final RxnString serverErrorMessage = RxnString();
-
-  @override
-  void onInit() {
-    super.onInit();
-    identifierFocusNode.addListener(_onFocusChanged);
-  }
-
-  void _onFocusChanged() {
-    isIdentifierFocused.value = identifierFocusNode.hasFocus;
-  }
 
   void onIdentifierChanged(String _) {
     if (identifierError.value != null) {
@@ -44,8 +31,8 @@ class ForgotPasswordViewModel extends GetxController {
     }
   }
 
-  bool validateForm() {
-    final identifier = identifierController.text.trim();
+  bool validateForm(String rawIdentifier) {
+    final identifier = rawIdentifier.trim();
     if (identifier.isEmpty) {
       identifierError.value = 'login_error_identifier_required';
       return false;
@@ -59,13 +46,13 @@ class ForgotPasswordViewModel extends GetxController {
     return true;
   }
 
-  Future<void> sendCode() async {
+  Future<void> sendCode(String rawIdentifier) async {
     if (isLoading.value) return;
     FocusManager.instance.primaryFocus?.unfocus();
 
-    if (!validateForm()) return;
+    if (!validateForm(rawIdentifier)) return;
 
-    final raw = identifierController.text.trim();
+    final raw = rawIdentifier.trim();
     final isSms = PhoneValidator.isValid(raw);
     final channel = isSms ? OtpChannel.sms : OtpChannel.email;
     final target = isSms ? PhoneValidator.normalize(raw)! : raw.toLowerCase();
@@ -116,13 +103,4 @@ class ForgotPasswordViewModel extends GetxController {
   }
 
   void goBack() => Get.back<void>();
-
-  @override
-  void onClose() {
-    identifierFocusNode
-      ..removeListener(_onFocusChanged)
-      ..dispose();
-    identifierController.dispose();
-    super.onClose();
-  }
 }

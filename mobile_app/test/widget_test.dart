@@ -169,4 +169,100 @@ void main() {
       expect(tester.takeException(), isNull);
     },
   );
+
+  testWidgets(
+    'Onboarding animations settle cleanly and dot indicator navigates between tour pages',
+    (tester) async {
+      await tester.pumpWidget(
+        const SmartRoborApp(initialRoute: AppRoutes.onboarding),
+      );
+      // Sample mid-entrance frames to ensure staggered animations never throw or overflow.
+      await tester.pump(const Duration(milliseconds: 100));
+      expect(tester.takeException(), isNull);
+      await tester.pump(const Duration(milliseconds: 250));
+      expect(tester.takeException(), isNull);
+      await tester.pumpAndSettle();
+
+      await tester.ensureVisible(find.text('ភាសាខ្មែរ'));
+      await tester.pumpAndSettle();
+      await tester.tap(find.text('ភាសាខ្មែរ'));
+      await tester.pumpAndSettle();
+      expect(find.text('បន្ទាប់'), findsOneWidget);
+
+      await tester.ensureVisible(find.text('English'));
+      await tester.pumpAndSettle();
+      await tester.tap(find.text('English'));
+      await tester.pumpAndSettle();
+      await tester.tap(find.text('Next'));
+      await tester.pump(const Duration(milliseconds: 120));
+      expect(tester.takeException(), isNull);
+      await tester.pumpAndSettle();
+
+      // Jump via dot indicator to page 3 and confirm mid-scroll transition settles cleanly.
+      await tester.tap(find.byKey(const ValueKey('onboarding_dot_2')));
+      await tester.pump(const Duration(milliseconds: 160));
+      expect(tester.takeException(), isNull);
+      await tester.pumpAndSettle();
+      expect(find.text('Open Your Shop\nand Reach Customers'), findsOneWidget);
+      expect(find.text('Back'), findsOneWidget);
+
+      // Verify dot navigation also works cleanly when platform animations are disabled.
+      tester.platformDispatcher.accessibilityFeaturesTestValue =
+          const FakeAccessibilityFeatures(disableAnimations: true);
+      addTearDown(
+        tester.platformDispatcher.clearAccessibilityFeaturesTestValue,
+      );
+      await tester.tap(find.byKey(const ValueKey('onboarding_dot_3')));
+      await tester.pumpAndSettle();
+      expect(find.text('Track Sales\nand Grow'), findsOneWidget);
+      expect(find.text('Get Started'), findsOneWidget);
+      expect(tester.takeException(), isNull);
+    },
+  );
+
+  testWidgets(
+    'Splash -> First Onboarding -> Tour -> Login transitions smoothly end-to-end',
+    (tester) async {
+      tester.view.physicalSize = const Size(412, 892);
+      tester.view.devicePixelRatio = 1.0;
+      addTearDown(tester.view.resetPhysicalSize);
+      addTearDown(tester.view.resetDevicePixelRatio);
+
+      await tester.pumpWidget(const SmartRoborApp());
+      // Advance past Splash delay and sample mid-transition frames into Onboarding.
+      await tester.pump(const Duration(milliseconds: 1900));
+      await tester.pump(const Duration(milliseconds: 120));
+      expect(tester.takeException(), isNull);
+      await tester.pump(const Duration(milliseconds: 200));
+      expect(tester.takeException(), isNull);
+      await tester.pumpAndSettle();
+
+      expect(Get.currentRoute, AppRoutes.onboarding);
+      expect(find.text('Connect and grow together'), findsOneWidget);
+
+      await tester.tap(find.text('Next'));
+      await tester.pump(const Duration(milliseconds: 150));
+      expect(tester.takeException(), isNull);
+      await tester.pumpAndSettle();
+      expect(Get.currentRoute, AppRoutes.onboardingTour);
+
+      // Step through all 4 tour pages and finish at Login with mid-transition frames.
+      for (var i = 0; i < 3; i++) {
+        await tester.tap(find.text('Next'));
+        await tester.pumpAndSettle();
+      }
+      expect(find.text('Get Started'), findsOneWidget);
+      await tester.tap(find.text('Get Started'));
+      await tester.pump(const Duration(milliseconds: 120));
+      expect(tester.takeException(), isNull);
+      await tester.pump(const Duration(milliseconds: 220));
+      expect(tester.takeException(), isNull);
+      await tester.pumpAndSettle();
+
+      expect(Get.currentRoute, AppRoutes.login);
+      expect(find.text('Welcome back'), findsOneWidget);
+      expect(find.text('Log in'), findsOneWidget);
+      expect(tester.takeException(), isNull);
+    },
+  );
 }

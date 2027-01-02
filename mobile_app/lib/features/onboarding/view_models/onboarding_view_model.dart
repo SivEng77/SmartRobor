@@ -1,4 +1,3 @@
-import 'package:flutter/widgets.dart';
 import 'package:get/get.dart';
 import '../../../app/routes/app_routes.dart';
 import '../../../core/services/app_preferences_service.dart';
@@ -7,6 +6,7 @@ import '../models/onboarding_step_model.dart';
 import '../repositories/onboarding_repository.dart';
 
 /// ViewModel for the Onboarding flow (GetX Controller).
+/// PageController is owned by OnboardingView's State so route transitions stay safe.
 class OnboardingViewModel extends GetxController {
   OnboardingViewModel({
     required this._repository,
@@ -16,7 +16,6 @@ class OnboardingViewModel extends GetxController {
   final OnboardingRepository _repository;
   final AppPreferencesService _preferencesService;
 
-  final PageController pageController = PageController();
   final RxInt currentPage = 0.obs;
   late final RxString selectedLanguageCode;
 
@@ -47,24 +46,7 @@ class OnboardingViewModel extends GetxController {
     );
   }
 
-  void nextStep() {
-    if (isLastPage) {
-      completeOnboarding();
-      return;
-    }
-    pageController.nextPage(
-      duration: const Duration(milliseconds: 300),
-      curve: Curves.easeInOut,
-    );
-  }
-
   void completeOnboarding() {
     Get.toNamed(AppRoutes.onboardingTour);
-  }
-
-  @override
-  void onClose() {
-    pageController.dispose();
-    super.onClose();
   }
 }

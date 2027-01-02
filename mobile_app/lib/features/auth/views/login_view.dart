@@ -1,18 +1,95 @@
 import 'package:flutter/material.dart';
 import 'package:flutter/services.dart';
 import 'package:get/get.dart';
+import '../../../core/services/app_preferences_service.dart';
+import '../../../core/services/auth_session_service.dart';
 import '../../../core/theme/app_colors.dart';
 import '../../../core/widgets/fade_slide_entrance.dart';
 import '../models/login_request_model.dart';
+import '../repositories/login_repository.dart';
 import '../view_models/login_view_model.dart';
 import '../widgets/login_gradient_button.dart';
 import '../widgets/login_text_field.dart';
 import '../widgets/login_wave_header.dart';
 import '../widgets/social_login_button.dart';
 
-/// Login View observing [LoginViewModel] via GetX.
-class LoginView extends GetView<LoginViewModel> {
+/// Login View owning its FocusNodes, TextEditingControllers, and tagged
+/// [LoginViewModel] so route exit transitions never use disposed nodes.
+class LoginView extends StatefulWidget {
   const LoginView({super.key});
+
+  @override
+  State<LoginView> createState() => _LoginViewState();
+}
+
+class _LoginViewState extends State<LoginView> {
+  late final String _controllerTag;
+  late final LoginViewModel controller;
+  late final TextEditingController _identifierController;
+  late final TextEditingController _passwordController;
+  late final FocusNode _identifierFocusNode;
+  late final FocusNode _passwordFocusNode;
+  bool _isIdentifierFocused = false;
+  bool _isPasswordFocused = false;
+
+  @override
+  void initState() {
+    super.initState();
+    if (!Get.isRegistered<LoginRepository>()) {
+      Get.lazyPut<LoginRepository>(() => LoginRepository());
+    }
+    // Tag per widget instance and mark permanent so GetX route teardown on an
+    // older /login route cannot delete the live controller of a new /login route.
+    _controllerTag = 'login_${identityHashCode(this)}';
+    controller = Get.put<LoginViewModel>(
+      LoginViewModel(
+        repository: Get.find<LoginRepository>(),
+        preferencesService: Get.find<AppPreferencesService>(),
+        sessionService: Get.find<AuthSessionService>(),
+      ),
+      tag: _controllerTag,
+      permanent: true,
+    );
+    _identifierController = TextEditingController(
+      text: controller.initialRememberedIdentifier,
+    );
+    _passwordController = TextEditingController();
+    _identifierFocusNode = FocusNode()..addListener(_onIdentifierFocusChanged);
+    _passwordFocusNode = FocusNode()..addListener(_onPasswordFocusChanged);
+  }
+
+  void _onIdentifierFocusChanged() {
+    if (!mounted) return;
+    setState(() => _isIdentifierFocused = _identifierFocusNode.hasFocus);
+  }
+
+  void _onPasswordFocusChanged() {
+    if (!mounted) return;
+    setState(() => _isPasswordFocused = _passwordFocusNode.hasFocus);
+  }
+
+  void _submitLogin() {
+    controller.submitLogin(
+      rawIdentifier: _identifierController.text,
+      password: _passwordController.text,
+    );
+  }
+
+  @override
+  void dispose() {
+    _identifierFocusNode
+      ..removeListener(_onIdentifierFocusChanged)
+      ..dispose();
+    _passwordFocusNode
+      ..removeListener(_onPasswordFocusChanged)
+      ..dispose();
+    _identifierController.dispose();
+    _passwordController.dispose();
+    if (Get.isRegistered<LoginViewModel>(tag: _controllerTag)) {
+      Get.delete<LoginViewModel>(tag: _controllerTag, force: true);
+    }
+    super.dispose();
+  }
 
   @override
   Widget build(BuildContext context) {
@@ -54,17 +131,17 @@ class LoginView extends GetView<LoginViewModel> {
                             crossAxisAlignment: CrossAxisAlignment.stretch,
                             children: [
                               FadeSlideEntrance(
-                                delay: Duration.zero,
-                                duration: const Duration(milliseconds: 340),
+                                delay: const Duration(milliseconds: 120),
+                                duration: const Duration(milliseconds: 380),
+                                offsetY: 14,
                                 child: Obx(
                                   () => LoginTextField(
                                     label: 'login_identifier_label'.tr,
                                     hintText: 'login_identifier_hint'.tr,
-                                    controller: controller.identifierController,
-                                    focusNode: controller.identifierFocusNode,
+                                    controller: _identifierController,
+                                    focusNode: _identifierFocusNode,
                                     prefixIcon: Icons.mail_outline_rounded,
-                                    isFocused:
-                                        controller.isIdentifierFocused.value,
+                                    isFocused: _isIdentifierFocused,
                                     isKhmer: isKhmer,
                                     errorText:
                                         controller.identifierError.value?.tr,
@@ -76,25 +153,27 @@ class LoginView extends GetView<LoginViewModel> {
                                       AutofillHints.telephoneNumber,
                                     ],
                                     onChanged: controller.onIdentifierChanged,
-                                    onSubmitted: (_) => controller
-                                        .passwordFocusNode
-                                        .requestFocus(),
+                                    onSubmitted: (_) {
+                                      if (mounted) {
+                                        _passwordFocusNode.requestFocus();
+                                      }
+                                    },
                                   ),
                                 ),
                               ),
                               const SizedBox(height: 18),
                               FadeSlideEntrance(
-                                delay: const Duration(milliseconds: 50),
-                                duration: const Duration(milliseconds: 340),
+                                delay: const Duration(milliseconds: 170),
+                                duration: const Duration(milliseconds: 380),
+                                offsetY: 14,
                                 child: Obx(
                                   () => LoginTextField(
                                     label: 'login_password_label'.tr,
                                     hintText: 'login_password_hint'.tr,
-                                    controller: controller.passwordController,
-                                    focusNode: controller.passwordFocusNode,
+                                    controller: _passwordController,
+                                    focusNode: _passwordFocusNode,
                                     prefixIcon: Icons.lock_outline_rounded,
-                                    isFocused:
-                                        controller.isPasswordFocused.value,
+                                    isFocused: _isPasswordFocused,
                                     isKhmer: isKhmer,
                                     errorText:
                                         controller.passwordError.value?.tr,
@@ -105,8 +184,7 @@ class LoginView extends GetView<LoginViewModel> {
                                       AutofillHints.password,
                                     ],
                                     onChanged: controller.onPasswordChanged,
-                                    onSubmitted: (_) =>
-                                        controller.submitLogin(),
+                                    onSubmitted: (_) => _submitLogin(),
                                     suffix: IconButton(
                                       tooltip: controller.obscurePassword.value
                                           ? 'login_show_password'.tr
@@ -126,8 +204,9 @@ class LoginView extends GetView<LoginViewModel> {
                               ),
                               const SizedBox(height: 6),
                               FadeSlideEntrance(
-                                delay: const Duration(milliseconds: 90),
-                                duration: const Duration(milliseconds: 340),
+                                delay: const Duration(milliseconds: 215),
+                                duration: const Duration(milliseconds: 360),
+                                offsetY: 12,
                                 child: Wrap(
                                   alignment: WrapAlignment.spaceBetween,
                                   crossAxisAlignment: WrapCrossAlignment.center,
@@ -162,22 +241,25 @@ class LoginView extends GetView<LoginViewModel> {
                               ),
                               const SizedBox(height: 12),
                               FadeSlideEntrance(
-                                delay: const Duration(milliseconds: 130),
-                                duration: const Duration(milliseconds: 360),
+                                delay: const Duration(milliseconds: 260),
+                                duration: const Duration(milliseconds: 400),
+                                offsetY: 14,
+                                beginScale: 0.98,
                                 child: Obx(
                                   () => LoginGradientButton(
                                     label: 'login_button'.tr,
                                     isLoading: controller.isLoading.value,
                                     onPressed: controller.isBusy
                                         ? null
-                                        : controller.submitLogin,
+                                        : _submitLogin,
                                   ),
                                 ),
                               ),
                               const SizedBox(height: 22),
                               FadeSlideEntrance(
-                                delay: const Duration(milliseconds: 165),
+                                delay: const Duration(milliseconds: 300),
                                 duration: const Duration(milliseconds: 360),
+                                offsetY: 10,
                                 child: _OrContinueDivider(
                                   label: 'login_or_continue_with'.tr,
                                   isKhmer: isKhmer,
@@ -185,8 +267,9 @@ class LoginView extends GetView<LoginViewModel> {
                               ),
                               const SizedBox(height: 20),
                               FadeSlideEntrance(
-                                delay: const Duration(milliseconds: 200),
-                                duration: const Duration(milliseconds: 360),
+                                delay: const Duration(milliseconds: 340),
+                                duration: const Duration(milliseconds: 380),
+                                offsetY: 12,
                                 child: Obx(() {
                                   final activeProvider =
                                       controller.socialLoadingProvider.value;
@@ -252,8 +335,9 @@ class LoginView extends GetView<LoginViewModel> {
                           20,
                         ),
                         child: FadeSlideEntrance(
-                          delay: const Duration(milliseconds: 230),
-                          duration: const Duration(milliseconds: 360),
+                          delay: const Duration(milliseconds: 380),
+                          duration: const Duration(milliseconds: 380),
+                          offsetY: 10,
                           child: Wrap(
                             alignment: WrapAlignment.center,
                             crossAxisAlignment: WrapCrossAlignment.center,
