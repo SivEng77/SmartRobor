@@ -216,9 +216,13 @@ class VerificationViewModel extends GetxController {
         _resendCooldownTimer?.cancel();
 
         if (isRegistration) {
-          if (result.session != null) {
-            _sessionService.saveSession(result.session!);
+          final session = result.session;
+          if (session == null) {
+            hasError.value = true;
+            errorKey.value = 'auth_error_unexpected_response';
+            return;
           }
+          _sessionService.saveSession(session);
           _preferencesService.saveRememberedLogin(
             remember: true,
             identifier: destination.value,

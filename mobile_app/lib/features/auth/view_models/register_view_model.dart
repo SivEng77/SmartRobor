@@ -3,6 +3,7 @@ import 'package:flutter/widgets.dart';
 import 'package:get/get.dart';
 import '../../../app/routes/app_routes.dart';
 import '../../../core/services/app_preferences_service.dart';
+import '../../../core/validation/email_validator.dart';
 import '../models/forgot_password_models.dart';
 import '../models/register_request_model.dart';
 import '../repositories/login_repository.dart';
@@ -39,10 +40,6 @@ class RegisterViewModel extends GetxController {
   final RxnString identifierError = RxnString();
   final RxnString passwordError = RxnString();
   final RxnString termsError = RxnString();
-
-  static final RegExp _emailPattern = RegExp(
-    r'^[A-Za-z0-9._%+\-]+@[A-Za-z0-9.\-]+\.[A-Za-z]{2,}$',
-  );
 
   @override
   void onInit() {
@@ -113,7 +110,7 @@ class RegisterViewModel extends GetxController {
     // Valid email required for OTP signup.
     if (email.isEmpty) {
       nextIdentifierError = 'register_error_email_required';
-    } else if (!_emailPattern.hasMatch(email)) {
+    } else if (!EmailValidator.isValid(email)) {
       nextIdentifierError = 'register_error_email_invalid';
     }
 

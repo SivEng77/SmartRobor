@@ -2,6 +2,7 @@ import 'package:flutter/widgets.dart';
 import 'package:get/get.dart';
 import '../../../app/routes/app_routes.dart';
 import '../../../core/services/app_preferences_service.dart';
+import '../../../core/validation/email_validator.dart';
 import '../models/forgot_password_models.dart';
 import '../repositories/login_repository.dart';
 
@@ -22,10 +23,6 @@ class ForgotPasswordViewModel extends GetxController {
   final RxBool isLoading = false.obs;
   final RxnString identifierError = RxnString();
   final RxnString serverErrorMessage = RxnString();
-
-  static final RegExp _emailPattern = RegExp(
-    r'^[A-Za-z0-9._%+\-]+@[A-Za-z0-9.\-]+\.[A-Za-z]{2,}$',
-  );
 
   @override
   void onInit() {
@@ -52,7 +49,7 @@ class ForgotPasswordViewModel extends GetxController {
       identifierError.value = 'register_error_email_required';
       return false;
     }
-    if (!_emailPattern.hasMatch(email)) {
+    if (!EmailValidator.isValid(email)) {
       identifierError.value = 'register_error_email_invalid';
       return false;
     }

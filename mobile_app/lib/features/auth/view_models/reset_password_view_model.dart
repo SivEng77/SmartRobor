@@ -2,6 +2,7 @@ import 'dart:convert';
 import 'package:flutter/widgets.dart';
 import 'package:get/get.dart';
 import '../../../app/routes/app_routes.dart';
+import '../../../core/validation/email_validator.dart';
 import '../models/forgot_password_models.dart';
 import '../repositories/login_repository.dart';
 
@@ -116,7 +117,10 @@ class ResetPasswordViewModel extends GetxController {
 
     if (!validateForm()) return;
 
-    if (_resetId.isEmpty || _resetToken.isEmpty || _destination.isEmpty) {
+    final email = _destination.trim();
+    if (_resetId.isEmpty ||
+        _resetToken.isEmpty ||
+        !EmailValidator.isValid(email)) {
       serverErrorMessage.value = 'reset_password_error_session_expired'.tr;
       return;
     }
@@ -126,7 +130,7 @@ class ResetPasswordViewModel extends GetxController {
     try {
       final result = await _repository.resetPassword(
         resetId: _resetId,
-        destination: _destination,
+        destination: email,
         resetToken: _resetToken,
         newPassword: newPasswordController.text,
       );

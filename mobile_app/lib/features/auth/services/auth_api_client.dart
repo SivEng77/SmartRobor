@@ -1,3 +1,4 @@
+import 'dart:async';
 import 'dart:convert';
 import 'package:get/get.dart';
 import '../../../core/config/api_config.dart';
@@ -103,18 +104,31 @@ class AuthApiClient extends GetConnect {
     }
   }
 
-  Future<UserProfileModel?> getCurrentUser(String authorizationHeader) async {
+  Future<ProfileFetchResult> getCurrentUser(String authorizationHeader) async {
     try {
       final response = await get<dynamic>(
         '/api/v1/auth/me',
         headers: {'Authorization': authorizationHeader},
       );
+      final statusText = (response.statusText ?? '').toLowerCase();
+      final isTimeout =
+          statusText.contains('timeout') || statusText.contains('timed out');
       return parseProfileResponse(
         statusCode: response.statusCode,
         body: response.body,
+        hasConnectionError: response.status.connectionError,
+        isTimeout: isTimeout,
+      );
+    } on TimeoutException {
+      return const ProfileFetchResult(
+        status: ProfileFetchStatus.timeout,
+        messageKey: 'auth_error_timeout',
       );
     } catch (_) {
-      return null;
+      return const ProfileFetchResult(
+        status: ProfileFetchStatus.networkError,
+        messageKey: 'auth_error_network',
+      );
     }
   }
 
@@ -483,18 +497,75 @@ class AuthApiClient extends GetConnect {
     );
   }
 
-  static UserProfileModel? parseProfileResponse({
+  static ProfileFetchResult parseProfileResponse({
     required int? statusCode,
     required dynamic body,
+    bool hasConnectionError = false,
+    bool isTimeout = false,
   }) {
-    if (statusCode == null || statusCode < 200 || statusCode >= 300) {
-      return null;
+    if (isTimeout) {
+      return const ProfileFetchResult(
+        status: ProfileFetchStatus.timeout,
+        messageKey: 'auth_error_timeout',
+      );
     }
-    final data = extractDataMap(decodeMap(body));
+    if (hasConnectionError || statusCode == null) {
+      return const ProfileFetchResult(
+        status: ProfileFetchStatus.networkError,
+        messageKey: 'auth_error_network',
+      );
+    }
+
+    final map = decodeMap(body);
+    if (statusCode == 401) {
+      return ProfileFetchResult(
+        status: ProfileFetchStatus.unauthorized,
+        statusCode: statusCode,
+        messageKey: 'auth_error_session_expired',
+        serverMessage: extractErrorMessage(map),
+      );
+    }
+    if (statusCode == 403) {
+      return ProfileFetchResult(
+        status: ProfileFetchStatus.forbidden,
+        statusCode: statusCode,
+        messageKey: 'auth_error_forbidden',
+        serverMessage: extractErrorMessage(map),
+      );
+    }
+    if (statusCode < 200 || statusCode >= 300) {
+      return ProfileFetchResult(
+        status: ProfileFetchStatus.serverError,
+        statusCode: statusCode,
+        messageKey: statusCode == 503
+            ? 'auth_error_service_unavailable'
+            : 'home_profile_refresh_failed',
+        serverMessage: extractErrorMessage(map),
+      );
+    }
+
+    final data = extractDataMap(map);
     if (data == null) {
-      return null;
+      return ProfileFetchResult(
+        status: ProfileFetchStatus.malformedResponse,
+        statusCode: statusCode,
+        messageKey: 'auth_error_unexpected_response',
+      );
     }
-    return UserProfileModel.fromJson(data);
+    // Never accept incomplete or wrongly typed payloads with fabricated defaults.
+    try {
+      return ProfileFetchResult(
+        status: ProfileFetchStatus.success,
+        statusCode: statusCode,
+        profile: UserProfileModel.fromJson(data),
+      );
+    } on FormatException {
+      return ProfileFetchResult(
+        status: ProfileFetchStatus.malformedResponse,
+        statusCode: statusCode,
+        messageKey: 'auth_error_unexpected_response',
+      );
+    }
   }
 
   static Map<String, dynamic>? decodeMap(dynamic body) {

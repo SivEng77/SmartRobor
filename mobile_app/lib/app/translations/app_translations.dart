@@ -28,7 +28,7 @@ class AppTranslations extends Translations {
       'get_started': 'Get Started',
       'login_title': 'Welcome back',
       'login_subtitle': 'Log in to manage your plan, shop and sales.',
-      'login_identifier_label': 'Email or phone number',
+      'login_identifier_label': 'Email address',
       'login_identifier_hint': 'you@business.com',
       'login_password_label': 'Password',
       'login_password_hint': 'Enter your password',
@@ -43,13 +43,10 @@ class AppTranslations extends Translations {
       'login_new_to_app': 'New to SmartRobor?',
       'login_create_account': 'Create account',
       'login_error_title': 'Log in failed',
-      'login_error_identifier_required':
-          'Please enter your email or phone number.',
-      'login_error_identifier_invalid':
-          'Enter a valid email address or phone number.',
+      'login_error_identifier_required': 'Please enter your email address.',
+      'login_error_identifier_invalid': 'Enter a valid email address.',
       'login_error_password_required': 'Please enter your password.',
-      'login_error_password_short': 'Password must be at least 6 characters.',
-      'login_success_message': 'Signed in successfully (demo mode).',
+      'login_success_message': 'Signed in successfully.',
       'login_google_success': 'Google sign-in ready (demo mode).',
       'login_telegram_success': 'Telegram sign-in ready (demo mode).',
       'login_coming_soon': 'This screen will be available soon.',
@@ -79,6 +76,9 @@ class AppTranslations extends Translations {
       'login_error_invalid_credentials': 'Invalid email or password.',
       'auth_error_network':
           'Cannot connect to SmartRobor server. Please check your network.',
+      'auth_error_timeout': 'Request timed out. Please try again.',
+      'auth_error_session_expired':
+          'Your session has expired. Please sign in again.',
       'auth_error_forbidden': 'This account is not permitted to sign in.',
       'auth_error_service_unavailable':
           'Email service is temporarily unavailable. Please try again.',
@@ -94,7 +94,7 @@ class AppTranslations extends Translations {
           'Your reset session has expired. Please request a new code.',
       'verification_title': 'Verification',
       'verification_subtitle': 'Enter the code to continue',
-      'verification_default_target': 'YourEmail@gmail.com or your SMS',
+      'verification_default_target': 'your email address',
       'verification_sent_to': 'We sent a code to\n@target',
       'verification_expires_in': 'Code expires in @time',
       'verification_expired': 'Code expired',
@@ -113,7 +113,7 @@ class AppTranslations extends Translations {
           'If an account exists for this email, the code is on its way.',
       'verification_register_banner_body':
           'We sent a 6-digit verification code to confirm your email.',
-      'verification_success_message': 'Code verified successfully (demo mode).',
+      'verification_success_message': 'Code verified successfully.',
       'reset_password_title': 'Set new password',
       'reset_password_subtitle': 'Choose a strong password for your account',
       'reset_new_password_hint': 'New Password',
@@ -164,7 +164,7 @@ class AppTranslations extends Translations {
       'get_started': 'ចាប់ផ្តើម',
       'login_title': 'សូមស្វាគមន៍ត្រឡប់មកវិញ',
       'login_subtitle': 'ចូលគណនីដើម្បីគ្រប់គ្រងផែនការ ហាង និងការលក់របស់អ្នក។',
-      'login_identifier_label': 'អ៊ីមែល ឬលេខទូរស័ព្ទ',
+      'login_identifier_label': 'អ៊ីមែល',
       'login_identifier_hint': 'you@business.com',
       'login_password_label': 'ពាក្យសម្ងាត់',
       'login_password_hint': 'បញ្ចូលពាក្យសម្ងាត់របស់អ្នក',
@@ -179,13 +179,10 @@ class AppTranslations extends Translations {
       'login_new_to_app': 'ថ្មីចំពោះ SmartRobor?',
       'login_create_account': 'បង្កើតគណនី',
       'login_error_title': 'ការចូលគណនីបរាជ័យ',
-      'login_error_identifier_required':
-          'សូមបញ្ចូលអ៊ីមែល ឬលេខទូរស័ព្ទរបស់អ្នក។',
-      'login_error_identifier_invalid':
-          'សូមបញ្ចូលអ៊ីមែល ឬលេខទូរស័ព្ទឱ្យបានត្រឹមត្រូវ។',
+      'login_error_identifier_required': 'សូមបញ្ចូលអ៊ីមែលរបស់អ្នក។',
+      'login_error_identifier_invalid': 'សូមបញ្ចូលអ៊ីមែលឱ្យបានត្រឹមត្រូវ។',
       'login_error_password_required': 'សូមបញ្ចូលពាក្យសម្ងាត់របស់អ្នក។',
-      'login_error_password_short': 'ពាក្យសម្ងាត់ត្រូវមានយ៉ាងតិច ៦ តួអក្សរ។',
-      'login_success_message': 'បានចូលគណនីដោយជោគជ័យ (សាកល្បង)។',
+      'login_success_message': 'បានចូលគណនីដោយជោគជ័យ។',
       'login_google_success': 'Google រួចរាល់សម្រាប់ចូលគណនី (សាកល្បង)។',
       'login_telegram_success': 'Telegram រួចរាល់សម្រាប់ចូលគណនី (សាកល្បង)។',
       'login_coming_soon': 'ទំព័រនេះនឹងមានឆាប់ៗនេះ។',
@@ -214,6 +211,9 @@ class AppTranslations extends Translations {
       'login_error_invalid_credentials': 'អ៊ីមែល ឬពាក្យសម្ងាត់មិនត្រឹមត្រូវ។',
       'auth_error_network':
           'មិនអាចភ្ជាប់ទៅម៉ាស៊ីនបម្រើ SmartRobor បានទេ។ សូមពិនិត្យបណ្តាញរបស់អ្នក។',
+      'auth_error_timeout': 'ការតភ្ជាប់អស់ពេលកំណត់។ សូមព្យាយាមម្តងទៀត។',
+      'auth_error_session_expired':
+          'វគ្គចូលប្រើរបស់អ្នកបានផុតកំណត់។ សូមចូលគណនីម្តងទៀត។',
       'auth_error_forbidden': 'គណនីនេះមិនអនុញ្ញាតឱ្យចូលប្រើប្រាស់ទេ។',
       'auth_error_service_unavailable':
           'សេវាផ្ញើអ៊ីមែលកំពុងមានបញ្ហា។ សូមព្យាយាមម្តងទៀត។',
@@ -230,7 +230,7 @@ class AppTranslations extends Translations {
           'វគ្គកំណត់ពាក្យសម្ងាត់បានផុតកំណត់។ សូមស្នើសុំលេខកូដថ្មី។',
       'verification_title': 'ផ្ទៀងផ្ទាត់',
       'verification_subtitle': 'បញ្ចូលលេខកូដដើម្បីបន្ត',
-      'verification_default_target': 'អ៊ីមែល ឬសារ SMS របស់អ្នក',
+      'verification_default_target': 'អ៊ីមែលរបស់អ្នក',
       'verification_sent_to': 'យើងបានផ្ញើលេខកូដទៅ\n@target',
       'verification_expires_in': 'លេខកូដផុតកំណត់ក្នុង @time',
       'verification_expired': 'លេខកូដបានផុតកំណត់',
@@ -248,7 +248,7 @@ class AppTranslations extends Translations {
           'ប្រសិនបើមានគណនីសម្រាប់អ៊ីមែលនេះ លេខកូដកំពុងផ្ញើទៅអ្នកហើយ។',
       'verification_register_banner_body':
           'យើងបានផ្ញើលេខកូដ ៦ ខ្ទង់ដើម្បីបញ្ជាក់អ៊ីមែលរបស់អ្នក។',
-      'verification_success_message': 'ផ្ទៀងផ្ទាត់លេខកូដដោយជោគជ័យ (សាកល្បង)។',
+      'verification_success_message': 'ផ្ទៀងផ្ទាត់លេខកូដដោយជោគជ័យ។',
       'reset_password_title': 'កំណត់ពាក្យសម្ងាត់ថ្មី',
       'reset_password_subtitle':
           'ជ្រើសរើសពាក្យសម្ងាត់រឹងមាំសម្រាប់គណនីរបស់អ្នក',

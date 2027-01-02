@@ -84,7 +84,10 @@ fvm flutter test
    ```powershell
    adb reverse tcp:8080 tcp:8080
    ```
-4. Launch app: `flutter run -d <device-id>`
+4. Launch app pointing to the forwarded host port (default Android URL uses emulator-only `10.0.2.2`):
+   ```powershell
+   flutter run -d <device-id> --dart-define=API_BASE_URL=http://127.0.0.1:8080
+   ```
 
 ### iOS Simulator / Device (macOS Only)
 

@@ -360,4 +360,51 @@ void main() {
       expect(gatedRepo.resendOtpCalls, 1);
     },
   );
+
+  testWidgets(
+    'Register accepts apostrophe email and rejects 65-char local part and 256-char email',
+    (tester) async {
+      await tester.pumpWidget(
+        const SmartRoborApp(initialRoute: AppRoutes.register),
+      );
+      await tester.pumpAndSettle();
+
+      final fields = find.byType(TextField);
+      await tester.enterText(fields.at(0), 'Sokha Chan');
+      await tester.enterText(fields.at(2), 'StrongPass8');
+      await tester.ensureVisible(
+        find.text('I agree to the Terms and Privacy Policy'),
+      );
+      await tester.pumpAndSettle();
+      await tester.tap(find.text('I agree to the Terms and Privacy Policy'));
+      await tester.pumpAndSettle();
+
+      await tester.enterText(fields.at(1), '${'a' * 65}@example.com');
+      await tester.ensureVisible(find.text('Create Account'));
+      await tester.pumpAndSettle();
+      await tester.tap(find.text('Create Account'));
+      await tester.pumpAndSettle();
+      expect(find.text('Enter a valid email address.'), findsOneWidget);
+      expect(fakeRepo.requestOtpCalls, 0);
+
+      final total256 =
+          '${'a' * 64}@${'b' * 60}.${'c' * 60}.${'d' * 60}.efgh.com';
+      await tester.enterText(fields.at(1), total256);
+      await tester.ensureVisible(find.text('Create Account'));
+      await tester.pumpAndSettle();
+      await tester.tap(find.text('Create Account'));
+      await tester.pumpAndSettle();
+      expect(find.text('Enter a valid email address.'), findsOneWidget);
+      expect(fakeRepo.requestOtpCalls, 0);
+
+      await tester.enterText(fields.at(1), "o'connor@example.com");
+      await tester.ensureVisible(find.text('Create Account'));
+      await tester.pumpAndSettle();
+      await tester.tap(find.text('Create Account'));
+      await tester.pump(const Duration(milliseconds: 100));
+      await tester.pumpAndSettle();
+      expect(fakeRepo.requestOtpCalls, 1);
+      expect(fakeRepo.lastRegisterRequest?.identifier, "o'connor@example.com");
+    },
+  );
 }

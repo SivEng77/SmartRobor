@@ -324,4 +324,39 @@ void main() {
       expect(gatedRepo.resendResetCalls, 1);
     },
   );
+
+  testWidgets(
+    'ForgotPassword accepts apostrophe email and rejects 65-char local part and 256-char email',
+    (tester) async {
+      await tester.pumpWidget(
+        const SmartRoborApp(initialRoute: AppRoutes.forgotPassword),
+      );
+      await tester.pumpAndSettle();
+
+      final emailField = find.byType(TextField);
+      await tester.enterText(emailField, '${'a' * 65}@example.com');
+      await tester.tap(find.text('Send code'));
+      await tester.pumpAndSettle();
+      expect(find.text('Enter a valid email address.'), findsOneWidget);
+      expect(fakeRepo.requestResetCalls, 0);
+
+      final total256 =
+          '${'a' * 64}@${'b' * 60}.${'c' * 60}.${'d' * 60}.efgh.com';
+      await tester.enterText(emailField, total256);
+      await tester.tap(find.text('Send code'));
+      await tester.pumpAndSettle();
+      expect(find.text('Enter a valid email address.'), findsOneWidget);
+      expect(fakeRepo.requestResetCalls, 0);
+
+      await tester.enterText(emailField, "o'connor@example.com");
+      await tester.tap(find.text('Send code'));
+      await tester.pump(const Duration(milliseconds: 100));
+      await tester.pumpAndSettle();
+      expect(fakeRepo.requestResetCalls, 1);
+      expect(
+        find.text("We sent a code to\no'connor@example.com"),
+        findsOneWidget,
+      );
+    },
+  );
 }

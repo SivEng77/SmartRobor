@@ -43,7 +43,7 @@ class LoginRepository {
     );
   }
 
-  Future<UserProfileModel?> getCurrentUser(String authorizationHeader) {
+  Future<ProfileFetchResult> getCurrentUser(String authorizationHeader) {
     return _apiClient.getCurrentUser(authorizationHeader);
   }
 

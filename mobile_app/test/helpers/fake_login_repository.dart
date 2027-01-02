@@ -47,6 +47,8 @@ class FakeLoginRepository extends LoginRepository {
     this.resendCooldownSeconds = 30,
     this.verifyGate,
     this.resendGate,
+    this.nextProfileResult,
+    this.onGetCurrentUser,
   });
 
   final String validRegistrationOtp;
@@ -60,12 +62,20 @@ class FakeLoginRepository extends LoginRepository {
   final int resendCooldownSeconds;
   final Completer<void>? verifyGate;
   final Completer<void>? resendGate;
+  ProfileFetchResult? nextProfileResult;
+  LoginResult? nextLoginResult;
+  OtpVerificationResult? nextVerifyRegistrationResult;
+  Future<ProfileFetchResult> Function(String authorizationHeader)?
+  onGetCurrentUser;
 
   final Map<String, _PendingRegistration> _pending = {};
   final Map<String, _PendingPasswordReset> _pendingResets = {};
+  final Set<String> revokedTokens = {};
   int _nextId = 1;
   int _nextResetId = 1;
+  int _nextTokenId = 1;
 
+  LoginRequestModel? lastLoginRequest;
   RegisterRequestModel? lastRegisterRequest;
   String? lastRegistrationId;
   String? lastResendRegistrationId;
@@ -74,6 +84,7 @@ class FakeLoginRepository extends LoginRepository {
   String? lastResendResetId;
   String? lastVerifiedResetId;
   String? lastResetToken;
+  String? lastAuthHeader;
   int requestOtpCalls = 0;
   int resendOtpCalls = 0;
   int verifyOtpCalls = 0;
@@ -82,11 +93,17 @@ class FakeLoginRepository extends LoginRepository {
   int verifyResetCalls = 0;
   int confirmResetCalls = 0;
   int loginCalls = 0;
+  int getCurrentUserCalls = 0;
+  String? activeLoginToken;
 
   @override
   Future<LoginResult> login(LoginRequestModel request) async {
     loginCalls += 1;
+    lastLoginRequest = request;
     await Future<void>.delayed(const Duration(milliseconds: 20));
+    if (nextLoginResult != null) {
+      return nextLoginResult!;
+    }
     if (!loginShouldSucceed) {
       return LoginResult(
         success: false,
@@ -95,21 +112,24 @@ class FakeLoginRepository extends LoginRepository {
         serverMessage: failureServerMessage,
       );
     }
+    final token = 'fake-login-jwt-${_nextTokenId++}';
+    activeLoginToken = token;
     return LoginResult(
       success: true,
       messageKey: 'login_success_message',
       userId: request.identifier.trim().toLowerCase(),
       session: AuthSessionModel(
-        accessToken: 'fake-login-jwt',
+        accessToken: token,
         tokenType: 'Bearer',
         expiresInMs: 86400000,
         user: UserProfileModel(
-          id: 'user-login-1',
+          id: '11111111-1111-4111-8111-111111111111',
           email: request.identifier.trim().toLowerCase(),
           fullName: 'Owner Demo',
           role: 'ENTREPRENEUR',
           accountStatus: 'ACTIVE',
           languagePreference: 'km',
+          createdAt: DateTime.utc(2026, 12, 31, 8, 0, 0),
         ),
       ),
     );
@@ -208,6 +228,9 @@ class FakeLoginRepository extends LoginRepository {
     } else {
       await Future<void>.delayed(const Duration(milliseconds: 20));
     }
+    if (nextVerifyRegistrationResult != null) {
+      return nextVerifyRegistrationResult!;
+    }
     final normalizedEmail = email.trim().toLowerCase();
     final entry = _pending[registrationId];
     if (entry != null &&
@@ -223,12 +246,13 @@ class FakeLoginRepository extends LoginRepository {
           tokenType: 'Bearer',
           expiresInMs: 86400000,
           user: UserProfileModel(
-            id: 'user-verified-1',
+            id: '22222222-2222-4222-8222-222222222222',
             email: normalizedEmail,
             fullName: entry.fullName,
             role: 'ENTREPRENEUR',
             accountStatus: 'ACTIVE',
             languagePreference: entry.languagePreference,
+            createdAt: DateTime.utc(2026, 12, 31, 8, 0, 0),
           ),
         ),
       );
@@ -349,6 +373,9 @@ class FakeLoginRepository extends LoginRepository {
     if (entry != null &&
         entry.email == destination.trim().toLowerCase() &&
         entry.resetToken == resetToken) {
+      if (activeLoginToken != null) {
+        revokedTokens.add(activeLoginToken!);
+      }
       _pendingResets.removeWhere(
         (_, value) => value.email == destination.trim().toLowerCase(),
       );
@@ -366,14 +393,36 @@ class FakeLoginRepository extends LoginRepository {
   }
 
   @override
-  Future<UserProfileModel?> getCurrentUser(String authorizationHeader) async {
-    return UserProfileModel(
-      id: 'user-verified-1',
-      email: lastRegisterRequest?.identifier ?? 'sokha@smartrobor.com',
-      fullName: lastRegisterRequest?.fullName ?? 'Sokha Chan',
-      role: 'ENTREPRENEUR',
-      accountStatus: 'ACTIVE',
-      languagePreference: lastRegisterRequest?.languagePreference ?? 'km',
+  Future<ProfileFetchResult> getCurrentUser(String authorizationHeader) async {
+    getCurrentUserCalls += 1;
+    lastAuthHeader = authorizationHeader;
+    if (onGetCurrentUser != null) {
+      return onGetCurrentUser!(authorizationHeader);
+    }
+    final token = authorizationHeader.replaceFirst('Bearer ', '').trim();
+    if (revokedTokens.contains(token)) {
+      return const ProfileFetchResult(
+        status: ProfileFetchStatus.unauthorized,
+        statusCode: 401,
+        messageKey: 'auth_error_session_expired',
+        serverMessage: 'Authentication required',
+      );
+    }
+    if (nextProfileResult != null) {
+      return nextProfileResult!;
+    }
+    return ProfileFetchResult(
+      status: ProfileFetchStatus.success,
+      statusCode: 200,
+      profile: UserProfileModel(
+        id: '22222222-2222-4222-8222-222222222222',
+        email: lastRegisterRequest?.identifier ?? 'sokha@smartrobor.com',
+        fullName: lastRegisterRequest?.fullName ?? 'Sokha Chan',
+        role: 'ENTREPRENEUR',
+        accountStatus: 'ACTIVE',
+        languagePreference: lastRegisterRequest?.languagePreference ?? 'km',
+        createdAt: DateTime.utc(2026, 12, 31, 8, 0, 0),
+      ),
     );
   }
 }

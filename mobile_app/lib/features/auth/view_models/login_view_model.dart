@@ -3,6 +3,7 @@ import 'package:get/get.dart';
 import '../../../app/routes/app_routes.dart';
 import '../../../core/services/app_preferences_service.dart';
 import '../../../core/services/auth_session_service.dart';
+import '../../../core/validation/email_validator.dart';
 import '../models/login_request_model.dart';
 import '../repositories/login_repository.dart';
 
@@ -33,20 +34,17 @@ class LoginViewModel extends GetxController {
   final RxnString identifierError = RxnString();
   final RxnString passwordError = RxnString();
 
-  static final RegExp _emailPattern = RegExp(
-    r'^[A-Za-z0-9._%+\-]+@[A-Za-z0-9.\-]+\.[A-Za-z]{2,}$',
-  );
-  static final RegExp _phonePattern = RegExp(r'^\+?[0-9\s\-]{7,15}$');
-
   bool get isBusy => isLoading.value || socialLoadingProvider.value != null;
 
   @override
   void onInit() {
     super.onInit();
     rememberMe.value = _preferencesService.rememberMe.value;
-    if (_preferencesService.rememberedIdentifier.value.isNotEmpty) {
-      identifierController.text =
-          _preferencesService.rememberedIdentifier.value;
+    // Only prefill valid remembered emails so legacy saved phone numbers
+    // never populate the email-only login input.
+    final remembered = _preferencesService.rememberedIdentifier.value.trim();
+    if (EmailValidator.isValid(remembered)) {
+      identifierController.text = remembered;
     }
 
     identifierFocusNode.addListener(_onIdentifierFocusChanged);
@@ -82,23 +80,23 @@ class LoginViewModel extends GetxController {
   }
 
   bool validateForm() {
-    final identifier = identifierController.text.trim();
+    final email = identifierController.text.trim();
     final password = passwordController.text;
 
     String? nextIdentifierError;
     String? nextPasswordError;
 
-    if (identifier.isEmpty) {
+    // Match backend LoginRequest (@NotBlank, @Email, @Size(max = 255)).
+    if (email.isEmpty) {
       nextIdentifierError = 'login_error_identifier_required';
-    } else if (!_emailPattern.hasMatch(identifier) &&
-        !_phonePattern.hasMatch(identifier)) {
+    } else if (!EmailValidator.isValid(email)) {
       nextIdentifierError = 'login_error_identifier_invalid';
     }
 
-    if (password.isEmpty) {
+    // Match backend LoginRequest (@NotBlank) without inventing a client minimum
+    // length; keep raw untrimmed password bytes for authentication.
+    if (password.trim().isEmpty) {
       nextPasswordError = 'login_error_password_required';
-    } else if (password.length < 6) {
-      nextPasswordError = 'login_error_password_short';
     }
 
     identifierError.value = nextIdentifierError;
@@ -115,12 +113,12 @@ class LoginViewModel extends GetxController {
       return;
     }
 
-    final identifier = identifierController.text.trim();
+    final email = identifierController.text.trim();
     isLoading.value = true;
     try {
       final result = await _repository.login(
         LoginRequestModel(
-          identifier: identifier,
+          identifier: email,
           password: passwordController.text,
           rememberMe: rememberMe.value,
         ),
@@ -128,15 +126,22 @@ class LoginViewModel extends GetxController {
       if (isClosed) return;
 
       if (result.success) {
-        if (result.session != null) {
-          _sessionService.saveSession(result.session!);
+        final session = result.session;
+        if (session == null) {
+          _showFeedback(
+            'login_error_title'.tr,
+            'auth_error_unexpected_response'.tr,
+          );
+          return;
         }
+        _sessionService.saveSession(session);
         _preferencesService.saveRememberedLogin(
           remember: rememberMe.value,
-          identifier: identifier,
+          identifier: email,
         );
         Get.offAllNamed<void>(AppRoutes.home);
       } else {
+        _applyServerErrors(result.fieldErrors);
         final message = result.serverMessage ?? result.messageKey.tr;
         _showFeedback('login_error_title'.tr, message);
       }
@@ -144,6 +149,16 @@ class LoginViewModel extends GetxController {
       if (!isClosed) {
         isLoading.value = false;
       }
+    }
+  }
+
+  void _applyServerErrors(Map<String, String>? fieldErrors) {
+    if (fieldErrors == null || fieldErrors.isEmpty) return;
+    if (fieldErrors.containsKey('email')) {
+      identifierError.value = 'login_error_identifier_invalid';
+    }
+    if (fieldErrors.containsKey('password')) {
+      passwordError.value = 'login_error_password_required';
     }
   }
 
